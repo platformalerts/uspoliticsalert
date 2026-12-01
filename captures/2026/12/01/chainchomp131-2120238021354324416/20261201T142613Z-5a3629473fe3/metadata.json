@@ -1,0 +1,61 @@
+{
+    "schema_version": 1,
+    "capture_id": "2120238021354324416-20261201T142613Z-5a3629473fe3",
+    "tweet_id": "2120238021354324416",
+    "username": "chainchomp131",
+    "source_url": "https://x.com/chainchomp131/status/2120238021354324416",
+    "post_published_at_utc": "2026-11-10T19:31:51Z",
+    "capture_requested_at_utc": "2026-12-01T14:26:09Z",
+    "local_archive_completed_at_utc": "2026-12-01T14:26:13Z",
+    "record_prepared_at_utc": "2026-12-01T14:27:21Z",
+    "provider_rendered_at_utc": null,
+    "provider_cache_status": "unknown",
+    "provider": "shot-scraper",
+    "microlink_asset_url": null,
+    "local_asset_url": "https://barredo.work/alerts/tweet_screenshots/2120238021354324416.png",
+    "render_url": "https://platform.twitter.com/embed/Tweet.html?id=2120238021354324416&lang=en&theme=light",
+    "capture_method": "official_x_embed",
+    "request_parameters": {
+        "tool": "shot-scraper",
+        "version": "1.12",
+        "render_url": "https://platform.twitter.com/embed/Tweet.html?id=2120238021354324416&lang=en&theme=light",
+        "viewport": {
+            "width": 1000,
+            "height": 1200,
+            "device_scale_factor": 2
+        },
+        "layout": "adaptive_x_widget_v2",
+        "frame": {
+            "width": 1600,
+            "height": 900,
+            "padding": 24
+        },
+        "widget": {
+            "width": 1100,
+            "height": 446,
+            "sha256": "078c0b4dee7753a306b1e913cbafb9db3891b0b1a816d4bd5ff5b57ab58dec5b"
+        },
+        "content_validation": "post_permalink_and_collected_text_v2",
+        "rendered_post": {
+            "requested_id": "2120238021354324416",
+            "id": "2120238021354324416",
+            "url": "https://x.com/ChainChomp131/status/2120238021354324416",
+            "relation": "direct"
+        },
+        "authenticated": false
+    },
+    "capture_configuration_source": "saved_request_parameters",
+    "image": {
+        "filename": "screenshot.png",
+        "media_type": "image/png",
+        "bytes": 156228,
+        "width": 1600,
+        "height": 900,
+        "sha256": "5a3629473fe3030c3b1e1f1ea0c78c78f97f08c3625ac79572779cb8f168d519"
+    },
+    "archive_repositories": [
+        "platformalerts/bigtechalert",
+        "platformalerts/uspoliticsalert"
+    ],
+    "github_path": "captures/2026/12/01/chainchomp131-2120238021354324416/20261201T142613Z-5a3629473fe3"
+}
