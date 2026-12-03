@@ -1,0 +1,60 @@
+{
+    "schema_version": 1,
+    "capture_id": "2128527849334112279-20261203T163507Z-7f2c70cd7bed",
+    "tweet_id": "2128527849334112279",
+    "username": "abdulelsayed",
+    "source_url": "https://x.com/abdulelsayed/status/2128527849334112279",
+    "post_published_at_utc": "2026-12-03T16:32:40Z",
+    "capture_requested_at_utc": "2026-12-03T16:35:02Z",
+    "local_archive_completed_at_utc": "2026-12-03T16:35:07Z",
+    "record_prepared_at_utc": "2026-12-03T16:36:02Z",
+    "provider_rendered_at_utc": null,
+    "provider_cache_status": "unknown",
+    "provider": "shot-scraper",
+    "microlink_asset_url": null,
+    "local_asset_url": "https://barredo.work/alerts/tweet_screenshots/2128527849334112279.png",
+    "render_url": "https://platform.twitter.com/embed/Tweet.html?id=2128527849334112279&lang=en&theme=light",
+    "capture_method": "official_x_embed",
+    "request_parameters": {
+        "tool": "shot-scraper",
+        "version": "1.12",
+        "render_url": "https://platform.twitter.com/embed/Tweet.html?id=2128527849334112279&lang=en&theme=light",
+        "viewport": {
+            "width": 1000,
+            "height": 1200,
+            "device_scale_factor": 2
+        },
+        "layout": "adaptive_x_widget_v2",
+        "frame": {
+            "width": 1080,
+            "height": 1384,
+            "padding": 24
+        },
+        "widget": {
+            "width": 1100,
+            "height": 1424,
+            "sha256": "be836791a4c494fab658f8f8b60ea4f4dfb2e6c3767ed10eaad96758627df3d0"
+        },
+        "content_validation": "post_permalink_and_collected_text_v2",
+        "rendered_post": {
+            "requested_id": "2128527849334112279",
+            "id": "2128527849334112279",
+            "url": "https://x.com/AbdulElSayed/status/2128527849334112279",
+            "relation": "direct"
+        },
+        "authenticated": false
+    },
+    "capture_configuration_source": "saved_request_parameters",
+    "image": {
+        "filename": "screenshot.png",
+        "media_type": "image/png",
+        "bytes": 592704,
+        "width": 1080,
+        "height": 1384,
+        "sha256": "7f2c70cd7bed5c60d8d0cab047208d268c3484a8c43f5864049b26d66ee18e0d"
+    },
+    "archive_repositories": [
+        "platformalerts/uspoliticsalert"
+    ],
+    "github_path": "captures/2026/12/03/abdulelsayed-2128527849334112279/20261203T163507Z-7f2c70cd7bed"
+}
