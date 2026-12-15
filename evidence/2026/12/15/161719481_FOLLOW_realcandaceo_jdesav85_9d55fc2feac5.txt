@@ -1,0 +1,23 @@
+Platform Alerts | X following list observation
+Evidence ID: 161719481_FOLLOW_realcandaceo_jdesav85_9d55fc2feac5
+Change: FOLLOW (inferred from usernames only, provisional)
+Source: @realcandaceo (ID 878247600096509952) https://x.com/realcandaceo
+Target: @jdesav85 (ID 2772961034) https://x.com/jdesav85
+X account fields (JSON extract): {"id":"2772961034","name":"Jason","username":"jdesav85"}
+Observed at (UTC): 2026-12-15T16:17:19.481Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 135
+Legacy username list only. File modification time (UTC): 2026-12-15T08:16:37Z
+Original response and exact check time unavailable.
+Private snapshot SHA-256 (uncompressed): e1a92217943cc95dccf037c4d3a737464140c323285ed4dcbd83b456cb46592b
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 135
+GET https://api.twitter.com/2/users/878247600096509952/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-15T16:17:19.217Z to 2026-12-15T16:17:19.481Z, HTTP 200, SHA-256 8393027a8a7ed7294788d9e535d65f114bea24feb4d56b32c7a8c920fa1576cf
+Private snapshot SHA-256 (uncompressed): b44655c4dfc92304697fb1fc8ae8cba01c7c871e589bf21b314b04947c40ea05
