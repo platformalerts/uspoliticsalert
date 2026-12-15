@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 193118047_FOLLOW_peggyflanagan_AngieCraig__e629ecf95dbb
+Change: FOLLOW (inferred from usernames only, provisional)
+Source: @peggyflanagan (ID 15059667) https://x.com/peggyflanagan
+Target: @AngieCraig_ (ID 411861905) https://x.com/AngieCraig_
+X account fields (JSON extract): {"id":"411861905","name":"Angie Craig","username":"AngieCraig_"}
+Observed at (UTC): 2026-12-15T19:31:18.047Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 3992
+Legacy username list only. File modification time (UTC): 2026-12-15T05:26:09Z
+Original response and exact check time unavailable.
+Private snapshot SHA-256 (uncompressed): f4c45f03690f6e3a657004953746539f853367aa5636b885f14b80891dcc8db0
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 3992
+GET https://api.twitter.com/2/users/15059667/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-15T19:31:16.264Z to 2026-12-15T19:31:16.665Z, HTTP 200, SHA-256 d83e3b1cefa7926a9e3f0b677ad6c4ad725c619e9c1cbdbdcd3ab28b35e36a2b
+Page 2: 2026-12-15T19:31:16.667Z to 2026-12-15T19:31:17.105Z, HTTP 200, SHA-256 5c3e87c24b7ae11b7bcc43c09aee5c6250888aebd718a2aec66675d6ab9c60f1
+Page 3: 2026-12-15T19:31:17.110Z to 2026-12-15T19:31:17.574Z, HTTP 200, SHA-256 c928bbd0163605ec59158819f1fb27c6acc5415fa53f463bb475eac352e34b1f
+Page 4: 2026-12-15T19:31:17.578Z to 2026-12-15T19:31:18.047Z, HTTP 200, SHA-256 dde5319aaacc1168aa96a77ee625fd382fa7d5c5703eda6ded3b878b2193216c
+Private snapshot SHA-256 (uncompressed): dc2fc8258d1ac8e3bf5696de8d7cb18ce46e2f896a90d5b060588bf95ad2aa0a
