@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 210808800_FOLLOW_endwokeness_TakeRightTurn_2885283b3e7f
+Change: FOLLOW (inferred from account IDs)
+Source: @endwokeness (ID 1552795969959636992) https://x.com/endwokeness
+Target: @TakeRightTurn (ID 504795404) https://x.com/TakeRightTurn
+X account fields (JSON extract): {"id":"504795404","name":"Chris Musselman","username":"TakeRightTurn"}
+Observed at (UTC): 2026-12-15T21:08:08.800Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1436
+GET https://api.twitter.com/2/users/1552795969959636992/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-15T19:32:18.224Z to 2026-12-15T19:32:18.669Z, HTTP 200, SHA-256 a22810567b78cfda54cc6f0d020a4d250708ec3f73e5b909d856ddae59dc9a3d
+Page 2: 2026-12-15T19:32:18.674Z to 2026-12-15T19:32:18.979Z, HTTP 200, SHA-256 f62baa659e719bf0493b087e4c3982e1104e7f94b6fbb08222585b8f5ea6da2f
+Private snapshot SHA-256 (uncompressed): 1803767b7a1b18ff8028799251858d45caf70c2081dc2c3883990af704ca40a2
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1437
+GET https://api.twitter.com/2/users/1552795969959636992/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-15T21:08:08.030Z to 2026-12-15T21:08:08.465Z, HTTP 200, SHA-256 4e5660745dbf7765177afc44e336b47b09cb90d024d2cf2eb9a29cc78bab7fd7
+Page 2: 2026-12-15T21:08:08.470Z to 2026-12-15T21:08:08.800Z, HTTP 200, SHA-256 fd1df07596468e292fd9446e84fd8426870dbd24045e63edf3f8a84cf49d8721
+Private snapshot SHA-256 (uncompressed): 0b1e95dfb49ac951b35c6839cf1d89c4ecdf4d48f600ebb2258c8d67006d3c2f
