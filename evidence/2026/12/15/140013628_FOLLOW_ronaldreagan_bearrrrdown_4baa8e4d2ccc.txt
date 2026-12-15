@@ -1,0 +1,27 @@
+Platform Alerts | X following list observation
+Evidence ID: 140013628_FOLLOW_ronaldreagan_bearrrrdown_4baa8e4d2ccc
+Change: FOLLOW (inferred from usernames only, provisional)
+Source: @ronaldreagan (ID 26548841) https://x.com/ronaldreagan
+Target: @bearrrrdown (ID 1519361289830682625) https://x.com/bearrrrdown
+X account fields (JSON extract): {"id":"1519361289830682625","name":"Bear","username":"bearrrrdown"}
+Observed at (UTC): 2026-12-15T14:00:13.628Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 4668
+Legacy username list only. File modification time (UTC): 2026-12-15T06:09:23Z
+Original response and exact check time unavailable.
+Private snapshot SHA-256 (uncompressed): e0ec9230d3dec620c8f36cb04e7bde15cdd86199725adaa1b46f3fe94374f255
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 4669
+GET https://api.twitter.com/2/users/26548841/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-15T14:00:11.155Z to 2026-12-15T14:00:11.696Z, HTTP 200, SHA-256 0e8731fbd69a9b22a31c969e12e5c3cd8333b9a0e350e6eea3bde155c2d3c477
+Page 2: 2026-12-15T14:00:11.703Z to 2026-12-15T14:00:12.213Z, HTTP 200, SHA-256 f6a105b230ff89021bf4b5c832f2236bb2c4b13c95e23164e16695fc0023d36a
+Page 3: 2026-12-15T14:00:12.225Z to 2026-12-15T14:00:12.808Z, HTTP 200, SHA-256 65c8f814c0cefdb5d14b40bd11cd39e8a9bba4f34caf47687e26c32c303afccc
+Page 4: 2026-12-15T14:00:12.814Z to 2026-12-15T14:00:13.289Z, HTTP 200, SHA-256 9fc4cff2b5f5992cfc841bfcd6825274a8dffecbc21f39d96cbed7786d721c29
+Page 5: 2026-12-15T14:00:13.293Z to 2026-12-15T14:00:13.628Z, HTTP 200, SHA-256 e6b19ec9bac04dcb14593a5ba602a4a295ffa1a35f7c9a9249c85ebb4f843e07
+Private snapshot SHA-256 (uncompressed): 3013e7b7565f2c180ca37211a9c06856c4a47723ec3cc7b52da3e488125316ac
