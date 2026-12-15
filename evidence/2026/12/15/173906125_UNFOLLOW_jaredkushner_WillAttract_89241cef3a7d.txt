@@ -1,0 +1,25 @@
+Platform Alerts | X following list observation
+Evidence ID: 173906125_UNFOLLOW_jaredkushner_WillAttract_89241cef3a7d
+Change: UNFOLLOW (inferred from usernames only, provisional)
+Source: @jaredkushner (ID 29547260) https://x.com/jaredkushner
+Target: @WillAttract (ID unknown) https://x.com/WillAttract
+Observed at (UTC): 2026-12-15T17:39:06.125Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 3279
+Legacy username list only. File modification time (UTC): 2026-12-15T02:15:12Z
+Original response and exact check time unavailable.
+Private snapshot SHA-256 (uncompressed): d130d8bea547b5ad5b73aac7affa530ee7346354775f4e262d3417f26c2ed7f8
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 3278
+GET https://api.twitter.com/2/users/29547260/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-15T17:39:04.513Z to 2026-12-15T17:39:04.940Z, HTTP 200, SHA-256 5b90c61f07921d3695a0641124a416cac63e2c5248c519f29a8701cd78568cab
+Page 2: 2026-12-15T17:39:04.946Z to 2026-12-15T17:39:05.345Z, HTTP 200, SHA-256 d220c2824771d2aa5d63e8c3a457bb3412c969d0305d99fb9f7cb1fc0f5d387f
+Page 3: 2026-12-15T17:39:05.357Z to 2026-12-15T17:39:05.780Z, HTTP 200, SHA-256 fb9719a13fc22e401f86c4fc522208bd08e0b2a853355c6d959c8e09e5f9e184
+Page 4: 2026-12-15T17:39:05.787Z to 2026-12-15T17:39:06.125Z, HTTP 200, SHA-256 394359d65a3048a3233179596c07c8199441b9584dada69bd501bf1c6803ab15
+Private snapshot SHA-256 (uncompressed): fd358f671cb9d2dc0a43c06f3a8a37bbf934aa81a17063db8a7d08b62c2961a1
