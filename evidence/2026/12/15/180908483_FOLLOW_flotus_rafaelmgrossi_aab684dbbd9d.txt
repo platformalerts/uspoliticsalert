@@ -1,0 +1,23 @@
+Platform Alerts | X following list observation
+Evidence ID: 180908483_FOLLOW_flotus_rafaelmgrossi_aab684dbbd9d
+Change: FOLLOW (inferred from usernames only, provisional)
+Source: @flotus (ID 1879651867288018944) https://x.com/flotus
+Target: @rafaelmgrossi (ID 2911144905) https://x.com/rafaelmgrossi
+X account fields (JSON extract): {"id":"2911144905","name":"Rafael Mariano Grossi","username":"rafaelmgrossi"}
+Observed at (UTC): 2026-12-15T18:09:08.483Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 45
+Legacy username list only. File modification time (UTC): 2026-12-14T13:39:08Z
+Original response and exact check time unavailable.
+Private snapshot SHA-256 (uncompressed): 2671c09e4ec657f0a5764e7eb6d40c16c77d970d0a4bda7079416ae0a9085614
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 46
+GET https://api.twitter.com/2/users/1879651867288018944/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-15T18:09:08.238Z to 2026-12-15T18:09:08.483Z, HTTP 200, SHA-256 bd6e08ea9dccd11c5d4d2b405d32d80d0b679e17a791e134223f3262ee2ee6f4
+Private snapshot SHA-256 (uncompressed): 1d68eecb7b00865a4510be05eb5b7f9eed140743741dda6c66cbc791286dbc47
