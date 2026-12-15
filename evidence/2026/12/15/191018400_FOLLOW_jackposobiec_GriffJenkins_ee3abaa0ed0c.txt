@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 191018400_FOLLOW_jackposobiec_GriffJenkins_ee3abaa0ed0c
+Change: FOLLOW (inferred from account IDs)
+Source: @jackposobiec (ID 592730371) https://x.com/jackposobiec
+Target: @GriffJenkins (ID 346781925) https://x.com/GriffJenkins
+X account fields (JSON extract): {"id":"346781925","name":"Griff Jenkins","username":"GriffJenkins"}
+Observed at (UTC): 2026-12-15T19:10:18.400Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 987
+GET https://api.twitter.com/2/users/592730371/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-15T17:00:17.597Z to 2026-12-15T17:00:18.029Z, HTTP 200, SHA-256 e5bbfcedebdc80148af2d5c506fcc24356085aca3e2c17ba3988af2dfc11408a
+Private snapshot SHA-256 (uncompressed): 5f4405da8a58d45617d61805e4a60b53f627882e77ceb5f5f71c81f96142d79e
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 988
+GET https://api.twitter.com/2/users/592730371/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-15T19:10:17.921Z to 2026-12-15T19:10:18.400Z, HTTP 200, SHA-256 6ddd201f4ce6b7326d379905245b971f0fe03ed283ebb166214250fcefa10ab5
+Private snapshot SHA-256 (uncompressed): dfc778266fc1582a50bdfd18eb15eda75f2570ad49079bf2a0a29341af883c55
