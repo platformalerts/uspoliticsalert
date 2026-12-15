@@ -1,0 +1,23 @@
+Platform Alerts | X following list observation
+Evidence ID: 223516249_FOLLOW_alex_witkoff_OddStats_561d5c23bdd9
+Change: FOLLOW (inferred from usernames only, provisional)
+Source: @alex_witkoff (ID 1813196080848265217) https://x.com/alex_witkoff
+Target: @OddStats (ID 1370749164) https://x.com/OddStats
+X account fields (JSON extract): {"id":"1370749164","name":"OddStats","username":"OddStats"}
+Observed at (UTC): 2026-12-15T22:35:16.249Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 685
+Legacy username list only. File modification time (UTC): 2026-12-15T07:05:05Z
+Original response and exact check time unavailable.
+Private snapshot SHA-256 (uncompressed): efd5e9f32b3c99737d23607c5da75eb215ecdc646c882ec6348b8a73c749bdd3
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 687
+GET https://api.twitter.com/2/users/1813196080848265217/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-15T22:35:15.914Z to 2026-12-15T22:35:16.249Z, HTTP 200, SHA-256 5a8a9bce674f74d70d640cef44874435aa7eb68bcfaf9d887da724e37bcababa
+Private snapshot SHA-256 (uncompressed): 02ee3dcfc1ad12bca2c215eaae6ef27d0ab693d5b7964a003736cff83a62b3d7
