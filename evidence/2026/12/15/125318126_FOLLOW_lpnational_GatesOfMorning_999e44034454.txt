@@ -1,0 +1,29 @@
+Platform Alerts | X following list observation
+Evidence ID: 125318126_FOLLOW_lpnational_GatesOfMorning_999e44034454
+Change: FOLLOW (inferred from usernames only, provisional)
+Source: @lpnational (ID 31464977) https://x.com/lpnational
+Target: @GatesOfMorning (ID 1873194774146195456) https://x.com/GatesOfMorning
+X account fields (JSON extract): {"id":"1873194774146195456","name":"The Gates Of Morning 🏴","username":"GatesOfMorning"}
+Observed at (UTC): 2026-12-15T12:53:18.126Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 6677
+Legacy username list only. File modification time (UTC): 2026-12-15T00:21:30Z
+Original response and exact check time unavailable.
+Private snapshot SHA-256 (uncompressed): 3c29be0ec5c7b30b52341252a4073c70db5f6f827f4851e7aa31662b5a8d0777
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 6678
+GET https://api.twitter.com/2/users/31464977/following?max_results=1000
+Pages: 7 (no further token)
+Page 1: 2026-12-15T12:53:15.217Z to 2026-12-15T12:53:15.690Z, HTTP 200, SHA-256 c5e69785e58e7db147b682c771df0970a4fa374450948a180def1ca53adbf9da
+Page 2: 2026-12-15T12:53:15.696Z to 2026-12-15T12:53:16.165Z, HTTP 200, SHA-256 2271c91ba2420ca76a044944ba9e199795be4cbe07be2e2e9346e6b14293a1e9
+Page 3: 2026-12-15T12:53:16.175Z to 2026-12-15T12:53:16.543Z, HTTP 200, SHA-256 8c955610cd1f4821a242cc3ba8e86223dc45fa42caca95cf7c685d87b0ab5107
+Page 4: 2026-12-15T12:53:16.553Z to 2026-12-15T12:53:16.945Z, HTTP 200, SHA-256 9f52594aa02c6fedd4e60f49251284f8fbde1e597b91e5de993cafdbb1c9d476
+Page 5: 2026-12-15T12:53:16.951Z to 2026-12-15T12:53:17.332Z, HTTP 200, SHA-256 23aa2cedb8e0f5f587637a9ac7a94d6e5b01c28910cfad720120555f7f381fa0
+Page 6: 2026-12-15T12:53:17.342Z to 2026-12-15T12:53:17.723Z, HTTP 200, SHA-256 c158fb330e033d1e1ea3008db31e7b43e28800b2969cf50aeffe6668bd3653af
+Page 7: 2026-12-15T12:53:17.733Z to 2026-12-15T12:53:18.126Z, HTTP 200, SHA-256 5178fc0c37ef88eb07a91c152b5bc1e7c68b0825c4e6d1924912bb54aa1f4699
+Private snapshot SHA-256 (uncompressed): fabb1084f1504c6c1a219da729d26375e2f2aafb063f8ad9c76b256d0210d92a
