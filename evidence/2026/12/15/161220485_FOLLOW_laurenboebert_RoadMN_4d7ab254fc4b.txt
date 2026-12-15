@@ -1,0 +1,25 @@
+Platform Alerts | X following list observation
+Evidence ID: 161220485_FOLLOW_laurenboebert_RoadMN_4d7ab254fc4b
+Change: FOLLOW (inferred from usernames only, provisional)
+Source: @laurenboebert (ID 1201670995435646976) https://x.com/laurenboebert
+Target: @RoadMN (ID 1195342478) https://x.com/RoadMN
+X account fields (JSON extract): {"id":"1195342478","name":"RoadMN","username":"RoadMN"}
+Observed at (UTC): 2026-12-15T16:12:20.485Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2037
+Legacy username list only. File modification time (UTC): 2026-12-15T10:47:17Z
+Original response and exact check time unavailable.
+Private snapshot SHA-256 (uncompressed): c8d2ecbf920946858559705aa687e6ee25a9072298925cedcbd9ec081dc7f511
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2038
+GET https://api.twitter.com/2/users/1201670995435646976/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-15T16:12:19.365Z to 2026-12-15T16:12:19.801Z, HTTP 200, SHA-256 b9c48c44143c6f42ecfa718bc3ba6106c4d464207b3aa6600364206af1be8c3c
+Page 2: 2026-12-15T16:12:19.807Z to 2026-12-15T16:12:20.219Z, HTTP 200, SHA-256 cacdba2d241e556951e7af084d317a04897c02d757a5aab2954ed35639b76501
+Page 3: 2026-12-15T16:12:20.225Z to 2026-12-15T16:12:20.485Z, HTTP 200, SHA-256 ed482d614c9c9d6ecc42c9e2b72c0aa2272b28ca6555106744b40eb1525d0e62
+Private snapshot SHA-256 (uncompressed): 5d073a80daaa2991195af08a34da26ac802c8cd26a2fa7860f7b702b50d4c07f
