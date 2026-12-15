@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 164909299_FOLLOW_fmrrepmtg_J6PPOW_c73b67579d21
+Change: FOLLOW (inferred from usernames only, provisional)
+Source: @fmrrepmtg (ID 1344356576786866176) https://x.com/fmrrepmtg
+Target: @J6PPOW (ID 2044794749630984192) https://x.com/J6PPOW
+X account fields (JSON extract): {"id":"2044794749630984192","name":"Chris Worrell","username":"J6PPOW"}
+Observed at (UTC): 2026-12-15T16:49:09.299Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1018
+Legacy username list only. File modification time (UTC): 2026-12-15T09:30:12Z
+Original response and exact check time unavailable.
+Private snapshot SHA-256 (uncompressed): 481f883d84c397999e3774af3a04d6aa6bafe31f9694e70cd28e87eb41f0bbb4
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1019
+GET https://api.twitter.com/2/users/1344356576786866176/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-15T16:49:08.648Z to 2026-12-15T16:49:09.059Z, HTTP 200, SHA-256 fa71aca45d5a3f967b09b6d038c53a8521982db7a2cd0fb9e9acc547885a6208
+Page 2: 2026-12-15T16:49:09.063Z to 2026-12-15T16:49:09.299Z, HTTP 200, SHA-256 0310143afa425226a94831c739f49a25eed807928e387c0e44c4797d8356c4ea
+Private snapshot SHA-256 (uncompressed): ace632b1df9b5bca82b05ae8055357cc56f2428fca2bca529446d5facc633593
