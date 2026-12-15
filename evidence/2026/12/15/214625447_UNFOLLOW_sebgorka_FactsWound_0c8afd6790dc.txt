@@ -1,0 +1,29 @@
+Platform Alerts | X following list observation
+Evidence ID: 214625447_UNFOLLOW_sebgorka_FactsWound_0c8afd6790dc
+Change: UNFOLLOW (inferred from usernames only, provisional)
+Source: @sebgorka (ID 2417586104) https://x.com/sebgorka
+Target: @FactsWound (ID unknown) https://x.com/FactsWound
+Observed at (UTC): 2026-12-15T21:46:25.447Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 7538
+Legacy username list only. File modification time (UTC): 2026-12-15T01:13:51Z
+Original response and exact check time unavailable.
+Private snapshot SHA-256 (uncompressed): 536db42f9a003659917e6717746bb9123a433d4f9556367d1029272c4c2226da
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 7538
+GET https://api.twitter.com/2/users/2417586104/following?max_results=1000
+Pages: 8 (no further token)
+Page 1: 2026-12-15T21:46:22.123Z to 2026-12-15T21:46:22.493Z, HTTP 200, SHA-256 18b013846be697c3b857a0e9b6721ee05446f719be814365e76985020f2f7a18
+Page 2: 2026-12-15T21:46:22.498Z to 2026-12-15T21:46:22.900Z, HTTP 200, SHA-256 bf5350b83c52e89d8a32b5ef53b56a346e2bd896e3c27dee2b98afb6017cd433
+Page 3: 2026-12-15T21:46:22.910Z to 2026-12-15T21:46:23.316Z, HTTP 200, SHA-256 2b44adfa4ecd1a20918c97689b8c203620d9bee8e42b154a43e1abf2f33ed0d8
+Page 4: 2026-12-15T21:46:23.326Z to 2026-12-15T21:46:23.808Z, HTTP 200, SHA-256 c007140373de485075f859a653d1dcaab6f0535cd6a00f156e418c0722a38311
+Page 5: 2026-12-15T21:46:23.815Z to 2026-12-15T21:46:24.274Z, HTTP 200, SHA-256 a1be1c23825eae2919a0e91feb77ee3341f90043fb974b32e4ce21a61035d324
+Page 6: 2026-12-15T21:46:24.280Z to 2026-12-15T21:46:24.661Z, HTTP 200, SHA-256 0778b59caa635eda0e2121882f485333203932d9a911e96bd258cb25d5b7687f
+Page 7: 2026-12-15T21:46:24.667Z to 2026-12-15T21:46:25.105Z, HTTP 200, SHA-256 35892c36a176ee831d18ae903bf2b34cc0f30bcc1a18f8f1faf642ef6550da5e
+Page 8: 2026-12-15T21:46:25.110Z to 2026-12-15T21:46:25.447Z, HTTP 200, SHA-256 b40f8f07dbf8aea7915154aa81ac771b6cbc8ce5d52c446300e4370010584a4f
+Private snapshot SHA-256 (uncompressed): 8bc68142ae3eab314cb5dc2af28f9fe76a49d6eb0fe496b76a3c70b72f2e9a91
