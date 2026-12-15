@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 161945482_FOLLOW_acyn_sarobertson__c0cca3da3650
+Change: FOLLOW (inferred from usernames only, provisional)
+Source: @acyn (ID 16635277) https://x.com/acyn
+Target: @sarobertson_ (ID 1931382033818726400) https://x.com/sarobertson_
+X account fields (JSON extract): {"id":"1931382033818726400","name":"Scott Robertson","username":"sarobertson_"}
+Observed at (UTC): 2026-12-15T16:19:45.482Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 5478
+Legacy username list only. File modification time (UTC): 2026-12-13T22:25:13Z
+Original response and exact check time unavailable.
+Private snapshot SHA-256 (uncompressed): 2b4a45f9f3dfad2a2500b743c553807a89053698cbf479a0bb41382cfdad84d9
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 5479
+GET https://api.twitter.com/2/users/16635277/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2026-12-15T16:19:43.104Z to 2026-12-15T16:19:43.528Z, HTTP 200, SHA-256 27023fe04039b909cb0e90eb9656a6f4e6efdbc549f1847e411df9c59f1d2aab
+Page 2: 2026-12-15T16:19:43.533Z to 2026-12-15T16:19:43.923Z, HTTP 200, SHA-256 059ecbf4ade6db5b47ba595d616e477fadccc8655f3ee7344c6f35b8df0d5898
+Page 3: 2026-12-15T16:19:43.927Z to 2026-12-15T16:19:44.259Z, HTTP 200, SHA-256 423463adcaa2b49faca965a0d0a2935c39a7d46daf81a61ed1c9ebffc9f88ac7
+Page 4: 2026-12-15T16:19:44.265Z to 2026-12-15T16:19:44.727Z, HTTP 200, SHA-256 6662e212ea5142513257d3a54f4da1038c556ebeae067d8db76e0d8fce6fed7b
+Page 5: 2026-12-15T16:19:44.734Z to 2026-12-15T16:19:45.155Z, HTTP 200, SHA-256 f6ce4ff32fc639b6b208cdc7b28912b86487c6671e58c79277a94345a45487cb
+Page 6: 2026-12-15T16:19:45.161Z to 2026-12-15T16:19:45.482Z, HTTP 200, SHA-256 278b4e5980a89417a8cd39e9a41f203e5e8341ebd08183f99bc8ba326b8bffc7
+Private snapshot SHA-256 (uncompressed): d52d3ecf86d4b573b20ef7389918d36209ad580cd01f229bee02b5015a03b93f
