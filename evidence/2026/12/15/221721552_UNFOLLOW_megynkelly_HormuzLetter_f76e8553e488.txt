@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 221721552_UNFOLLOW_megynkelly_HormuzLetter_f76e8553e488
+Change: UNFOLLOW (inferred from usernames only, provisional)
+Source: @megynkelly (ID 110445334) https://x.com/megynkelly
+Target: @HormuzLetter (ID unknown) https://x.com/HormuzLetter
+Observed at (UTC): 2026-12-15T22:17:21.552Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 4314
+Legacy username list only. File modification time (UTC): 2026-12-15T11:01:06Z
+Original response and exact check time unavailable.
+Private snapshot SHA-256 (uncompressed): eddb4c18cd3ed164e61e67b1bca5d12411df0be1e78a0ed8d48c9385fa2a4cb6
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 4314
+GET https://api.twitter.com/2/users/110445334/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-15T22:17:19.609Z to 2026-12-15T22:17:19.977Z, HTTP 200, SHA-256 b1d8c7478841020f68ba594afef9c5a2801ac1c556b3e91c774c9f52af11befb
+Page 2: 2026-12-15T22:17:19.979Z to 2026-12-15T22:17:20.351Z, HTTP 200, SHA-256 5cec3d571d1e58e9409c359d4ff1d2948b8baf8b9193266aee95e6f13a4f0841
+Page 3: 2026-12-15T22:17:20.357Z to 2026-12-15T22:17:20.867Z, HTTP 200, SHA-256 7b8f316dd295df39e370226aa096ee49128c55949cce097a736ddf4306d31821
+Page 4: 2026-12-15T22:17:20.871Z to 2026-12-15T22:17:21.267Z, HTTP 200, SHA-256 16664fa24e972b1215b6003a367e39c9a11449031a5d1c597b61350d99d5ec80
+Page 5: 2026-12-15T22:17:21.270Z to 2026-12-15T22:17:21.552Z, HTTP 200, SHA-256 ebf1dda850c581ab32ec0d8a71f446650900b3517fab1c2d07017e70b87fb674
+Private snapshot SHA-256 (uncompressed): 22e33b164c0504ce1c5aebf4027301683e2e9338e99b2734d7a6721fac996aa3
