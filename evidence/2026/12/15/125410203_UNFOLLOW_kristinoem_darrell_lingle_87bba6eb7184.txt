@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 125410203_UNFOLLOW_kristinoem_darrell_lingle_87bba6eb7184
+Change: UNFOLLOW (inferred from usernames only, provisional)
+Source: @kristinoem (ID 114388293) https://x.com/kristinoem
+Target: @darrell_lingle (ID unknown) https://x.com/darrell_lingle
+Observed at (UTC): 2026-12-15T12:54:10.203Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2926
+Legacy username list only. File modification time (UTC): 2026-12-14T17:40:15Z
+Original response and exact check time unavailable.
+Private snapshot SHA-256 (uncompressed): d2ce0a814e69c700781bd5055c41ead9f199ce4f0b1e28b221248a53be185615
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2925
+GET https://api.twitter.com/2/users/114388293/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-15T12:54:08.741Z to 2026-12-15T12:54:09.163Z, HTTP 200, SHA-256 9a61a6e342e83f7a607a7d77762da2d4c46ed21aa8f74c39a85219b8655663bf
+Page 2: 2026-12-15T12:54:09.168Z to 2026-12-15T12:54:09.772Z, HTTP 200, SHA-256 503f28608c06fa327febd3efb293e2547e017cf681e7b52dc640beb126bc1b02
+Page 3: 2026-12-15T12:54:09.777Z to 2026-12-15T12:54:10.203Z, HTTP 200, SHA-256 63efd1aa687b051e71565826bcb06c610fa251851aa69541108c93a3812d434d
+Private snapshot SHA-256 (uncompressed): e8eee97dc61fd638d3db964582700330f940bf3e2443aedb593e6d72513a86bc
