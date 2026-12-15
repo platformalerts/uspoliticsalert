@@ -1,0 +1,23 @@
+Platform Alerts | X following list observation
+Evidence ID: 144524538_FOLLOW_petehegseth_WesleyHuntTX_5a20841997b3
+Change: FOLLOW (inferred from usernames only, provisional)
+Source: @petehegseth (ID 1518709627927633920) https://x.com/petehegseth
+Target: @WesleyHuntTX (ID 1112744620247662592) https://x.com/WesleyHuntTX
+X account fields (JSON extract): {"id":"1112744620247662592","name":"Wesley Hunt","username":"WesleyHuntTX"}
+Observed at (UTC): 2026-12-15T14:45:24.538Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 549
+Legacy username list only. File modification time (UTC): 2026-12-15T01:23:13Z
+Original response and exact check time unavailable.
+Private snapshot SHA-256 (uncompressed): 42b5b390c55888b7e081c33758b5aa1badd68aec5cd653fdb992eb175b0afc79
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 550
+GET https://api.twitter.com/2/users/1518709627927633920/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-15T14:45:24.169Z to 2026-12-15T14:45:24.538Z, HTTP 200, SHA-256 e88b4cb70fe2b7f2186ab56a5b960966391da673f78d6cddf86c141e16438d60
+Private snapshot SHA-256 (uncompressed): 385fea948fb447fdcd4d727dc0062cabc4ac6997402471ea415e94e755707071
