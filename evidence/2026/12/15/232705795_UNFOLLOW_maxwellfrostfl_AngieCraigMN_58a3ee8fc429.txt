@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 232705795_UNFOLLOW_maxwellfrostfl_AngieCraigMN_58a3ee8fc429
+Change: UNFOLLOW (inferred from usernames only, provisional)
+Source: @maxwellfrostfl (ID 67309671) https://x.com/maxwellfrostfl
+Target: @AngieCraigMN (ID unknown) https://x.com/AngieCraigMN
+Observed at (UTC): 2026-12-15T23:27:05.795Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2980
+Legacy username list only. File modification time (UTC): 2026-12-14T09:58:22Z
+Original response and exact check time unavailable.
+Private snapshot SHA-256 (uncompressed): 72fae96c3799ae43050959f4b13c2ef895406d3e17b379dc54630c1aa9517040
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2981
+GET https://api.twitter.com/2/users/67309671/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-15T23:27:04.552Z to 2026-12-15T23:27:04.961Z, HTTP 200, SHA-256 62a9f4622954ed1395ca27cee4e1349439723bcd7e33bfd86f074fffff5a32ce
+Page 2: 2026-12-15T23:27:04.966Z to 2026-12-15T23:27:05.415Z, HTTP 200, SHA-256 2132738c78fb07dfeefcd9d4dd80bae50c5f0e4b42d1dfdd309d1634573d646a
+Page 3: 2026-12-15T23:27:05.421Z to 2026-12-15T23:27:05.795Z, HTTP 200, SHA-256 46c2f5149414fe4f2b41a5e67149b2da642c239349cb534e65083ff9e5188497
+Private snapshot SHA-256 (uncompressed): 442169122a3375d53526ccc3e1a581420a3be0e1f998ce4af732b5c206e942c2
