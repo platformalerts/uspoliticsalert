@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 214305469_FOLLOW_jessebwatters_mamamag_e7578b4fbd30
+Change: FOLLOW (inferred from account IDs)
+Source: @jessebwatters (ID 56561449) https://x.com/jessebwatters
+Target: @mamamag (ID 2037511154159722496) https://x.com/mamamag
+X account fields (JSON extract): {"id":"2037511154159722496","name":"MAMA","username":"mamamag"}
+Observed at (UTC): 2026-12-15T21:43:05.469Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1905
+GET https://api.twitter.com/2/users/56561449/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-15T14:04:06.158Z to 2026-12-15T14:04:06.612Z, HTTP 200, SHA-256 41f4e4f988dcbddc703aceff250cd15a1db155cc91ae0b9e1a6ae9aa36698436
+Page 2: 2026-12-15T14:04:06.618Z to 2026-12-15T14:04:07.027Z, HTTP 200, SHA-256 1828af7986bab22a1085eda03c4abe791647312c49ed0db421fa470faa90c4c6
+Private snapshot SHA-256 (uncompressed): 1acbcdb2f7471025ba714af7463874fd09cec64d2670f0226f59cb047f560cdc
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1906
+GET https://api.twitter.com/2/users/56561449/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-15T21:43:04.677Z to 2026-12-15T21:43:05.097Z, HTTP 200, SHA-256 0457ec0def08f359c7ed70989af6d899692152f35cd96ee8d3c4443f65f37ecc
+Page 2: 2026-12-15T21:43:05.100Z to 2026-12-15T21:43:05.469Z, HTTP 200, SHA-256 bcd577c42d2f079754222bdd8fe9cf415572d99c27e78a2fc2da7c2c8c23aa33
+Private snapshot SHA-256 (uncompressed): a14e513c685d5dec341027abcbc911b644c56fadecb546bf0668cc461d15c829
