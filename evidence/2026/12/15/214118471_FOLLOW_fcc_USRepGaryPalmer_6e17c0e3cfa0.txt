@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 214118471_FOLLOW_fcc_USRepGaryPalmer_6e17c0e3cfa0
+Change: FOLLOW (inferred from account IDs)
+Source: @fcc (ID 66369206) https://x.com/fcc
+Target: @USRepGaryPalmer (ID 2861616083) https://x.com/USRepGaryPalmer
+X account fields (JSON extract): {"id":"2861616083","name":"Gary Palmer","username":"USRepGaryPalmer"}
+Observed at (UTC): 2026-12-15T21:41:18.471Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 292
+GET https://api.twitter.com/2/users/66369206/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-15T14:05:17.984Z to 2026-12-15T14:05:20.531Z, HTTP 200, SHA-256 e6ad5fe0e47c374d695ce153ca6a9c9a4b03d13053f9ea1ebf94bc2cdcffe871
+Private snapshot SHA-256 (uncompressed): 14089b86e8094fda1eff8fea86c629b6aae419e1918ffd644f1a47cd079f0f5d
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 294
+GET https://api.twitter.com/2/users/66369206/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-15T21:41:18.181Z to 2026-12-15T21:41:18.471Z, HTTP 200, SHA-256 4a0eb804b0b701efa4f28b6654bdd9f0eec807da219256e2eb70b875b9c545fa
+Private snapshot SHA-256 (uncompressed): 863fc66b44750331bbd39f79867cdd7d67093e6c67915aa330c185dd44ffa191
