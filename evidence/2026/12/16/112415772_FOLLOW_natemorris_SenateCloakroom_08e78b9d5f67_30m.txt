@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 112415772_FOLLOW_natemorris_SenateCloakroom_08e78b9d5f67.txt
+Original SHA-256: 5dea93b68bfc8b6745d3232039f33ea721ac0e7872fccb60a7534820072ca77d
+Change: FOLLOW @natemorris (ID 18659230) -> @SenateCloakroom (ID 372837125)
+Original observation (UTC): 2026-12-16T11:24:15.772Z
+Verified at (UTC): 2026-12-16T11:54:20.434Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-16T11:24:22.316Z
+Profile response SHA-256: aea51a56dda36e116431c54710420c5e3a84aeb5caf20597c78ab567ea279d6b
+Latest visible post (UTC): 2026-12-16T00:57:36Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1122
+GET https://api.twitter.com/2/users/18659230/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-16T11:54:19.842Z to 2026-12-16T11:54:20.175Z, HTTP 200, SHA-256 ba278b3d4d8774dac8c489c71098deebf1a2bddb74558aafdf8f629da38d5996
+Page 2: 2026-12-16T11:54:20.177Z to 2026-12-16T11:54:20.434Z, HTTP 200, SHA-256 d547874dfbb79eb0133497bdcd96416fbd32ad156864bd6346236279f941013f
+Private snapshot SHA-256 (uncompressed): d9a65a5002125f7b7bbda599278799556fcdf66569f69e6225d154e257d432b8
