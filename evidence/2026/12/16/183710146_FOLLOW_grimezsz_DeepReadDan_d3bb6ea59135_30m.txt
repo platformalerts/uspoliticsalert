@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 183710146_FOLLOW_grimezsz_DeepReadDan_d3bb6ea59135.txt
+Original SHA-256: 12b89bddc9377bd5da54312f3957511c2b106d7f8cc6b87e7e481fd5a86a5fb3
+Change: FOLLOW @grimezsz (ID 276540738) -> @DeepReadDan (ID 1465094099502088193)
+Original observation (UTC): 2026-12-16T18:37:10.146Z
+Verified at (UTC): 2026-12-16T19:07:16.588Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: reactivated?
+Checked at (UTC): 2026-12-16T18:37:16.316Z
+Profile response SHA-256: df6177073dab0d368c62a6b465f7e4d940b0688373794168bb1eceecc26e2ae7
+Latest visible post (UTC): 2025-07-26T16:21:34Z
+Post date derived from the most recent post ID returned by X.
+Possible reactivation only. No visible post in over 180 days does not establish reactivation.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 3849
+GET https://api.twitter.com/2/users/276540738/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-16T19:07:14.745Z to 2026-12-16T19:07:15.163Z, HTTP 200, SHA-256 a47969cd14d4cd6d706e50c2fd2cea762bcdccc6d29e60c0dae940eb75a3310c
+Page 2: 2026-12-16T19:07:15.167Z to 2026-12-16T19:07:15.570Z, HTTP 200, SHA-256 13a732290b6e3ba05f7f55ef2b408efd96dd326e1ec2322832315cfe95bb36cf
+Page 3: 2026-12-16T19:07:15.584Z to 2026-12-16T19:07:16.053Z, HTTP 200, SHA-256 c723a64916767977c0176d2eaa5c0d16af7a3350da1c2723ff1c29b58afac032
+Page 4: 2026-12-16T19:07:16.062Z to 2026-12-16T19:07:16.588Z, HTTP 200, SHA-256 9c6a5bf3991fd6f2e19bc744776ac46840648889d2f9e66e7e1fd065586b61f9
+Private snapshot SHA-256 (uncompressed): 56ee0896410c47578c9766cd62a36b573ab0ba931a04cda032b18a35939d7cb9
