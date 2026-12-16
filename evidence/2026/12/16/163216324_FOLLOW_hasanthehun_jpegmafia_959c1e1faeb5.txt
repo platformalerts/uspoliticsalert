@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 163216324_FOLLOW_hasanthehun_jpegmafia_959c1e1faeb5
+Change: FOLLOW (inferred from account IDs)
+Source: @hasanthehun (ID 326756275) https://x.com/hasanthehun
+Target: @jpegmafia (ID 100650530) https://x.com/jpegmafia
+X account fields (JSON extract): {"id":"100650530","name":"JPEGMAFIA","username":"jpegmafia"}
+Observed at (UTC): 2026-12-16T16:32:16.324Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2673
+GET https://api.twitter.com/2/users/326756275/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-16T03:25:11.171Z to 2026-12-16T03:25:11.546Z, HTTP 200, SHA-256 51091c2d359b6e1116db7ddb3c8598e789352199d3416c521c673f421c1a9912
+Page 2: 2026-12-16T03:25:11.547Z to 2026-12-16T03:25:11.984Z, HTTP 200, SHA-256 4ce0ac544a5d698f946239b17391c4e3be2cd074221230ee666613a384bcf2b9
+Page 3: 2026-12-16T03:25:11.988Z to 2026-12-16T03:25:12.300Z, HTTP 200, SHA-256 ef16fca54b37611dd2a15fa011f91257cbcb696866eb45c4dbac5ed8e3a0864a
+Private snapshot SHA-256 (uncompressed): 27c88d4fbe70cd2456ca79d88b901aec17c0c004d8667937763d413212aa8e1b
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2674
+GET https://api.twitter.com/2/users/326756275/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-16T16:32:15.015Z to 2026-12-16T16:32:15.382Z, HTTP 200, SHA-256 51091c2d359b6e1116db7ddb3c8598e789352199d3416c521c673f421c1a9912
+Page 2: 2026-12-16T16:32:15.386Z to 2026-12-16T16:32:15.996Z, HTTP 200, SHA-256 c2d695e1036822cdd99a3e059d9b11f916e060cdec8aeb88b35179e232cbcd28
+Page 3: 2026-12-16T16:32:16.003Z to 2026-12-16T16:32:16.324Z, HTTP 200, SHA-256 b0375d8f9888872e387d1a598a72faf601274ab409af9ff11b6fc13e164f9e13
+Private snapshot SHA-256 (uncompressed): 645fabea2e27f1b88371b33d4a54de44f64771d65c65e1c92b055d5b615312f6
