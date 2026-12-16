@@ -1,0 +1,30 @@
+Platform Alerts | X following list observation
+Evidence ID: 094013826_FOLLOW_davidsacks_OutFrontCNN_08827e6c203c
+Change: FOLLOW (inferred from account IDs)
+Source: @davidsacks (ID 1137701) https://x.com/davidsacks
+Target: @OutFrontCNN (ID 361342191) https://x.com/OutFrontCNN
+X account fields (JSON extract): {"id":"361342191","name":"Erin Burnett OutFront","username":"OutFrontCNN"}
+Observed at (UTC): 2026-12-16T09:40:13.826Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 3532
+GET https://api.twitter.com/2/users/1137701/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-16T03:08:57.480Z to 2026-12-16T03:08:57.947Z, HTTP 200, SHA-256 6f5dc3b6ed50d0648cce63dc662d9437def2e55675b95e9d5967ad929c5c8c8d
+Page 2: 2026-12-16T03:08:57.952Z to 2026-12-16T03:08:58.347Z, HTTP 200, SHA-256 0965a50b05a9a3e5f28d8df8f5c2378b316bed89ee291482c31d0c471220610a
+Page 3: 2026-12-16T03:08:58.351Z to 2026-12-16T03:08:58.797Z, HTTP 200, SHA-256 482bcb9ce9b246e3c1ac78d9ca939dc4e3861abe742ca03dc90313f27363929d
+Page 4: 2026-12-16T03:08:58.799Z to 2026-12-16T03:08:59.082Z, HTTP 200, SHA-256 046fcf2e1641980dcdb197fcbf74330ce9aa71c48d32163a782800055e66b3ab
+Private snapshot SHA-256 (uncompressed): 6c406539babaa2f379c4c86d7b73d2ad31475f1a580a16c6a76ead5559223d0a
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 3533
+GET https://api.twitter.com/2/users/1137701/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-16T09:40:12.159Z to 2026-12-16T09:40:12.717Z, HTTP 200, SHA-256 ebb3843631597cc72a70dc1b12ebcab52e12678283ef68f3e41c8649513d4073
+Page 2: 2026-12-16T09:40:12.719Z to 2026-12-16T09:40:13.123Z, HTTP 200, SHA-256 103157cdd906579f56875ea06964f1b73d0005b3a13e5b87a794faca9dd19e1e
+Page 3: 2026-12-16T09:40:13.127Z to 2026-12-16T09:40:13.528Z, HTTP 200, SHA-256 f24843aa8fd832bb6227e4e847dce647f43538d320b7ce193b818bcf11e4bf5c
+Page 4: 2026-12-16T09:40:13.533Z to 2026-12-16T09:40:13.826Z, HTTP 200, SHA-256 5c25534733bd9909e93c13d71b924b0529102f7a83367d9d983fc6778b2d394f
+Private snapshot SHA-256 (uncompressed): c2b4970ce8b19f71b5f37841032216771bc7c9cae3ca72f847f3757eea007002
