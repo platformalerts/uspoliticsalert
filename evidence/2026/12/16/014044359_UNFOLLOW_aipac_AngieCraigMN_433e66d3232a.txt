@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 014044359_UNFOLLOW_aipac_AngieCraigMN_433e66d3232a
+Change: UNFOLLOW (inferred from usernames only, provisional)
+Source: @aipac (ID 15987296) https://x.com/aipac
+Target: @AngieCraigMN (ID unknown) https://x.com/AngieCraigMN
+Observed at (UTC): 2026-12-16T01:40:44.359Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2859
+Legacy username list only. File modification time (UTC): 2026-12-14T21:10:07Z
+Original response and exact check time unavailable.
+Private snapshot SHA-256 (uncompressed): 6422b1c2421762082400005c4867866fc15e7d1f6b76ca771ff4f8007c6e742f
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2859
+GET https://api.twitter.com/2/users/15987296/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-16T01:40:43.174Z to 2026-12-16T01:40:43.585Z, HTTP 200, SHA-256 68f415ced9e1e7cae0054baa5de9c9d561ca2bdc50c22009b3d04174c83f70e9
+Page 2: 2026-12-16T01:40:43.587Z to 2026-12-16T01:40:43.999Z, HTTP 200, SHA-256 81c6639717b9efb757fefd7c081a48c0dc6bdb5b2dfc3b04b3cb8a65b31c32f7
+Page 3: 2026-12-16T01:40:44.005Z to 2026-12-16T01:40:44.359Z, HTTP 200, SHA-256 f43fdc0ca357969bcfdb02586cd8823af7d472a7a647a6e2f1287858635a136c
+Private snapshot SHA-256 (uncompressed): 10697137fd19143a2c7e79a7dc58a51f4c8beb988ce2950ad276d92bb1231f72
