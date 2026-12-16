@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 200725440_FOLLOW_icegov_MassStatePolice_a47eedf52476
+Change: FOLLOW (inferred from account IDs)
+Source: @icegov (ID 39384517) https://x.com/icegov
+Target: @MassStatePolice (ID 251892709) https://x.com/MassStatePolice
+X account fields (JSON extract): {"id":"251892709","name":"Massachusetts State Police","username":"MassStatePolice"}
+Observed at (UTC): 2026-12-16T20:07:25.440Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 327
+GET https://api.twitter.com/2/users/39384517/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-16T10:23:11.090Z to 2026-12-16T10:23:11.344Z, HTTP 200, SHA-256 86507c8fd808bb7b7d62f9cd9fdd2d1d8ac45e6dd3f786217df6eaad7c48c755
+Private snapshot SHA-256 (uncompressed): f88900eaa8de98d632f5d618295e46c5b9b51d87abba5ffff2018fa4475482bf
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 328
+GET https://api.twitter.com/2/users/39384517/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-16T20:07:25.173Z to 2026-12-16T20:07:25.440Z, HTTP 200, SHA-256 bc175d750d5a0b315dd27d99b7564b65ac2a9f0c5118eafd8fcf99f43250211d
+Private snapshot SHA-256 (uncompressed): 9085ddf8f666ab134b0e4fb30d2367e81a9c8108f870884183f2bc69db10733b
