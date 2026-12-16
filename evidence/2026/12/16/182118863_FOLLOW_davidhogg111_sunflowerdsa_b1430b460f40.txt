@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 182118863_FOLLOW_davidhogg111_sunflowerdsa_b1430b460f40
+Change: FOLLOW (inferred from account IDs)
+Source: @davidhogg111 (ID 1915033663) https://x.com/davidhogg111
+Target: @sunflowerdsa (ID 2106999114026127360) https://x.com/sunflowerdsa
+X account fields (JSON extract): {"id":"2106999114026127360","name":"DSA Sunflower Unity Network 🌹🌻","username":"sunflowerdsa"}
+Observed at (UTC): 2026-12-16T18:21:18.863Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2813
+GET https://api.twitter.com/2/users/1915033663/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-16T04:35:14.544Z to 2026-12-16T04:35:14.929Z, HTTP 200, SHA-256 65b4a36cf774681ac933e68add5ee9a099e9e4aa8f15a42cc5e910084ea42f26
+Page 2: 2026-12-16T04:35:14.933Z to 2026-12-16T04:35:15.418Z, HTTP 200, SHA-256 4854addf1b4c74b380aaf0ddfa27724e7ec863af8e76ad88457a0be119cc3a73
+Page 3: 2026-12-16T04:35:15.422Z to 2026-12-16T04:35:15.773Z, HTTP 200, SHA-256 b7c94df09c9cce26235e5d52f1ab24707c511419231ed654ea37ee37c5ae2ce1
+Private snapshot SHA-256 (uncompressed): 8b7ef33dbd76266f0180d88cd86226f636bdf3ef09e4bec427c71256d3b5e10d
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2815
+GET https://api.twitter.com/2/users/1915033663/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-16T18:21:17.792Z to 2026-12-16T18:21:18.172Z, HTTP 200, SHA-256 63a1fc9c1294ce2731fe260d14a1177c2fd85f8b33b5d4a298d947eacda772a3
+Page 2: 2026-12-16T18:21:18.174Z to 2026-12-16T18:21:18.536Z, HTTP 200, SHA-256 d09b48098302f5b3662d2e2bb6167197023cccba4c868f2fb3c0102876d8c405
+Page 3: 2026-12-16T18:21:18.541Z to 2026-12-16T18:21:18.863Z, HTTP 200, SHA-256 44e6f789fb45731e1b0ecb09581a57ca7655f32fd17f9ea54d84460018093d62
+Private snapshot SHA-256 (uncompressed): 5baab4d984ab636de9519ddc584ba6eb95d06a8a0f134bf40f69c331b1f8ebe6
