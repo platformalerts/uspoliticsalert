@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 185310735_FOLLOW_ivankatrump_CBSNews_abfe4dd2473d.txt
+Original SHA-256: a8250052a7155bd9c2791f351151a315aebaf1e7db4a486fb210db2973f33ac9
+Change: FOLLOW @ivankatrump (ID 52544275) -> @CBSNews (ID 15012486)
+Original observation (UTC): 2026-12-16T18:53:10.735Z
+Verified at (UTC): 2026-12-16T19:23:18.737Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-16T18:53:18.100Z
+Profile response SHA-256: 6baceef0d1a3ea5f90c155599534eeff4175a15d8126cf9f48ad84380d94efc5
+Latest visible post (UTC): 2026-12-16T18:43:02Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1830
+GET https://api.twitter.com/2/users/52544275/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-16T19:23:17.859Z to 2026-12-16T19:23:18.255Z, HTTP 200, SHA-256 d16cc6fb6b0fdb43551d569474cd02fed9fdf9fa1889a704a96af2c80ce5aea7
+Page 2: 2026-12-16T19:23:18.257Z to 2026-12-16T19:23:18.737Z, HTTP 200, SHA-256 09a62466e179af897c3dd63f26fe84c7a90b46fad1bc2399aa5ce83d76d4b650
+Private snapshot SHA-256 (uncompressed): da768004da9616d74b910ab11523f51034517c55132a3ab4761134d1b9a2390c
