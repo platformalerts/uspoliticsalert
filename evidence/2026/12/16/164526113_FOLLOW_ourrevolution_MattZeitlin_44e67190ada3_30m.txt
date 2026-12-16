@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 164526113_FOLLOW_ourrevolution_MattZeitlin_44e67190ada3.txt
+Original SHA-256: 67829c4f6a9e61bc814e684ca168cd50369187219ea5be8a2f5d8013437369d2
+Change: FOLLOW @ourrevolution (ID 753623149929869312) -> @MattZeitlin (ID 12263542)
+Original observation (UTC): 2026-12-16T16:45:26.113Z
+Verified at (UTC): 2026-12-16T17:15:30.092Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-16T16:45:31.080Z
+Profile response SHA-256: cab019b6bb1af69a0597d2cff42d2a5f1b45db3d5908968b6e643c53c8666d97
+Latest visible post (UTC): 2026-12-16T16:33:42Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2757
+GET https://api.twitter.com/2/users/753623149929869312/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-16T17:15:28.873Z to 2026-12-16T17:15:29.322Z, HTTP 200, SHA-256 935da6c4341022bcdcf65b943c07d5692cc6b13992785e7e03c953d17be3da37
+Page 2: 2026-12-16T17:15:29.324Z to 2026-12-16T17:15:29.745Z, HTTP 200, SHA-256 7e132c22b2a0a97f7c9713bbcfcfbaf85f5f27ff534f85db286d498be46f733e
+Page 3: 2026-12-16T17:15:29.752Z to 2026-12-16T17:15:30.092Z, HTTP 200, SHA-256 fc446da8394210dfdd538b8a4e7cf2c6af1bde733d6dc858b963b1c7b21417c6
+Private snapshot SHA-256 (uncompressed): 5d72a4464755141f4b8d66f6b6070ed5e33e2b2ccb49aaa0d0d51199f5129272
