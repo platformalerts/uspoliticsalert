@@ -1,0 +1,25 @@
+Platform Alerts | X following list observation
+Evidence ID: 020106396_UNFOLLOW_joshshapiropa_PaCrimeComm_ab9aff5df0aa
+Change: UNFOLLOW (inferred from usernames only, provisional)
+Source: @joshshapiropa (ID 24209167) https://x.com/joshshapiropa
+Target: @PaCrimeComm (ID unknown) https://x.com/PaCrimeComm
+Observed at (UTC): 2026-12-16T02:01:06.396Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 3503
+Legacy username list only. File modification time (UTC): 2026-12-15T07:07:13Z
+Original response and exact check time unavailable.
+Private snapshot SHA-256 (uncompressed): 2f49caa875f50fad10b354621960897f34b06315f4fc7aabeba2f6043affe9a1
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 3503
+GET https://api.twitter.com/2/users/24209167/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-16T02:01:04.831Z to 2026-12-16T02:01:05.165Z, HTTP 200, SHA-256 070a069bd2a2f76df925bb446f26b26973deeecf111ee18572431c9208908c08
+Page 2: 2026-12-16T02:01:05.168Z to 2026-12-16T02:01:05.604Z, HTTP 200, SHA-256 cbdf38696b57f81a6a483e0331d7eb4251b2f03e89b20389006e116041a64ee3
+Page 3: 2026-12-16T02:01:05.607Z to 2026-12-16T02:01:06.011Z, HTTP 200, SHA-256 717416a5c7c01c659743804d313327db414da59ae2b7eaee876dc94e50692130
+Page 4: 2026-12-16T02:01:06.015Z to 2026-12-16T02:01:06.396Z, HTTP 200, SHA-256 779367cad9479bd056a20eafdb8c5ab10aa89c33f8ad82a9e3de468dc570dc21
+Private snapshot SHA-256 (uncompressed): 0feb56e9b07efb36fcd9614c7e427c0a6bdc7e560eadea7acdff14e2ca2b2102
