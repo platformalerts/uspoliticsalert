@@ -1,0 +1,23 @@
+Platform Alerts | X following list observation
+Evidence ID: 001339109_UNFOLLOW_texasgop_BobPriceBBTX_712ed3a9ceb8
+Change: UNFOLLOW (inferred from usernames only, provisional)
+Source: @texasgop (ID 37760670) https://x.com/texasgop
+Target: @BobPriceBBTX (ID unknown) https://x.com/BobPriceBBTX
+Observed at (UTC): 2026-12-16T00:13:39.109Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1269
+Legacy username list only. File modification time (UTC): 2026-12-15T03:06:05Z
+Original response and exact check time unavailable.
+Private snapshot SHA-256 (uncompressed): e4f28e266c4ffc3d078262e40791bf7967b28293d377e2336301beac74925759
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1269
+GET https://api.twitter.com/2/users/37760670/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-16T00:13:38.370Z to 2026-12-16T00:13:38.828Z, HTTP 200, SHA-256 c43d81383dfc10a0452b8296a9623ed947998b3eb8bfaa7c6473b309b9180cce
+Page 2: 2026-12-16T00:13:38.832Z to 2026-12-16T00:13:39.109Z, HTTP 200, SHA-256 94924a16597626344ff511b966b6d1872cb52298783bf79db934910349630f39
+Private snapshot SHA-256 (uncompressed): 2691e6c41c774bcc59536aba993410a8bdd47197bf5a4dc38e8fd65123d65321
