@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 083729197_UNFOLLOW_haleyformi_AngieCraigMN_4b5ff19665d4
+Change: UNFOLLOW (inferred from usernames only, provisional)
+Source: @haleyformi (ID 391445643) https://x.com/haleyformi
+Target: @AngieCraigMN (ID unknown) https://x.com/AngieCraigMN
+Observed at (UTC): 2026-12-16T08:37:29.197Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2669
+Legacy username list only. File modification time (UTC): 2026-12-14T17:55:20Z
+Original response and exact check time unavailable.
+Private snapshot SHA-256 (uncompressed): db813cf7a7bc3c3b17e656c69e322401b765bf6e98571a33dd960c6ff9d05879
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2669
+GET https://api.twitter.com/2/users/391445643/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-16T08:37:27.955Z to 2026-12-16T08:37:28.427Z, HTTP 200, SHA-256 ef9ce0070edc804ff0939de8f8547418f9f9835db2801f17fa6cae3512f277ff
+Page 2: 2026-12-16T08:37:28.431Z to 2026-12-16T08:37:28.828Z, HTTP 200, SHA-256 01a74dfca49fe545b08ff659bf4c784acf18d0b00ede5c049b80fba6ff1971b0
+Page 3: 2026-12-16T08:37:28.835Z to 2026-12-16T08:37:29.197Z, HTTP 200, SHA-256 e30d82b89b91fbf3a78e4660d65e53e87b988593b08bba37571b6db292d52b17
+Private snapshot SHA-256 (uncompressed): 790e9eca91bb3d9deeb88e2c33fb4fc671619786cfcfa56c397cb1d54b7a4057
