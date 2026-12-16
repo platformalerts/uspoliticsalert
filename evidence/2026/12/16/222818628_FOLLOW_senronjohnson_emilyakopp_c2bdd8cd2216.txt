@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 222818628_FOLLOW_senronjohnson_emilyakopp_c2bdd8cd2216
+Change: FOLLOW (inferred from account IDs)
+Source: @senronjohnson (ID 233737858) https://x.com/senronjohnson
+Target: @emilyakopp (ID 303434772) https://x.com/emilyakopp
+X account fields (JSON extract): {"id":"303434772","name":"Emily Kopp","username":"emilyakopp"}
+Observed at (UTC): 2026-12-16T22:28:18.628Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1143
+GET https://api.twitter.com/2/users/233737858/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-16T09:53:08.765Z to 2026-12-16T09:53:09.202Z, HTTP 200, SHA-256 bd44c236d297e1bad0ce16e4f6c3d73927fb481fef67d0f5edecb485bcf23be1
+Page 2: 2026-12-16T09:53:09.207Z to 2026-12-16T09:53:09.473Z, HTTP 200, SHA-256 cfcdeab2645a344425c099ae6894f9f8dc5ca677d19a953c5a5b2515da27ec6d
+Private snapshot SHA-256 (uncompressed): 924e63d9af412a496f4f9b3855bead8c680a70f4ba4f0568f7a341c447ea9531
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1144
+GET https://api.twitter.com/2/users/233737858/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-16T22:28:17.952Z to 2026-12-16T22:28:18.376Z, HTTP 200, SHA-256 9b1b399eeb1382d853ad18229894a19f25e159f0f744c523b888258b07ef0de9
+Page 2: 2026-12-16T22:28:18.380Z to 2026-12-16T22:28:18.628Z, HTTP 200, SHA-256 d2fb21bc027bda222cca1dca1e2b41b5bbc41268a1c6a73540a5ba8b1761db6e
+Private snapshot SHA-256 (uncompressed): efcb7aef2ea3df94acb9138b34ddabbcabfd15d4a01d08d1ceccfa8a8f1856e4
