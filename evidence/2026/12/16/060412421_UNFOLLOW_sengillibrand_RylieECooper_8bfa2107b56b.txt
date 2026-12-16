@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 060412421_UNFOLLOW_sengillibrand_RylieECooper_8bfa2107b56b
+Change: UNFOLLOW (inferred from account IDs)
+Source: @sengillibrand (ID 72198806) https://x.com/sengillibrand
+Target: @RylieECooper (ID 842489728352096258) https://x.com/RylieECooper
+X account fields (JSON extract): {"id":"842489728352096258","name":"ry","username":"RylieECooper"}
+Observed at (UTC): 2026-12-16T06:04:12.421Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1004
+GET https://api.twitter.com/2/users/72198806/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-16T01:25:34.988Z to 2026-12-16T01:25:35.435Z, HTTP 200, SHA-256 fd23e68421434d86f2633eeddf89ecc911f880c0f753e4dcbe3ea557dd6e0ea4
+Page 2: 2026-12-16T01:25:35.440Z to 2026-12-16T01:25:35.621Z, HTTP 200, SHA-256 ad25e7c819ff31404042139c63632d2bce16d53d2d1444f0cb2a44a004ef923e
+Private snapshot SHA-256 (uncompressed): 76424b5538316d8cc6b48a0bfef2f9c8aa928ca9df8dec29539cb91333c79059
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1003
+GET https://api.twitter.com/2/users/72198806/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-16T06:04:11.782Z to 2026-12-16T06:04:12.178Z, HTTP 200, SHA-256 b213bf904206a265a4f628d1a12f03e20ff71192214747218dc9ca56d0062ad4
+Page 2: 2026-12-16T06:04:12.183Z to 2026-12-16T06:04:12.421Z, HTTP 200, SHA-256 a2e7bda73c573da23bcb53f56cc9ca7f9070f368bc512c37f2e0d3339f1642fc
+Private snapshot SHA-256 (uncompressed): 3060e05a2d55b3114878f6c9db2d6324405a0051d8e0a9df3beaf63187b611d3
