@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 135919218_FOLLOW_jamesblairusa_tophz__c2edcdd9f7b6
+Change: FOLLOW (inferred from account IDs)
+Source: @jamesblairusa (ID 1061762696) https://x.com/jamesblairusa
+Target: @tophz_ (ID 1926363701281505280) https://x.com/tophz_
+X account fields (JSON extract): {"id":"1926363701281505280","name":"Topz","username":"tophz_"}
+Observed at (UTC): 2026-12-16T13:59:19.218Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2083
+GET https://api.twitter.com/2/users/1061762696/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-16T06:11:32.693Z to 2026-12-16T06:11:33.109Z, HTTP 200, SHA-256 e925b486ab7bf563b45140b11a2a01e8d25c1933d639da07a924711232ef2f44
+Page 2: 2026-12-16T06:11:33.112Z to 2026-12-16T06:11:33.500Z, HTTP 200, SHA-256 fbcc609f8355066bdb1ef2d3b2fe5d5ffb1a47ee9b300ead9d215347f577d766
+Page 3: 2026-12-16T06:11:33.504Z to 2026-12-16T06:11:33.795Z, HTTP 200, SHA-256 54437d59954a3365c845a58235ce794d2dff1edcc09abff50b94624ace9622d2
+Private snapshot SHA-256 (uncompressed): 1035676e7f5e19cb82b884a6772ac2f69778f6b7c37753b4e8cc217c4375c8c2
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2084
+GET https://api.twitter.com/2/users/1061762696/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-16T13:59:18.038Z to 2026-12-16T13:59:18.491Z, HTTP 200, SHA-256 2f54a69d48eb7341a1d6c4c6a8d7e2fcf71ab7c3ba79bc13414b81e7e26420b4
+Page 2: 2026-12-16T13:59:18.495Z to 2026-12-16T13:59:18.974Z, HTTP 200, SHA-256 5d21ffee4bc83b65b700bae36e5fb2c75b7890de188aa82c161f05bdb9c290b8
+Page 3: 2026-12-16T13:59:18.977Z to 2026-12-16T13:59:19.218Z, HTTP 200, SHA-256 714d059e5b469ef0152648c330f4b7f820f6f28068f7aebb01bb2fdce6904763
+Private snapshot SHA-256 (uncompressed): 8170eba4ea1eb2444d8e2b4135f4a0c677b0ff7ae0ae202007af4b6e09f72a29
