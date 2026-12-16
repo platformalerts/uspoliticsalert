@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 185310735_FOLLOW_ivankatrump_Kyrylo_Budanov_b69568813e2e
+Change: FOLLOW (inferred from account IDs)
+Source: @ivankatrump (ID 52544275) https://x.com/ivankatrump
+Target: @Kyrylo_Budanov (ID 1661724924220944393) https://x.com/Kyrylo_Budanov
+X account fields (JSON extract): {"id":"1661724924220944393","name":"Kyrylo Budanov","username":"Kyrylo_Budanov"}
+Observed at (UTC): 2026-12-16T18:53:10.735Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1825
+GET https://api.twitter.com/2/users/52544275/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-16T03:06:07.723Z to 2026-12-16T03:06:08.124Z, HTTP 200, SHA-256 9a6b9dab562fdf5104bc205b3c61fa5ced359969ea6d16b399eb3e7a3bb8fce6
+Page 2: 2026-12-16T03:06:08.129Z to 2026-12-16T03:06:08.461Z, HTTP 200, SHA-256 fb89ff832fa45278005ae6076696da67ccf678288dc66a681bcc51184c37fde5
+Private snapshot SHA-256 (uncompressed): 1cdcd03969c8dab51ddcf8e205468b1e7e022303b0dcc264a0a1a48ff03ff503
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1829
+GET https://api.twitter.com/2/users/52544275/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-16T18:53:09.922Z to 2026-12-16T18:53:10.303Z, HTTP 200, SHA-256 487d716f32baae8f5b1e1685f89220c4753f353e4731371f560f0e30bc62e460
+Page 2: 2026-12-16T18:53:10.305Z to 2026-12-16T18:53:10.735Z, HTTP 200, SHA-256 59dbc814b68e80bdc84d7ebb8eec6c555d860062a749fdbd2e2f92136773080e
+Private snapshot SHA-256 (uncompressed): 941b289bda5fe4d70909f15307ab3dd8c40cff2c67cd160e7aecb02fc53eac52
