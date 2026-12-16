@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 164526113_FOLLOW_ourrevolution_MattZeitlin_44e67190ada3
+Change: FOLLOW (inferred from account IDs)
+Source: @ourrevolution (ID 753623149929869312) https://x.com/ourrevolution
+Target: @MattZeitlin (ID 12263542) https://x.com/MattZeitlin
+X account fields (JSON extract): {"id":"12263542","name":"Matthew Zeitlin","username":"MattZeitlin"}
+Observed at (UTC): 2026-12-16T16:45:26.113Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2756
+GET https://api.twitter.com/2/users/753623149929869312/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-16T07:26:07.068Z to 2026-12-16T07:26:07.400Z, HTTP 200, SHA-256 4e8c5d80be51fd537954ef904b28f7af1e213a069e8881456612b810b2e956e7
+Page 2: 2026-12-16T07:26:07.405Z to 2026-12-16T07:26:07.790Z, HTTP 200, SHA-256 7b4c56036e6a3c694392cd29400a07693b04d843e63fc7df74077254580f95a6
+Page 3: 2026-12-16T07:26:07.793Z to 2026-12-16T07:26:08.145Z, HTTP 200, SHA-256 51ea8fea9d75eaf07c88563644c5819bbacf35ab1163c10cc58b9cfa48f0e512
+Private snapshot SHA-256 (uncompressed): b93ca83fa5bc83beafc210f340b577060182e30d3ce103522a5faf367b4a3826
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2757
+GET https://api.twitter.com/2/users/753623149929869312/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-16T16:45:24.912Z to 2026-12-16T16:45:25.332Z, HTTP 200, SHA-256 935da6c4341022bcdcf65b943c07d5692cc6b13992785e7e03c953d17be3da37
+Page 2: 2026-12-16T16:45:25.337Z to 2026-12-16T16:45:25.758Z, HTTP 200, SHA-256 7e132c22b2a0a97f7c9713bbcfcfbaf85f5f27ff534f85db286d498be46f733e
+Page 3: 2026-12-16T16:45:25.763Z to 2026-12-16T16:45:26.113Z, HTTP 200, SHA-256 fc446da8394210dfdd538b8a4e7cf2c6af1bde733d6dc858b963b1c7b21417c6
+Private snapshot SHA-256 (uncompressed): aa9a34fe68101c53a240f6c6aef4393deae4f550938684ea5d0d721f02d1ff91
