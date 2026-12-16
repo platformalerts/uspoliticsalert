@@ -1,0 +1,32 @@
+Platform Alerts | X following list observation
+Evidence ID: 040911953_FOLLOW_demsocialists_Pedro_CastilloM_28c42b32a726
+Change: FOLLOW (inferred from account IDs)
+Source: @demsocialists (ID 355591226) https://x.com/demsocialists
+Target: @Pedro_CastilloM (ID 904385876) https://x.com/Pedro_CastilloM
+X account fields (JSON extract): {"id":"904385876","name":"Pedro Castillo","username":"Pedro_CastilloM"}
+Observed at (UTC): 2026-12-16T04:09:11.953Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 4634
+GET https://api.twitter.com/2/users/355591226/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-15T18:08:15.234Z to 2026-12-15T18:08:15.636Z, HTTP 200, SHA-256 6d5c4f00b5e418c15f45d48413fa193bd8fc45673645d211f52b0be100d5a7a7
+Page 2: 2026-12-15T18:08:15.641Z to 2026-12-15T18:08:16.207Z, HTTP 200, SHA-256 ac28a42d466969d80a0c18f5c25360c7d4ea820518fbd729476b4caa7660fa0e
+Page 3: 2026-12-15T18:08:16.211Z to 2026-12-15T18:08:16.694Z, HTTP 200, SHA-256 b7382cfec01c33a5d69f44425f245ab0b5f535344f8df91d93a06287be2d6109
+Page 4: 2026-12-15T18:08:16.697Z to 2026-12-15T18:08:17.134Z, HTTP 200, SHA-256 90f755378c2f93a93dd012c50c551a2bc8bee7436162148e75fd86799902e26d
+Page 5: 2026-12-15T18:08:17.136Z to 2026-12-15T18:08:17.449Z, HTTP 200, SHA-256 2abb6a4798d6d53b6328069f6d9c0b7a2b3559eeb2f3b72b456b5b01f3300e8f
+Private snapshot SHA-256 (uncompressed): d75edb1d2dbb4da7c589d3ff095e263dd43937da04d448f31bcd49babb0ea0dc
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 4634
+GET https://api.twitter.com/2/users/355591226/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-16T04:09:09.988Z to 2026-12-16T04:09:10.320Z, HTTP 200, SHA-256 6d5c4f00b5e418c15f45d48413fa193bd8fc45673645d211f52b0be100d5a7a7
+Page 2: 2026-12-16T04:09:10.325Z to 2026-12-16T04:09:10.671Z, HTTP 200, SHA-256 5778cb0cd3592e2d8f869a7c9b3e1d4df622f0a0b519ab09e0eef665e207dcb5
+Page 3: 2026-12-16T04:09:10.677Z to 2026-12-16T04:09:11.133Z, HTTP 200, SHA-256 85ea982259fac5d364af0403c981625751b152b7fbab20bf267fa320a49ec74a
+Page 4: 2026-12-16T04:09:11.137Z to 2026-12-16T04:09:11.630Z, HTTP 200, SHA-256 90f755378c2f93a93dd012c50c551a2bc8bee7436162148e75fd86799902e26d
+Page 5: 2026-12-16T04:09:11.634Z to 2026-12-16T04:09:11.953Z, HTTP 200, SHA-256 2abb6a4798d6d53b6328069f6d9c0b7a2b3559eeb2f3b72b456b5b01f3300e8f
+Private snapshot SHA-256 (uncompressed): 4c93fe4c45ceda9b6af8ba554358b568824fa6d88a3f41537e9e4c84df5e66e5
