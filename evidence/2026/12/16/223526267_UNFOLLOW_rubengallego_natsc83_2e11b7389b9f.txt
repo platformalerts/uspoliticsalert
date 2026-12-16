@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 223526267_UNFOLLOW_rubengallego_natsc83_2e11b7389b9f
+Change: UNFOLLOW (inferred from account IDs)
+Source: @rubengallego (ID 49217025) https://x.com/rubengallego
+Target: @natsc83 (ID 378881074) https://x.com/natsc83
+X account fields (JSON extract): {"id":"378881074","name":"Natalia","username":"natsc83"}
+Observed at (UTC): 2026-12-16T22:35:26.267Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2779
+GET https://api.twitter.com/2/users/49217025/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-16T14:55:05.008Z to 2026-12-16T14:55:05.397Z, HTTP 200, SHA-256 46c539712ebb88aebdab1dd11c2248f30871c5c1735dce348e62689ca239d778
+Page 2: 2026-12-16T14:55:05.402Z to 2026-12-16T14:55:05.837Z, HTTP 200, SHA-256 5912a53db566a9e5091a925d309e5ac156abd64168d00103be99e4f5cbba43b4
+Page 3: 2026-12-16T14:55:05.844Z to 2026-12-16T14:55:06.242Z, HTTP 200, SHA-256 77567dce7319ea1e2ede9ec65be7a893300d63ac0e2b6572bb8ee6c6c2c5ba07
+Private snapshot SHA-256 (uncompressed): 3fcc15d94fb7d94210bd57f771eba945a779be575c8dd0df440f307ffdfc5047
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2778
+GET https://api.twitter.com/2/users/49217025/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-16T22:35:25.091Z to 2026-12-16T22:35:25.461Z, HTTP 200, SHA-256 13d32eff0a3fc99a507a76481d1de4f2c268b0993899ef0331c590bc1fb24c13
+Page 2: 2026-12-16T22:35:25.465Z to 2026-12-16T22:35:25.807Z, HTTP 200, SHA-256 90e40251187889ceb4cd163eab949e9d4d9adc996e64addd279718c476443d4c
+Page 3: 2026-12-16T22:35:25.812Z to 2026-12-16T22:35:26.267Z, HTTP 200, SHA-256 312e22ae3ab494c76d1213b2e72e83ac3de6d3d0507e407349748167ce92c006
+Private snapshot SHA-256 (uncompressed): 9e9487a323a928b218481daf18880fa689948a391977bfdff2a36e9e11ed989d
