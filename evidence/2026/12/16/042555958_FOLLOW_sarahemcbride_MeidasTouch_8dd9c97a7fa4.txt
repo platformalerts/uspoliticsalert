@@ -1,0 +1,30 @@
+Platform Alerts | X following list observation
+Evidence ID: 042555958_FOLLOW_sarahemcbride_MeidasTouch_8dd9c97a7fa4
+Change: FOLLOW (inferred from account IDs)
+Source: @sarahemcbride (ID 272191896) https://x.com/sarahemcbride
+Target: @MeidasTouch (ID 1243560408025198593) https://x.com/MeidasTouch
+X account fields (JSON extract): {"id":"1243560408025198593","name":"MeidasTouch","username":"MeidasTouch"}
+Observed at (UTC): 2026-12-16T04:25:55.958Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 3912
+GET https://api.twitter.com/2/users/272191896/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-16T02:52:24.142Z to 2026-12-16T02:52:24.548Z, HTTP 200, SHA-256 72692774e26688e7f398395faa91eb088819a174c7fbc182b3fe6fc52c4a41c7
+Page 2: 2026-12-16T02:52:24.553Z to 2026-12-16T02:52:24.950Z, HTTP 200, SHA-256 2f577f38c18f6a0f5268b59d8270b676df64a273041645d706afcc367048ee4d
+Page 3: 2026-12-16T02:52:24.955Z to 2026-12-16T02:52:25.290Z, HTTP 200, SHA-256 767b990e6a70e240f86d6e6956068e7f66bd8631a7cbf89fb0d21a101e8ba545
+Page 4: 2026-12-16T02:52:25.297Z to 2026-12-16T02:52:25.673Z, HTTP 200, SHA-256 3f257eefd252283b24bacd89e04427c00428a428a094ec6af0831368889daa9c
+Private snapshot SHA-256 (uncompressed): 32e722e9d991d67c30ec3a5adfc2585a3f66fc71044a25f276d90a6e91f33ba2
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 3914
+GET https://api.twitter.com/2/users/272191896/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-16T04:25:54.289Z to 2026-12-16T04:25:54.659Z, HTTP 200, SHA-256 db5bfa5f0e5ba1dd74b660a9cfe40ea756b10aa139010336f930d6a6d2f73e33
+Page 2: 2026-12-16T04:25:54.663Z to 2026-12-16T04:25:55.103Z, HTTP 200, SHA-256 4b58470a9bf5aa57825895baa134375658a10e1ec7dff155a8d5807a4633746e
+Page 3: 2026-12-16T04:25:55.108Z to 2026-12-16T04:25:55.617Z, HTTP 200, SHA-256 f0ef2510f394f91ecd5c030ab4f22e9e0f3909fd88a946aca4e59f28092cc3a7
+Page 4: 2026-12-16T04:25:55.621Z to 2026-12-16T04:25:55.958Z, HTTP 200, SHA-256 fbec7bbec990c4893545ff8f31800367e1b676f32efac8b0bf69e04ff2b2a699
+Private snapshot SHA-256 (uncompressed): 25fb55680a1d6503999915cb2de67e7425aa23487ad9003c4f86c5da8657e913
