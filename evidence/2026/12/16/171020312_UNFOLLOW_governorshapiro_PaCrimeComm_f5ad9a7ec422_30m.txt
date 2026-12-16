@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 171020312_UNFOLLOW_governorshapiro_PaCrimeComm_f5ad9a7ec422.txt
+Original SHA-256: ab4b2ce2443772b55a94a324c96f5d033d7b0277469e839471d3447164a9efa0
+Change: UNFOLLOW @governorshapiro (ID 2978837542) -> @PaCrimeComm (ID unknown)
+Original observation (UTC): 2026-12-16T17:10:20.312Z
+Verified at (UTC): 2026-12-16T17:40:24.863Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+Provisional comparison by username only. A rename may change the result.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-16T17:10:27.310Z
+Profile response SHA-256: 5584153151b3ca122407db760a618377336c1e6e727e7cc17ae95d4b4822f6d4
+X profile lookup: resource-not-found. Permanent deletion is not established.
+Only the previous username was available. A handle change is possible.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1074
+GET https://api.twitter.com/2/users/2978837542/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-16T17:40:24.264Z to 2026-12-16T17:40:24.622Z, HTTP 200, SHA-256 ec39d3288775b8e437257a5b1fe68ef18cfefc74113ef9cb3f79a81b3ef497ae
+Page 2: 2026-12-16T17:40:24.624Z to 2026-12-16T17:40:24.863Z, HTTP 200, SHA-256 583574c3deeef57f2f582bf824cbebd9183d7f741d6b4a74b8b2318046d597b3
+Private snapshot SHA-256 (uncompressed): 226db942a8d3f85f9e36a4cb09cda099c8ac496614199b7776739f3d93095f3a
