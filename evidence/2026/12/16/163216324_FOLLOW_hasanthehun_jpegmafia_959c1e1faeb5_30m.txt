@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 163216324_FOLLOW_hasanthehun_jpegmafia_959c1e1faeb5.txt
+Original SHA-256: 56427d8d6fafddce4fc4d236e50f7cb89711e1ad43a2309214297c60e32f7187
+Change: FOLLOW @hasanthehun (ID 326756275) -> @jpegmafia (ID 100650530)
+Original observation (UTC): 2026-12-16T16:32:16.324Z
+Verified at (UTC): 2026-12-16T17:02:18.095Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-16T16:32:23.035Z
+Profile response SHA-256: d382791d219e42663ccdcc2cc51ec1e005e4b198597e10745786a8856ad27d08
+Latest visible post (UTC): 2026-09-03T02:54:21Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2674
+GET https://api.twitter.com/2/users/326756275/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-16T17:02:16.869Z to 2026-12-16T17:02:17.317Z, HTTP 200, SHA-256 51091c2d359b6e1116db7ddb3c8598e789352199d3416c521c673f421c1a9912
+Page 2: 2026-12-16T17:02:17.321Z to 2026-12-16T17:02:17.753Z, HTTP 200, SHA-256 c2d695e1036822cdd99a3e059d9b11f916e060cdec8aeb88b35179e232cbcd28
+Page 3: 2026-12-16T17:02:17.758Z to 2026-12-16T17:02:18.095Z, HTTP 200, SHA-256 b0375d8f9888872e387d1a598a72faf601274ab409af9ff11b6fc13e164f9e13
+Private snapshot SHA-256 (uncompressed): dd5129e2b839278d4fb5a19912c29f3e993b5294ed7d0393a35d37c67c05da41
