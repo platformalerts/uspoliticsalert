@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 161011914_UNFOLLOW_dccc_AngieCraigMN_eafaf210a4f9.txt
+Original SHA-256: 7c0f4d540fdaa25cbd9d3a1a818e83be0154930e2454e37b44c422017b87a54d
+Change: UNFOLLOW @dccc (ID 14676022) -> @AngieCraigMN (ID unknown)
+Original observation (UTC): 2026-12-16T16:10:11.914Z
+Verified at (UTC): 2026-12-16T16:40:17.295Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+Provisional comparison by username only. A rename may change the result.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-16T16:10:17.296Z
+Profile response SHA-256: 1f437a4ebd470cc87c3500b050d4dfc464f6573965663cc446ff437161c23f23
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 338
+GET https://api.twitter.com/2/users/14676022/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-16T16:40:16.848Z to 2026-12-16T16:40:17.295Z, HTTP 200, SHA-256 8f0d8bf7c0322cf84c24059ebefffad1a21822b445befbbc7fc7cee430e8789b
+Private snapshot SHA-256 (uncompressed): 5b3713faa68c82f60a6a519cf7d8c9e0a4dded4c1ebb73ad475e716d17f2bcae
