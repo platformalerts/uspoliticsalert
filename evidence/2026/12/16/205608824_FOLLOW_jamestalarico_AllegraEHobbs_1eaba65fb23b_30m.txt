@@ -1,0 +1,30 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 205608824_FOLLOW_jamestalarico_AllegraEHobbs_1eaba65fb23b.txt
+Original SHA-256: 50b3e23793b74a2a2c5c3937a4c207d4559ea0b8e2e3caafcf5ad7956528be96
+Change: FOLLOW @jamestalarico (ID 77098233) -> @AllegraEHobbs (ID 711928331940274176)
+Original observation (UTC): 2026-12-16T20:56:08.824Z
+Verified at (UTC): 2026-12-16T21:26:19.947Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-16T20:56:13.816Z
+Profile response SHA-256: 79504ae0406e18925cde8ad0b3ca5776207a7dfbc7b4289ce9531e2b12f9db03
+Latest visible post (UTC): 2026-12-14T02:21:03Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 6153
+GET https://api.twitter.com/2/users/77098233/following?max_results=1000
+Pages: 7 (no further token)
+Page 1: 2026-12-16T21:26:17.008Z to 2026-12-16T21:26:17.417Z, HTTP 200, SHA-256 a87f8ca343791bb2ed492e3ba577da3a93a861ff7b998c1de856a0fcae3e8395
+Page 2: 2026-12-16T21:26:17.421Z to 2026-12-16T21:26:17.954Z, HTTP 200, SHA-256 4f6a41faaba1e639b210342931827cb03cf5f30420d2475feedd47707025253a
+Page 3: 2026-12-16T21:26:17.960Z to 2026-12-16T21:26:18.440Z, HTTP 200, SHA-256 fa9f66e331c34cebc3b8822b3f777ce244d89f2be7e7fdf9c3798fc8243de979
+Page 4: 2026-12-16T21:26:18.445Z to 2026-12-16T21:26:18.813Z, HTTP 200, SHA-256 28fcb426d36019ba3657121bd349b6ccee3e5e1d96a6638cfdd96aba85d406ff
+Page 5: 2026-12-16T21:26:18.818Z to 2026-12-16T21:26:19.218Z, HTTP 200, SHA-256 7ec155e9f61f08e1dbde8a2550ecdad77c55d71d2408fc1e773fd0d93c4a7bfc
+Page 6: 2026-12-16T21:26:19.223Z to 2026-12-16T21:26:19.669Z, HTTP 200, SHA-256 77c17351c270a6fa4e364d2c09cfbba395a482577b2d74d7e69420c14974db39
+Page 7: 2026-12-16T21:26:19.674Z to 2026-12-16T21:26:19.947Z, HTTP 200, SHA-256 53c40f45ad2deadc57bdb1f5beb920760c8f903645b6f9bc73e3ebe0dc4a6828
+Private snapshot SHA-256 (uncompressed): b886a54969683c016a726e7ee8b257622f20c28eccf2b19a8c3e9dff36821814
