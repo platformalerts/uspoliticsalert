@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 200725440_FOLLOW_icegov_MassStatePolice_a47eedf52476.txt
+Original SHA-256: 87a2672e44a3a5d36e9a73ddfa9ce9d104b004eaf93d03d308837349d079dc24
+Change: FOLLOW @icegov (ID 39384517) -> @MassStatePolice (ID 251892709)
+Original observation (UTC): 2026-12-16T20:07:25.440Z
+Verified at (UTC): 2026-12-16T20:37:32.590Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-16T20:07:29.105Z
+Profile response SHA-256: 8f1196e4997d7fb3f63cf1ebd4bc564151c16ae2a5f050abec47f324e2630fcd
+Latest visible post (UTC): 2026-12-16T12:00:00Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 328
+GET https://api.twitter.com/2/users/39384517/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-16T20:37:32.040Z to 2026-12-16T20:37:32.590Z, HTTP 200, SHA-256 bc175d750d5a0b315dd27d99b7564b65ac2a9f0c5118eafd8fcf99f43250211d
+Private snapshot SHA-256 (uncompressed): 9169affea2fd4325ad4d660731cf64674bcbd347946404a61baada9462b0f5a5
