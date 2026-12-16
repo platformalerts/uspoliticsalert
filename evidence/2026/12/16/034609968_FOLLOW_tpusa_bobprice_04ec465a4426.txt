@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 034609968_FOLLOW_tpusa_bobprice_04ec465a4426
+Change: FOLLOW (inferred from usernames only, provisional)
+Source: @tpusa (ID 491719838) https://x.com/tpusa
+Target: @bobprice (ID 322259108) https://x.com/bobprice
+X account fields (JSON extract): {"id":"322259108","name":"Bob Price 🇺🇲","username":"bobprice"}
+Observed at (UTC): 2026-12-16T03:46:09.968Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1873
+Legacy username list only. File modification time (UTC): 2026-12-15T11:28:21Z
+Original response and exact check time unavailable.
+Private snapshot SHA-256 (uncompressed): 47be22869ac2e66029747a2fd54727032797f426cffc553fe42632e9a31477a6
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1873
+GET https://api.twitter.com/2/users/491719838/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-16T03:46:09.165Z to 2026-12-16T03:46:09.587Z, HTTP 200, SHA-256 28347f8a06f1d9a4361474008fb117b2f18da325e7248229a28867b3f92f3d3a
+Page 2: 2026-12-16T03:46:09.590Z to 2026-12-16T03:46:09.968Z, HTTP 200, SHA-256 06a67a758a942eec48939e53983779be884bccadaa45e8508a20548235031ca0
+Private snapshot SHA-256 (uncompressed): 11c35c352baa6d104a5030b4d994be4586bc10645be0378bcb172ddf17ecf2a9
