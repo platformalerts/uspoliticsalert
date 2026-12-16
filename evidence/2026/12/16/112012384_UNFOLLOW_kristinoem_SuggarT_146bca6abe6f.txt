@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 112012384_UNFOLLOW_kristinoem_SuggarT_146bca6abe6f
+Change: UNFOLLOW (inferred from account IDs)
+Source: @kristinoem (ID 114388293) https://x.com/kristinoem
+Target: @SuggarT (ID 280138158) https://x.com/SuggarT
+X account fields (JSON extract): {"id":"280138158","name":"The Suggar Plantation","username":"SuggarT"}
+Observed at (UTC): 2026-12-16T11:20:12.384Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2925
+GET https://api.twitter.com/2/users/114388293/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-15T12:54:08.741Z to 2026-12-15T12:54:09.163Z, HTTP 200, SHA-256 9a61a6e342e83f7a607a7d77762da2d4c46ed21aa8f74c39a85219b8655663bf
+Page 2: 2026-12-15T12:54:09.168Z to 2026-12-15T12:54:09.772Z, HTTP 200, SHA-256 503f28608c06fa327febd3efb293e2547e017cf681e7b52dc640beb126bc1b02
+Page 3: 2026-12-15T12:54:09.777Z to 2026-12-15T12:54:10.203Z, HTTP 200, SHA-256 63efd1aa687b051e71565826bcb06c610fa251851aa69541108c93a3812d434d
+Private snapshot SHA-256 (uncompressed): e8eee97dc61fd638d3db964582700330f940bf3e2443aedb593e6d72513a86bc
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2924
+GET https://api.twitter.com/2/users/114388293/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-16T11:20:10.936Z to 2026-12-16T11:20:11.548Z, HTTP 200, SHA-256 9799721c5a1281cd349796c5742f270f7fa1fe9006e5083329b5f4756ea456df
+Page 2: 2026-12-16T11:20:11.556Z to 2026-12-16T11:20:11.902Z, HTTP 200, SHA-256 7e583aedc21e427ce455741bdc0ba7e0befbca2a688d90c871c4245b8ea2e13f
+Page 3: 2026-12-16T11:20:11.907Z to 2026-12-16T11:20:12.384Z, HTTP 200, SHA-256 2de7e275127a403fb7c6e16b6ac0a3018fdda139b5481d7d4ba6fd890ed0ce12
+Private snapshot SHA-256 (uncompressed): 3144f50cb637fe80ef556b755798657298016d91baac505d5b93f56770c0b859
