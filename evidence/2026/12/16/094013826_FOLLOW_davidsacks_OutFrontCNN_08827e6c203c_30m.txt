@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 094013826_FOLLOW_davidsacks_OutFrontCNN_08827e6c203c.txt
+Original SHA-256: 555b0fd772d70060f2b31c0f1974d6f82b5372a7b4ce94295ed888beb1a76f95
+Change: FOLLOW @davidsacks (ID 1137701) -> @OutFrontCNN (ID 361342191)
+Original observation (UTC): 2026-12-16T09:40:13.826Z
+Verified at (UTC): 2026-12-16T10:10:17.489Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-16T09:40:18.729Z
+Profile response SHA-256: 01ca435e71a5d0193d9c710daa77f5152237835f0e6521eabde6558562fc61c0
+Latest visible post (UTC): 2026-12-16T02:41:07Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 3533
+GET https://api.twitter.com/2/users/1137701/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-16T10:10:15.937Z to 2026-12-16T10:10:16.398Z, HTTP 200, SHA-256 ebb3843631597cc72a70dc1b12ebcab52e12678283ef68f3e41c8649513d4073
+Page 2: 2026-12-16T10:10:16.403Z to 2026-12-16T10:10:16.773Z, HTTP 200, SHA-256 103157cdd906579f56875ea06964f1b73d0005b3a13e5b87a794faca9dd19e1e
+Page 3: 2026-12-16T10:10:16.780Z to 2026-12-16T10:10:17.145Z, HTTP 200, SHA-256 f24843aa8fd832bb6227e4e847dce647f43538d320b7ce193b818bcf11e4bf5c
+Page 4: 2026-12-16T10:10:17.147Z to 2026-12-16T10:10:17.489Z, HTTP 200, SHA-256 5c25534733bd9909e93c13d71b924b0529102f7a83367d9d983fc6778b2d394f
+Private snapshot SHA-256 (uncompressed): d65648fa7cdc137b3b0e02552b96fa69b0062186ced49c6cf1a48c18b1d45cc9
