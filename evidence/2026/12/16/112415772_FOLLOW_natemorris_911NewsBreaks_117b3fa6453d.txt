@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 112415772_FOLLOW_natemorris_911NewsBreaks_117b3fa6453d
+Change: FOLLOW (inferred from account IDs)
+Source: @natemorris (ID 18659230) https://x.com/natemorris
+Target: @911NewsBreaks (ID 1601780919593046017) https://x.com/911NewsBreaks
+X account fields (JSON extract): {"id":"1601780919593046017","name":"TRENDING ➞ 911","username":"911NewsBreaks"}
+Observed at (UTC): 2026-12-16T11:24:15.772Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1119
+GET https://api.twitter.com/2/users/18659230/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-15T21:34:21.048Z to 2026-12-15T21:34:21.473Z, HTTP 200, SHA-256 9538e0d962ff323acd7d309c5b4da1ff006ce7336baa8a5eb2e4b3ff1bc6a848
+Page 2: 2026-12-15T21:34:21.478Z to 2026-12-15T21:34:21.749Z, HTTP 200, SHA-256 409174bc2bb4caefda05a32f02e08a87140e664889d4a6ad7ddfba9c7bad0092
+Private snapshot SHA-256 (uncompressed): df800601d5631166d5822678f8c5db5e3e58bf04a85be7ac3d6ba91b2b3d6021
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1122
+GET https://api.twitter.com/2/users/18659230/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-16T11:24:15.109Z to 2026-12-16T11:24:15.523Z, HTTP 200, SHA-256 ba278b3d4d8774dac8c489c71098deebf1a2bddb74558aafdf8f629da38d5996
+Page 2: 2026-12-16T11:24:15.528Z to 2026-12-16T11:24:15.772Z, HTTP 200, SHA-256 d547874dfbb79eb0133497bdcd96416fbd32ad156864bd6346236279f941013f
+Private snapshot SHA-256 (uncompressed): 3ee99fb37501c5633b38d001e9afb4456c3dbbc8a11c2c2ca814bc5571cae243
