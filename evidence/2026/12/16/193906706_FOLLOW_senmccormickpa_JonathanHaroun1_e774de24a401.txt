@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 193906706_FOLLOW_senmccormickpa_JonathanHaroun1_e774de24a401
+Change: FOLLOW (inferred from account IDs)
+Source: @senmccormickpa (ID 1875267238309351424) https://x.com/senmccormickpa
+Target: @JonathanHaroun1 (ID 1026937415288676354) https://x.com/JonathanHaroun1
+X account fields (JSON extract): {"id":"1026937415288676354","name":"Jonathan Harounoff","username":"JonathanHaroun1"}
+Observed at (UTC): 2026-12-16T19:39:06.706Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 566
+GET https://api.twitter.com/2/users/1875267238309351424/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-16T16:58:21.172Z to 2026-12-16T16:58:21.495Z, HTTP 200, SHA-256 f0b03656c513ee1ec90bbc0fa081335f6be728ba0ec0f5101c4cd244c1aca6ce
+Private snapshot SHA-256 (uncompressed): 560ba2a14810caa050c48be9d6380125e7fce267ac29f4440dfaac706d25bafc
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 567
+GET https://api.twitter.com/2/users/1875267238309351424/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-16T19:39:06.266Z to 2026-12-16T19:39:06.706Z, HTTP 200, SHA-256 1a1efe687c44930cb829e559853da1bd2ccc86572231212947372f26caa14908
+Private snapshot SHA-256 (uncompressed): 42bf1e1aedf3255e38a08593ffa5e3f4c4ca1c599367628ca5147cdcca7ed55e
