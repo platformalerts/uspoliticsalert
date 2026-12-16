@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 085907676_FOLLOW_katiezacharia_ShawnMcCreesh_867efdf01b10
+Change: FOLLOW (inferred from account IDs)
+Source: @katiezacharia (ID 1589725007189458947) https://x.com/katiezacharia
+Target: @ShawnMcCreesh (ID 2191747968) https://x.com/ShawnMcCreesh
+X account fields (JSON extract): {"id":"2191747968","name":"Shawn McCreesh","username":"ShawnMcCreesh"}
+Observed at (UTC): 2026-12-16T08:59:07.676Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2632
+GET https://api.twitter.com/2/users/1589725007189458947/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-15T18:14:24.846Z to 2026-12-15T18:14:25.346Z, HTTP 200, SHA-256 c1816317a63bbc5ceba4ca33b02cb1d817e50491fbe7f4da84c5b5530759c8f2
+Page 2: 2026-12-15T18:14:25.351Z to 2026-12-15T18:14:25.813Z, HTTP 200, SHA-256 1727cbc4fb92d0e06585a6f4ba69c6443fbdcccf30e94ddfd62e2817d677f912
+Page 3: 2026-12-15T18:14:25.821Z to 2026-12-15T18:14:26.247Z, HTTP 200, SHA-256 ed30c4ae10f24bdea802f3e40202b415e3ff2c14fdbcf866da02218f5f8aabf9
+Private snapshot SHA-256 (uncompressed): af1be14e93a47d80dc00ccab57578b91a4b58a651a93c84ade9501f331ddfe5f
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2633
+GET https://api.twitter.com/2/users/1589725007189458947/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-16T08:59:06.406Z to 2026-12-16T08:59:06.815Z, HTTP 200, SHA-256 89029d335a92c4aee97f64a806fe2b5785b07f0ba94d86018d146dc8318540c1
+Page 2: 2026-12-16T08:59:06.820Z to 2026-12-16T08:59:07.308Z, HTTP 200, SHA-256 d802d4e3ae376cc9bd1396c9304e7a5694a804aec71f2f8c74167ff72c18985a
+Page 3: 2026-12-16T08:59:07.317Z to 2026-12-16T08:59:07.676Z, HTTP 200, SHA-256 cc9591de3fe80faf3bdc4b0651c15a4c4e9947ec7e7beb58b7ed97ad81a70e56
+Private snapshot SHA-256 (uncompressed): 682cf102cd10932ce85e10b526ba0e87b15c79e6452cfe1fc9475e3bf1f624b4
