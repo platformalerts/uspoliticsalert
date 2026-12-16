@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 125908692_FOLLOW_jaredkushner_HumanEvents_d1215a79cb3e.txt
+Original SHA-256: 09994f8ce870c8ffa5cf492cbe887969275037ef6c0a08ce56f59a8ca498fefb
+Change: FOLLOW @jaredkushner (ID 29547260) -> @HumanEvents (ID 65146567)
+Original observation (UTC): 2026-12-16T12:59:08.692Z
+Verified at (UTC): 2026-12-16T13:29:15.445Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-16T12:59:09.043Z
+Profile response SHA-256: a87d32e91a18b02c329d37dfdb6f24da15040b341f5ec7df2cc185ebf7da2b8f
+Latest visible post (UTC): 2026-12-15T22:27:46Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 3279
+GET https://api.twitter.com/2/users/29547260/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-16T13:29:13.854Z to 2026-12-16T13:29:14.322Z, HTTP 200, SHA-256 b830d5a583b448ea3e9d6f7bfa239b0abe871c7d497f0d8547a98d74534ceabc
+Page 2: 2026-12-16T13:29:14.325Z to 2026-12-16T13:29:14.745Z, HTTP 200, SHA-256 e45f2839973cdc8555f0e41d2e0375d12c84f45ca80e034c7bda3f309700438d
+Page 3: 2026-12-16T13:29:14.756Z to 2026-12-16T13:29:15.151Z, HTTP 200, SHA-256 4e29acef5bdc4e265954b088c5c1ae62b41cafe8888316f133ada7b7609febf7
+Page 4: 2026-12-16T13:29:15.158Z to 2026-12-16T13:29:15.445Z, HTTP 200, SHA-256 641826ce8ea047f70abd02f14fb38884ad0f5883aa69e9919184894f505519e0
+Private snapshot SHA-256 (uncompressed): cb31bdc332e35bcc1256f1dccf59e3ddb019fc5483becdcef8649b81492b6c8b
