@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 031458283_FOLLOW_grimezsz_Radfeminion_89abbb69499f
+Change: FOLLOW (inferred from usernames only, provisional)
+Source: @grimezsz (ID 276540738) https://x.com/grimezsz
+Target: @Radfeminion (ID 2062720514896912384) https://x.com/Radfeminion
+X account fields (JSON extract): {"id":"2062720514896912384","name":"Radfeminion","username":"Radfeminion"}
+Observed at (UTC): 2026-12-16T03:14:58.283Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 3844
+Legacy username list only. File modification time (UTC): 2026-12-15T06:41:19Z
+Original response and exact check time unavailable.
+Private snapshot SHA-256 (uncompressed): 535c8f8637fa37bb8516b43a2edaff9ebb6ce674d899d22c23a24998b4547c03
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 3848
+GET https://api.twitter.com/2/users/276540738/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-16T03:14:56.816Z to 2026-12-16T03:14:57.230Z, HTTP 200, SHA-256 6eec5bb35d7c15cc0a8dba4a3c261e94aef41bc33c45969639ec7bfbb211e0a7
+Page 2: 2026-12-16T03:14:57.236Z to 2026-12-16T03:14:57.579Z, HTTP 200, SHA-256 f11977ed7614680f04d062b4dd97865b08e84e5daf6b0bc8533c8b4791b11cea
+Page 3: 2026-12-16T03:14:57.589Z to 2026-12-16T03:14:57.943Z, HTTP 200, SHA-256 894f5526b944fb931ad21ba3885a10d3d012b67f97d1e76cdfbb12ca60e2216e
+Page 4: 2026-12-16T03:14:57.951Z to 2026-12-16T03:14:58.283Z, HTTP 200, SHA-256 fca1b37f16adc671d69900d8ed9c8580ed1d0151733771074c07841092b100e1
+Private snapshot SHA-256 (uncompressed): 9bc68eb0c52e58574d2ff756fbeb00616821a9d594ce77a658c00957531d6ab3
