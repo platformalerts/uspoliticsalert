@@ -1,0 +1,29 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 231320034_FOLLOW_acyn_NathanForTexas_719e57bff0fb.txt
+Original SHA-256: a6b388789cc2e83789f6b9cb05a1e05264fa1fabe6d2b26bfe9549a7079ea659
+Change: FOLLOW @acyn (ID 16635277) -> @NathanForTexas (ID 859111834183401476)
+Original observation (UTC): 2026-12-16T23:13:20.034Z
+Verified at (UTC): 2026-12-16T23:43:25.298Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-16T23:13:21.047Z
+Profile response SHA-256: 21083ddfff94cd69827f41188f38bdfc40a0ee451254ab776f7264a26a0db876
+Latest visible post (UTC): 2026-12-15T17:22:01Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 5481
+GET https://api.twitter.com/2/users/16635277/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2026-12-16T23:43:22.842Z to 2026-12-16T23:43:23.277Z, HTTP 200, SHA-256 1252844a7aca507332f7b4d44476e81c84d8b8fc070fb27a0732789ba3f21fea
+Page 2: 2026-12-16T23:43:23.280Z to 2026-12-16T23:43:23.653Z, HTTP 200, SHA-256 2f80726eedf7f5008c8086d4f680438f20c4f86810536558059ee41aa9563332
+Page 3: 2026-12-16T23:43:23.658Z to 2026-12-16T23:43:24.168Z, HTTP 200, SHA-256 9a8994611a3e64520466498e7d6a55d2d024204357cd10e4738d1f20a81535ff
+Page 4: 2026-12-16T23:43:24.174Z to 2026-12-16T23:43:24.584Z, HTTP 200, SHA-256 a76c1a8a57f2c138dce1285437c9a7ecd2dc3aa3a506f13186880408a37e4d2a
+Page 5: 2026-12-16T23:43:24.588Z to 2026-12-16T23:43:25.017Z, HTTP 200, SHA-256 f08d17821294642429faa66fc3849d018ab4ec4c27b50215ebcf118f671d1eb8
+Page 6: 2026-12-16T23:43:25.022Z to 2026-12-16T23:43:25.298Z, HTTP 200, SHA-256 1606eb189f0bcd3a6514f03989758f6a38f203e370b7c5f4f69e842d3bb18440
+Private snapshot SHA-256 (uncompressed): 0cb43f04fba6505768cd80a4ee8345c60ca677aded22e2909638c2398d803f44
