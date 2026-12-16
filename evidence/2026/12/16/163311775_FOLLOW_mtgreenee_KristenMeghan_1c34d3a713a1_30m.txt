@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 163311775_FOLLOW_mtgreenee_KristenMeghan_1c34d3a713a1.txt
+Original SHA-256: eb20428dfbe7a3c9e0504d6a86354b71481ece818639eb33517c2f4d719aad96
+Change: FOLLOW @mtgreenee (ID 826065164504006657) -> @KristenMeghan (ID 21943222)
+Original observation (UTC): 2026-12-16T16:33:11.775Z
+Verified at (UTC): 2026-12-16T17:03:12.702Z
+Elapsed seconds: 1801
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-16T16:33:17.088Z
+Profile response SHA-256: 1284840a5bb0f4d406ce735806447da315c0775dafdd70741376b335d5d9e6ce
+Latest visible post (UTC): 2026-12-16T11:55:30Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1953
+GET https://api.twitter.com/2/users/826065164504006657/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-16T17:03:11.856Z to 2026-12-16T17:03:12.257Z, HTTP 200, SHA-256 58da04a9e3073ad769153e47c436f4ac4f10b1752a4d5b26850737998338e600
+Page 2: 2026-12-16T17:03:12.260Z to 2026-12-16T17:03:12.702Z, HTTP 200, SHA-256 1c2717dcbf165bbc467b9ae5eabfd48d53fa34814e2ae87ac1df2f8984acaa51
+Private snapshot SHA-256 (uncompressed): 4675091f21109cb0036577e6702dce727c8371206fdfbe60cfa93879de08f873
