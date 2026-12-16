@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 030614611_UNFOLLOW_hasanthehun_KendineMuhabir_16a599017cfa
+Change: UNFOLLOW (inferred from usernames only, provisional)
+Source: @hasanthehun (ID 326756275) https://x.com/hasanthehun
+Target: @KendineMuhabir (ID unknown) https://x.com/KendineMuhabir
+Observed at (UTC): 2026-12-16T03:06:14.611Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2674
+Legacy username list only. File modification time (UTC): 2026-12-15T11:00:31Z
+Original response and exact check time unavailable.
+Private snapshot SHA-256 (uncompressed): 0ec70a578d7f34399ec000590484ef1f52040f37ab7152c817d01ddcbf6c20da
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2673
+GET https://api.twitter.com/2/users/326756275/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-16T03:06:13.382Z to 2026-12-16T03:06:13.856Z, HTTP 200, SHA-256 51091c2d359b6e1116db7ddb3c8598e789352199d3416c521c673f421c1a9912
+Page 2: 2026-12-16T03:06:13.864Z to 2026-12-16T03:06:14.237Z, HTTP 200, SHA-256 4ce0ac544a5d698f946239b17391c4e3be2cd074221230ee666613a384bcf2b9
+Page 3: 2026-12-16T03:06:14.243Z to 2026-12-16T03:06:14.611Z, HTTP 200, SHA-256 ef16fca54b37611dd2a15fa011f91257cbcb696866eb45c4dbac5ed8e3a0864a
+Private snapshot SHA-256 (uncompressed): 782687d88d63af9b10ab56f5d2fb9893dfb16866968c4672fddf0e9d5d7625c0
