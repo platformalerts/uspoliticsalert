@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 191006072_FOLLOW_ftc_UtahAG_77d34db96e30.txt
+Original SHA-256: f81673491508dc5bfd2a231050b1ffd02a537b75ca1456e14ed85e89213404a3
+Change: FOLLOW @ftc (ID 187993109) -> @UtahAG (ID 2857392589)
+Original observation (UTC): 2026-12-16T19:10:06.072Z
+Verified at (UTC): 2026-12-16T19:40:16.146Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-16T19:10:10.409Z
+Profile response SHA-256: 63dccfb17d0a36adb7eaf5df6aeafec98cde63af4e8bef6c78d206f6238eeb66
+Latest visible post (UTC): 2026-12-11T23:39:57Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 197
+GET https://api.twitter.com/2/users/187993109/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-16T19:40:15.852Z to 2026-12-16T19:40:16.146Z, HTTP 200, SHA-256 8c9ae3fadde6d6fa4131a431764d082c2c96fd60ad077a708979033f777bbb63
+Private snapshot SHA-256 (uncompressed): 8b5ba5da8eea7809e926a95acc33bca4245445e4fa23f77eb69d3a4ed513a65b
