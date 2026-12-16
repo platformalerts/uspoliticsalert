@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 000443398_FOLLOW_katiemiller_SMirziyoyeva_2903632c8966
+Change: FOLLOW (inferred from account IDs)
+Source: @katiemiller (ID 240504013) https://x.com/katiemiller
+Target: @SMirziyoyeva (ID 1116679469371199490) https://x.com/SMirziyoyeva
+X account fields (JSON extract): {"id":"1116679469371199490","name":"Saida Mirziyoyeva","username":"SMirziyoyeva"}
+Observed at (UTC): 2026-12-16T00:04:43.398Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1003
+GET https://api.twitter.com/2/users/240504013/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-15T18:38:10.499Z to 2026-12-15T18:38:10.901Z, HTTP 200, SHA-256 a9c555379b38ae1afe57aa46e9f753c7b4365ee4602c52a577a3059bc880a7bb
+Page 2: 2026-12-15T18:38:10.908Z to 2026-12-15T18:38:11.145Z, HTTP 200, SHA-256 ce3f9bd6dd93929c11ec6153a442bb76f896a5dc4ae3c06fddfe148367ab3a3e
+Private snapshot SHA-256 (uncompressed): 472485844d9a4fb32a059fc5372f4599f75696f40e53a9a164b788fff693105b
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1004
+GET https://api.twitter.com/2/users/240504013/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-16T00:04:42.837Z to 2026-12-16T00:04:43.191Z, HTTP 200, SHA-256 a022f4e3b9db11187de5d8e742319235415fbe9911b3c11963b88e248dc95347
+Page 2: 2026-12-16T00:04:43.194Z to 2026-12-16T00:04:43.398Z, HTTP 200, SHA-256 dd75657f38d69b446c707e600ea24b6a15861b58290e69fe3f19372c54518003
+Private snapshot SHA-256 (uncompressed): 502abe1c72e9e8d03e18b1dab813219a7c1dd30893fb6a2f4f244597c7138506
