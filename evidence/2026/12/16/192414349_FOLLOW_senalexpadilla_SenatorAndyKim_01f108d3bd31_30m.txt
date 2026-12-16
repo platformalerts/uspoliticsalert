@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 192414349_FOLLOW_senalexpadilla_SenatorAndyKim_01f108d3bd31.txt
+Original SHA-256: d280f47409c3f50c18bc195d0031d74f7ab1381147ff88aed05114e72bc0dd13
+Change: FOLLOW @senalexpadilla (ID 1351236267707654145) -> @SenatorAndyKim (ID 1078771848882593793)
+Original observation (UTC): 2026-12-16T19:24:14.349Z
+Verified at (UTC): 2026-12-16T19:54:16.713Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-16T19:24:22.307Z
+Profile response SHA-256: a713b14c67b3f9138570d617820f4a49a9d0ffe0f5dcbabb996d4cecb81fe49b
+Latest visible post (UTC): 2026-12-16T16:28:06Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 392
+GET https://api.twitter.com/2/users/1351236267707654145/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-16T19:54:16.433Z to 2026-12-16T19:54:16.713Z, HTTP 200, SHA-256 cd85a7deea6816b92131dde0260000f529ca6844c20883b3a9c7c7ba0f17d755
+Private snapshot SHA-256 (uncompressed): 949e25016443e22a5ba1682a401aca3840d8d58f974fe8fcaab043d0dd43e8ef
