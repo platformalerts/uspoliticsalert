@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 191006072_FOLLOW_ftc_UtahAG_77d34db96e30
+Change: FOLLOW (inferred from account IDs)
+Source: @ftc (ID 187993109) https://x.com/ftc
+Target: @UtahAG (ID 2857392589) https://x.com/UtahAG
+X account fields (JSON extract): {"id":"2857392589","name":"Office of the Utah Attorney General","username":"UtahAG"}
+Observed at (UTC): 2026-12-16T19:10:06.072Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 196
+GET https://api.twitter.com/2/users/187993109/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-16T17:13:15.137Z to 2026-12-16T17:13:15.464Z, HTTP 200, SHA-256 4d1363e339edb2be6c1a7b3ef2c729150f9bb98f9643baa8fae80b284e903748
+Private snapshot SHA-256 (uncompressed): d1f099f6eeacc8568e1159b4660402caaa3f15ae31c0bdbae63341f9c9e97284
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 197
+GET https://api.twitter.com/2/users/187993109/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-16T19:10:05.818Z to 2026-12-16T19:10:06.072Z, HTTP 200, SHA-256 ceb6c359d70f550366caf3e3870581362a96084a235ba7f961df5090a6982800
+Private snapshot SHA-256 (uncompressed): c2b212b73c39385145d191020a18c58005718ea0a7946b507e04311dd7e8e35c
