@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 181817650_FOLLOW_jamesokeefeiii_w_terrence_c1712ddcc0a5
+Change: FOLLOW (inferred from account IDs)
+Source: @jamesokeefeiii (ID 16989178) https://x.com/jamesokeefeiii
+Target: @w_terrence (ID 47293791) https://x.com/w_terrence
+X account fields (JSON extract): {"id":"47293791","name":"Terrence K. Williams","username":"w_terrence"}
+Observed at (UTC): 2026-12-16T18:18:17.650Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2537
+GET https://api.twitter.com/2/users/16989178/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-16T05:56:26.033Z to 2026-12-16T05:56:26.407Z, HTTP 200, SHA-256 a99dae627c8340e770f1a588ffbb7d9e4949ea184f6ae04a98cf2d5af613fb0e
+Page 2: 2026-12-16T05:56:26.412Z to 2026-12-16T05:56:26.768Z, HTTP 200, SHA-256 1f22db690976ddd314fb02c3e0b0f5e83c9252c2ec6cafa2bbfa28db10043d5a
+Page 3: 2026-12-16T05:56:26.772Z to 2026-12-16T05:56:27.060Z, HTTP 200, SHA-256 6d1d7bda9f5332693dc308e57803877ee43cc51a71c04d36fafc5b9de78562b7
+Private snapshot SHA-256 (uncompressed): d6b9d74c2d212fbd9a0e5d601c63bf84570f43ae77c1c98b2fb80426e506d14e
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2538
+GET https://api.twitter.com/2/users/16989178/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-16T18:18:16.363Z to 2026-12-16T18:18:16.758Z, HTTP 200, SHA-256 44e0c9e8735ff826383497b7c4ed2d61dbde4d9025cc7ab8da6b8652545216ae
+Page 2: 2026-12-16T18:18:16.760Z to 2026-12-16T18:18:17.185Z, HTTP 200, SHA-256 d6f1b84c6dc4526b92ebd1af207d12b8012dfeeb326f1d19a010f8df2af0ca72
+Page 3: 2026-12-16T18:18:17.192Z to 2026-12-16T18:18:17.650Z, HTTP 200, SHA-256 d2e5c264962f10907f5c00bb54d0ef70f9e80a4244af0ef132b43524f25d6d49
+Private snapshot SHA-256 (uncompressed): 55d6499e142a1824b6f299f5a992438eb5740a416075dfcef55328b4ac96d0c6
