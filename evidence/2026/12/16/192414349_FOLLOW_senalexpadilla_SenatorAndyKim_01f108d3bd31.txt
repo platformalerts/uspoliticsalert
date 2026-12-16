@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 192414349_FOLLOW_senalexpadilla_SenatorAndyKim_01f108d3bd31
+Change: FOLLOW (inferred from account IDs)
+Source: @senalexpadilla (ID 1351236267707654145) https://x.com/senalexpadilla
+Target: @SenatorAndyKim (ID 1078771848882593793) https://x.com/SenatorAndyKim
+X account fields (JSON extract): {"id":"1078771848882593793","name":"Senator Andy Kim","username":"SenatorAndyKim"}
+Observed at (UTC): 2026-12-16T19:24:14.349Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 391
+GET https://api.twitter.com/2/users/1351236267707654145/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-16T15:22:11.836Z to 2026-12-16T15:22:12.122Z, HTTP 200, SHA-256 18957d52fc1340aeeecf577a2a2441291c3d8ef93df632ccf25a950c62cf7b20
+Private snapshot SHA-256 (uncompressed): 3ca2aa378a1032342ccd26a32b125609e8fcc859a868c7b35f9f6c17123b13e7
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 392
+GET https://api.twitter.com/2/users/1351236267707654145/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-16T19:24:14.058Z to 2026-12-16T19:24:14.349Z, HTTP 200, SHA-256 cd85a7deea6816b92131dde0260000f529ca6844c20883b3a9c7c7ba0f17d755
+Private snapshot SHA-256 (uncompressed): e70bd7300b85732ba6e86d0550d4a38928794400d4f6aa6c718e1c571e9a15ed
