@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 163311775_FOLLOW_mtgreenee_realmflynnJR_d298d7004f52
+Change: FOLLOW (inferred from account IDs)
+Source: @mtgreenee (ID 826065164504006657) https://x.com/mtgreenee
+Target: @realmflynnJR (ID 1692943419776131072) https://x.com/realmflynnJR
+X account fields (JSON extract): {"id":"1692943419776131072","name":"Michael Flynn Jr","username":"realmflynnJR"}
+Observed at (UTC): 2026-12-16T16:33:11.775Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1951
+GET https://api.twitter.com/2/users/826065164504006657/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-16T00:27:57.200Z to 2026-12-16T00:27:57.646Z, HTTP 200, SHA-256 4edda6c02713402682bc66bd3d9bbad0e2593dd3db8df0a1847143cfc15013a4
+Page 2: 2026-12-16T00:27:57.652Z to 2026-12-16T00:27:58.117Z, HTTP 200, SHA-256 5864383890a633e0c27f0c12b3dcbc4a09f9f1fa61097e6260557ea597e407b6
+Private snapshot SHA-256 (uncompressed): c852eaa0675b26ac483882cdb4524a93180e98a82c27d3b2d75927599d150cfc
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1953
+GET https://api.twitter.com/2/users/826065164504006657/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-16T16:33:10.767Z to 2026-12-16T16:33:11.374Z, HTTP 200, SHA-256 58da04a9e3073ad769153e47c436f4ac4f10b1752a4d5b26850737998338e600
+Page 2: 2026-12-16T16:33:11.383Z to 2026-12-16T16:33:11.775Z, HTTP 200, SHA-256 1c2717dcbf165bbc467b9ae5eabfd48d53fa34814e2ae87ac1df2f8984acaa51
+Private snapshot SHA-256 (uncompressed): 69884edc8e24f16c86f5ccf173b148870e30abef18f1a41f9593bf3d443bd28c
