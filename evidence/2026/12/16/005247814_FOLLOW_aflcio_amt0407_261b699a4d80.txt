@@ -1,0 +1,29 @@
+Platform Alerts | X following list observation
+Evidence ID: 005247814_FOLLOW_aflcio_amt0407_261b699a4d80
+Change: FOLLOW (inferred from usernames only, provisional)
+Source: @aflcio (ID 10069612) https://x.com/aflcio
+Target: @amt0407 (ID 24955120) https://x.com/amt0407
+X account fields (JSON extract): {"id":"24955120","name":"@amt0407","username":"amt0407"}
+Observed at (UTC): 2026-12-16T00:52:47.814Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 6120
+Legacy username list only. File modification time (UTC): 2026-12-15T07:16:15Z
+Original response and exact check time unavailable.
+Private snapshot SHA-256 (uncompressed): a89c038eda1b24d96be4cdf8bb911f9df33cadb6b09268a55f7193d18a0d9f88
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 6120
+GET https://api.twitter.com/2/users/10069612/following?max_results=1000
+Pages: 7 (no further token)
+Page 1: 2026-12-16T00:52:45.032Z to 2026-12-16T00:52:45.410Z, HTTP 200, SHA-256 1806cb925fbd96708284382f6c5886573025b942ab5e9af301033ecf60ffbc11
+Page 2: 2026-12-16T00:52:45.415Z to 2026-12-16T00:52:45.787Z, HTTP 200, SHA-256 803b32a33669644d1b02ed84fb98dc2fe52b16ecf0c512055506410b56559353
+Page 3: 2026-12-16T00:52:45.790Z to 2026-12-16T00:52:46.166Z, HTTP 200, SHA-256 e3f4ccf1d54a731c35a0f8f76af7899591484a47192064b864e1b90d03c01e5f
+Page 4: 2026-12-16T00:52:46.170Z to 2026-12-16T00:52:46.713Z, HTTP 200, SHA-256 f423daf605b719918600ea8e244ea10e318594f7c59dd306582749305221dd4c
+Page 5: 2026-12-16T00:52:46.716Z to 2026-12-16T00:52:47.112Z, HTTP 200, SHA-256 a314a32728cf08ea613938f4e9aa3c0c33164ff5836e44b0b1220b6928274f22
+Page 6: 2026-12-16T00:52:47.115Z to 2026-12-16T00:52:47.567Z, HTTP 200, SHA-256 ee7f349523f581d3a8002ee7bb82b3deded7eb9afc6db5e3d64ca82b2291df7c
+Page 7: 2026-12-16T00:52:47.569Z to 2026-12-16T00:52:47.814Z, HTTP 200, SHA-256 941bb37c1ab2e85d3363ae95662f6dde38e68617e80c656f52569a0195069fc7
+Private snapshot SHA-256 (uncompressed): 1497c4e79a4ebb4c5fb4d463ece9f803f41219521068aafddf9ac64ab2a24932
