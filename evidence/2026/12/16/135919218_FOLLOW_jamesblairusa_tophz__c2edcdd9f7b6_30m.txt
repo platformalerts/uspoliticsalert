@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 135919218_FOLLOW_jamesblairusa_tophz__c2edcdd9f7b6.txt
+Original SHA-256: b075d1d6f22adf93ce0704b3f8539b70a95c98010bc90a3ea37bbfd34ebda691
+Change: FOLLOW @jamesblairusa (ID 1061762696) -> @tophz_ (ID 1926363701281505280)
+Original observation (UTC): 2026-12-16T13:59:19.218Z
+Verified at (UTC): 2026-12-16T14:29:22.846Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-16T13:59:25.051Z
+Profile response SHA-256: 04793fbaf50fda77daee4b4b2669bcbef5558f8dda0dfe5b971db0b1876ff610
+Latest visible post (UTC): 2026-11-17T05:27:22Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2084
+GET https://api.twitter.com/2/users/1061762696/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-16T14:29:21.839Z to 2026-12-16T14:29:22.237Z, HTTP 200, SHA-256 2f54a69d48eb7341a1d6c4c6a8d7e2fcf71ab7c3ba79bc13414b81e7e26420b4
+Page 2: 2026-12-16T14:29:22.239Z to 2026-12-16T14:29:22.599Z, HTTP 200, SHA-256 5d21ffee4bc83b65b700bae36e5fb2c75b7890de188aa82c161f05bdb9c290b8
+Page 3: 2026-12-16T14:29:22.602Z to 2026-12-16T14:29:22.846Z, HTTP 200, SHA-256 714d059e5b469ef0152648c330f4b7f820f6f28068f7aebb01bb2fdce6904763
+Private snapshot SHA-256 (uncompressed): 23541e6f80d7ecdf1fa88fa145822bbf10873d5cac9a32b4441bdebf695abf49
