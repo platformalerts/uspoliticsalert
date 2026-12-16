@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 001510200_FOLLOW_mikebenzcyber_TeraDJones_3280a8a18420
+Change: FOLLOW (inferred from account IDs)
+Source: @mikebenzcyber (ID 1599510806680535042) https://x.com/mikebenzcyber
+Target: @TeraDJones (ID 2124633204418101248) https://x.com/TeraDJones
+X account fields (JSON extract): {"id":"2124633204418101248","name":"Tera Dahl-Jones","username":"TeraDJones"}
+Observed at (UTC): 2026-12-16T00:15:10.200Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 831
+GET https://api.twitter.com/2/users/1599510806680535042/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-15T22:30:25.295Z to 2026-12-15T22:30:25.665Z, HTTP 200, SHA-256 9289153fb9ac14a3c2c6cf0624f83e0714032fce95c88c002bcdae3405a4ef33
+Private snapshot SHA-256 (uncompressed): 9fabe3c4afff9d183f683d8f03756cc9809631132e217b09a7df0849fdd2d0e6
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 832
+GET https://api.twitter.com/2/users/1599510806680535042/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-16T00:15:09.818Z to 2026-12-16T00:15:10.200Z, HTTP 200, SHA-256 b09bfc1773ca6e3a3643e13287c52cbc14b62eec809e5b6f5bc8f5a111d27edf
+Private snapshot SHA-256 (uncompressed): 7940ceba30619e06af39d4719f06f278b883ce7ebd2b6f6bed134a6f7ed5c598
