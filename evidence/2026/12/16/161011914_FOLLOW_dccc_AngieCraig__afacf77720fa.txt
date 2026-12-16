@@ -1,0 +1,23 @@
+Platform Alerts | X following list observation
+Evidence ID: 161011914_FOLLOW_dccc_AngieCraig__afacf77720fa
+Change: FOLLOW (inferred from usernames only, provisional)
+Source: @dccc (ID 14676022) https://x.com/dccc
+Target: @AngieCraig_ (ID 411861905) https://x.com/AngieCraig_
+X account fields (JSON extract): {"id":"411861905","name":"Angie Craig","username":"AngieCraig_"}
+Observed at (UTC): 2026-12-16T16:10:11.914Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 338
+Legacy username list only. File modification time (UTC): 2026-12-15T06:42:08Z
+Original response and exact check time unavailable.
+Private snapshot SHA-256 (uncompressed): b9bc9e78dac94066da857214e3e9d9daec7c1b6eab1ccced5dcf46cb841d445f
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 338
+GET https://api.twitter.com/2/users/14676022/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-16T16:10:11.600Z to 2026-12-16T16:10:11.914Z, HTTP 200, SHA-256 8f0d8bf7c0322cf84c24059ebefffad1a21822b445befbbc7fc7cee430e8789b
+Private snapshot SHA-256 (uncompressed): b3933d188002b8f3e515c3239fa6e404cb752ffa07c40703cb3a72c8f7658286
