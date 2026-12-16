@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 065422816_UNFOLLOW_ciadirector_RandPaul_8a97c81ec5b8
+Change: UNFOLLOW (inferred from account IDs)
+Source: @ciadirector (ID 2847221717) https://x.com/ciadirector
+Target: @RandPaul (ID 216881337) https://x.com/RandPaul
+X account fields (JSON extract): {"id":"216881337","name":"Rand Paul","username":"RandPaul"}
+Observed at (UTC): 2026-12-16T06:54:22.816Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 935
+GET https://api.twitter.com/2/users/2847221717/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-15T19:18:16.795Z to 2026-12-15T19:18:17.165Z, HTTP 200, SHA-256 43e6df288e8eff237cd75d0e2fca6c084a8ceacb62258fbedae1f5e390866c06
+Private snapshot SHA-256 (uncompressed): 15bca5202b0a82c00543cc40dd5daaddd7b0cccdd35bb156063de6fc6093fbcb
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 934
+GET https://api.twitter.com/2/users/2847221717/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-16T06:54:22.421Z to 2026-12-16T06:54:22.816Z, HTTP 200, SHA-256 eb3c6b59b4847a76928d836a9ecc18fe5efdd994fe1ffb95580c99deb4d382fb
+Private snapshot SHA-256 (uncompressed): 1bb2b5e0dc957e9002372e4f1211bfc5e779a825098df602074575801728cf18
