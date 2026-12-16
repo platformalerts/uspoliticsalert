@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 112012384_UNFOLLOW_kristinoem_SuggarT_146bca6abe6f.txt
+Original SHA-256: ce4f214c56cde9925d6378da24131da0a94ab0ddab96f61bdffa4107c21e08f3
+Change: UNFOLLOW @kristinoem (ID 114388293) -> @SuggarT (ID 280138158)
+Original observation (UTC): 2026-12-16T11:20:12.384Z
+Verified at (UTC): 2026-12-16T11:50:22.397Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: suspended
+Checked at (UTC): 2026-12-16T11:20:15.041Z
+Profile response SHA-256: c7f5707016175f99e9a3ab6eb6680344fd7ac500d86811c5afbcaf6736a99a26
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2924
+GET https://api.twitter.com/2/users/114388293/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-16T11:50:20.860Z to 2026-12-16T11:50:21.280Z, HTTP 200, SHA-256 9799721c5a1281cd349796c5742f270f7fa1fe9006e5083329b5f4756ea456df
+Page 2: 2026-12-16T11:50:21.283Z to 2026-12-16T11:50:22.094Z, HTTP 200, SHA-256 7e583aedc21e427ce455741bdc0ba7e0befbca2a688d90c871c4245b8ea2e13f
+Page 3: 2026-12-16T11:50:22.096Z to 2026-12-16T11:50:22.397Z, HTTP 200, SHA-256 2de7e275127a403fb7c6e16b6ac0a3018fdda139b5481d7d4ba6fd890ed0ce12
+Private snapshot SHA-256 (uncompressed): cde13eeaefed6a58714f3839351dc3203308aa2c447c8640f5eed2feb2a700ac
