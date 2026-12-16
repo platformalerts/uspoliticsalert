@@ -1,0 +1,22 @@
+Platform Alerts | X following list observation
+Evidence ID: 150708419_UNFOLLOW_govwesmoore_MarylandDJS_82a1bd77bc91
+Change: UNFOLLOW (inferred from usernames only, provisional)
+Source: @govwesmoore (ID 1617901640274837504) https://x.com/govwesmoore
+Target: @MarylandDJS (ID unknown) https://x.com/MarylandDJS
+Observed at (UTC): 2026-12-16T15:07:08.419Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 574
+Legacy username list only. File modification time (UTC): 2026-12-15T03:34:05Z
+Original response and exact check time unavailable.
+Private snapshot SHA-256 (uncompressed): d74739d0dceba1e176bfd941771703d915b5fec967c26d15421562e12dbb9d7a
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 573
+GET https://api.twitter.com/2/users/1617901640274837504/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-16T15:07:07.893Z to 2026-12-16T15:07:08.419Z, HTTP 200, SHA-256 f3fdc96f1d908b7cd06beb6421190d011124af1bf282996db75701db653dbd56
+Private snapshot SHA-256 (uncompressed): f321e859b589c9ae7a1fc77895ff8b0bbdd9ee2ad63caae6b9b88093e46872e1
