@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 181817650_FOLLOW_jamesokeefeiii_w_terrence_c1712ddcc0a5.txt
+Original SHA-256: b67fe88eb8cee7414b599f73ad25735f8d724ae8dec06cb4a1f4f817cd8c4f8e
+Change: FOLLOW @jamesokeefeiii (ID 16989178) -> @w_terrence (ID 47293791)
+Original observation (UTC): 2026-12-16T18:18:17.650Z
+Verified at (UTC): 2026-12-16T18:48:28.059Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-16T18:18:29.749Z
+Profile response SHA-256: d1f2966871f0bbc250cd0eb10fb4bbd1b4a909bafa1199b9c7cded986a9792f9
+Latest visible post (UTC): 2026-12-15T16:11:03Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2538
+GET https://api.twitter.com/2/users/16989178/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-16T18:48:26.866Z to 2026-12-16T18:48:27.237Z, HTTP 200, SHA-256 44e0c9e8735ff826383497b7c4ed2d61dbde4d9025cc7ab8da6b8652545216ae
+Page 2: 2026-12-16T18:48:27.240Z to 2026-12-16T18:48:27.678Z, HTTP 200, SHA-256 d6f1b84c6dc4526b92ebd1af207d12b8012dfeeb326f1d19a010f8df2af0ca72
+Page 3: 2026-12-16T18:48:27.685Z to 2026-12-16T18:48:28.059Z, HTTP 200, SHA-256 d2e5c264962f10907f5c00bb54d0ef70f9e80a4244af0ef132b43524f25d6d49
+Private snapshot SHA-256 (uncompressed): a479f4d0b8ac9261dacfb8d3486c9859991fe4c20ea62596fc44367de436ef85
