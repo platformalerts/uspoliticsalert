@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 222818628_FOLLOW_senronjohnson_emilyakopp_c2bdd8cd2216.txt
+Original SHA-256: 507af8cf038942ad08390f2a21e51b43b867a083e6faf6aa6101958b7d18406e
+Change: FOLLOW @senronjohnson (ID 233737858) -> @emilyakopp (ID 303434772)
+Original observation (UTC): 2026-12-16T22:28:18.628Z
+Verified at (UTC): 2026-12-16T22:58:23.450Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-16T22:28:19.527Z
+Profile response SHA-256: 7a441d00cb619ba8fd88e8cd88b7619eb1e1cf644f7db4723f0d86ff63d057f2
+Latest visible post (UTC): 2026-12-16T21:30:04Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1144
+GET https://api.twitter.com/2/users/233737858/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-16T22:58:22.595Z to 2026-12-16T22:58:23.155Z, HTTP 200, SHA-256 9b1b399eeb1382d853ad18229894a19f25e159f0f744c523b888258b07ef0de9
+Page 2: 2026-12-16T22:58:23.159Z to 2026-12-16T22:58:23.450Z, HTTP 200, SHA-256 d2fb21bc027bda222cca1dca1e2b41b5bbc41268a1c6a73540a5ba8b1761db6e
+Private snapshot SHA-256 (uncompressed): acd5598f4eaddff1e77a483e8321aaa19178e88ab3b68a0dc800944ea3b34afd
