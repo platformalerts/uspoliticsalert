@@ -1,0 +1,29 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 132816610_UNFOLLOW_nickiminaj_lemzo22_8212ebfe49f3.txt
+Original SHA-256: ee9f602cac2b0d5c8440c4809aed08a2849568cddc28f826c2b8e0cab76ab823
+Change: UNFOLLOW @nickiminaj (ID 35787166) -> @lemzo22 (ID 991376908007952385)
+Original observation (UTC): 2026-12-16T13:28:16.610Z
+Verified at (UTC): 2026-12-16T13:58:22.022Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-16T13:28:20.249Z
+Profile response SHA-256: 198fc667fb6a14b4c8f1c6064de85b758211ecb860b54bed4f46a93bc01008d0
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 6911
+GET https://api.twitter.com/2/users/35787166/following?max_results=1000
+Pages: 7 (no further token)
+Page 1: 2026-12-16T13:58:18.861Z to 2026-12-16T13:58:19.225Z, HTTP 200, SHA-256 e64672b73ce1c87bcd2dc1d12706fd43034dc419c92de1c128ce3cbdcd78e70e
+Page 2: 2026-12-16T13:58:19.229Z to 2026-12-16T13:58:19.624Z, HTTP 200, SHA-256 334393446ff0722fac008973a1344d2646ed6e34904e8800c1fb289753ac4957
+Page 3: 2026-12-16T13:58:19.629Z to 2026-12-16T13:58:20.076Z, HTTP 200, SHA-256 7a76d7bea37b601129d3514c125045c66149256f3846825abfb3ecea62ea4b44
+Page 4: 2026-12-16T13:58:20.084Z to 2026-12-16T13:58:20.584Z, HTTP 200, SHA-256 5e981d6693efa9eea53342dde030ee63b53caa83dfbc94d00513c5e8682a0b22
+Page 5: 2026-12-16T13:58:20.589Z to 2026-12-16T13:58:21.082Z, HTTP 200, SHA-256 c15f53677f835c97fbcd241808c923feb56081ebc48917179c195db39f0bc655
+Page 6: 2026-12-16T13:58:21.088Z to 2026-12-16T13:58:21.467Z, HTTP 200, SHA-256 cd05198a7d6fdc37abee5759956177ca7396c3b5389d7b6c93f8715dae9c2e5d
+Page 7: 2026-12-16T13:58:21.470Z to 2026-12-16T13:58:22.022Z, HTTP 200, SHA-256 9b9ddf5732392b0f99af9cc68902f09093f26701a9c29f7788d2ece640a57352
+Private snapshot SHA-256 (uncompressed): 8bf8528a9dc90905672ab3f7f72eafba2b353fbefb2befc08abbf46938ccb7e5
