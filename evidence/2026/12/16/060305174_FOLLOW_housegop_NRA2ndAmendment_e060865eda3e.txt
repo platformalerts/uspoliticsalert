@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 060305174_FOLLOW_housegop_NRA2ndAmendment_e060865eda3e
+Change: FOLLOW (inferred from account IDs)
+Source: @housegop (ID 15207668) https://x.com/housegop
+Target: @NRA2ndAmendment (ID 75436954) https://x.com/NRA2ndAmendment
+X account fields (JSON extract): {"id":"75436954","name":"I am Liberty 1776 JDR SaintPlantagenet","username":"NRA2ndAmendment"}
+Observed at (UTC): 2026-12-16T06:03:05.174Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 673
+GET https://api.twitter.com/2/users/15207668/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-15T16:55:26.124Z to 2026-12-15T16:55:26.479Z, HTTP 200, SHA-256 4c039022853dbb4c043730de3fe94d294cbf48bd2c44f7bfb846dfadb3313439
+Private snapshot SHA-256 (uncompressed): 1eafa993b128a2298e938c76f1c1a0c9bcc88c715404d19c6b4cb62c01615b5f
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 674
+GET https://api.twitter.com/2/users/15207668/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-16T06:03:04.774Z to 2026-12-16T06:03:05.174Z, HTTP 200, SHA-256 887470c21089cf3a09c2df01e8133971b83a845dec13c0e7615c7ef9beafef00
+Private snapshot SHA-256 (uncompressed): db5592403ea6a9049925c5a715d50bb35f22f0258eece73e9a0b28300e7bc186
