@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 150708419_UNFOLLOW_govwesmoore_MarylandDJS_82a1bd77bc91.txt
+Original SHA-256: 2d76de3ce1ef14e498269ae15103c915642015a214de8a4e6b37a3424983309d
+Change: UNFOLLOW @govwesmoore (ID 1617901640274837504) -> @MarylandDJS (ID unknown)
+Original observation (UTC): 2026-12-16T15:07:08.419Z
+Verified at (UTC): 2026-12-16T15:37:10.195Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+Provisional comparison by username only. A rename may change the result.
+
+PROFILE CHECK
+Profile: suspended
+Checked at (UTC): 2026-12-16T15:07:16.027Z
+Profile response SHA-256: b8776fcbfe6e2d62ea0ce45a801f45e594146db75488b1032b6411d301d184d2
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 573
+GET https://api.twitter.com/2/users/1617901640274837504/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-16T15:37:09.853Z to 2026-12-16T15:37:10.195Z, HTTP 200, SHA-256 f3fdc96f1d908b7cd06beb6421190d011124af1bf282996db75701db653dbd56
+Private snapshot SHA-256 (uncompressed): b79dea5b678ba6adfe6b1c47bdcc802b3575c24140f15d61dc4ede1c4f8feb97
