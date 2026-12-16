@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 234022046_UNFOLLOW_nickjfuentes_elliottsmjth_f12d4310b676
+Change: UNFOLLOW (inferred from account IDs)
+Source: @nickjfuentes (ID 2442888666) https://x.com/nickjfuentes
+Target: @elliottsmjth (ID 1042563175827165184) https://x.com/elliottsmjth
+X account fields (JSON extract): {"id":"1042563175827165184","name":"court","username":"elliottsmjth"}
+Observed at (UTC): 2026-12-16T23:40:22.046Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 533
+GET https://api.twitter.com/2/users/2442888666/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-15T20:09:12.370Z to 2026-12-15T20:09:12.756Z, HTTP 200, SHA-256 ea9dbc12590779bc99e5f8cb1982f67767ae03f89a0be3787404fdd84b3c3f8f
+Private snapshot SHA-256 (uncompressed): 462815f59786d35c402c11d04d97689e7f15ccabe18804400d2037ba273611a9
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 531
+GET https://api.twitter.com/2/users/2442888666/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-16T23:40:21.729Z to 2026-12-16T23:40:22.046Z, HTTP 200, SHA-256 d795ab3759290da5d7627338ad84ecb106e06c0c9b39beea88c1282574ba562a
+Private snapshot SHA-256 (uncompressed): 8fefa9bd3e48ad3f60785835a7140aed52f95b15558f094106708528ac67507c
