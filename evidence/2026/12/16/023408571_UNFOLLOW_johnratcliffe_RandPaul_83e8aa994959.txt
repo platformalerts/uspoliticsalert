@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 023408571_UNFOLLOW_johnratcliffe_RandPaul_83e8aa994959
+Change: UNFOLLOW (inferred from account IDs)
+Source: @johnratcliffe (ID 2847221717) https://x.com/johnratcliffe
+Target: @RandPaul (ID 216881337) https://x.com/RandPaul
+X account fields (JSON extract): {"id":"216881337","name":"Rand Paul","username":"RandPaul"}
+Observed at (UTC): 2026-12-16T02:34:08.571Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 935
+GET https://api.twitter.com/2/users/2847221717/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-15T13:47:11.410Z to 2026-12-15T13:47:11.916Z, HTTP 200, SHA-256 b31191fad4707d9f6125f72f31269bdf05ae463cfabb3f6223950e86aa8d1f7b
+Private snapshot SHA-256 (uncompressed): 15a6aeea9b4a219712495803869990736543172a1a126af95305feaa23d11768
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 934
+GET https://api.twitter.com/2/users/2847221717/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-16T02:34:08.043Z to 2026-12-16T02:34:08.571Z, HTTP 200, SHA-256 eb3c6b59b4847a76928d836a9ecc18fe5efdd994fe1ffb95580c99deb4d382fb
+Private snapshot SHA-256 (uncompressed): 5e800eaddd5aaef089deead35166c577a4a5ceb160385c14315554b974db5277
