@@ -1,0 +1,23 @@
+Platform Alerts | X following list observation
+Evidence ID: 070821789_FOLLOW_fbidirectorkash_AAGDuva_ae044b7979a6
+Change: FOLLOW (inferred from usernames only, provisional)
+Source: @fbidirectorkash (ID 1892594777075417088) https://x.com/fbidirectorkash
+Target: @AAGDuva (ID 2057089924117979136) https://x.com/AAGDuva
+X account fields (JSON extract): {"id":"2057089924117979136","name":"A. Tysen Duva","username":"AAGDuva"}
+Observed at (UTC): 2026-12-16T07:08:21.789Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 321
+Legacy username list only. File modification time (UTC): 2026-12-14T04:20:15Z
+Original response and exact check time unavailable.
+Private snapshot SHA-256 (uncompressed): c0a6887fea9204080d56d727cf39a11dc21db8f947f16eb6fe15beaab8e7a8cb
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 322
+GET https://api.twitter.com/2/users/1892594777075417088/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-16T07:08:20.627Z to 2026-12-16T07:08:21.789Z, HTTP 200, SHA-256 af36feb364b9e6bca8f9b8fd50389608b018fdc1aea34fd2036d63b952af76e7
+Private snapshot SHA-256 (uncompressed): 6328479f9f44bae4e83e28df572ee3931701193d5b4611b7abff87e59cbf504d
