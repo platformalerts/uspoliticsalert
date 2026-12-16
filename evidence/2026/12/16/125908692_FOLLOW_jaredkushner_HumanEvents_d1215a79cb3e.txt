@@ -1,0 +1,30 @@
+Platform Alerts | X following list observation
+Evidence ID: 125908692_FOLLOW_jaredkushner_HumanEvents_d1215a79cb3e
+Change: FOLLOW (inferred from account IDs)
+Source: @jaredkushner (ID 29547260) https://x.com/jaredkushner
+Target: @HumanEvents (ID 65146567) https://x.com/HumanEvents
+X account fields (JSON extract): {"id":"65146567","name":"Human Events","username":"HumanEvents"}
+Observed at (UTC): 2026-12-16T12:59:08.692Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 3278
+GET https://api.twitter.com/2/users/29547260/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-16T09:54:05.708Z to 2026-12-16T09:54:06.189Z, HTTP 200, SHA-256 5b90c61f07921d3695a0641124a416cac63e2c5248c519f29a8701cd78568cab
+Page 2: 2026-12-16T09:54:06.195Z to 2026-12-16T09:54:06.540Z, HTTP 200, SHA-256 d220c2824771d2aa5d63e8c3a457bb3412c969d0305d99fb9f7cb1fc0f5d387f
+Page 3: 2026-12-16T09:54:06.551Z to 2026-12-16T09:54:07.006Z, HTTP 200, SHA-256 fb9719a13fc22e401f86c4fc522208bd08e0b2a853355c6d959c8e09e5f9e184
+Page 4: 2026-12-16T09:54:07.012Z to 2026-12-16T09:54:07.291Z, HTTP 200, SHA-256 394359d65a3048a3233179596c07c8199441b9584dada69bd501bf1c6803ab15
+Private snapshot SHA-256 (uncompressed): 10e8a44866e6c4bda9a05d72f2fd27bc9156b77208f70643b243288d28cd82a8
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 3279
+GET https://api.twitter.com/2/users/29547260/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-16T12:59:06.824Z to 2026-12-16T12:59:07.397Z, HTTP 200, SHA-256 b830d5a583b448ea3e9d6f7bfa239b0abe871c7d497f0d8547a98d74534ceabc
+Page 2: 2026-12-16T12:59:07.403Z to 2026-12-16T12:59:07.974Z, HTTP 200, SHA-256 e45f2839973cdc8555f0e41d2e0375d12c84f45ca80e034c7bda3f309700438d
+Page 3: 2026-12-16T12:59:07.985Z to 2026-12-16T12:59:08.437Z, HTTP 200, SHA-256 4e29acef5bdc4e265954b088c5c1ae62b41cafe8888316f133ada7b7609febf7
+Page 4: 2026-12-16T12:59:08.441Z to 2026-12-16T12:59:08.692Z, HTTP 200, SHA-256 641826ce8ea047f70abd02f14fb38884ad0f5883aa69e9919184894f505519e0
+Private snapshot SHA-256 (uncompressed): 91bc8983bd9fee1efa49578c8c026a2cf4cf272bca499e16c474dd176bee59ff
