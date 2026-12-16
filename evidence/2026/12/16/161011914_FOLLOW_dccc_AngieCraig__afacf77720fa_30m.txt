@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 161011914_FOLLOW_dccc_AngieCraig__afacf77720fa.txt
+Original SHA-256: 168381ef3521995067a5d5c206cef49d29bb57e437750d728221ff1a51648ff9
+Change: FOLLOW @dccc (ID 14676022) -> @AngieCraig_ (ID 411861905)
+Original observation (UTC): 2026-12-16T16:10:11.914Z
+Verified at (UTC): 2026-12-16T16:40:17.295Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-16T16:10:17.101Z
+Profile response SHA-256: 70645012a234ee1d85fb9849ac908bc85970ef0fe7ac44ff099109fe6d261cf7
+Latest visible post (UTC): 2026-12-11T22:48:40Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 338
+GET https://api.twitter.com/2/users/14676022/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-16T16:40:16.848Z to 2026-12-16T16:40:17.295Z, HTTP 200, SHA-256 8f0d8bf7c0322cf84c24059ebefffad1a21822b445befbbc7fc7cee430e8789b
+Private snapshot SHA-256 (uncompressed): 5b3713faa68c82f60a6a519cf7d8c9e0a4dded4c1ebb73ad475e716d17f2bcae
