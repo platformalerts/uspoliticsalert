@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 193906706_FOLLOW_senmccormickpa_JonathanHaroun1_e774de24a401.txt
+Original SHA-256: 3dcfadacc24a7f520bb5fe72672ceefcc949f276aa459614556bda17f78dfff4
+Change: FOLLOW @senmccormickpa (ID 1875267238309351424) -> @JonathanHaroun1 (ID 1026937415288676354)
+Original observation (UTC): 2026-12-16T19:39:06.706Z
+Verified at (UTC): 2026-12-16T20:09:07.205Z
+Elapsed seconds: 1801
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-16T19:39:11.047Z
+Profile response SHA-256: 0987a8f4f74191d826e80159083b23a25c6172dbcfa0708a7accc3f0d1c455cc
+Latest visible post (UTC): 2026-12-15T15:31:44Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 567
+GET https://api.twitter.com/2/users/1875267238309351424/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-16T20:09:06.849Z to 2026-12-16T20:09:07.205Z, HTTP 200, SHA-256 1a1efe687c44930cb829e559853da1bd2ccc86572231212947372f26caa14908
+Private snapshot SHA-256 (uncompressed): 3dc9603b969ffe51acf416226b443fd97d5df245bed392a70209dbe399ff83bf
