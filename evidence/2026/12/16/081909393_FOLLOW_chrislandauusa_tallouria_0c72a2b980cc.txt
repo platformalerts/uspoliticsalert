@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 081909393_FOLLOW_chrislandauusa_tallouria_0c72a2b980cc
+Change: FOLLOW (inferred from account IDs)
+Source: @chrislandauusa (ID 816061098231296000) https://x.com/chrislandauusa
+Target: @tallouria (ID 1428340942730416145) https://x.com/tallouria
+X account fields (JSON extract): {"id":"1428340942730416145","name":"טל לוריא","username":"tallouria"}
+Observed at (UTC): 2026-12-16T08:19:09.393Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 588
+GET https://api.twitter.com/2/users/816061098231296000/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-15T23:01:23.946Z to 2026-12-15T23:01:24.290Z, HTTP 200, SHA-256 02009fb4f7373300f812d2f666f3ba98897d388ed9a5d1864acb7a7d8923968f
+Private snapshot SHA-256 (uncompressed): bc762aa3ae6441f6340c814c03d4bba3632079f62729474728662286394b6142
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 589
+GET https://api.twitter.com/2/users/816061098231296000/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-16T08:19:09.067Z to 2026-12-16T08:19:09.393Z, HTTP 200, SHA-256 be69910656261be85f8afce7a8ee1fc597f4606724ec2296b16f142b84d99a6b
+Private snapshot SHA-256 (uncompressed): fe80c7e7438eef778025cabe7665a8c49eb0aacf9ddef73e5891d81b2f7a8afe
