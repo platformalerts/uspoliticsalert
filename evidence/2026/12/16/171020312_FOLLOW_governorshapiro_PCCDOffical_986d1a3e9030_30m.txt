@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 171020312_FOLLOW_governorshapiro_PCCDOffical_986d1a3e9030.txt
+Original SHA-256: cca0cd06e45af2fb1fd4d008e4a9ac5e6ea788826e2f90f773731c7593a10d24
+Change: FOLLOW @governorshapiro (ID 2978837542) -> @PCCDOffical (ID 3302100449)
+Original observation (UTC): 2026-12-16T17:10:20.312Z
+Verified at (UTC): 2026-12-16T17:40:24.863Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-16T17:10:27.069Z
+Profile response SHA-256: cd39557afd6b670a33c4572aa27bc86c951147189cb88101a6b49857d9421082
+Latest visible post (UTC): 2026-12-16T16:41:21Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1074
+GET https://api.twitter.com/2/users/2978837542/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-16T17:40:24.264Z to 2026-12-16T17:40:24.622Z, HTTP 200, SHA-256 ec39d3288775b8e437257a5b1fe68ef18cfefc74113ef9cb3f79a81b3ef497ae
+Page 2: 2026-12-16T17:40:24.624Z to 2026-12-16T17:40:24.863Z, HTTP 200, SHA-256 583574c3deeef57f2f582bf824cbebd9183d7f741d6b4a74b8b2318046d597b3
+Private snapshot SHA-256 (uncompressed): 226db942a8d3f85f9e36a4cb09cda099c8ac496614199b7776739f3d93095f3a
