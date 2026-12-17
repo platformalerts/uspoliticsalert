@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 021910154_UNFOLLOW_grimezsz_DeepReadDan_d142caa1f39e.txt
+Original SHA-256: 0174488fdf365994b51049e13d3e2c1a5d9c0cad1875d45a75cad3700a06186a
+Change: UNFOLLOW @grimezsz (ID 276540738) -> @DeepReadDan (ID 1465094099502088193)
+Original observation (UTC): 2026-12-17T02:19:10.154Z
+Verified at (UTC): 2026-12-17T02:49:14.475Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-17T02:19:15.172Z
+Profile response SHA-256: a8d66b3ace222968365f7d4fe70d5e7b0adfcf60c23ce1700d639068bb3c9e79
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 3848
+GET https://api.twitter.com/2/users/276540738/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-17T02:49:12.853Z to 2026-12-17T02:49:13.217Z, HTTP 200, SHA-256 a47969cd14d4cd6d706e50c2fd2cea762bcdccc6d29e60c0dae940eb75a3310c
+Page 2: 2026-12-17T02:49:13.221Z to 2026-12-17T02:49:13.654Z, HTTP 200, SHA-256 7f5bdddefc8e262ba684239c5e13318b28ecdffba596a70b5f879c6ea820fc6d
+Page 3: 2026-12-17T02:49:13.667Z to 2026-12-17T02:49:14.123Z, HTTP 200, SHA-256 a8da6b73211990f8d6f6f7abf7f89f75dfa1feee06c8d64ee23bdbc76c0888fa
+Page 4: 2026-12-17T02:49:14.132Z to 2026-12-17T02:49:14.475Z, HTTP 200, SHA-256 fca1b37f16adc671d69900d8ed9c8580ed1d0151733771074c07841092b100e1
+Private snapshot SHA-256 (uncompressed): 8133e8f81a88a6156801cbdc7bf04db3fecc189045cfe748cf46d02cd3850fee
