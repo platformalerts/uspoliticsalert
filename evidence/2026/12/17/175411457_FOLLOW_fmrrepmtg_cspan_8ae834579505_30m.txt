@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 175411457_FOLLOW_fmrrepmtg_cspan_8ae834579505.txt
+Original SHA-256: d6ba2a3da73998844f756cd0bf50849724baa99c98b6ca909d9cbb1302036f80
+Change: FOLLOW @fmrrepmtg (ID 1344356576786866176) -> @cspan (ID 15675138)
+Original observation (UTC): 2026-12-17T17:54:11.457Z
+Verified at (UTC): 2026-12-17T18:24:17.488Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-17T17:54:19.312Z
+Profile response SHA-256: ce4c56f9fe9304e9304f500c1ccd74771805f3459253d4fb9ed28426c08e74a4
+Latest visible post (UTC): 2026-12-17T17:33:48Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1022
+GET https://api.twitter.com/2/users/1344356576786866176/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T18:24:16.855Z to 2026-12-17T18:24:17.219Z, HTTP 200, SHA-256 91927e9f669c1da01abf5e4c34499383f81e2bcce7d02c8134bdb63c1485429a
+Page 2: 2026-12-17T18:24:17.222Z to 2026-12-17T18:24:17.488Z, HTTP 200, SHA-256 c72cae7e93682c9e2f52ca9124be45bdacc4c2c287edd3f262864f824ebf50b4
+Private snapshot SHA-256 (uncompressed): 7ec9a38d722dcab4497176607aacdad1a8a5a46cbd1448fe1602e80bc6d47d01
