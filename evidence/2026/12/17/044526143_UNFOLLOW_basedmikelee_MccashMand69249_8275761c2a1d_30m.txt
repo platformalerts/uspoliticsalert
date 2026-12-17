@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 044526143_UNFOLLOW_basedmikelee_MccashMand69249_8275761c2a1d.txt
+Original SHA-256: 438ffc025e521ca6ad31c05ac491971faa014f7a950f24861257c3d0a0ee5ceb
+Change: UNFOLLOW @basedmikelee (ID 1551266822460162051) -> @MccashMand69249 (ID 1765209749669224450)
+Original observation (UTC): 2026-12-17T04:45:26.143Z
+Verified at (UTC): 2026-12-17T05:15:29.745Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: suspended
+Checked at (UTC): 2026-12-17T04:45:31.015Z
+Profile response SHA-256: 71f900b226e40eeed5b021ccacfc3c27241c8e63056995d8cedae945889a33d9
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 4094
+GET https://api.twitter.com/2/users/1551266822460162051/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-17T05:15:27.856Z to 2026-12-17T05:15:28.244Z, HTTP 200, SHA-256 067ce5760d7a63ea4db16eff47dc113c744d17b26e655519f9074e7898bbb6b4
+Page 2: 2026-12-17T05:15:28.248Z to 2026-12-17T05:15:28.709Z, HTTP 200, SHA-256 5f7dd5bdccae8e9a450bdaa19ff56e1fe179f228ddd7440867f3041a1eede542
+Page 3: 2026-12-17T05:15:28.720Z to 2026-12-17T05:15:29.062Z, HTTP 200, SHA-256 59a3c52b40a453a0b5237bec7c2d11a7401617bb208bb33ee8ecb6719054f7df
+Page 4: 2026-12-17T05:15:29.072Z to 2026-12-17T05:15:29.470Z, HTTP 200, SHA-256 7c608821ccaf052d01d4a819430399af33221e1261a8c2ed11f447a3307b7cc3
+Page 5: 2026-12-17T05:15:29.480Z to 2026-12-17T05:15:29.745Z, HTTP 200, SHA-256 0cf8c87fee68b36815c14cd9b96fe39cec1e268452f7d20be4bf3d4065f5208e
+Private snapshot SHA-256 (uncompressed): 3f7f72d5d4cf301be604e024a947b62416f37d7522cad82eca4a0175a4586b8d
