@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 220928923_UNFOLLOW_pulte_Subscriptions___1619ed72acc0.txt
+Original SHA-256: b5e214e5b5414cd26e267bcbec8142e30e186f62321900d1cf5dc634d9cb7dd3
+Change: UNFOLLOW @pulte (ID 25029495) -> @Subscriptions__ (ID 1425859260248854535)
+Original observation (UTC): 2026-12-17T22:09:28.923Z
+Verified at (UTC): 2026-12-17T22:39:30.536Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-17T22:09:36.574Z
+Profile response SHA-256: c61114a402e3c27c1029c4a56060a2e5b1fe4082f51245c8005f64eb290b5bed
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1373
+GET https://api.twitter.com/2/users/25029495/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T22:39:29.890Z to 2026-12-17T22:39:30.254Z, HTTP 200, SHA-256 49bafffa7caa3fe96afba01175d8eea2c3b08bfdf697624b1fcc812f25878df2
+Page 2: 2026-12-17T22:39:30.258Z to 2026-12-17T22:39:30.536Z, HTTP 200, SHA-256 06d976bd8bf568c9d14425e913100f5b6bdf6d2c013993d26f21d5ea41aa7e82
+Private snapshot SHA-256 (uncompressed): f8c031160907d58996993ba1c0f32ed21aee086503ab49689d045e9f6616e983
