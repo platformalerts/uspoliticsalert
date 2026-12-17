@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 063417913_FOLLOW_fmrrepmtg_judymorris3_144c2f7277ae.txt
+Original SHA-256: f41058e3b54212f76e3e4afc62e013589e1da5e5a34a82308b0b49294d44d6e7
+Change: FOLLOW @fmrrepmtg (ID 1344356576786866176) -> @judymorris3 (ID 411621494)
+Original observation (UTC): 2026-12-17T06:34:17.913Z
+Verified at (UTC): 2026-12-17T07:04:21.335Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-17T06:34:26.043Z
+Profile response SHA-256: 33a525e940c93c80e5f0853276b783d28ad000f369939ec714f9c320025caeb3
+Latest visible post (UTC): 2026-12-17T02:17:09Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1020
+GET https://api.twitter.com/2/users/1344356576786866176/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T07:04:20.662Z to 2026-12-17T07:04:21.128Z, HTTP 200, SHA-256 c97e9cf0eec09f70d306885e86f4f265b0bea86f29a44144fe994601c61b3f46
+Page 2: 2026-12-17T07:04:21.130Z to 2026-12-17T07:04:21.335Z, HTTP 200, SHA-256 ebb5e6342058ada4a3b352ac57606f18bab0045be36395f9d5720a31ac1a6eee
+Private snapshot SHA-256 (uncompressed): fe93b8ecccb57b251ac943bdea1e085a74ea98c99fdfc27dfa8d48027fa5870f
