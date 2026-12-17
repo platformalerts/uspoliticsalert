@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 205411827_FOLLOW_freedomcaucus_alisonintheknow_8fbdd4623221.txt
+Original SHA-256: 486830cd7a9a7a3c53340e91b349df5bd2c490e79d3ea7a11b8e59098cdc5bf7
+Change: FOLLOW @freedomcaucus (ID 2990729241) -> @alisonintheknow (ID 1533896851954380800)
+Original observation (UTC): 2026-12-17T20:54:11.827Z
+Verified at (UTC): 2026-12-17T21:24:17.517Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-17T20:54:23.086Z
+Profile response SHA-256: 4e4b722e7f19f4696b3f0f81959a0284d77b86e6a7491dd2b92e961ecd369248
+Latest visible post (UTC): 2026-12-17T19:10:31Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1180
+GET https://api.twitter.com/2/users/2990729241/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T21:24:16.847Z to 2026-12-17T21:24:17.243Z, HTTP 200, SHA-256 7b8dd5a6ba495cd045a1bc1324694e285d646d54828ee4a55a172feae7a8aea3
+Page 2: 2026-12-17T21:24:17.245Z to 2026-12-17T21:24:17.517Z, HTTP 200, SHA-256 e13c56aabc1b04ef6820de246ba310c1d79a2a729544335ab65f9093485e472e
+Private snapshot SHA-256 (uncompressed): e2b58e353fb32a1cc9c96dd5f93cd957a2f43520c551b4365e6ea402f95a0937
