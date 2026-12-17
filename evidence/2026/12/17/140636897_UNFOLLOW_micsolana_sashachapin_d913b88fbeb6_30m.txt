@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 140636897_UNFOLLOW_micsolana_sashachapin_d913b88fbeb6.txt
+Original SHA-256: f7d3ebd10b4370f881b8cd20c95d91800854e8ff0eab63e675eb3a7b18bac9fb
+Change: UNFOLLOW @micsolana (ID 18989355) -> @sashachapin (ID 2568851817)
+Original observation (UTC): 2026-12-17T14:06:36.897Z
+Verified at (UTC): 2026-12-17T14:36:39.602Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-17T14:06:45.209Z
+Profile response SHA-256: 58085b8e948cd0c226476193818c1b48ec63d132d53bc04cfb4c0caba98c01f2
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1547
+GET https://api.twitter.com/2/users/18989355/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T14:36:38.836Z to 2026-12-17T14:36:39.246Z, HTTP 200, SHA-256 6b1b26c779ee9368581ec9b6f393c2ed6476171095db7be5b2a7151b72eab64d
+Page 2: 2026-12-17T14:36:39.248Z to 2026-12-17T14:36:39.602Z, HTTP 200, SHA-256 721cad9726d41d0c877aa2060c7c0f11f5371a8dbd2f38c5cf77a0587e6174a4
+Private snapshot SHA-256 (uncompressed): 728b9e8f31914a7dc87c6204f9c452ad865991f14e5fd954bbfbe7b167e80826
