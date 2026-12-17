@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 090731416_UNFOLLOW_pambondi_pushkersoni72_18be2d4ac548
+Change: UNFOLLOW (inferred from account IDs)
+Source: @pambondi (ID 93755660) https://x.com/pambondi
+Target: @pushkersoni72 (ID 1728452915508219904) https://x.com/pushkersoni72
+X account fields (JSON extract): {"id":"1728452915508219904","name":"pushkar soni","username":"pushkersoni72"}
+Observed at (UTC): 2026-12-17T09:07:31.416Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 523
+GET https://api.twitter.com/2/users/93755660/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-16T15:06:05.923Z to 2026-12-16T15:06:06.348Z, HTTP 200, SHA-256 de3bf38aa91520b1ce2dc269dc3d6cb5355464070b8904a60cc41a9f478a46bd
+Private snapshot SHA-256 (uncompressed): 725c6d99ddba10b3529e7063bb3b33e6d89788b40acdba6c52660c476bd65882
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 523
+GET https://api.twitter.com/2/users/93755660/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T09:07:31.125Z to 2026-12-17T09:07:31.416Z, HTTP 200, SHA-256 728c40f2bdc03691e48bfe00e00c877c3f42ac4575f75c1824c854e3e8e7ef5d
+Private snapshot SHA-256 (uncompressed): e1fd22b03d1292a985b5065cf8a0556bbb58faf59c293e6544853b82be8cda41
