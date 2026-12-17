@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 155918710_FOLLOW_scaramucci_CarlyEHoward_ba8f05c2b436.txt
+Original SHA-256: 2c53a8193a8a13541d9d0dc4612e2683337ceea9945ccf1ea281cdf522c6ea21
+Change: FOLLOW @scaramucci (ID 24578794) -> @CarlyEHoward (ID 1608793807)
+Original observation (UTC): 2026-12-17T15:59:18.710Z
+Verified at (UTC): 2026-12-17T16:29:29.775Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-17T15:59:26.320Z
+Profile response SHA-256: 5b0851fe6c5be80beaa8ffbfaee53c1eec00902c2edaf2276a51fcfd1903aa72
+Latest visible post (UTC): 2026-11-23T16:21:34Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4184
+GET https://api.twitter.com/2/users/24578794/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-17T16:29:27.858Z to 2026-12-17T16:29:28.277Z, HTTP 200, SHA-256 eb1995484172053e606ad4fea0745576d4c4e03564a9c2f9252d0c10d9f17099
+Page 2: 2026-12-17T16:29:28.280Z to 2026-12-17T16:29:28.644Z, HTTP 200, SHA-256 f54bc9e9de10a70e5b55aa652f3fe425ca559fb2c724a454a1381552775256d5
+Page 3: 2026-12-17T16:29:28.647Z to 2026-12-17T16:29:29.071Z, HTTP 200, SHA-256 33e5c86aab310e920b3ea9e814345b0beb623579ac683cf698fe3384b4070c16
+Page 4: 2026-12-17T16:29:29.076Z to 2026-12-17T16:29:29.473Z, HTTP 200, SHA-256 e7aa6e5f6c1ac91cfa79b41b1da0c5929666937c69f6c999cf2a4081aa0382fc
+Page 5: 2026-12-17T16:29:29.478Z to 2026-12-17T16:29:29.775Z, HTTP 200, SHA-256 96c6bdcf0beafdf6f5fc2a95982599b7161efc4b3b24b45fefffe11b5f7adcfd
+Private snapshot SHA-256 (uncompressed): 6e74efe24965ad5b4086cef89127464358db2796ad5d66fd5483e91a49b65208
