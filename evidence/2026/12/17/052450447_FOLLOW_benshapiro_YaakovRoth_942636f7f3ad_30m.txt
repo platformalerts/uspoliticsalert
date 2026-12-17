@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 052450447_FOLLOW_benshapiro_YaakovRoth_942636f7f3ad.txt
+Original SHA-256: e726d71e3cafc1ea2104524f0063898bed7f19187cd8285942bc3df91f804b61
+Change: FOLLOW @benshapiro (ID 17995040) -> @YaakovRoth (ID 2124892326552084480)
+Original observation (UTC): 2026-12-17T05:24:50.447Z
+Verified at (UTC): 2026-12-17T05:54:56.157Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-17T05:24:56.932Z
+Profile response SHA-256: c16b1276a16be7193ed1ac5be29c00f323ce966ba270d6efae3dc78704a3525f
+Latest visible post (UTC): 2026-12-16T23:20:20Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 551
+GET https://api.twitter.com/2/users/17995040/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T05:54:55.872Z to 2026-12-17T05:54:56.157Z, HTTP 200, SHA-256 7fc4539ee34b01a021cb17292d0b76a3de7d2db6711eeb54da4c7d54b106a2d3
+Private snapshot SHA-256 (uncompressed): e2791d6fc01c4b1fe27fbe37d46cca3e7c90be45a212a4f8ae6a8579bd9081d6
