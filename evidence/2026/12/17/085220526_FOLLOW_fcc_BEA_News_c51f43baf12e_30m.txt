@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 085220526_FOLLOW_fcc_BEA_News_c51f43baf12e.txt
+Original SHA-256: b9ddc062bf33ddd5305c10231556cee1e22c42edd513a8f5775a5f41e3e6adfb
+Change: FOLLOW @fcc (ID 66369206) -> @BEA_News (ID 321536046)
+Original observation (UTC): 2026-12-17T08:52:20.526Z
+Verified at (UTC): 2026-12-17T09:22:22.110Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-17T08:52:26.037Z
+Profile response SHA-256: 4c203fc1b16650192dea8cfb8343e88be1bebe6c2a5548844f04cbf4c2c1de4d
+Latest visible post (UTC): 2026-12-16T15:57:01Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 296
+GET https://api.twitter.com/2/users/66369206/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T09:22:21.846Z to 2026-12-17T09:22:22.110Z, HTTP 200, SHA-256 e61c97356625e379f1c21267b11f18446b8b750fce5321c3997eaaa28472ec10
+Private snapshot SHA-256 (uncompressed): ea9bb080b191fff8d85a92bce42f41c5b08bf53452e136ee3e333f52b296145f
