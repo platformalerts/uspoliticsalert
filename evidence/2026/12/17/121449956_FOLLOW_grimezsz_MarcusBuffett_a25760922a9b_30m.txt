@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 121449956_FOLLOW_grimezsz_MarcusBuffett_a25760922a9b.txt
+Original SHA-256: e1f376905edeb941d8b34d3c1d130552cbb8cee6411174c3b8c00ab1b012b3c1
+Change: FOLLOW @grimezsz (ID 276540738) -> @MarcusBuffett (ID 823743974)
+Original observation (UTC): 2026-12-17T12:14:49.956Z
+Verified at (UTC): 2026-12-17T12:44:58.460Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-17T12:14:54.068Z
+Profile response SHA-256: 00602d50006542c7dd98961bae99868adeccb096ff7f481c82a47572424e985a
+Latest visible post (UTC): 2026-12-17T11:37:33Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 3848
+GET https://api.twitter.com/2/users/276540738/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-17T12:44:56.609Z to 2026-12-17T12:44:57.056Z, HTTP 200, SHA-256 b36da9133f2490ebe79b3fdb9c29a9b382f8edebedc34e072858a1f441e14294
+Page 2: 2026-12-17T12:44:57.062Z to 2026-12-17T12:44:57.671Z, HTTP 200, SHA-256 b9c8203d16fdf0bf3baac5d1abaa5f914e45d453df4052a72633fc4f0546971a
+Page 3: 2026-12-17T12:44:57.684Z to 2026-12-17T12:44:58.096Z, HTTP 200, SHA-256 fab9d9eeaac42ef99248d541398ce5e6fff1b22dcc6b67064fc5e283914b99e9
+Page 4: 2026-12-17T12:44:58.101Z to 2026-12-17T12:44:58.460Z, HTTP 200, SHA-256 fca1b37f16adc671d69900d8ed9c8580ed1d0151733771074c07841092b100e1
+Private snapshot SHA-256 (uncompressed): 523385844c2bbbc6166d85a2144576d2947348ed1c0e7aefed37ca1d9db08a16
