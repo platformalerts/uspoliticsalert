@@ -1,0 +1,30 @@
+Platform Alerts | X following list observation
+Evidence ID: 022413115_UNFOLLOW_sarahemcbride_saintsid7_759b2d8abfa0
+Change: UNFOLLOW (inferred from account IDs)
+Source: @sarahemcbride (ID 272191896) https://x.com/sarahemcbride
+Target: @saintsid7 (ID 257171482) https://x.com/saintsid7
+X account fields (JSON extract): {"id":"257171482","name":"John Martins","username":"saintsid7"}
+Observed at (UTC): 2026-12-17T02:24:13.115Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 3914
+GET https://api.twitter.com/2/users/272191896/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-16T13:10:08.321Z to 2026-12-16T13:10:08.725Z, HTTP 200, SHA-256 95876219afcf9b14d7d4701a0f39285d67ee0f6cb0a70e866c1b42fcb3280631
+Page 2: 2026-12-16T13:10:08.730Z to 2026-12-16T13:10:09.243Z, HTTP 200, SHA-256 4b58470a9bf5aa57825895baa134375658a10e1ec7dff155a8d5807a4633746e
+Page 3: 2026-12-16T13:10:09.249Z to 2026-12-16T13:10:09.584Z, HTTP 200, SHA-256 f0ef2510f394f91ecd5c030ab4f22e9e0f3909fd88a946aca4e59f28092cc3a7
+Page 4: 2026-12-16T13:10:09.588Z to 2026-12-16T13:10:09.961Z, HTTP 200, SHA-256 fbec7bbec990c4893545ff8f31800367e1b676f32efac8b0bf69e04ff2b2a699
+Private snapshot SHA-256 (uncompressed): 2496781db1dab18dcfcf7375d99d54e2749042906d8641a7042943e793488929
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 3913
+GET https://api.twitter.com/2/users/272191896/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-17T02:24:11.156Z to 2026-12-17T02:24:11.656Z, HTTP 200, SHA-256 95876219afcf9b14d7d4701a0f39285d67ee0f6cb0a70e866c1b42fcb3280631
+Page 2: 2026-12-17T02:24:11.659Z to 2026-12-17T02:24:12.255Z, HTTP 200, SHA-256 4b58470a9bf5aa57825895baa134375658a10e1ec7dff155a8d5807a4633746e
+Page 3: 2026-12-17T02:24:12.260Z to 2026-12-17T02:24:12.750Z, HTTP 200, SHA-256 f0ef2510f394f91ecd5c030ab4f22e9e0f3909fd88a946aca4e59f28092cc3a7
+Page 4: 2026-12-17T02:24:12.751Z to 2026-12-17T02:24:13.115Z, HTTP 200, SHA-256 092b402510a4bcb7d7dff565443b1ed6ccd0c19dd3fc1282b1f62c83ddc890fa
+Private snapshot SHA-256 (uncompressed): 7e513832f2d70b2910eec34505fa5218e51f183db6ad156bb299da1e1c0a0927
