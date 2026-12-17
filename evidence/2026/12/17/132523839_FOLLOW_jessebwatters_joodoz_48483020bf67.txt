@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 132523839_FOLLOW_jessebwatters_joodoz_48483020bf67
+Change: FOLLOW (inferred from account IDs)
+Source: @jessebwatters (ID 56561449) https://x.com/jessebwatters
+Target: @joodoz (ID 858967785615101952) https://x.com/joodoz
+X account fields (JSON extract): {"id":"858967785615101952","name":"جود","username":"joodoz"}
+Observed at (UTC): 2026-12-17T13:25:23.839Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1906
+GET https://api.twitter.com/2/users/56561449/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-16T19:00:08.221Z to 2026-12-16T19:00:08.597Z, HTTP 200, SHA-256 0457ec0def08f359c7ed70989af6d899692152f35cd96ee8d3c4443f65f37ecc
+Page 2: 2026-12-16T19:00:08.602Z to 2026-12-16T19:00:09.033Z, HTTP 200, SHA-256 bcd577c42d2f079754222bdd8fe9cf415572d99c27e78a2fc2da7c2c8c23aa33
+Private snapshot SHA-256 (uncompressed): 6b566de186b6fcc6ca7995c1dca50f436901fa8a82af350a34edf1f92048255d
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1906
+GET https://api.twitter.com/2/users/56561449/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T13:25:23.044Z to 2026-12-17T13:25:23.446Z, HTTP 200, SHA-256 c9309f37ab010cadc38281f600bb5d92347097a54f6d59f2ecb81d2cf48b2c0d
+Page 2: 2026-12-17T13:25:23.448Z to 2026-12-17T13:25:23.839Z, HTTP 200, SHA-256 bcd577c42d2f079754222bdd8fe9cf415572d99c27e78a2fc2da7c2c8c23aa33
+Private snapshot SHA-256 (uncompressed): ebd02071ad19d70fd602b02509c7955767083ac2ffec1a76773e084c858b43af
