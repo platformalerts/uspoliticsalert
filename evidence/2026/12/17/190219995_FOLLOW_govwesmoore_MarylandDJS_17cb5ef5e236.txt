@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 190219995_FOLLOW_govwesmoore_MarylandDJS_17cb5ef5e236
+Change: FOLLOW (inferred from account IDs)
+Source: @govwesmoore (ID 1617901640274837504) https://x.com/govwesmoore
+Target: @MarylandDJS (ID 1565965147) https://x.com/MarylandDJS
+X account fields (JSON extract): {"id":"1565965147","name":"Maryland DJS","username":"MarylandDJS"}
+Observed at (UTC): 2026-12-17T19:02:19.995Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 573
+GET https://api.twitter.com/2/users/1617901640274837504/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T08:34:09.691Z to 2026-12-17T08:34:10.044Z, HTTP 200, SHA-256 f3fdc96f1d908b7cd06beb6421190d011124af1bf282996db75701db653dbd56
+Private snapshot SHA-256 (uncompressed): 28c2b81e93ede86652555db5143d63abde7f93e7fec3af44a355281e523f0eb2
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 574
+GET https://api.twitter.com/2/users/1617901640274837504/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T19:02:19.654Z to 2026-12-17T19:02:19.995Z, HTTP 200, SHA-256 8c5ef74cf01c9b67b09b77e91babaf1dea2ea20105289822edb3a5e9acad4946
+Private snapshot SHA-256 (uncompressed): 38c2fe9da36d9138d2811af38653c584f01290a90ccebdd45256b5436c051df7
