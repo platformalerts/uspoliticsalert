@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 052450447_FOLLOW_benshapiro_AriFleischer_602c298a075c.txt
+Original SHA-256: 0201e38edefa5427cd9d00e15548b947392bed4e264b8cd43ebf6473656151ec
+Change: FOLLOW @benshapiro (ID 17995040) -> @AriFleischer (ID 35218566)
+Original observation (UTC): 2026-12-17T05:24:50.447Z
+Verified at (UTC): 2026-12-17T05:54:56.157Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-17T05:24:56.501Z
+Profile response SHA-256: 0c383bdcb0dd2df4b03d9ba028ecf6e892cc7e480862e0c6e2654a8343c618f3
+Latest visible post (UTC): 2026-12-16T22:52:38Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 551
+GET https://api.twitter.com/2/users/17995040/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T05:54:55.872Z to 2026-12-17T05:54:56.157Z, HTTP 200, SHA-256 7fc4539ee34b01a021cb17292d0b76a3de7d2db6711eeb54da4c7d54b106a2d3
+Private snapshot SHA-256 (uncompressed): e2791d6fc01c4b1fe27fbe37d46cca3e7c90be45a212a4f8ae6a8579bd9081d6
