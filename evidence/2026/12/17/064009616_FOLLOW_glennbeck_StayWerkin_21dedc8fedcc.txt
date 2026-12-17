@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 064009616_FOLLOW_glennbeck_StayWerkin_21dedc8fedcc
+Change: FOLLOW (inferred from account IDs)
+Source: @glennbeck (ID 17454769) https://x.com/glennbeck
+Target: @StayWerkin (ID 1927159295516278784) https://x.com/StayWerkin
+X account fields (JSON extract): {"id":"1927159295516278784","name":"Werkin","username":"StayWerkin"}
+Observed at (UTC): 2026-12-17T06:40:09.616Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 896
+GET https://api.twitter.com/2/users/17454769/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T01:57:10.454Z to 2026-12-17T01:57:10.857Z, HTTP 200, SHA-256 85b4b3df1454a10018e73bf4396c545f8f898a7e632af8b1702bc183c0d68fdf
+Private snapshot SHA-256 (uncompressed): 07cc652b16c786ea8a0723e2b7991cf4898c187525111ebfc53b12b7fa56dfd5
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 897
+GET https://api.twitter.com/2/users/17454769/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T06:40:09.108Z to 2026-12-17T06:40:09.616Z, HTTP 200, SHA-256 148c5c48821f5b1453e6cd3e1d7180bac25801eff76fc0ad40b299e54cd69453
+Private snapshot SHA-256 (uncompressed): 68d47e5e31d1e878292739cfd06052722fd0b746e545b760e8d8fa88e430ebf3
