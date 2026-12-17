@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 230109720_FOLLOW_scaramucci_pblackshaw_b755782632f9.txt
+Original SHA-256: 4bf9d4742d5beed751bcca77fa69d74816ebb8e2c4f7e910c7df9300f94762ba
+Change: FOLLOW @scaramucci (ID 24578794) -> @pblackshaw (ID 6421992)
+Original observation (UTC): 2026-12-17T23:01:09.720Z
+Verified at (UTC): 2026-12-17T23:31:16.911Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-17T23:01:17.052Z
+Profile response SHA-256: 008bbcaf9069b2f8a1db216097c7eee72f4161b40fcdaa851f71731a40cec34e
+Latest visible post (UTC): 2026-12-09T14:44:01Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4186
+GET https://api.twitter.com/2/users/24578794/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-17T23:31:14.993Z to 2026-12-17T23:31:15.395Z, HTTP 200, SHA-256 8d17e1854b8fda0ee302f67b4d0ec2c2ef9eca01937f7a62af6c2ff2c18ddfd2
+Page 2: 2026-12-17T23:31:15.398Z to 2026-12-17T23:31:15.836Z, HTTP 200, SHA-256 8d48d64ac8de37d4d834cf349367543b204a1a2cced0832fdb48d5d0f4d7bf52
+Page 3: 2026-12-17T23:31:15.843Z to 2026-12-17T23:31:16.210Z, HTTP 200, SHA-256 a9de8ad967231a2aba01b095e3f5b2da78dd96d948d363ed1d486e741f1e6310
+Page 4: 2026-12-17T23:31:16.215Z to 2026-12-17T23:31:16.562Z, HTTP 200, SHA-256 c68f19319e743c972971d1b76653107325859d9ce5daa8c4acc4016e60e62b20
+Page 5: 2026-12-17T23:31:16.566Z to 2026-12-17T23:31:16.911Z, HTTP 200, SHA-256 43ac3b642ac6963119f78fcdc1555f5a80ed9cb49698bd8a4e5fab3abc86e73b
+Private snapshot SHA-256 (uncompressed): 4bd521ad4753affad81eaaf619d94991c6e0d59183e139edac40cde3c542ab5d
