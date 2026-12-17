@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 012627631_FOLLOW_natemorris_SenatePress_4eb3fd47678a.txt
+Original SHA-256: fa4ef925f20c584ce7f377806deacb5265396deb1553449cbb2261edbd6cf48c
+Change: FOLLOW @natemorris (ID 18659230) -> @SenatePress (ID 2375533844)
+Original observation (UTC): 2026-12-17T01:26:27.631Z
+Verified at (UTC): 2026-12-17T01:56:30.761Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-17T01:26:32.361Z
+Profile response SHA-256: 7141a46dc5423181ebeb8da44b951b892eff4df14114c9c11c382508ae179a8f
+Latest visible post (UTC): 2026-12-17T01:03:56Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1124
+GET https://api.twitter.com/2/users/18659230/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T01:56:30.102Z to 2026-12-17T01:56:30.519Z, HTTP 200, SHA-256 6f9f79ba6491533a9e94480e3ba4d2bfeecff0cf41e14723f773bb4a6f485db3
+Page 2: 2026-12-17T01:56:30.522Z to 2026-12-17T01:56:30.761Z, HTTP 200, SHA-256 7d08dc5a56791746c6e737dbbd41ef35689b470cd6fe5b0612865c1d1d0aea88
+Private snapshot SHA-256 (uncompressed): d0f54e3a3a71420585b6de6d7ca88216b1c63097fed8175c84b5a7b6b61b20ce
