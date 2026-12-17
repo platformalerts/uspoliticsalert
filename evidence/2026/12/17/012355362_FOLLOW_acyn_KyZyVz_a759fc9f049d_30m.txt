@@ -1,0 +1,29 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 012355362_FOLLOW_acyn_KyZyVz_a759fc9f049d.txt
+Original SHA-256: 64745786f97f9472292b2ad809da058f538b0155ab22c63b385b5b5201483285
+Change: FOLLOW @acyn (ID 16635277) -> @KyZyVz (ID 846405048)
+Original observation (UTC): 2026-12-17T01:23:55.362Z
+Verified at (UTC): 2026-12-17T01:54:00.578Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-17T01:24:01.047Z
+Profile response SHA-256: ad70400ba45e6fdc2015b12f891756162829d7709679f3076519198bf8a8273d
+Latest visible post (UTC): 2026-12-17T00:10:36Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 5482
+GET https://api.twitter.com/2/users/16635277/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2026-12-17T01:53:57.922Z to 2026-12-17T01:53:58.518Z, HTTP 200, SHA-256 1252844a7aca507332f7b4d44476e81c84d8b8fc070fb27a0732789ba3f21fea
+Page 2: 2026-12-17T01:53:58.524Z to 2026-12-17T01:53:58.868Z, HTTP 200, SHA-256 2f80726eedf7f5008c8086d4f680438f20c4f86810536558059ee41aa9563332
+Page 3: 2026-12-17T01:53:58.873Z to 2026-12-17T01:53:59.462Z, HTTP 200, SHA-256 9a8994611a3e64520466498e7d6a55d2d024204357cd10e4738d1f20a81535ff
+Page 4: 2026-12-17T01:53:59.464Z to 2026-12-17T01:53:59.810Z, HTTP 200, SHA-256 a76c1a8a57f2c138dce1285437c9a7ecd2dc3aa3a506f13186880408a37e4d2a
+Page 5: 2026-12-17T01:53:59.817Z to 2026-12-17T01:54:00.254Z, HTTP 200, SHA-256 559c8be92bf3ccd4d7ead3f6c04eef85dd3714925f9d234266a2cdf23e4a2584
+Page 6: 2026-12-17T01:54:00.261Z to 2026-12-17T01:54:00.578Z, HTTP 200, SHA-256 f01d3668566d25d8d495a72e3b6136881d815414032d88783f1ecf9b5d4653c2
+Private snapshot SHA-256 (uncompressed): c246966c2735367fb668679e3f67d9c334d536088662543af5b9d1bbd1a4e66a
