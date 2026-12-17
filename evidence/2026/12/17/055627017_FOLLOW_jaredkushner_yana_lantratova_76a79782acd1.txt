@@ -1,0 +1,30 @@
+Platform Alerts | X following list observation
+Evidence ID: 055627017_FOLLOW_jaredkushner_yana_lantratova_76a79782acd1
+Change: FOLLOW (inferred from account IDs)
+Source: @jaredkushner (ID 29547260) https://x.com/jaredkushner
+Target: @yana_lantratova (ID 2115705314314002432) https://x.com/yana_lantratova
+X account fields (JSON extract): {"id":"2115705314314002432","name":"Яна Лантратова","username":"yana_lantratova"}
+Observed at (UTC): 2026-12-17T05:56:27.017Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 3279
+GET https://api.twitter.com/2/users/29547260/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-16T13:42:06.273Z to 2026-12-16T13:42:06.687Z, HTTP 200, SHA-256 b830d5a583b448ea3e9d6f7bfa239b0abe871c7d497f0d8547a98d74534ceabc
+Page 2: 2026-12-16T13:42:06.690Z to 2026-12-16T13:42:07.250Z, HTTP 200, SHA-256 e45f2839973cdc8555f0e41d2e0375d12c84f45ca80e034c7bda3f309700438d
+Page 3: 2026-12-16T13:42:07.254Z to 2026-12-16T13:42:07.681Z, HTTP 200, SHA-256 4e29acef5bdc4e265954b088c5c1ae62b41cafe8888316f133ada7b7609febf7
+Page 4: 2026-12-16T13:42:07.684Z to 2026-12-16T13:42:07.933Z, HTTP 200, SHA-256 641826ce8ea047f70abd02f14fb38884ad0f5883aa69e9919184894f505519e0
+Private snapshot SHA-256 (uncompressed): 43ad4d8d6908169f229090af9c0dc108d932676f833e19e92c7eb7f0e2301860
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 3283
+GET https://api.twitter.com/2/users/29547260/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-17T05:56:25.539Z to 2026-12-17T05:56:25.916Z, HTTP 200, SHA-256 4f3c49629dccf2130ae166968f4d62410784754a3866fd3f3635dbd8c2e6e081
+Page 2: 2026-12-17T05:56:25.921Z to 2026-12-17T05:56:26.329Z, HTTP 200, SHA-256 b8356c7c4fa2a4b4177d8d7535e9bda43300111df75e68dc962c82a14ff15920
+Page 3: 2026-12-17T05:56:26.339Z to 2026-12-17T05:56:26.745Z, HTTP 200, SHA-256 ef15cc0b24e51815cb58a523dd441c177a2acd1b2b4d2a9689dc2838f1653824
+Page 4: 2026-12-17T05:56:26.751Z to 2026-12-17T05:56:27.017Z, HTTP 200, SHA-256 f93ed66f2b0fb96c52f0303a20882a2efcedcd3a98aa2a05aa31dbb42fbc5a08
+Private snapshot SHA-256 (uncompressed): 5ee7c2be1cbfbd7d2eaaa0b8f064efbf4dd365285d512680dd843152554e8965
