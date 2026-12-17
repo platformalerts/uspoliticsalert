@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 221013589_FOLLOW_mikebenzcyber_15poundstogo_8f27465fc610
+Change: FOLLOW (inferred from account IDs)
+Source: @mikebenzcyber (ID 1599510806680535042) https://x.com/mikebenzcyber
+Target: @15poundstogo (ID 1420888428795809794) https://x.com/15poundstogo
+X account fields (JSON extract): {"id":"1420888428795809794","name":"FoiaFan","username":"15poundstogo"}
+Observed at (UTC): 2026-12-17T22:10:13.589Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 831
+GET https://api.twitter.com/2/users/1599510806680535042/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T12:09:25.736Z to 2026-12-17T12:09:26.159Z, HTTP 200, SHA-256 15e8461103eba0d4d1fc0f004918047d2d5d403c568c9072b12f81a58127c81f
+Private snapshot SHA-256 (uncompressed): 188a164aa5ffb37e7273c0a12bb33c7a1d450fe365aa46ebf6ee929e3f327d25
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 831
+GET https://api.twitter.com/2/users/1599510806680535042/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T22:10:13.187Z to 2026-12-17T22:10:13.589Z, HTTP 200, SHA-256 9d8025c71216da1370312e9261196ce4a11fc33ee7c5505b399d65e32f3334cc
+Private snapshot SHA-256 (uncompressed): 2b95fcebcede855a1007927b5a6dc114b76d61c84d004252c1ba5ccebcefbeaa
