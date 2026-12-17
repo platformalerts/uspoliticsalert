@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 085220526_FOLLOW_fcc_federalreserve_bb9dce9ae0ce
+Change: FOLLOW (inferred from account IDs)
+Source: @fcc (ID 66369206) https://x.com/fcc
+Target: @federalreserve (ID 26538229) https://x.com/federalreserve
+X account fields (JSON extract): {"id":"26538229","name":"Federal Reserve","username":"federalreserve"}
+Observed at (UTC): 2026-12-17T08:52:20.526Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 294
+GET https://api.twitter.com/2/users/66369206/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-16T18:19:07.604Z to 2026-12-16T18:19:08.071Z, HTTP 200, SHA-256 83ea2aa0c5930427f39a9f8926e426eead2f86ff03c0de2236c6d4c403c97326
+Private snapshot SHA-256 (uncompressed): 9c3cb94580f342e9809c435c97fd22afb73040ac5ebc941c996cd2c8b3faa457
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 296
+GET https://api.twitter.com/2/users/66369206/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T08:52:20.247Z to 2026-12-17T08:52:20.526Z, HTTP 200, SHA-256 e61c97356625e379f1c21267b11f18446b8b750fce5321c3997eaaa28472ec10
+Private snapshot SHA-256 (uncompressed): 53680c49e994eeb20ff287c19618897104b76e50a62d1b3d93e5e41dac61cfe2
