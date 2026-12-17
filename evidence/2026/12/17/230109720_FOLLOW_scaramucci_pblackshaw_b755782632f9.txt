@@ -1,0 +1,32 @@
+Platform Alerts | X following list observation
+Evidence ID: 230109720_FOLLOW_scaramucci_pblackshaw_b755782632f9
+Change: FOLLOW (inferred from account IDs)
+Source: @scaramucci (ID 24578794) https://x.com/scaramucci
+Target: @pblackshaw (ID 6421992) https://x.com/pblackshaw
+X account fields (JSON extract): {"id":"6421992","name":"Pete Blackshaw","username":"pblackshaw"}
+Observed at (UTC): 2026-12-17T23:01:09.720Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 4185
+GET https://api.twitter.com/2/users/24578794/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-17T20:27:18.193Z to 2026-12-17T20:27:18.685Z, HTTP 200, SHA-256 eb1995484172053e606ad4fea0745576d4c4e03564a9c2f9252d0c10d9f17099
+Page 2: 2026-12-17T20:27:18.690Z to 2026-12-17T20:27:19.158Z, HTTP 200, SHA-256 f54bc9e9de10a70e5b55aa652f3fe425ca559fb2c724a454a1381552775256d5
+Page 3: 2026-12-17T20:27:19.163Z to 2026-12-17T20:27:19.586Z, HTTP 200, SHA-256 33e5c86aab310e920b3ea9e814345b0beb623579ac683cf698fe3384b4070c16
+Page 4: 2026-12-17T20:27:19.592Z to 2026-12-17T20:27:19.998Z, HTTP 200, SHA-256 5d8fe22f65a28780dace2b6a531da43e6a6ee2cfe7c1db3a3a02589c8eff1837
+Page 5: 2026-12-17T20:27:20.003Z to 2026-12-17T20:27:20.308Z, HTTP 200, SHA-256 eb417552ce88464ca48c440202ec97cac71a1c40a85dc92636f9e3426769cbc0
+Private snapshot SHA-256 (uncompressed): d984d4a0d2ad058c6208cf9dc9e05fb3a4e47fa5a38368b03b068dc12c33b20a
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 4186
+GET https://api.twitter.com/2/users/24578794/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-17T23:01:07.531Z to 2026-12-17T23:01:08.282Z, HTTP 200, SHA-256 8d17e1854b8fda0ee302f67b4d0ec2c2ef9eca01937f7a62af6c2ff2c18ddfd2
+Page 2: 2026-12-17T23:01:08.289Z to 2026-12-17T23:01:08.657Z, HTTP 200, SHA-256 8d48d64ac8de37d4d834cf349367543b204a1a2cced0832fdb48d5d0f4d7bf52
+Page 3: 2026-12-17T23:01:08.661Z to 2026-12-17T23:01:09.073Z, HTTP 200, SHA-256 a9de8ad967231a2aba01b095e3f5b2da78dd96d948d363ed1d486e741f1e6310
+Page 4: 2026-12-17T23:01:09.077Z to 2026-12-17T23:01:09.450Z, HTTP 200, SHA-256 c68f19319e743c972971d1b76653107325859d9ce5daa8c4acc4016e60e62b20
+Page 5: 2026-12-17T23:01:09.455Z to 2026-12-17T23:01:09.720Z, HTTP 200, SHA-256 43ac3b642ac6963119f78fcdc1555f5a80ed9cb49698bd8a4e5fab3abc86e73b
+Private snapshot SHA-256 (uncompressed): e08c13717c968bd146862a21628a7b0e4011df7bf589713e456291fd00cfcdb2
