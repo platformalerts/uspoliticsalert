@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 160016137_FOLLOW_choprausa_theapplianceg_21ae1fb2fd8a.txt
+Original SHA-256: d211587598c0b0dc2079633c79ca3e4fd0f262a821168d26895de79ca287169c
+Change: FOLLOW @choprausa (ID 991763034304598016) -> @theapplianceg (ID 2125942246205804544)
+Original observation (UTC): 2026-12-17T16:00:16.137Z
+Verified at (UTC): 2026-12-17T16:30:24.115Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-17T16:00:21.091Z
+Profile response SHA-256: 9ce2b19fb5a263ddf4660e9ac8dfc6d5de49c37b850c0399f10624e525d6f760
+Latest visible post (UTC): 2026-12-17T15:49:31Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 115
+GET https://api.twitter.com/2/users/991763034304598016/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T16:30:23.859Z to 2026-12-17T16:30:24.115Z, HTTP 200, SHA-256 bfd3fd5eab80165844ac7cb4892c6132b3cad898ffc37db8bc6235722e31d38b
+Private snapshot SHA-256 (uncompressed): d4904102da070f1f735398b5ea972844cfa853fdcbce060d20a487e08a29ff87
