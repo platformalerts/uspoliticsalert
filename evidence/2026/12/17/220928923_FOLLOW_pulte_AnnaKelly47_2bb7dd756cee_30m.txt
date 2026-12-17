@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 220928923_FOLLOW_pulte_AnnaKelly47_2bb7dd756cee.txt
+Original SHA-256: 398d7d54315ee3cca722e1dbcffc48665d7aa5677e34e7b85e5e031124cf3b5a
+Change: FOLLOW @pulte (ID 25029495) -> @AnnaKelly47 (ID 1881453001656709120)
+Original observation (UTC): 2026-12-17T22:09:28.923Z
+Verified at (UTC): 2026-12-17T22:39:30.536Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-17T22:09:36.336Z
+Profile response SHA-256: ee54a0364a2786bf181a2d660856faaada8f97271d29d984c3bee6df2cc8f115
+Latest visible post (UTC): 2026-12-17T16:55:51Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1373
+GET https://api.twitter.com/2/users/25029495/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T22:39:29.890Z to 2026-12-17T22:39:30.254Z, HTTP 200, SHA-256 49bafffa7caa3fe96afba01175d8eea2c3b08bfdf697624b1fcc812f25878df2
+Page 2: 2026-12-17T22:39:30.258Z to 2026-12-17T22:39:30.536Z, HTTP 200, SHA-256 06d976bd8bf568c9d14425e913100f5b6bdf6d2c013993d26f21d5ea41aa7e82
+Private snapshot SHA-256 (uncompressed): f8c031160907d58996993ba1c0f32ed21aee086503ab49689d045e9f6616e983
