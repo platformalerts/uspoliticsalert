@@ -1,0 +1,30 @@
+Platform Alerts | X following list observation
+Evidence ID: 232623156_FOLLOW_sarahemcbride_IMontoyaInsists_1b4cf796df78
+Change: FOLLOW (inferred from account IDs)
+Source: @sarahemcbride (ID 272191896) https://x.com/sarahemcbride
+Target: @IMontoyaInsists (ID 2383871725) https://x.com/IMontoyaInsists
+X account fields (JSON extract): {"id":"2383871725","name":"🇺🇲 Inigo Montoya 🇺🇸 🇺🇦 🏳️‍🌈 🌊 🇺🇸","username":"IMontoyaInsists"}
+Observed at (UTC): 2026-12-17T23:26:23.156Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 3913
+GET https://api.twitter.com/2/users/272191896/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-17T12:18:06.382Z to 2026-12-17T12:18:06.833Z, HTTP 200, SHA-256 d64ae5cf35dab711d3546642b4d2f534c92b33e61fada239fee27bb8fcdb52da
+Page 2: 2026-12-17T12:18:06.837Z to 2026-12-17T12:18:07.316Z, HTTP 200, SHA-256 4b58470a9bf5aa57825895baa134375658a10e1ec7dff155a8d5807a4633746e
+Page 3: 2026-12-17T12:18:07.321Z to 2026-12-17T12:18:07.662Z, HTTP 200, SHA-256 f0ef2510f394f91ecd5c030ab4f22e9e0f3909fd88a946aca4e59f28092cc3a7
+Page 4: 2026-12-17T12:18:07.664Z to 2026-12-17T12:18:08.026Z, HTTP 200, SHA-256 092b402510a4bcb7d7dff565443b1ed6ccd0c19dd3fc1282b1f62c83ddc890fa
+Private snapshot SHA-256 (uncompressed): 73eea4efe66ab32e41edde5578013656d5e15cec141fd78f8b35ec9c07887e71
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 3914
+GET https://api.twitter.com/2/users/272191896/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-17T23:26:21.576Z to 2026-12-17T23:26:22.026Z, HTTP 200, SHA-256 3d6ccb7c2deb916217ef63f87fe26fffd300fba0f59561b142e40f10749bbc77
+Page 2: 2026-12-17T23:26:22.033Z to 2026-12-17T23:26:22.414Z, HTTP 200, SHA-256 e182fbaa7cd208306eb6ac7489928b095e2ae37f85db54a3e30b5546eb577ad0
+Page 3: 2026-12-17T23:26:22.417Z to 2026-12-17T23:26:22.803Z, HTTP 200, SHA-256 85c1d0235355be489afb17a3f882eed69e124134d85746a0a75e5abea36f582a
+Page 4: 2026-12-17T23:26:22.809Z to 2026-12-17T23:26:23.156Z, HTTP 200, SHA-256 049019a0741d94a67214396691f4d8b7e01d8fcdb3ed8d0900a8ffdaa71d5654
+Private snapshot SHA-256 (uncompressed): 1bf47f90be50dd27dc41d381d06ad4ff79e9b9d8f7ce1a98911002ac5a45d68f
