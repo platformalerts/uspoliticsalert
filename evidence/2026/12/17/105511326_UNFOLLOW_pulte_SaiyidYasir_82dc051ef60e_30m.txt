@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 105511326_UNFOLLOW_pulte_SaiyidYasir_82dc051ef60e.txt
+Original SHA-256: de579c5d7e799077b041ffe8b11169a597a7866724c256efdb62ea2ff65d2dbc
+Change: UNFOLLOW @pulte (ID 25029495) -> @SaiyidYasir (ID 1031527709216829440)
+Original observation (UTC): 2026-12-17T10:55:11.326Z
+Verified at (UTC): 2026-12-17T11:25:16.645Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: suspended
+Checked at (UTC): 2026-12-17T10:55:17.628Z
+Profile response SHA-256: 0d811c95907cfc6b955019a360f9fc22af52afd97c019b54d6bd9483a6bff626
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1372
+GET https://api.twitter.com/2/users/25029495/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T11:25:15.854Z to 2026-12-17T11:25:16.361Z, HTTP 200, SHA-256 d1daed52d8ff0ec88f8377783c70e5d94db10e90149924d73fb4cf34f77a82e4
+Page 2: 2026-12-17T11:25:16.365Z to 2026-12-17T11:25:16.645Z, HTTP 200, SHA-256 ca0a2d9ef02b909072ca14fc44643685fd5640df9484d46563a780cbeec055ab
+Private snapshot SHA-256 (uncompressed): db0583ec4ed1cbe27dcb38aebf294f8f24ceca48440613185b42a1007123a240
