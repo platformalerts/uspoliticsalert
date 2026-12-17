@@ -1,0 +1,32 @@
+Platform Alerts | X following list observation
+Evidence ID: 201420743_UNFOLLOW_jacobkschneider_XComms_17f9ef89b4a2
+Change: UNFOLLOW (inferred from account IDs)
+Source: @jacobkschneider (ID 18501983) https://x.com/jacobkschneider
+Target: @XComms (ID 234489024) https://x.com/XComms
+X account fields (JSON extract): {"id":"234489024","name":"Twitter Comms","username":"XComms"}
+Observed at (UTC): 2026-12-17T20:14:20.743Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 4063
+GET https://api.twitter.com/2/users/18501983/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-17T17:46:11.723Z to 2026-12-17T17:46:12.159Z, HTTP 200, SHA-256 b93c08543b937aa70bc1b7bc81580e97efd5abaa9e59ea20ecbf738b0cc5be26
+Page 2: 2026-12-17T17:46:12.165Z to 2026-12-17T17:46:12.567Z, HTTP 200, SHA-256 76bc84f71dafdcc9924aec2644c5ef1972e8893cbca0b30a25e3d6a33d8c653b
+Page 3: 2026-12-17T17:46:12.572Z to 2026-12-17T17:46:12.985Z, HTTP 200, SHA-256 f20b7f2dca2ccc61830e08baf4790f9542592bca86f38c6a3d761537b0e8f478
+Page 4: 2026-12-17T17:46:12.990Z to 2026-12-17T17:46:13.398Z, HTTP 200, SHA-256 3cb3b8c7135b029982e4d351eab33a53e4f5e50393ffd60acc241233a8cf2c2a
+Page 5: 2026-12-17T17:46:13.401Z to 2026-12-17T17:46:13.637Z, HTTP 200, SHA-256 feb400fb72675b631b7c1b499fee527d81a0167df3f0723a2d785ab7e1bc85c3
+Private snapshot SHA-256 (uncompressed): aec507c993d390619b96d0dcb7f4027d5ef98b7d2b5480ea7517b512e73ba7ea
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 4062
+GET https://api.twitter.com/2/users/18501983/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-17T20:14:18.774Z to 2026-12-17T20:14:19.111Z, HTTP 200, SHA-256 b93c08543b937aa70bc1b7bc81580e97efd5abaa9e59ea20ecbf738b0cc5be26
+Page 2: 2026-12-17T20:14:19.116Z to 2026-12-17T20:14:19.492Z, HTTP 200, SHA-256 a73c5620c7abd103d5bda08d366fca79b094d065027fe9903a2933dacaf8dab2
+Page 3: 2026-12-17T20:14:19.498Z to 2026-12-17T20:14:20.018Z, HTTP 200, SHA-256 df78763b4cb869250f729190aa881edebf17ded62238037bd116a6516ceabcf6
+Page 4: 2026-12-17T20:14:20.024Z to 2026-12-17T20:14:20.486Z, HTTP 200, SHA-256 36861a2f06019c025acb0fc45910cc831de18ee769a040ca6088c97d77c0f602
+Page 5: 2026-12-17T20:14:20.491Z to 2026-12-17T20:14:20.743Z, HTTP 200, SHA-256 b9699968415b7b6ef9212ef0d11da5dea64a2b1c4d1606f2e9b7cb04debf729f
+Private snapshot SHA-256 (uncompressed): 1a979763a02785b35190a8dced4933958bf70f23e759646248a1053019407114
