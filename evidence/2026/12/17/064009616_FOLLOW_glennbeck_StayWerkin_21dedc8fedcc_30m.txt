@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 064009616_FOLLOW_glennbeck_StayWerkin_21dedc8fedcc.txt
+Original SHA-256: 8bd42da3078deee8708463fbe20ca512e530ae71e965a94e228fe62a4ab2d1ff
+Change: FOLLOW @glennbeck (ID 17454769) -> @StayWerkin (ID 1927159295516278784)
+Original observation (UTC): 2026-12-17T06:40:09.616Z
+Verified at (UTC): 2026-12-17T07:10:10.247Z
+Elapsed seconds: 1801
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-17T06:40:14.167Z
+Profile response SHA-256: 0d903e19e2e2160048f0e68e35e24a68e5150a450005ff72303e4b32fd653c1d
+Latest visible post (UTC): 2026-12-17T06:11:06Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 897
+GET https://api.twitter.com/2/users/17454769/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T07:10:09.863Z to 2026-12-17T07:10:10.247Z, HTTP 200, SHA-256 148c5c48821f5b1453e6cd3e1d7180bac25801eff76fc0ad40b299e54cd69453
+Private snapshot SHA-256 (uncompressed): d8497f55ff68cadbe0f2905b243107ebc0e64c3434b2cd05f24a2c804ae3ff05
