@@ -1,0 +1,22 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 011205223_UNFOLLOW_meghanmccain_Realalexclark_83bd39c6147d.txt
+Original SHA-256: fc02c95c7d30a0d6e8fa2da0b32b9161942658aefd8536568e599301e0335273
+Change: UNFOLLOW @meghanmccain (ID 23176276) -> @Realalexclark (ID 19822126)
+Original observation (UTC): 2026-12-17T01:12:05.223Z
+Verified at (UTC): 2026-12-17T01:42:16.180Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-17T01:12:19.299Z
+Profile response SHA-256: e0970216b9d0eed4d023b183f9e160d56886c173a1601a8af44382ac6ddd0d0b
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 738
+GET https://api.twitter.com/2/users/23176276/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T01:42:15.849Z to 2026-12-17T01:42:16.180Z, HTTP 200, SHA-256 c21156a34f128bd0e5126b3e320a2d67f94697a2107d6dbd621aa3da6446893c
+Private snapshot SHA-256 (uncompressed): db3ed9e8b8f019850730e0779b427919ee9708c29827c5b7a56ac28945c21369
