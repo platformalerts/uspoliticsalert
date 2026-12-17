@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 160016137_FOLLOW_choprausa_theapplianceg_21ae1fb2fd8a
+Change: FOLLOW (inferred from account IDs)
+Source: @choprausa (ID 991763034304598016) https://x.com/choprausa
+Target: @theapplianceg (ID 2125942246205804544) https://x.com/theapplianceg
+X account fields (JSON extract): {"id":"2125942246205804544","name":"The Appliance Guy","username":"theapplianceg"}
+Observed at (UTC): 2026-12-17T16:00:16.137Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 114
+GET https://api.twitter.com/2/users/991763034304598016/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T05:27:05.328Z to 2026-12-17T05:27:05.570Z, HTTP 200, SHA-256 2ccfe012b802639ce68612bdc335b9c7a560a4e9a8beb9e76a2571d727cad9e7
+Private snapshot SHA-256 (uncompressed): 1c008bb2bf14975299df0fa5687341805e6c34ad7d1f291b2e3ef59c36b472ad
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 115
+GET https://api.twitter.com/2/users/991763034304598016/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T16:00:15.876Z to 2026-12-17T16:00:16.137Z, HTTP 200, SHA-256 bfd3fd5eab80165844ac7cb4892c6132b3cad898ffc37db8bc6235722e31d38b
+Private snapshot SHA-256 (uncompressed): 569c69ad87dc3f1b5c18c4220cec225c654a374f0cf16db17790a9a7625fe214
