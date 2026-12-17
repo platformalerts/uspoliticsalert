@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 022413115_UNFOLLOW_sarahemcbride_saintsid7_759b2d8abfa0.txt
+Original SHA-256: 7712abb500bf9d143756df9587f95af796ba8a83f2a57eb081fac688963f97c6
+Change: UNFOLLOW @sarahemcbride (ID 272191896) -> @saintsid7 (ID 257171482)
+Original observation (UTC): 2026-12-17T02:24:13.115Z
+Verified at (UTC): 2026-12-17T02:54:20.570Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: suspended
+Checked at (UTC): 2026-12-17T02:24:21.045Z
+Profile response SHA-256: 788074714c2d043431b4f2f524696ac76b8c1709d33e76f1aa5bccd04624da07
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 3913
+GET https://api.twitter.com/2/users/272191896/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-17T02:54:18.878Z to 2026-12-17T02:54:19.246Z, HTTP 200, SHA-256 95876219afcf9b14d7d4701a0f39285d67ee0f6cb0a70e866c1b42fcb3280631
+Page 2: 2026-12-17T02:54:19.249Z to 2026-12-17T02:54:19.736Z, HTTP 200, SHA-256 4b58470a9bf5aa57825895baa134375658a10e1ec7dff155a8d5807a4633746e
+Page 3: 2026-12-17T02:54:19.739Z to 2026-12-17T02:54:20.189Z, HTTP 200, SHA-256 f0ef2510f394f91ecd5c030ab4f22e9e0f3909fd88a946aca4e59f28092cc3a7
+Page 4: 2026-12-17T02:54:20.191Z to 2026-12-17T02:54:20.570Z, HTTP 200, SHA-256 092b402510a4bcb7d7dff565443b1ed6ccd0c19dd3fc1282b1f62c83ddc890fa
+Private snapshot SHA-256 (uncompressed): 44ae8efef08fba961022d995080568c62e66abbb2c99a0438841e8a140f5f080
