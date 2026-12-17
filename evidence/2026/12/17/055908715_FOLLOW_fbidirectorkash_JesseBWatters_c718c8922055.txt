@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 055908715_FOLLOW_fbidirectorkash_JesseBWatters_c718c8922055
+Change: FOLLOW (inferred from account IDs)
+Source: @fbidirectorkash (ID 1892594777075417088) https://x.com/fbidirectorkash
+Target: @JesseBWatters (ID 56561449) https://x.com/JesseBWatters
+X account fields (JSON extract): {"id":"56561449","name":"Jesse Watters","username":"JesseBWatters"}
+Observed at (UTC): 2026-12-17T05:59:08.715Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 322
+GET https://api.twitter.com/2/users/1892594777075417088/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-16T22:08:26.515Z to 2026-12-16T22:08:26.792Z, HTTP 200, SHA-256 af36feb364b9e6bca8f9b8fd50389608b018fdc1aea34fd2036d63b952af76e7
+Private snapshot SHA-256 (uncompressed): 931b84ceaff50fef49539d1f6f56deafacb62f3bd0c8fd07243a6c207d2022d7
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 323
+GET https://api.twitter.com/2/users/1892594777075417088/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T05:59:08.419Z to 2026-12-17T05:59:08.715Z, HTTP 200, SHA-256 6d3560886595a270cb43177ef00de84b6e35a7098d9377a462dc211819fd3e69
+Private snapshot SHA-256 (uncompressed): 6c5188d17943cbe0a7d38ebed2ec5f7d98bbfdf56dae31a00446d5f042ff906d
