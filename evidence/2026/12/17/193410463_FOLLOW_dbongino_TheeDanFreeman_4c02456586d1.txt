@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 193410463_FOLLOW_dbongino_TheeDanFreeman_4c02456586d1
+Change: FOLLOW (inferred from account IDs)
+Source: @dbongino (ID 232901331) https://x.com/dbongino
+Target: @TheeDanFreeman (ID 1713119503) https://x.com/TheeDanFreeman
+X account fields (JSON extract): {"id":"1713119503","name":"Dan Freemont 🇺🇸","username":"TheeDanFreeman"}
+Observed at (UTC): 2026-12-17T19:34:10.463Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2750
+GET https://api.twitter.com/2/users/232901331/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-17T12:14:11.866Z to 2026-12-17T12:14:12.287Z, HTTP 200, SHA-256 044fa5b871d6852b38272c48884b321864c3f28c7e444c151fc3cd9782def7c3
+Page 2: 2026-12-17T12:14:12.291Z to 2026-12-17T12:14:12.756Z, HTTP 200, SHA-256 7a9cccc867b71bc6cbfeaffa0f22d12546f7a8349f7373662c80d8000eb5c288
+Page 3: 2026-12-17T12:14:12.760Z to 2026-12-17T12:14:13.126Z, HTTP 200, SHA-256 6d26e0a43054b23a98fb4aa26dec65dbc5a91166b24106032919cbf6afc3a8e2
+Private snapshot SHA-256 (uncompressed): 8876e405295ab863e1abe8085b2179154e5862a34bff8f5842f48f9cce11f0a8
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2753
+GET https://api.twitter.com/2/users/232901331/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-17T19:34:09.009Z to 2026-12-17T19:34:09.482Z, HTTP 200, SHA-256 318016f721512138d68608c1c153f51ab507cc35b8005d5757f5582865866642
+Page 2: 2026-12-17T19:34:09.485Z to 2026-12-17T19:34:10.065Z, HTTP 200, SHA-256 4c14c7288ac3d26d39f9d450d0feb1bcaaea4a55df001ec93501361564c5ffd6
+Page 3: 2026-12-17T19:34:10.072Z to 2026-12-17T19:34:10.463Z, HTTP 200, SHA-256 c13986091193eef9d11e0f3874630910c58c7a00514807cca4e442ce74a12c40
+Private snapshot SHA-256 (uncompressed): 366ab386efcfd64a9fe513aae27818edef87104fc149b3c4add28a495a695711
