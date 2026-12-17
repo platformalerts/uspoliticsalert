@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 221911520_UNFOLLOW_stclairashley_Subscriptions___22b257285a8e.txt
+Original SHA-256: 6acc1b1c2899af32212fed50bae61398ec2e8efaceeb8f0547fd5f7816d3a041
+Change: UNFOLLOW @stclairashley (ID 2874102076) -> @Subscriptions__ (ID 1425859260248854535)
+Original observation (UTC): 2026-12-17T22:19:11.520Z
+Verified at (UTC): 2026-12-17T22:49:15.582Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-17T22:19:19.076Z
+Profile response SHA-256: c61114a402e3c27c1029c4a56060a2e5b1fe4082f51245c8005f64eb290b5bed
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1169
+GET https://api.twitter.com/2/users/2874102076/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T22:49:14.849Z to 2026-12-17T22:49:15.285Z, HTTP 200, SHA-256 eeb3374e482ad17cb5b0a378443a40c3322e0590a3568cb2e79e25fd8f1febe1
+Page 2: 2026-12-17T22:49:15.287Z to 2026-12-17T22:49:15.582Z, HTTP 200, SHA-256 cb15dd839e4fb8d6fbe88f594531812acc421463b04edd077c0860d558a07793
+Private snapshot SHA-256 (uncompressed): af8854fd3ed074f79ff8ca778a186c94160aef1af14c7253d4123687dc49ac38
