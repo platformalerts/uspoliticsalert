@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 213723572_FOLLOW_netanyahu_OfirKatzMK_1c72df14eb47
+Change: FOLLOW (inferred from account IDs)
+Source: @netanyahu (ID 17061263) https://x.com/netanyahu
+Target: @OfirKatzMK (ID 3192316610) https://x.com/OfirKatzMK
+X account fields (JSON extract): {"id":"3192316610","name":"אופיר כץ Ofir Katz","username":"OfirKatzMK"}
+Observed at (UTC): 2026-12-17T21:37:23.572Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 32
+GET https://api.twitter.com/2/users/17061263/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T02:34:24.516Z to 2026-12-17T02:34:24.764Z, HTTP 200, SHA-256 14abe7e2b7b23636759b7d7903e3777a64b6f586f2563d9226a96a950a8081e8
+Private snapshot SHA-256 (uncompressed): e185bc4b456b500ff6df0d74f4c9ed9330697532292b52c590bf884936313c43
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 33
+GET https://api.twitter.com/2/users/17061263/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T21:37:23.330Z to 2026-12-17T21:37:23.572Z, HTTP 200, SHA-256 2b291a94f658568d4f419114874c17184a3a3b69779d076f108399599813cd7f
+Private snapshot SHA-256 (uncompressed): 5ca318de5c11e1c313736d4bf3a55d394274f5eb571c97b2db9cd18de723b2d4
