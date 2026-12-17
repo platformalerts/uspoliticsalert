@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 193709977_FOLLOW_endwokeness_lisacusack_ca_7cfa49bc6bb5
+Change: FOLLOW (inferred from account IDs)
+Source: @endwokeness (ID 1552795969959636992) https://x.com/endwokeness
+Target: @lisacusack_ca (ID 1870693229810892800) https://x.com/lisacusack_ca
+X account fields (JSON extract): {"id":"1870693229810892800","name":"Lisa Cusack","username":"lisacusack_ca"}
+Observed at (UTC): 2026-12-17T19:37:09.977Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1438
+GET https://api.twitter.com/2/users/1552795969959636992/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T16:21:54.690Z to 2026-12-17T16:21:55.284Z, HTTP 200, SHA-256 79e0c6390c6de0879f61aa973223a91654c90899b81355301e14156018e9cb36
+Page 2: 2026-12-17T16:21:55.289Z to 2026-12-17T16:21:55.701Z, HTTP 200, SHA-256 08f5dcf623d6792c99c6c85b3cbc086e600d2de90add0b23bc0bf0378a516f31
+Private snapshot SHA-256 (uncompressed): 29369650c9bc8b8719984f5280756480b7eafe59d3dd2ba53a921d4e11872caa
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1439
+GET https://api.twitter.com/2/users/1552795969959636992/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T19:37:09.272Z to 2026-12-17T19:37:09.682Z, HTTP 200, SHA-256 300db3a0d2e9d3c7d7cbe30a9f22a1e6aa44228fdcd37a0301f89b85f573d4ee
+Page 2: 2026-12-17T19:37:09.689Z to 2026-12-17T19:37:09.977Z, HTTP 200, SHA-256 4c40064f91ab117dbe69a3b0a1f3a4287541265e5c3a122db40f084872f93665
+Private snapshot SHA-256 (uncompressed): cdf0b841dd0303c9585816dbcd3ee28157b7b009727cc9b9cad6665f11b629fa
