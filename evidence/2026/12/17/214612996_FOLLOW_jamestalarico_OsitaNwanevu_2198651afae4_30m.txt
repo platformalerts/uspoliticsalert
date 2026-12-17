@@ -1,0 +1,30 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 214612996_FOLLOW_jamestalarico_OsitaNwanevu_2198651afae4.txt
+Original SHA-256: 8cca347c132960c7550f331d568c8b4119117d71179f66ba6b8dfc3f447fbe75
+Change: FOLLOW @jamestalarico (ID 77098233) -> @OsitaNwanevu (ID 435571397)
+Original observation (UTC): 2026-12-17T21:46:12.996Z
+Verified at (UTC): 2026-12-17T22:16:26.786Z
+Elapsed seconds: 1814
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-17T21:46:20.230Z
+Profile response SHA-256: 8a266ba2b0e0ba6857ec9f6f47aa7ba27794566f3342a3ae367a3ab4aac8b6cc
+Latest visible post (UTC): 2026-12-12T11:21:52Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 6155
+GET https://api.twitter.com/2/users/77098233/following?max_results=1000
+Pages: 7 (no further token)
+Page 1: 2026-12-17T22:16:23.856Z to 2026-12-17T22:16:24.268Z, HTTP 200, SHA-256 3dd4b48279b7d041323fcc2dbc71a345a34737b913fcb841fa7f8f4a1fb0f6f6
+Page 2: 2026-12-17T22:16:24.271Z to 2026-12-17T22:16:24.852Z, HTTP 200, SHA-256 5467e902e22f900bfefcb3f02abf2c6896de563375a9fa8eb9c884b4708460a7
+Page 3: 2026-12-17T22:16:24.858Z to 2026-12-17T22:16:25.254Z, HTTP 200, SHA-256 4af7d80de796bf2db428d97e15995c7682cfa2a1cc1fb5adc32e883cfa2368e8
+Page 4: 2026-12-17T22:16:25.259Z to 2026-12-17T22:16:25.792Z, HTTP 200, SHA-256 d2c00b4732e9b55f8cd44b3dc3eb541e4afe6b8fe1340fd590aeee39e8defa71
+Page 5: 2026-12-17T22:16:25.797Z to 2026-12-17T22:16:26.151Z, HTTP 200, SHA-256 09d01d5cf6d3a825ab4962afbece14610523815e19f3d56448f9df25694c30f6
+Page 6: 2026-12-17T22:16:26.157Z to 2026-12-17T22:16:26.503Z, HTTP 200, SHA-256 da6ccbc0abaa54a42c31d2c0f2b7c784d4d96360f78788f86466dbd0bf282080
+Page 7: 2026-12-17T22:16:26.506Z to 2026-12-17T22:16:26.786Z, HTTP 200, SHA-256 3e777c5e43bb48e5122e890af476f4e10599ad60c1e38687b141f4f91e0f6a47
+Private snapshot SHA-256 (uncompressed): 2f52b2d60593f6a69c0d6646e7e534a0fd2661e96f80a6b59130fd7244f7d4f1
