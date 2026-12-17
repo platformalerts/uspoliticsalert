@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 221911520_UNFOLLOW_stclairashley_Subscriptions___22b257285a8e
+Change: UNFOLLOW (inferred from account IDs)
+Source: @stclairashley (ID 2874102076) https://x.com/stclairashley
+Target: @Subscriptions__ (ID 1425859260248854535) https://x.com/Subscriptions__
+X account fields (JSON extract): {"id":"1425859260248854535","name":"Creator Subscriptions","username":"Subscriptions__"}
+Observed at (UTC): 2026-12-17T22:19:11.520Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1170
+GET https://api.twitter.com/2/users/2874102076/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T05:10:11.276Z to 2026-12-17T05:10:11.813Z, HTTP 200, SHA-256 1a1b4522767c817a2522384b7f37eea217820a4d6200c65780a8d94423e03ad0
+Page 2: 2026-12-17T05:10:11.817Z to 2026-12-17T05:10:12.088Z, HTTP 200, SHA-256 852b5f93f39e3896806eaac81d096f91c794cc212e4152cc46956463c3a277e5
+Private snapshot SHA-256 (uncompressed): 3418151218ff42e66a104847d1074a51dc076e258de3198204741190152af1db
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1169
+GET https://api.twitter.com/2/users/2874102076/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T22:19:10.755Z to 2026-12-17T22:19:11.251Z, HTTP 200, SHA-256 eeb3374e482ad17cb5b0a378443a40c3322e0590a3568cb2e79e25fd8f1febe1
+Page 2: 2026-12-17T22:19:11.257Z to 2026-12-17T22:19:11.520Z, HTTP 200, SHA-256 cb15dd839e4fb8d6fbe88f594531812acc421463b04edd077c0860d558a07793
+Private snapshot SHA-256 (uncompressed): 9f08b3e75f35b395016d649bcc2b449cdcdee87903e062cdfd22dce066f4851c
