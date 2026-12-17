@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 161906785_FOLLOW_ivankatrump_eglyman_c5d24af5d4b3
+Change: FOLLOW (inferred from account IDs)
+Source: @ivankatrump (ID 52544275) https://x.com/ivankatrump
+Target: @eglyman (ID 2832896673) https://x.com/eglyman
+X account fields (JSON extract): {"id":"2832896673","name":"Eric Glyman","username":"eglyman"}
+Observed at (UTC): 2026-12-17T16:19:06.785Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1829
+GET https://api.twitter.com/2/users/52544275/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-16T18:53:09.922Z to 2026-12-16T18:53:10.303Z, HTTP 200, SHA-256 487d716f32baae8f5b1e1685f89220c4753f353e4731371f560f0e30bc62e460
+Page 2: 2026-12-16T18:53:10.305Z to 2026-12-16T18:53:10.735Z, HTTP 200, SHA-256 59dbc814b68e80bdc84d7ebb8eec6c555d860062a749fdbd2e2f92136773080e
+Private snapshot SHA-256 (uncompressed): 941b289bda5fe4d70909f15307ab3dd8c40cff2c67cd160e7aecb02fc53eac52
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1830
+GET https://api.twitter.com/2/users/52544275/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T16:19:05.820Z to 2026-12-17T16:19:06.251Z, HTTP 200, SHA-256 d16cc6fb6b0fdb43551d569474cd02fed9fdf9fa1889a704a96af2c80ce5aea7
+Page 2: 2026-12-17T16:19:06.253Z to 2026-12-17T16:19:06.785Z, HTTP 200, SHA-256 09a62466e179af897c3dd63f26fe84c7a90b46fad1bc2399aa5ce83d76d4b650
+Private snapshot SHA-256 (uncompressed): 1966fb4181868c92918064aefa4d8f85e4a7b473492a2ad6b0aec9645396e6b2
