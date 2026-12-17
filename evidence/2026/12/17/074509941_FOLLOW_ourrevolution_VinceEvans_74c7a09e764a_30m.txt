@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 074509941_FOLLOW_ourrevolution_VinceEvans_74c7a09e764a.txt
+Original SHA-256: b46e59a1530f0ad54122c5cada1ce0f27dd6d7ef2714d2c749ff5a034049d6f1
+Change: FOLLOW @ourrevolution (ID 753623149929869312) -> @VinceEvans (ID 27351381)
+Original observation (UTC): 2026-12-17T07:45:09.941Z
+Verified at (UTC): 2026-12-17T08:15:18.972Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-17T07:45:17.050Z
+Profile response SHA-256: 7f7889d8876a8e0235c34863a68ec9a666399f23d26c854a8ee1806b0c7eecec
+Latest visible post (UTC): 2026-12-11T13:58:20Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2758
+GET https://api.twitter.com/2/users/753623149929869312/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-17T08:15:17.866Z to 2026-12-17T08:15:18.206Z, HTTP 200, SHA-256 ca0544a9f600b3eee362c9b2a739804799ea29fe53e87f1e1566fac83c0933b2
+Page 2: 2026-12-17T08:15:18.209Z to 2026-12-17T08:15:18.622Z, HTTP 200, SHA-256 634e30aae406534c520cac5e25f376525199ebf57b7154f186518971348ad0ee
+Page 3: 2026-12-17T08:15:18.629Z to 2026-12-17T08:15:18.972Z, HTTP 200, SHA-256 e36c51f8f2c97fa52d4e0e3f9d86e3899af7a038f61502a00430a26c51b559b2
+Private snapshot SHA-256 (uncompressed): 3d97225a3adc9b8175ecf81a57400d6889a3558e9f0480c7923e50be516a096b
