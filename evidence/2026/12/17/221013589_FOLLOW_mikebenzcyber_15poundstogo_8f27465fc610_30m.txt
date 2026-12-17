@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 221013589_FOLLOW_mikebenzcyber_15poundstogo_8f27465fc610.txt
+Original SHA-256: 3ccecb5b01c16b97baa987b2f103aae15979bfb42fd702a9a2c7b14c6c132998
+Change: FOLLOW @mikebenzcyber (ID 1599510806680535042) -> @15poundstogo (ID 1420888428795809794)
+Original observation (UTC): 2026-12-17T22:10:13.589Z
+Verified at (UTC): 2026-12-17T22:40:24.194Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-17T22:10:19.477Z
+Profile response SHA-256: a3e9b775f7f6a070dac80e2f11aa00db0ff6758081670229d2eae5ea56f53a32
+Latest visible post (UTC): 2026-12-17T21:16:20Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 831
+GET https://api.twitter.com/2/users/1599510806680535042/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T22:40:23.852Z to 2026-12-17T22:40:24.194Z, HTTP 200, SHA-256 9d8025c71216da1370312e9261196ce4a11fc33ee7c5505b399d65e32f3334cc
+Private snapshot SHA-256 (uncompressed): 9d959ecc2751ddfb9dffc24477ae1b015ae28e5ab17e7a97230a44bcf87da8f8
