@@ -1,0 +1,22 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 234022046_UNFOLLOW_nickjfuentes_realculture_man_f05e9bc58898.txt
+Original SHA-256: 8c3b82b27220e023a2a65be021631c73887c9dd17223c54835198edbead05c2e
+Change: UNFOLLOW @nickjfuentes (ID 2442888666) -> @realculture_man (ID 1598091747619672069)
+Original observation (UTC): 2026-12-16T23:40:22.046Z
+Verified at (UTC): 2026-12-17T00:10:30.170Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-16T23:40:28.214Z
+Profile response SHA-256: 173cb17a3746adb62ade41ed6765c4b0d7c9b847e833cd75bf958a6abcca0f69
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 531
+GET https://api.twitter.com/2/users/2442888666/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T00:10:29.845Z to 2026-12-17T00:10:30.170Z, HTTP 200, SHA-256 d795ab3759290da5d7627338ad84ecb106e06c0c9b39beea88c1282574ba562a
+Private snapshot SHA-256 (uncompressed): ce7f51d1a843a28783e34f50fc621045519c89940e11a5f53e25fac55abae0a6
