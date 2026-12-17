@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 060814560_FOLLOW_megynkelly_onbrandstrat_848a640a341f.txt
+Original SHA-256: 1db6af80aa6e813a1ebbadf5f5303e641ff3fad65a0938299ffed1c12536014b
+Change: FOLLOW @megynkelly (ID 110445334) -> @onbrandstrat (ID 2013963207325466625)
+Original observation (UTC): 2026-12-17T06:08:14.560Z
+Verified at (UTC): 2026-12-17T06:38:17.843Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-17T06:08:24.287Z
+Profile response SHA-256: abe3c783d3dca114251356ec7cc2e47ce71f2074ab975c1a120645a2ddc9a04f
+Latest visible post (UTC): 2026-12-17T03:04:37Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4314
+GET https://api.twitter.com/2/users/110445334/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-17T06:38:15.855Z to 2026-12-17T06:38:16.284Z, HTTP 200, SHA-256 aa6992f7dc8f75264abdfa1b0de2707590e489d5cccb1aeda08678592936a69c
+Page 2: 2026-12-17T06:38:16.288Z to 2026-12-17T06:38:16.706Z, HTTP 200, SHA-256 5cec3d571d1e58e9409c359d4ff1d2948b8baf8b9193266aee95e6f13a4f0841
+Page 3: 2026-12-17T06:38:16.713Z to 2026-12-17T06:38:17.097Z, HTTP 200, SHA-256 7b8f316dd295df39e370226aa096ee49128c55949cce097a736ddf4306d31821
+Page 4: 2026-12-17T06:38:17.102Z to 2026-12-17T06:38:17.560Z, HTTP 200, SHA-256 16664fa24e972b1215b6003a367e39c9a11449031a5d1c597b61350d99d5ec80
+Page 5: 2026-12-17T06:38:17.564Z to 2026-12-17T06:38:17.843Z, HTTP 200, SHA-256 ebf1dda850c581ab32ec0d8a71f446650900b3517fab1c2d07017e70b87fb674
+Private snapshot SHA-256 (uncompressed): cc79236ff036e58cc46a8fcf44df86f1ca09df732860fbfbbbcdea9d3cc85a95
