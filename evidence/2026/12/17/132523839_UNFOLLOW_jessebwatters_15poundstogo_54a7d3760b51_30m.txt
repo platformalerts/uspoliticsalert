@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 132523839_UNFOLLOW_jessebwatters_15poundstogo_54a7d3760b51.txt
+Original SHA-256: ccb7732d0bea1e4904673b7adb4d2669ba0237208134e8d9bcf6d2095e560297
+Change: UNFOLLOW @jessebwatters (ID 56561449) -> @15poundstogo (ID 1420888428795809794)
+Original observation (UTC): 2026-12-17T13:25:23.839Z
+Verified at (UTC): 2026-12-17T13:55:25.211Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-17T13:25:32.887Z
+Profile response SHA-256: 904d93b696cb7082f789e9e94d96b35b6b8aaabd8295b7b707b154323464c4e6
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1906
+GET https://api.twitter.com/2/users/56561449/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T13:55:24.278Z to 2026-12-17T13:55:24.685Z, HTTP 200, SHA-256 c9309f37ab010cadc38281f600bb5d92347097a54f6d59f2ecb81d2cf48b2c0d
+Page 2: 2026-12-17T13:55:24.687Z to 2026-12-17T13:55:25.211Z, HTTP 200, SHA-256 bcd577c42d2f079754222bdd8fe9cf415572d99c27e78a2fc2da7c2c8c23aa33
+Private snapshot SHA-256 (uncompressed): d3d1298f7e77503c55a6065e1db82798357a09a2f504996a03239aa9bee13d99
