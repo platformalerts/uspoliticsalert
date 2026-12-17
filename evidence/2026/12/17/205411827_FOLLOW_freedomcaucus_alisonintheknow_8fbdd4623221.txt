@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 205411827_FOLLOW_freedomcaucus_alisonintheknow_8fbdd4623221
+Change: FOLLOW (inferred from account IDs)
+Source: @freedomcaucus (ID 2990729241) https://x.com/freedomcaucus
+Target: @alisonintheknow (ID 1533896851954380800) https://x.com/alisonintheknow
+X account fields (JSON extract): {"id":"1533896851954380800","name":"Alison Steinberg","username":"alisonintheknow"}
+Observed at (UTC): 2026-12-17T20:54:11.827Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1179
+GET https://api.twitter.com/2/users/2990729241/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T10:15:09.643Z to 2026-12-17T10:15:09.990Z, HTTP 200, SHA-256 3b39018de6d2658d09fdde56b248108c2943ac3d2263252620b1ef0b78947f47
+Page 2: 2026-12-17T10:15:09.991Z to 2026-12-17T10:15:10.283Z, HTTP 200, SHA-256 50202af7db721e8482488c652a31381605bf8110ac9b50dc1bb6dd941b4ea49c
+Private snapshot SHA-256 (uncompressed): 40ee0127f7740a072ea4742e745a1a1012d2840c1a5cead003c0a638c4ca130e
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1180
+GET https://api.twitter.com/2/users/2990729241/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T20:54:11.136Z to 2026-12-17T20:54:11.550Z, HTTP 200, SHA-256 7b8dd5a6ba495cd045a1bc1324694e285d646d54828ee4a55a172feae7a8aea3
+Page 2: 2026-12-17T20:54:11.555Z to 2026-12-17T20:54:11.827Z, HTTP 200, SHA-256 e13c56aabc1b04ef6820de246ba310c1d79a2a729544335ab65f9093485e472e
+Private snapshot SHA-256 (uncompressed): 54c0bf6e10b2ded588382a5bcb47197e32cefb2be5d656652294acc6c539ee47
