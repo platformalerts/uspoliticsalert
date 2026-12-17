@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 074509941_FOLLOW_ourrevolution_VinceEvans_74c7a09e764a
+Change: FOLLOW (inferred from account IDs)
+Source: @ourrevolution (ID 753623149929869312) https://x.com/ourrevolution
+Target: @VinceEvans (ID 27351381) https://x.com/VinceEvans
+X account fields (JSON extract): {"id":"27351381","name":"Vincent Evans","username":"VinceEvans"}
+Observed at (UTC): 2026-12-17T07:45:09.941Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2757
+GET https://api.twitter.com/2/users/753623149929869312/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-17T00:15:49.268Z to 2026-12-17T00:15:49.754Z, HTTP 200, SHA-256 935da6c4341022bcdcf65b943c07d5692cc6b13992785e7e03c953d17be3da37
+Page 2: 2026-12-17T00:15:49.759Z to 2026-12-17T00:15:50.114Z, HTTP 200, SHA-256 7e132c22b2a0a97f7c9713bbcfcfbaf85f5f27ff534f85db286d498be46f733e
+Page 3: 2026-12-17T00:15:50.117Z to 2026-12-17T00:15:50.455Z, HTTP 200, SHA-256 fc446da8394210dfdd538b8a4e7cf2c6af1bde733d6dc858b963b1c7b21417c6
+Private snapshot SHA-256 (uncompressed): c3382efcab4238456ce8e3d20f9b1408b9415b1ad823cbd4278a5b6555763d22
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2758
+GET https://api.twitter.com/2/users/753623149929869312/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-17T07:45:08.622Z to 2026-12-17T07:45:08.995Z, HTTP 200, SHA-256 ca0544a9f600b3eee362c9b2a739804799ea29fe53e87f1e1566fac83c0933b2
+Page 2: 2026-12-17T07:45:08.997Z to 2026-12-17T07:45:09.525Z, HTTP 200, SHA-256 634e30aae406534c520cac5e25f376525199ebf57b7154f186518971348ad0ee
+Page 3: 2026-12-17T07:45:09.530Z to 2026-12-17T07:45:09.941Z, HTTP 200, SHA-256 e36c51f8f2c97fa52d4e0e3f9d86e3899af7a038f61502a00430a26c51b559b2
+Private snapshot SHA-256 (uncompressed): 3884e3587411cefa03ec75919e87e7b8913b297a00309d1cd68c599fd6e1d714
