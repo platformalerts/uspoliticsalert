@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 015605916_UNFOLLOW_pulte_oliviaccowan_3cdf72afa087
+Change: UNFOLLOW (inferred from account IDs)
+Source: @pulte (ID 25029495) https://x.com/pulte
+Target: @oliviaccowan (ID 978178969043382272) https://x.com/oliviaccowan
+X account fields (JSON extract): {"id":"978178969043382272","name":"Olivia Cowan","username":"oliviaccowan"}
+Observed at (UTC): 2026-12-17T01:56:05.916Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1372
+GET https://api.twitter.com/2/users/25029495/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-16T10:10:29.288Z to 2026-12-16T10:10:29.731Z, HTTP 200, SHA-256 95bc2284b1f12518c9d96354a290f088b03d361427bc60686824e8d17e088f03
+Page 2: 2026-12-16T10:10:29.736Z to 2026-12-16T10:10:30.025Z, HTTP 200, SHA-256 ca0a2d9ef02b909072ca14fc44643685fd5640df9484d46563a780cbeec055ab
+Private snapshot SHA-256 (uncompressed): 1e6f5927a5770854d7b01d7d39fdd9847feb9b113180310496173aa7d632c1ed
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1371
+GET https://api.twitter.com/2/users/25029495/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T01:56:05.094Z to 2026-12-17T01:56:05.492Z, HTTP 200, SHA-256 106550cddf133f461b97476ea47580dbf483c97a9811152940b3251afb74b3aa
+Page 2: 2026-12-17T01:56:05.499Z to 2026-12-17T01:56:05.916Z, HTTP 200, SHA-256 9e3039abd9f3ba5ae645337ca84a81abb0f4425d3fe63c8f29d19eda5d1c8141
+Private snapshot SHA-256 (uncompressed): b80904d7b464fb4695cce2abd5f8ac74c977e7318f679b9ff8020952d235f37d
