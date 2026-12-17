@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 182106683_FOLLOW_fcc_RepMGriffith_e152e49d69dc
+Change: FOLLOW (inferred from account IDs)
+Source: @fcc (ID 66369206) https://x.com/fcc
+Target: @RepMGriffith (ID 234057152) https://x.com/RepMGriffith
+X account fields (JSON extract): {"id":"234057152","name":"Morgan Griffith","username":"RepMGriffith"}
+Observed at (UTC): 2026-12-17T18:21:06.683Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 296
+GET https://api.twitter.com/2/users/66369206/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T08:52:20.247Z to 2026-12-17T08:52:20.526Z, HTTP 200, SHA-256 e61c97356625e379f1c21267b11f18446b8b750fce5321c3997eaaa28472ec10
+Private snapshot SHA-256 (uncompressed): 53680c49e994eeb20ff287c19618897104b76e50a62d1b3d93e5e41dac61cfe2
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 297
+GET https://api.twitter.com/2/users/66369206/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T18:21:06.415Z to 2026-12-17T18:21:06.683Z, HTTP 200, SHA-256 3eed9c888ba2e3de1db9dd556bb3b96b3d593ae553d6e48ceb57a92db3379a4c
+Private snapshot SHA-256 (uncompressed): 5c7da910995f9284fe5cef2af486ce1706f4b67491efd63f6963180dc291193a
