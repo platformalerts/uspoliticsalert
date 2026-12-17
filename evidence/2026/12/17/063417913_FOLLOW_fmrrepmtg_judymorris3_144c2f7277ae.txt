@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 063417913_FOLLOW_fmrrepmtg_judymorris3_144c2f7277ae
+Change: FOLLOW (inferred from account IDs)
+Source: @fmrrepmtg (ID 1344356576786866176) https://x.com/fmrrepmtg
+Target: @judymorris3 (ID 411621494) https://x.com/judymorris3
+X account fields (JSON extract): {"id":"411621494","name":"judy morris","username":"judymorris3"}
+Observed at (UTC): 2026-12-17T06:34:17.913Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1019
+GET https://api.twitter.com/2/users/1344356576786866176/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T00:30:16.058Z to 2026-12-17T00:30:16.725Z, HTTP 200, SHA-256 fa71aca45d5a3f967b09b6d038c53a8521982db7a2cd0fb9e9acc547885a6208
+Page 2: 2026-12-17T00:30:16.733Z to 2026-12-17T00:30:16.991Z, HTTP 200, SHA-256 0310143afa425226a94831c739f49a25eed807928e387c0e44c4797d8356c4ea
+Private snapshot SHA-256 (uncompressed): b0d77e3e1384a200cd0aa2fd032c6ece5cae8a3243e4291d27dee312319abb08
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1020
+GET https://api.twitter.com/2/users/1344356576786866176/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T06:34:17.313Z to 2026-12-17T06:34:17.673Z, HTTP 200, SHA-256 c97e9cf0eec09f70d306885e86f4f265b0bea86f29a44144fe994601c61b3f46
+Page 2: 2026-12-17T06:34:17.679Z to 2026-12-17T06:34:17.913Z, HTTP 200, SHA-256 ebb5e6342058ada4a3b352ac57606f18bab0045be36395f9d5720a31ac1a6eee
+Private snapshot SHA-256 (uncompressed): 20a4430945e1488615807ee4b329865961b18eaf6f94076dce704cc9ae86dce3
