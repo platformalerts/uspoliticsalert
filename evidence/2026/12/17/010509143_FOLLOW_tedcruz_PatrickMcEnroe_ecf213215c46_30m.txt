@@ -1,0 +1,29 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 010509143_FOLLOW_tedcruz_PatrickMcEnroe_ecf213215c46.txt
+Original SHA-256: 6b44a2a381a7de8902b52d84b6e760554dc518d17503c9cc7c1539b879540dc7
+Change: FOLLOW @tedcruz (ID 23022687) -> @PatrickMcEnroe (ID 154169973)
+Original observation (UTC): 2026-12-17T01:05:09.143Z
+Verified at (UTC): 2026-12-17T01:35:13.217Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-17T01:05:13.033Z
+Profile response SHA-256: fc5ef30c105b77dd8aa7a7cc723450992d1b0cf03bbf7750c9142585715747d4
+Latest visible post (UTC): 2026-12-16T23:15:56Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 5428
+GET https://api.twitter.com/2/users/23022687/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2026-12-17T01:35:10.860Z to 2026-12-17T01:35:11.268Z, HTTP 200, SHA-256 f3d6f497cc1a0c754c3e6fbfedc402c3dfd76ac06d00e947e91bcfd5db5f36dd
+Page 2: 2026-12-17T01:35:11.271Z to 2026-12-17T01:35:11.604Z, HTTP 200, SHA-256 1dc054036bcd6aaaf8302c72bfd623817d3bde474ffd71a925fc61d154cb346f
+Page 3: 2026-12-17T01:35:11.608Z to 2026-12-17T01:35:12.043Z, HTTP 200, SHA-256 755d511621fb3619682624be790563fcee8356edb9269d0900e8e3f057b0cbc7
+Page 4: 2026-12-17T01:35:12.047Z to 2026-12-17T01:35:12.515Z, HTTP 200, SHA-256 77556f333931233a3f1b7fd878747e5de6e399e9c7863213a2004c7338f8047d
+Page 5: 2026-12-17T01:35:12.519Z to 2026-12-17T01:35:12.924Z, HTTP 200, SHA-256 b97739db1796307ff6ccc7f8fef86a47d81037a531730f0b7761132502a56d3c
+Page 6: 2026-12-17T01:35:12.926Z to 2026-12-17T01:35:13.217Z, HTTP 200, SHA-256 e900f33d9b661126690952bedf2d9c8e7eb4fb521853e7a488e1bbc2b9baffdf
+Private snapshot SHA-256 (uncompressed): 56c857878d78d24aa85a0096ffa871add243274edaf29e5f1d0425b3a06b1515
