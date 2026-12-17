@@ -1,0 +1,30 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 234324583_FOLLOW_nickiminaj_Hotpinkkk94_bf594a4953db.txt
+Original SHA-256: 6ad680fb432c49bbff78100723e5e78c37a92ec0fb03cdda5e2455dfd585cf72
+Change: FOLLOW @nickiminaj (ID 35787166) -> @Hotpinkkk94 (ID 1966346205362900992)
+Original observation (UTC): 2026-12-16T23:43:24.583Z
+Verified at (UTC): 2026-12-17T00:13:28.688Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-16T23:43:36.023Z
+Profile response SHA-256: 9f9b148f0da83868055155e8000a574b336773ab429c815e1b580ee74622b008
+Latest visible post (UTC): 2026-12-16T23:41:02Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 6910
+GET https://api.twitter.com/2/users/35787166/following?max_results=1000
+Pages: 7 (no further token)
+Page 1: 2026-12-17T00:13:25.886Z to 2026-12-17T00:13:26.259Z, HTTP 200, SHA-256 9a7e1c1e90d643756cc1ffd1878f9ad7f835e5033a7f34dc376f17a942b59bc4
+Page 2: 2026-12-17T00:13:26.262Z to 2026-12-17T00:13:26.601Z, HTTP 200, SHA-256 332cc7651e299a708e9f7a559b195deccd2b7e9a46f7bb41ab760c353193f6fa
+Page 3: 2026-12-17T00:13:26.613Z to 2026-12-17T00:13:27.037Z, HTTP 200, SHA-256 c1531276c95d80f6d9c53fcb94b2ae4253547a58b33f722dcbc87341b3adfb81
+Page 4: 2026-12-17T00:13:27.044Z to 2026-12-17T00:13:27.574Z, HTTP 200, SHA-256 399ad4450c5ae400cae6eab24b0157b7f70a55c44fe2c598165f478ac6a3969b
+Page 5: 2026-12-17T00:13:27.588Z to 2026-12-17T00:13:27.984Z, HTTP 200, SHA-256 1f18788a56e6e0e66b360f36c2ce8908a9d31c9a82d843ad5b5bdcc2a9870058
+Page 6: 2026-12-17T00:13:27.990Z to 2026-12-17T00:13:28.343Z, HTTP 200, SHA-256 850a519b34fdcd78cd480761a842956a4e7a2fb6260d4844357fadd99ec0f24c
+Page 7: 2026-12-17T00:13:28.347Z to 2026-12-17T00:13:28.688Z, HTTP 200, SHA-256 a1378a66a697b5a398c47aa9bfe9ba7f9b9a07c98d412bfd2cb73bcf97db9f95
+Private snapshot SHA-256 (uncompressed): af262774c9e4dfab6b0c621e1a018c4d569d2540df1b53820d80f7b9d5a375d1
