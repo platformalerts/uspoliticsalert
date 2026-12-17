@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 213723572_FOLLOW_netanyahu_OfirKatzMK_1c72df14eb47.txt
+Original SHA-256: 70e84920529adb40447bf27960c07704b81ae6236b9e67e8b7758c0819ecc933
+Change: FOLLOW @netanyahu (ID 17061263) -> @OfirKatzMK (ID 3192316610)
+Original observation (UTC): 2026-12-17T21:37:23.572Z
+Verified at (UTC): 2026-12-17T22:07:27.709Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-17T21:37:35.081Z
+Profile response SHA-256: d0ea3a331136b9ea18aae7fbcdb6112c4e2fbf2ccacc07d0baeb89b04c0563c4
+Latest visible post (UTC): 2026-12-17T20:22:11Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 33
+GET https://api.twitter.com/2/users/17061263/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T22:07:27.461Z to 2026-12-17T22:07:27.709Z, HTTP 200, SHA-256 2b291a94f658568d4f419114874c17184a3a3b69779d076f108399599813cd7f
+Private snapshot SHA-256 (uncompressed): ede4e88edabf18f433b128b642008ff50fbbd31032cce2eedd98f0e27e96b7a3
