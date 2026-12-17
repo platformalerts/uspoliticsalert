@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 190219995_FOLLOW_govwesmoore_MarylandDJS_17cb5ef5e236.txt
+Original SHA-256: bd5f739484899548f4d2c167d2bc538227611c18e5db8636eb08b6991a8ecf79
+Change: FOLLOW @govwesmoore (ID 1617901640274837504) -> @MarylandDJS (ID 1565965147)
+Original observation (UTC): 2026-12-17T19:02:19.995Z
+Verified at (UTC): 2026-12-17T19:32:25.207Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-17T19:02:27.051Z
+Profile response SHA-256: a4fb1af42773efae0ca322f36dec7d01d93a9a2681f646c84eb6448b2319efb7
+Latest visible post (UTC): 2026-12-08T18:10:22Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 574
+GET https://api.twitter.com/2/users/1617901640274837504/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T19:32:24.858Z to 2026-12-17T19:32:25.207Z, HTTP 200, SHA-256 8c5ef74cf01c9b67b09b77e91babaf1dea2ea20105289822edb3a5e9acad4946
+Private snapshot SHA-256 (uncompressed): ce16bf6fb0eacba6145e3f9f0b5cb84ce52f6717d24b1a149a93434b450ead3e
