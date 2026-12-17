@@ -1,0 +1,23 @@
+Platform Alerts | X following list observation
+Evidence ID: 052450447_FOLLOW_benshapiro_YaakovRoth_942636f7f3ad
+Change: FOLLOW (inferred from usernames only, provisional)
+Source: @benshapiro (ID 17995040) https://x.com/benshapiro
+Target: @YaakovRoth (ID 2124892326552084480) https://x.com/YaakovRoth
+X account fields (JSON extract): {"id":"2124892326552084480","name":"Yaakov Roth","username":"YaakovRoth"}
+Observed at (UTC): 2026-12-17T05:24:50.447Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 548
+Legacy username list only. File modification time (UTC): 2026-12-15T00:47:57Z
+Original response and exact check time unavailable.
+Private snapshot SHA-256 (uncompressed): f23e7d65f637495fbb6e9b9b49ec5e5c3a215b623b623ae8deb0825aab4db2ec
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 551
+GET https://api.twitter.com/2/users/17995040/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T05:24:50.056Z to 2026-12-17T05:24:50.447Z, HTTP 200, SHA-256 7fc4539ee34b01a021cb17292d0b76a3de7d2db6711eeb54da4c7d54b106a2d3
+Private snapshot SHA-256 (uncompressed): aafd098f583fa0b1ca1cedabce6d029f5640b6540572c42ec9ad20b0bd12163b
