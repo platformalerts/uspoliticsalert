@@ -1,0 +1,22 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 090731416_UNFOLLOW_pambondi_pushkersoni72_18be2d4ac548.txt
+Original SHA-256: 9a39e4f7d41ae292756ef32775ef753bcfd06b5170119e2665c315f15d0d74a6
+Change: UNFOLLOW @pambondi (ID 93755660) -> @pushkersoni72 (ID 1728452915508219904)
+Original observation (UTC): 2026-12-17T09:07:31.416Z
+Verified at (UTC): 2026-12-17T09:37:37.154Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: suspended
+Checked at (UTC): 2026-12-17T09:07:33.639Z
+Profile response SHA-256: 351941177adb633c8cc386fce35785fa2187d554b69f64a02445414ca00cb1b6
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 523
+GET https://api.twitter.com/2/users/93755660/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T09:37:36.857Z to 2026-12-17T09:37:37.154Z, HTTP 200, SHA-256 728c40f2bdc03691e48bfe00e00c877c3f42ac4575f75c1824c854e3e8e7ef5d
+Private snapshot SHA-256 (uncompressed): ad4908d1033113157b9011d5069eec3f468cfeea0859ce05ebcd3ea93fe82eda
