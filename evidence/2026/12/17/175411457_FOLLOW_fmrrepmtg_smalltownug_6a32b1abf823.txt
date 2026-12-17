@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 175411457_FOLLOW_fmrrepmtg_smalltownug_6a32b1abf823
+Change: FOLLOW (inferred from account IDs)
+Source: @fmrrepmtg (ID 1344356576786866176) https://x.com/fmrrepmtg
+Target: @smalltownug (ID 1518813147834064897) https://x.com/smalltownug
+X account fields (JSON extract): {"id":"1518813147834064897","name":"small town underground","username":"smalltownug"}
+Observed at (UTC): 2026-12-17T17:54:11.457Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1020
+GET https://api.twitter.com/2/users/1344356576786866176/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T06:34:17.313Z to 2026-12-17T06:34:17.673Z, HTTP 200, SHA-256 c97e9cf0eec09f70d306885e86f4f265b0bea86f29a44144fe994601c61b3f46
+Page 2: 2026-12-17T06:34:17.679Z to 2026-12-17T06:34:17.913Z, HTTP 200, SHA-256 ebb5e6342058ada4a3b352ac57606f18bab0045be36395f9d5720a31ac1a6eee
+Private snapshot SHA-256 (uncompressed): 20a4430945e1488615807ee4b329865961b18eaf6f94076dce704cc9ae86dce3
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1022
+GET https://api.twitter.com/2/users/1344356576786866176/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T17:54:10.729Z to 2026-12-17T17:54:11.203Z, HTTP 200, SHA-256 91927e9f669c1da01abf5e4c34499383f81e2bcce7d02c8134bdb63c1485429a
+Page 2: 2026-12-17T17:54:11.205Z to 2026-12-17T17:54:11.457Z, HTTP 200, SHA-256 c72cae7e93682c9e2f52ca9124be45bdacc4c2c287edd3f262864f824ebf50b4
+Private snapshot SHA-256 (uncompressed): 97473156e8023300e8ff9bae9361e7d469bb218ec8d8f5ce363baa686864a64d
