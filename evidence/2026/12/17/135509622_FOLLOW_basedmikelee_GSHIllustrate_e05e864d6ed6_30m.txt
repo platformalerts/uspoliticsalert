@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 135509622_FOLLOW_basedmikelee_GSHIllustrate_e05e864d6ed6.txt
+Original SHA-256: d3b81fd8035c3883fefe32b323f6c645fcf7aa478731b5f35b5926f3cf76e1ee
+Change: FOLLOW @basedmikelee (ID 1551266822460162051) -> @GSHIllustrate (ID 1012350518)
+Original observation (UTC): 2026-12-17T13:55:09.622Z
+Verified at (UTC): 2026-12-17T14:25:14.880Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-17T13:55:11.520Z
+Profile response SHA-256: 9effca2da307abe9803c381ffa933ece488fd7433d8cce794a6f11685ab5b8f0
+Latest visible post (UTC): 2026-12-17T05:06:13Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4096
+GET https://api.twitter.com/2/users/1551266822460162051/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-17T14:25:12.846Z to 2026-12-17T14:25:13.313Z, HTTP 200, SHA-256 65c4135d722691e6916ea823c006d06f2ae1dfbeff9092ee6b6ed73938102a16
+Page 2: 2026-12-17T14:25:13.315Z to 2026-12-17T14:25:13.716Z, HTTP 200, SHA-256 04d1463167dbaaec63f477507ec9af07cd0d3c07cef2765e16358184c8fc87c1
+Page 3: 2026-12-17T14:25:13.728Z to 2026-12-17T14:25:14.226Z, HTTP 200, SHA-256 6587859c132ccb394978b6189ea9bf25343d00412f52fe0532a5ff6a9ee4b33d
+Page 4: 2026-12-17T14:25:14.235Z to 2026-12-17T14:25:14.621Z, HTTP 200, SHA-256 f6fb9861c209d7174c60a351b624c5a90b80eaa2cafc0087b7f90468c3912a5f
+Page 5: 2026-12-17T14:25:14.632Z to 2026-12-17T14:25:14.880Z, HTTP 200, SHA-256 b0a3bf9390c74c77f767c62c78de074b7b435331db633dee94848255867216aa
+Private snapshot SHA-256 (uncompressed): 9ee1f8b207ddc2fd61381460c353d8a9bdbfb50081d33deb78ce31d4b1d70bb3
