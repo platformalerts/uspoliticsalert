@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 121413126_FOLLOW_dbongino_runa_xmoon_3944701dfcfb
+Change: FOLLOW (inferred from account IDs)
+Source: @dbongino (ID 232901331) https://x.com/dbongino
+Target: @runa_xmoon (ID 1811087339915030528) https://x.com/runa_xmoon
+X account fields (JSON extract): {"id":"1811087339915030528","name":"Anna 🪄","username":"runa_xmoon"}
+Observed at (UTC): 2026-12-17T12:14:13.126Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2749
+GET https://api.twitter.com/2/users/232901331/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-16T05:20:11.966Z to 2026-12-16T05:20:12.550Z, HTTP 200, SHA-256 ac1757cca1b11c07b3dd15d4d364848993de70516acc0d4171a2388b964ebeec
+Page 2: 2026-12-16T05:20:12.556Z to 2026-12-16T05:20:12.922Z, HTTP 200, SHA-256 2634c50d90414ab1030afa0c694944ea6d651f056173f088339726534b36040c
+Page 3: 2026-12-16T05:20:12.927Z to 2026-12-16T05:20:13.273Z, HTTP 200, SHA-256 d7ca2a95d16a183b77e6280da084fcbeb77b8fa775913a6c3ca15be02ca89286
+Private snapshot SHA-256 (uncompressed): 20486379e7e105232702b68dcff11de47040928fae97509034e142c3d3d2d62b
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2750
+GET https://api.twitter.com/2/users/232901331/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-17T12:14:11.866Z to 2026-12-17T12:14:12.287Z, HTTP 200, SHA-256 044fa5b871d6852b38272c48884b321864c3f28c7e444c151fc3cd9782def7c3
+Page 2: 2026-12-17T12:14:12.291Z to 2026-12-17T12:14:12.756Z, HTTP 200, SHA-256 7a9cccc867b71bc6cbfeaffa0f22d12546f7a8349f7373662c80d8000eb5c288
+Page 3: 2026-12-17T12:14:12.760Z to 2026-12-17T12:14:13.126Z, HTTP 200, SHA-256 6d26e0a43054b23a98fb4aa26dec65dbc5a91166b24106032919cbf6afc3a8e2
+Private snapshot SHA-256 (uncompressed): 8876e405295ab863e1abe8085b2179154e5862a34bff8f5842f48f9cce11f0a8
