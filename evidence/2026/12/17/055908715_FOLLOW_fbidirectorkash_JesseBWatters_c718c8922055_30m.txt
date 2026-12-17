@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 055908715_FOLLOW_fbidirectorkash_JesseBWatters_c718c8922055.txt
+Original SHA-256: f30e7e2b762f8ddad319b4451a8f078e9d1f371bba29ca0f06d12808b3b56641
+Change: FOLLOW @fbidirectorkash (ID 1892594777075417088) -> @JesseBWatters (ID 56561449)
+Original observation (UTC): 2026-12-17T05:59:08.715Z
+Verified at (UTC): 2026-12-17T06:29:14.116Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-17T05:59:13.043Z
+Profile response SHA-256: c9a56d7186f4ec7465f27015610a9888c3c123d5d9fc1e31e783068dfc242d49
+Latest visible post (UTC): 2026-12-17T02:23:51Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 323
+GET https://api.twitter.com/2/users/1892594777075417088/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T06:29:13.846Z to 2026-12-17T06:29:14.116Z, HTTP 200, SHA-256 6d3560886595a270cb43177ef00de84b6e35a7098d9377a462dc211819fd3e69
+Private snapshot SHA-256 (uncompressed): 2e1c385b0c2b8cb64b38052b442bb1ecdd569775b3a9f4b5fb98048a47385aa5
