@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 055627017_FOLLOW_jaredkushner_realTanyaTay_028212f7fbdd.txt
+Original SHA-256: f94ed74c69c75bd5dcca214f54272c1c403fb0e88f6fe8d24d2bb43f1a7a9402
+Change: FOLLOW @jaredkushner (ID 29547260) -> @realTanyaTay (ID 3895883337)
+Original observation (UTC): 2026-12-17T05:56:27.017Z
+Verified at (UTC): 2026-12-17T06:26:32.991Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-17T05:56:31.192Z
+Profile response SHA-256: 0abe8cc26789b84189343e86d505393e2f00fa553d77c752f675acb4684241fe
+Latest visible post (UTC): 2026-12-17T04:06:56Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 3283
+GET https://api.twitter.com/2/users/29547260/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-17T06:26:31.505Z to 2026-12-17T06:26:31.946Z, HTTP 200, SHA-256 4f3c49629dccf2130ae166968f4d62410784754a3866fd3f3635dbd8c2e6e081
+Page 2: 2026-12-17T06:26:31.951Z to 2026-12-17T06:26:32.300Z, HTTP 200, SHA-256 b8356c7c4fa2a4b4177d8d7535e9bda43300111df75e68dc962c82a14ff15920
+Page 3: 2026-12-17T06:26:32.305Z to 2026-12-17T06:26:32.731Z, HTTP 200, SHA-256 ef15cc0b24e51815cb58a523dd441c177a2acd1b2b4d2a9689dc2838f1653824
+Page 4: 2026-12-17T06:26:32.734Z to 2026-12-17T06:26:32.991Z, HTTP 200, SHA-256 f93ed66f2b0fb96c52f0303a20882a2efcedcd3a98aa2a05aa31dbb42fbc5a08
+Private snapshot SHA-256 (uncompressed): 34426dc770e57bd78d0884b947f60cbec1558f55f45241fd6414d5c7209663c7
