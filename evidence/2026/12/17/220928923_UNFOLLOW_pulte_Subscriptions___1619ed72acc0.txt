@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 220928923_UNFOLLOW_pulte_Subscriptions___1619ed72acc0
+Change: UNFOLLOW (inferred from account IDs)
+Source: @pulte (ID 25029495) https://x.com/pulte
+Target: @Subscriptions__ (ID 1425859260248854535) https://x.com/Subscriptions__
+X account fields (JSON extract): {"id":"1425859260248854535","name":"Creator Subscriptions","username":"Subscriptions__"}
+Observed at (UTC): 2026-12-17T22:09:28.923Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1373
+GET https://api.twitter.com/2/users/25029495/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T12:21:15.948Z to 2026-12-17T12:21:16.359Z, HTTP 200, SHA-256 4fc9563e31a94e4a655243bf906a5d7035fc422997744710ada1644dfff24d94
+Page 2: 2026-12-17T12:21:16.362Z to 2026-12-17T12:21:16.641Z, HTTP 200, SHA-256 f1e66ba3a045e4bff6b50fc60b9edf560a3b0a051428a7f204586cffa56b1931
+Private snapshot SHA-256 (uncompressed): 23e48e3c9b15382b7b65fb89b86c6cbc6c38f0ae16966ee4d80413d6578a148a
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1373
+GET https://api.twitter.com/2/users/25029495/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T22:09:28.246Z to 2026-12-17T22:09:28.617Z, HTTP 200, SHA-256 49bafffa7caa3fe96afba01175d8eea2c3b08bfdf697624b1fcc812f25878df2
+Page 2: 2026-12-17T22:09:28.622Z to 2026-12-17T22:09:28.923Z, HTTP 200, SHA-256 06d976bd8bf568c9d14425e913100f5b6bdf6d2c013993d26f21d5ea41aa7e82
+Private snapshot SHA-256 (uncompressed): fea61c5e27edfbfaa3b368c652f12d92016d1aaa6e3c72c74eb877f38ea673fd
