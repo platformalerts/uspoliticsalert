@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 120926159_UNFOLLOW_mikebenzcyber_15poundstogo_a4913fe2568d.txt
+Original SHA-256: a076400c58b5b3a5f9b54adb8da8043b1890ae876d2da61f5b1600f6e384040a
+Change: UNFOLLOW @mikebenzcyber (ID 1599510806680535042) -> @15poundstogo (ID 1420888428795809794)
+Original observation (UTC): 2026-12-17T12:09:26.159Z
+Verified at (UTC): 2026-12-17T12:39:30.412Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-17T12:09:32.268Z
+Profile response SHA-256: 904d93b696cb7082f789e9e94d96b35b6b8aaabd8295b7b707b154323464c4e6
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 831
+GET https://api.twitter.com/2/users/1599510806680535042/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T12:39:29.846Z to 2026-12-17T12:39:30.412Z, HTTP 200, SHA-256 15e8461103eba0d4d1fc0f004918047d2d5d403c568c9072b12f81a58127c81f
+Private snapshot SHA-256 (uncompressed): 377d498ed8231b01522dc393f39027db86db546e312951ec57a29dae2d6ff1d4
