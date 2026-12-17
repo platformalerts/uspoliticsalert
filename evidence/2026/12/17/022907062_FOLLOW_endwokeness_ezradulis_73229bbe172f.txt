@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 022907062_FOLLOW_endwokeness_ezradulis_73229bbe172f
+Change: FOLLOW (inferred from account IDs)
+Source: @endwokeness (ID 1552795969959636992) https://x.com/endwokeness
+Target: @ezradulis (ID 164467866) https://x.com/ezradulis
+X account fields (JSON extract): {"id":"164467866","name":"Ezydu","username":"ezradulis"}
+Observed at (UTC): 2026-12-17T02:29:07.062Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1437
+GET https://api.twitter.com/2/users/1552795969959636992/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-15T21:08:08.030Z to 2026-12-15T21:08:08.465Z, HTTP 200, SHA-256 4e5660745dbf7765177afc44e336b47b09cb90d024d2cf2eb9a29cc78bab7fd7
+Page 2: 2026-12-15T21:08:08.470Z to 2026-12-15T21:08:08.800Z, HTTP 200, SHA-256 fd1df07596468e292fd9446e84fd8426870dbd24045e63edf3f8a84cf49d8721
+Private snapshot SHA-256 (uncompressed): 0b1e95dfb49ac951b35c6839cf1d89c4ecdf4d48f600ebb2258c8d67006d3c2f
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1438
+GET https://api.twitter.com/2/users/1552795969959636992/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T02:29:06.283Z to 2026-12-17T02:29:06.723Z, HTTP 200, SHA-256 79e0c6390c6de0879f61aa973223a91654c90899b81355301e14156018e9cb36
+Page 2: 2026-12-17T02:29:06.728Z to 2026-12-17T02:29:07.062Z, HTTP 200, SHA-256 08f5dcf623d6792c99c6c85b3cbc086e600d2de90add0b23bc0bf0378a516f31
+Private snapshot SHA-256 (uncompressed): de892ccbc2bfe27ca3013a8c1e1ef965be424dab72ef54a7b524353882275a74
