@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 200624435_UNFOLLOW_jamesokeefeiii_Subscriptions___49df928e614a.txt
+Original SHA-256: 40c28ba546dcd5887a0dc8c46bc449df2f32e39026a09f4cd1d28f58e137b521
+Change: UNFOLLOW @jamesokeefeiii (ID 16989178) -> @Subscriptions__ (ID 1425859260248854535)
+Original observation (UTC): 2026-12-17T20:06:24.435Z
+Verified at (UTC): 2026-12-17T20:36:35.072Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-17T20:06:32.645Z
+Profile response SHA-256: c61114a402e3c27c1029c4a56060a2e5b1fe4082f51245c8005f64eb290b5bed
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2537
+GET https://api.twitter.com/2/users/16989178/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-17T20:36:33.855Z to 2026-12-17T20:36:34.347Z, HTTP 200, SHA-256 44e0c9e8735ff826383497b7c4ed2d61dbde4d9025cc7ab8da6b8652545216ae
+Page 2: 2026-12-17T20:36:34.350Z to 2026-12-17T20:36:34.743Z, HTTP 200, SHA-256 0c6626e84822c388e76a5414a3e375891ee97461350127ce1a44d0b9ae0bc676
+Page 3: 2026-12-17T20:36:34.749Z to 2026-12-17T20:36:35.072Z, HTTP 200, SHA-256 1279454bb54182a0d5fa45b55e7858259e124d45b94e389f9d1e38c22fbe547d
+Private snapshot SHA-256 (uncompressed): 015e4ef303002c1f2f9b9ed9e82ab654a2a9706500ca5a9c86323f1bd5a47bfa
