@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 161906785_FOLLOW_ivankatrump_eglyman_c5d24af5d4b3.txt
+Original SHA-256: 82c6edbe74728074aed3732dcfb9822b55e8b829b787767d42b9fa86fbac124b
+Change: FOLLOW @ivankatrump (ID 52544275) -> @eglyman (ID 2832896673)
+Original observation (UTC): 2026-12-17T16:19:06.785Z
+Verified at (UTC): 2026-12-17T16:49:14.601Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-17T16:19:10.037Z
+Profile response SHA-256: e39b00ee07c5a58bc1e1cc5bfd26a19bdd1fc3cc3dd1b6f38f676bcdd1220412
+Latest visible post (UTC): 2026-12-16T22:42:32Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1830
+GET https://api.twitter.com/2/users/52544275/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T16:49:13.859Z to 2026-12-17T16:49:14.265Z, HTTP 200, SHA-256 d16cc6fb6b0fdb43551d569474cd02fed9fdf9fa1889a704a96af2c80ce5aea7
+Page 2: 2026-12-17T16:49:14.267Z to 2026-12-17T16:49:14.601Z, HTTP 200, SHA-256 09a62466e179af897c3dd63f26fe84c7a90b46fad1bc2399aa5ce83d76d4b650
+Private snapshot SHA-256 (uncompressed): 4be68718d24486ae56bd8d4b86422af7028bf9cce2918247a9980468b1b08279
