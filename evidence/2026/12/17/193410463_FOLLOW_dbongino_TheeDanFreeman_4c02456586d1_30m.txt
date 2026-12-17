@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 193410463_FOLLOW_dbongino_TheeDanFreeman_4c02456586d1.txt
+Original SHA-256: 65ef7783827287820522ce42594b4238eea53ef2cdad4ad338b152ffc3a7159f
+Change: FOLLOW @dbongino (ID 232901331) -> @TheeDanFreeman (ID 1713119503)
+Original observation (UTC): 2026-12-17T19:34:10.463Z
+Verified at (UTC): 2026-12-17T20:04:13.732Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-17T19:34:11.418Z
+Profile response SHA-256: 9c3a719b0551c28831bcf8f3850a4007b6d6db704c251c3c707971f952561a30
+Latest visible post (UTC): 2026-12-17T18:39:13Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2753
+GET https://api.twitter.com/2/users/232901331/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-17T20:04:11.847Z to 2026-12-17T20:04:12.336Z, HTTP 200, SHA-256 318016f721512138d68608c1c153f51ab507cc35b8005d5757f5582865866642
+Page 2: 2026-12-17T20:04:12.339Z to 2026-12-17T20:04:13.241Z, HTTP 200, SHA-256 4c14c7288ac3d26d39f9d450d0feb1bcaaea4a55df001ec93501361564c5ffd6
+Page 3: 2026-12-17T20:04:13.247Z to 2026-12-17T20:04:13.732Z, HTTP 200, SHA-256 c13986091193eef9d11e0f3874630910c58c7a00514807cca4e442ce74a12c40
+Private snapshot SHA-256 (uncompressed): 71e28a80842c57d7b26b3d7304396af5909880a8cc60ad386d9f142759952e84
