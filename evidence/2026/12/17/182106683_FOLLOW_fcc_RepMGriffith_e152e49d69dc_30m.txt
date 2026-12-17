@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 182106683_FOLLOW_fcc_RepMGriffith_e152e49d69dc.txt
+Original SHA-256: 00ad82b47c598401af6e06b03001d75160a0bdc9c59bf8e71db83001535af31e
+Change: FOLLOW @fcc (ID 66369206) -> @RepMGriffith (ID 234057152)
+Original observation (UTC): 2026-12-17T18:21:06.683Z
+Verified at (UTC): 2026-12-17T18:51:10.121Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-17T18:21:12.048Z
+Profile response SHA-256: 33ab7e28296bf558231f9de96ee8cb066b47bb311df483161777c004cd12e077
+Latest visible post (UTC): 2026-12-17T15:11:02Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 297
+GET https://api.twitter.com/2/users/66369206/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T18:51:09.850Z to 2026-12-17T18:51:10.121Z, HTTP 200, SHA-256 3eed9c888ba2e3de1db9dd556bb3b96b3d593ae553d6e48ceb57a92db3379a4c
+Private snapshot SHA-256 (uncompressed): b2ed131ff243c48dfbdd520253a01675159e8929519f364682a48d784007278e
