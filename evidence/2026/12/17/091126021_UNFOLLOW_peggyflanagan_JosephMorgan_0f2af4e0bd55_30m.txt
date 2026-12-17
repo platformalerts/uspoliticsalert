@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 091126021_UNFOLLOW_peggyflanagan_JosephMorgan_0f2af4e0bd55.txt
+Original SHA-256: 3afe40afcc1b9b25fe9f5950d2db276e44474bd1eb068a07074e693498340607
+Change: UNFOLLOW @peggyflanagan (ID 15059667) -> @JosephMorgan (ID 265554862)
+Original observation (UTC): 2026-12-17T09:11:26.021Z
+Verified at (UTC): 2026-12-17T09:41:34.646Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-17T09:11:32.162Z
+Profile response SHA-256: 7f538af8c3abfea5c6950936de83e706bfc2339ed2a7e7601cf646e9bd6e96b3
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 3991
+GET https://api.twitter.com/2/users/15059667/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-17T09:41:32.847Z to 2026-12-17T09:41:33.236Z, HTTP 200, SHA-256 0565b8f164b3894cdfae82a249e3f52cf40d05066d9ec258c2d0bf98f3838d9c
+Page 2: 2026-12-17T09:41:33.239Z to 2026-12-17T09:41:33.812Z, HTTP 200, SHA-256 5c3e87c24b7ae11b7bcc43c09aee5c6250888aebd718a2aec66675d6ab9c60f1
+Page 3: 2026-12-17T09:41:33.818Z to 2026-12-17T09:41:34.183Z, HTTP 200, SHA-256 a269e5d741fbc89a515bf5dda1f6083c83b6dbb878b8db0291684eb657bc3143
+Page 4: 2026-12-17T09:41:34.187Z to 2026-12-17T09:41:34.646Z, HTTP 200, SHA-256 57ecde250a36bcdd77b00e1c35bc9d413c8cb6c9d14dfe853b736e39487e7255
+Private snapshot SHA-256 (uncompressed): 4009f3c7243d8a7bd9def418237bd6db9487dc7d2507307d8c115797fae25b80
