@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 204714316_UNFOLLOW_hawleymo_menjartin_4b5298282104.txt
+Original SHA-256: 793ad92b9c8e9364217ac434b116b61ef03c5c16efe5fecf4215553fa4e5789a
+Change: UNFOLLOW @hawleymo (ID 2352629311) -> @menjartin (ID 132169603)
+Original observation (UTC): 2026-12-17T20:47:14.316Z
+Verified at (UTC): 2026-12-17T21:17:15.218Z
+Elapsed seconds: 1801
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-17T20:47:17.072Z
+Profile response SHA-256: 281fd635261bef2c39d419636d39a81f37a01e3aeb08b54a17cf508b49ed9c01
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 950
+GET https://api.twitter.com/2/users/2352629311/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T21:17:14.856Z to 2026-12-17T21:17:15.218Z, HTTP 200, SHA-256 bdbdb0fc4ec9e6bfce54f1e9ff2699901763b89402834a47de5a7d860afbf49a
+Private snapshot SHA-256 (uncompressed): 4a1de82d082588bc6e46744c35b391539da028e9ece8e649fd6c66c382da84fb
