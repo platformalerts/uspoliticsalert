@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 185711619_UNFOLLOW_dcpolicedept_BrianneKNadeau_9b4a476eda34
+Change: UNFOLLOW (inferred from account IDs)
+Source: @dcpolicedept (ID 285198536) https://x.com/dcpolicedept
+Target: @BrianneKNadeau (ID 56490073) https://x.com/BrianneKNadeau
+X account fields (JSON extract): {"id":"56490073","name":"Brianne K. Nadeau","username":"BrianneKNadeau"}
+Observed at (UTC): 2026-12-17T18:57:11.619Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 474
+GET https://api.twitter.com/2/users/285198536/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T15:39:22.794Z to 2026-12-17T15:39:23.113Z, HTTP 200, SHA-256 22867e47bb2754da649fa41b87dfd67e1821e814a2ebc31176c3298b3b1c53b9
+Private snapshot SHA-256 (uncompressed): 055c72388cb0f5d1a590f391433893ed49f99d3aadb6fd5eff08eba1f4145eaa
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 473
+GET https://api.twitter.com/2/users/285198536/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T18:57:11.335Z to 2026-12-17T18:57:11.619Z, HTTP 200, SHA-256 806426ec15acf41498e18a8fd6cb205277dfecd34169c5553997ca930cb30602
+Private snapshot SHA-256 (uncompressed): 2724361797e1ddeab609e2e15140c79294ffe0f4eedbcde2fa339d584649f335
