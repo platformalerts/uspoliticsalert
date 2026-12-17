@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 040920009_FOLLOW_adl_SuhagAShukla_ebc45afb91d6.txt
+Original SHA-256: ad9419ea4cda15f3af4bc5c9429bb88122f7ef3f09d2e39c1b0315febdc51105
+Change: FOLLOW @adl (ID 19670226) -> @SuhagAShukla (ID 2262181718)
+Original observation (UTC): 2026-12-17T04:09:20.009Z
+Verified at (UTC): 2026-12-17T04:39:25.274Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-17T04:09:31.247Z
+Profile response SHA-256: 26abc024f2e2cebc6e7a9cb54512bd3d22015bfc9ca550244125daa08ef4cfa0
+Latest visible post (UTC): 2026-12-16T10:47:50Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 3822
+GET https://api.twitter.com/2/users/19670226/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-17T04:39:23.858Z to 2026-12-17T04:39:24.217Z, HTTP 200, SHA-256 2efa4d6e9cfb72a11a1e15a542eee2efc326fec57e6412730f18bee96b93bff9
+Page 2: 2026-12-17T04:39:24.219Z to 2026-12-17T04:39:24.585Z, HTTP 200, SHA-256 cf112dbfd03c14e46f6f85def6c3bfa10762fe585e8a56b033a1aac8beac04c6
+Page 3: 2026-12-17T04:39:24.592Z to 2026-12-17T04:39:24.929Z, HTTP 200, SHA-256 2e42cf9cd20c6d610cdb669642ac67dfe1ecf39fae6a6c826d0359e43ba67938
+Page 4: 2026-12-17T04:39:24.932Z to 2026-12-17T04:39:25.274Z, HTTP 200, SHA-256 f5657e95e4a74bce63abe048398a3e9ce5a9e532d5647b55a37d9bfdb861b22f
+Private snapshot SHA-256 (uncompressed): f9c165334d23bb3c27f5525d085dd4056e58d624dc9c21ddb80d5f88e59da63e
