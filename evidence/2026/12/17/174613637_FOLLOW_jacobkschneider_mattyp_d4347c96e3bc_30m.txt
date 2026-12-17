@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 174613637_FOLLOW_jacobkschneider_mattyp_d4347c96e3bc.txt
+Original SHA-256: b3246a39869e905555e50bad4ee4bff0505ff09e349934b6ce322cab6307d1d2
+Change: FOLLOW @jacobkschneider (ID 18501983) -> @mattyp (ID 1518984544421965824)
+Original observation (UTC): 2026-12-17T17:46:13.637Z
+Verified at (UTC): 2026-12-17T18:16:18.886Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-17T17:46:15.076Z
+Profile response SHA-256: adcf90d3bfe1253f7934ee4fe27934b9e8ce25b0c3ab6c938ee7a0b59af2c310
+Latest visible post (UTC): 2026-12-17T16:25:43Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4063
+GET https://api.twitter.com/2/users/18501983/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-17T18:16:17.077Z to 2026-12-17T18:16:17.459Z, HTTP 200, SHA-256 b93c08543b937aa70bc1b7bc81580e97efd5abaa9e59ea20ecbf738b0cc5be26
+Page 2: 2026-12-17T18:16:17.461Z to 2026-12-17T18:16:17.817Z, HTTP 200, SHA-256 76bc84f71dafdcc9924aec2644c5ef1972e8893cbca0b30a25e3d6a33d8c653b
+Page 3: 2026-12-17T18:16:17.821Z to 2026-12-17T18:16:18.253Z, HTTP 200, SHA-256 f20b7f2dca2ccc61830e08baf4790f9542592bca86f38c6a3d761537b0e8f478
+Page 4: 2026-12-17T18:16:18.255Z to 2026-12-17T18:16:18.650Z, HTTP 200, SHA-256 3cb3b8c7135b029982e4d351eab33a53e4f5e50393ffd60acc241233a8cf2c2a
+Page 5: 2026-12-17T18:16:18.653Z to 2026-12-17T18:16:18.886Z, HTTP 200, SHA-256 feb400fb72675b631b7c1b499fee527d81a0167df3f0723a2d785ab7e1bc85c3
+Private snapshot SHA-256 (uncompressed): c10819a56a4aba0435b56ddefaf1665a994208b35b206855ef94a6c729dfcf57
