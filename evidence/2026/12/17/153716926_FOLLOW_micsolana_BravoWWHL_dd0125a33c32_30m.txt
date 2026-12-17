@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 153716926_FOLLOW_micsolana_BravoWWHL_dd0125a33c32.txt
+Original SHA-256: 95ec1154e96d09a3dc05bcd00bb30e35a880c10ea05d23e00c83cc5a964eab23
+Change: FOLLOW @micsolana (ID 18989355) -> @BravoWWHL (ID 251164136)
+Original observation (UTC): 2026-12-17T15:37:16.926Z
+Verified at (UTC): 2026-12-17T16:07:25.064Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-17T15:37:26.850Z
+Profile response SHA-256: 92e0d177329ec4e0d883278e644caa1ef03cd6f0d57e6858abb5ea7bb369ef4f
+Latest visible post (UTC): 2026-12-17T03:44:23Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1548
+GET https://api.twitter.com/2/users/18989355/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T16:07:24.103Z to 2026-12-17T16:07:24.619Z, HTTP 200, SHA-256 ebdc89acab93a24d8bb2201206b1f5b118d7445b3d04fdcaa00cf2d89c5e46b7
+Page 2: 2026-12-17T16:07:24.621Z to 2026-12-17T16:07:25.064Z, HTTP 200, SHA-256 a7ecefe2a70a80cbc0bca2e5c4c74ca172bfef6e23e0804070b7a7e7a577516c
+Private snapshot SHA-256 (uncompressed): 02ec5c6189bc7cb8b08ab46a3bccc4fdec54630be0e137caedaebb9b911744e9
