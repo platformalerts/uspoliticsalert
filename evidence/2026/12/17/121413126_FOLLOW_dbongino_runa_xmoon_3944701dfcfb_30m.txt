@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 121413126_FOLLOW_dbongino_runa_xmoon_3944701dfcfb.txt
+Original SHA-256: e2e8afc323656a50fde0b6ea5111044f517a4abb43b9eaeb8a183eff2e11b905
+Change: FOLLOW @dbongino (ID 232901331) -> @runa_xmoon (ID 1811087339915030528)
+Original observation (UTC): 2026-12-17T12:14:13.126Z
+Verified at (UTC): 2026-12-17T12:44:25.083Z
+Elapsed seconds: 1812
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-17T12:14:21.799Z
+Profile response SHA-256: 2d7a5b26691153982f4c0d4a3c604ee788324713b3abc0367c88cc8d999b1ac0
+Latest visible post (UTC): 2026-12-17T10:03:00Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2750
+GET https://api.twitter.com/2/users/232901331/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-17T12:44:23.844Z to 2026-12-17T12:44:24.206Z, HTTP 200, SHA-256 044fa5b871d6852b38272c48884b321864c3f28c7e444c151fc3cd9782def7c3
+Page 2: 2026-12-17T12:44:24.209Z to 2026-12-17T12:44:24.700Z, HTTP 200, SHA-256 7a9cccc867b71bc6cbfeaffa0f22d12546f7a8349f7373662c80d8000eb5c288
+Page 3: 2026-12-17T12:44:24.704Z to 2026-12-17T12:44:25.083Z, HTTP 200, SHA-256 6d26e0a43054b23a98fb4aa26dec65dbc5a91166b24106032919cbf6afc3a8e2
+Private snapshot SHA-256 (uncompressed): f75e58c0b14e7780fcd3e3c6701dd2234aa73b021f89824e207b7aa471dc0c77
