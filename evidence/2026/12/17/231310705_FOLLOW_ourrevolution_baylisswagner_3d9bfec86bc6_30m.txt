@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 231310705_FOLLOW_ourrevolution_baylisswagner_3d9bfec86bc6.txt
+Original SHA-256: 10dd75d601967513aa497b26105e5b040287e06ef61ca6231f3e21de88b21f33
+Change: FOLLOW @ourrevolution (ID 753623149929869312) -> @baylisswagner (ID 3154885623)
+Original observation (UTC): 2026-12-17T23:13:10.705Z
+Verified at (UTC): 2026-12-17T23:43:18.040Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-17T23:13:15.062Z
+Profile response SHA-256: b52c2939b03df219121aae9ba363f5d543a912056fc2353aa6bdf9b5f6f9f1d1
+Latest visible post (UTC): 2026-12-17T22:46:54Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2761
+GET https://api.twitter.com/2/users/753623149929869312/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-17T23:43:16.843Z to 2026-12-17T23:43:17.246Z, HTTP 200, SHA-256 e53b650eadc0621f84d24cad13a06e092c4b9f509a0ba06d1a083977bd9bad8b
+Page 2: 2026-12-17T23:43:17.249Z to 2026-12-17T23:43:17.647Z, HTTP 200, SHA-256 00a69f2f0a533f98ad20011912cb450df10ea4b3a06cd39c08eb6db0bae58e58
+Page 3: 2026-12-17T23:43:17.651Z to 2026-12-17T23:43:18.040Z, HTTP 200, SHA-256 39055c0dddfb0865a9b229cff8712405f58e2935af22a1560154d3af2c5f9190
+Private snapshot SHA-256 (uncompressed): 1c761742ee00289fd071c8c0e7f3ae98b649e3bd0ba8b00b6ebcb78962066acc
