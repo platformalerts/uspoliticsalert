@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 060307864_FOLLOW_natemorris_RCPolitics_b1d8ff1bfc11
+Change: FOLLOW (inferred from account IDs)
+Source: @natemorris (ID 18659230) https://x.com/natemorris
+Target: @RCPolitics (ID 20094138) https://x.com/RCPolitics
+X account fields (JSON extract): {"id":"20094138","name":"RealClearPolitics","username":"RCPolitics"}
+Observed at (UTC): 2026-12-17T06:03:07.864Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1124
+GET https://api.twitter.com/2/users/18659230/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T01:26:26.809Z to 2026-12-17T01:26:27.363Z, HTTP 200, SHA-256 6f9f79ba6491533a9e94480e3ba4d2bfeecff0cf41e14723f773bb4a6f485db3
+Page 2: 2026-12-17T01:26:27.368Z to 2026-12-17T01:26:27.631Z, HTTP 200, SHA-256 7d08dc5a56791746c6e737dbbd41ef35689b470cd6fe5b0612865c1d1d0aea88
+Private snapshot SHA-256 (uncompressed): 507a830fa93f29369ece02c74c4b5121888fc11b39195cd7f747f5de9611b2f5
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1126
+GET https://api.twitter.com/2/users/18659230/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T06:03:07.194Z to 2026-12-17T06:03:07.618Z, HTTP 200, SHA-256 c36cb2055bbb194c3c9a076b61af58b12451cfb5b67dd34feb9db2ee3c2c0aa2
+Page 2: 2026-12-17T06:03:07.623Z to 2026-12-17T06:03:07.864Z, HTTP 200, SHA-256 aa394fe370b3087e1c28a32e8ee9e845154e4414eaa76fcc19edfd9de0a0fea2
+Private snapshot SHA-256 (uncompressed): 18058c405e0c29d45606b3f83407ba8bb79086eb3a647d40a57c7edfef6257da
