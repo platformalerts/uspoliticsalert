@@ -1,0 +1,30 @@
+Platform Alerts | X following list observation
+Evidence ID: 040920009_FOLLOW_adl_SuhagAShukla_ebc45afb91d6
+Change: FOLLOW (inferred from account IDs)
+Source: @adl (ID 19670226) https://x.com/adl
+Target: @SuhagAShukla (ID 2262181718) https://x.com/SuhagAShukla
+X account fields (JSON extract): {"id":"2262181718","name":"Suhag A. Shukla","username":"SuhagAShukla"}
+Observed at (UTC): 2026-12-17T04:09:20.009Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 3820
+GET https://api.twitter.com/2/users/19670226/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-16T18:11:04.218Z to 2026-12-16T18:11:04.779Z, HTTP 200, SHA-256 ff43377819fa6afa6780432dfe01d28415849d0f00a55c5685d525908b934adc
+Page 2: 2026-12-16T18:11:04.784Z to 2026-12-16T18:11:05.233Z, HTTP 200, SHA-256 73b6f8a521aa0aa474e81bffacf1cb93bc209a7ecb7baead6cf0905fa4158f65
+Page 3: 2026-12-16T18:11:05.238Z to 2026-12-16T18:11:05.740Z, HTTP 200, SHA-256 237c71f41fead2142d088d1d62b9d710ada694b0fe8e887566f7a790ad5dd263
+Page 4: 2026-12-16T18:11:05.742Z to 2026-12-16T18:11:06.157Z, HTTP 200, SHA-256 507200cef0ee0e2dc8492f3563f1d68ceb229b3ff3033720f54967589719f03d
+Private snapshot SHA-256 (uncompressed): f07785e4e3fe88d33afc9d12c20a8592d8279e56f85bbe07dc01fded48089f69
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 3822
+GET https://api.twitter.com/2/users/19670226/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-17T04:09:18.324Z to 2026-12-17T04:09:18.779Z, HTTP 200, SHA-256 2efa4d6e9cfb72a11a1e15a542eee2efc326fec57e6412730f18bee96b93bff9
+Page 2: 2026-12-17T04:09:18.782Z to 2026-12-17T04:09:19.210Z, HTTP 200, SHA-256 cf112dbfd03c14e46f6f85def6c3bfa10762fe585e8a56b033a1aac8beac04c6
+Page 3: 2026-12-17T04:09:19.215Z to 2026-12-17T04:09:19.632Z, HTTP 200, SHA-256 2e42cf9cd20c6d610cdb669642ac67dfe1ecf39fae6a6c826d0359e43ba67938
+Page 4: 2026-12-17T04:09:19.638Z to 2026-12-17T04:09:20.009Z, HTTP 200, SHA-256 f5657e95e4a74bce63abe048398a3e9ce5a9e532d5647b55a37d9bfdb861b22f
+Private snapshot SHA-256 (uncompressed): 5f7ec9db9ab8ec0defd526684eb84a3598cd1f5982b639f8ad5b621bbd3f1493
