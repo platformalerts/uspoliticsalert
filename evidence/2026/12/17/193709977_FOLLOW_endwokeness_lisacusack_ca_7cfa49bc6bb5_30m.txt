@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 193709977_FOLLOW_endwokeness_lisacusack_ca_7cfa49bc6bb5.txt
+Original SHA-256: e0bf415bfa258251a3a0f50128d7e9938ec640a4aed95bf513e74956a137e681
+Change: FOLLOW @endwokeness (ID 1552795969959636992) -> @lisacusack_ca (ID 1870693229810892800)
+Original observation (UTC): 2026-12-17T19:37:09.977Z
+Verified at (UTC): 2026-12-17T20:07:16.580Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-17T19:37:18.108Z
+Profile response SHA-256: e30c9bbb25b873587b79e23ec4ad8e570c12c400d39ff6e74fd108db18b5ec76
+Latest visible post (UTC): 2026-12-17T19:35:09Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1439
+GET https://api.twitter.com/2/users/1552795969959636992/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T20:07:15.866Z to 2026-12-17T20:07:16.265Z, HTTP 200, SHA-256 300db3a0d2e9d3c7d7cbe30a9f22a1e6aa44228fdcd37a0301f89b85f573d4ee
+Page 2: 2026-12-17T20:07:16.268Z to 2026-12-17T20:07:16.580Z, HTTP 200, SHA-256 4c40064f91ab117dbe69a3b0a1f3a4287541265e5c3a122db40f084872f93665
+Private snapshot SHA-256 (uncompressed): 908007484dc54814ade6d6a398d4260bea10a78cde0a0087e6bbb82097402776
