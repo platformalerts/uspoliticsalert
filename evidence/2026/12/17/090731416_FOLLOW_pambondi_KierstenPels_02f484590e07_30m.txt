@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 090731416_FOLLOW_pambondi_KierstenPels_02f484590e07.txt
+Original SHA-256: 0bf8ed1d9d42d720c3337ea5083d66edad3defa7878951d618a3e72b1a6db7c0
+Change: FOLLOW @pambondi (ID 93755660) -> @KierstenPels (ID 1266722695800127494)
+Original observation (UTC): 2026-12-17T09:07:31.416Z
+Verified at (UTC): 2026-12-17T09:37:37.154Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-17T09:07:33.405Z
+Profile response SHA-256: f7a342773ce9420704210ecf1113f5e7e38820661c4cb23f11fc084521f2b008
+Latest visible post (UTC): 2026-12-16T16:57:44Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 523
+GET https://api.twitter.com/2/users/93755660/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T09:37:36.857Z to 2026-12-17T09:37:37.154Z, HTTP 200, SHA-256 728c40f2bdc03691e48bfe00e00c877c3f42ac4575f75c1824c854e3e8e7ef5d
+Private snapshot SHA-256 (uncompressed): ad4908d1033113157b9011d5069eec3f468cfeea0859ce05ebcd3ea93fe82eda
