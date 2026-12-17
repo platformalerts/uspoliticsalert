@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 232623156_FOLLOW_sarahemcbride_IMontoyaInsists_1b4cf796df78.txt
+Original SHA-256: 56870d0cb3291ac49228cc3a70d4dae52d026cf65f3e398bd841e819f2157ae6
+Change: FOLLOW @sarahemcbride (ID 272191896) -> @IMontoyaInsists (ID 2383871725)
+Original observation (UTC): 2026-12-17T23:26:23.156Z
+Verified at (UTC): 2026-12-17T23:56:32.611Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-17T23:26:24.076Z
+Profile response SHA-256: c0b396fa58e94c21d46948818d6010274e8d29097285d5d143a3528e87e91d33
+Latest visible post (UTC): 2026-12-17T23:02:30Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 3914
+GET https://api.twitter.com/2/users/272191896/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-17T23:56:30.859Z to 2026-12-17T23:56:31.336Z, HTTP 200, SHA-256 3d6ccb7c2deb916217ef63f87fe26fffd300fba0f59561b142e40f10749bbc77
+Page 2: 2026-12-17T23:56:31.338Z to 2026-12-17T23:56:31.794Z, HTTP 200, SHA-256 e182fbaa7cd208306eb6ac7489928b095e2ae37f85db54a3e30b5546eb577ad0
+Page 3: 2026-12-17T23:56:31.799Z to 2026-12-17T23:56:32.207Z, HTTP 200, SHA-256 85c1d0235355be489afb17a3f882eed69e124134d85746a0a75e5abea36f582a
+Page 4: 2026-12-17T23:56:32.212Z to 2026-12-17T23:56:32.611Z, HTTP 200, SHA-256 049019a0741d94a67214396691f4d8b7e01d8fcdb3ed8d0900a8ffdaa71d5654
+Private snapshot SHA-256 (uncompressed): 9c557c41bfb7a0025215c27278ca73d81668f9807f4ab084b95fc7c2737248bc
