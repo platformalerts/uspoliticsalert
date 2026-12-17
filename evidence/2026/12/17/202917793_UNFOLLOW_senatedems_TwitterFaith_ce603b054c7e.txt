@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 202917793_UNFOLLOW_senatedems_TwitterFaith_ce603b054c7e
+Change: UNFOLLOW (inferred from account IDs)
+Source: @senatedems (ID 73238146) https://x.com/senatedems
+Target: @TwitterFaith (ID 414869890) https://x.com/TwitterFaith
+X account fields (JSON extract): {"id":"414869890","name":"Twitter Faith","username":"TwitterFaith"}
+Observed at (UTC): 2026-12-17T20:29:17.793Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1986
+GET https://api.twitter.com/2/users/73238146/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T17:25:09.447Z to 2026-12-17T17:25:09.880Z, HTTP 200, SHA-256 09ecc1edd2525dedadb44c4a98e9d475de05ab8cdfc2f5eb1849b858c8786490
+Page 2: 2026-12-17T17:25:09.883Z to 2026-12-17T17:25:10.317Z, HTTP 200, SHA-256 e9bbea0bee8447a718e33bf739dabc2ca9f2732fde6f51c3cac48ea3e53fe5cb
+Private snapshot SHA-256 (uncompressed): d084557faae5095a5bb3dbd4874005f1f36f3316af0b0897a4fbfd458eda87bd
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1985
+GET https://api.twitter.com/2/users/73238146/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T20:29:17.024Z to 2026-12-17T20:29:17.397Z, HTTP 200, SHA-256 0774808e3e47067b76255021382e28126a38f9fa4956bc5fbe878f49a2bf735f
+Page 2: 2026-12-17T20:29:17.400Z to 2026-12-17T20:29:17.793Z, HTTP 200, SHA-256 92c3946ceb71f2e3ab87584b26fc14c0ee0e5bbe7aed308cd94c1d8036e1ae9b
+Private snapshot SHA-256 (uncompressed): f1ec32fb33303e09c31bb21cc9cb89396f55ac35878fe1d66974adb9eb24f579
