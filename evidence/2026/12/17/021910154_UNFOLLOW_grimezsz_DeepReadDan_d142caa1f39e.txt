@@ -1,0 +1,30 @@
+Platform Alerts | X following list observation
+Evidence ID: 021910154_UNFOLLOW_grimezsz_DeepReadDan_d142caa1f39e
+Change: UNFOLLOW (inferred from account IDs)
+Source: @grimezsz (ID 276540738) https://x.com/grimezsz
+Target: @DeepReadDan (ID 1465094099502088193) https://x.com/DeepReadDan
+X account fields (JSON extract): {"id":"1465094099502088193","name":"Deep Read Dan","username":"DeepReadDan"}
+Observed at (UTC): 2026-12-17T02:19:10.154Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 3849
+GET https://api.twitter.com/2/users/276540738/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-16T20:32:09.659Z to 2026-12-16T20:32:10.042Z, HTTP 200, SHA-256 a47969cd14d4cd6d706e50c2fd2cea762bcdccc6d29e60c0dae940eb75a3310c
+Page 2: 2026-12-16T20:32:10.049Z to 2026-12-16T20:32:10.602Z, HTTP 200, SHA-256 13a732290b6e3ba05f7f55ef2b408efd96dd326e1ec2322832315cfe95bb36cf
+Page 3: 2026-12-16T20:32:10.608Z to 2026-12-16T20:32:11.030Z, HTTP 200, SHA-256 c723a64916767977c0176d2eaa5c0d16af7a3350da1c2723ff1c29b58afac032
+Page 4: 2026-12-16T20:32:11.038Z to 2026-12-16T20:32:11.443Z, HTTP 200, SHA-256 9c6a5bf3991fd6f2e19bc744776ac46840648889d2f9e66e7e1fd065586b61f9
+Private snapshot SHA-256 (uncompressed): 5c962c838975d6d275f35cc2b532ef1e83c19eabc97d20cd37b3d4ec9607db03
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 3848
+GET https://api.twitter.com/2/users/276540738/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-17T02:19:08.479Z to 2026-12-17T02:19:08.951Z, HTTP 200, SHA-256 a47969cd14d4cd6d706e50c2fd2cea762bcdccc6d29e60c0dae940eb75a3310c
+Page 2: 2026-12-17T02:19:08.957Z to 2026-12-17T02:19:09.440Z, HTTP 200, SHA-256 7f5bdddefc8e262ba684239c5e13318b28ecdffba596a70b5f879c6ea820fc6d
+Page 3: 2026-12-17T02:19:09.445Z to 2026-12-17T02:19:09.801Z, HTTP 200, SHA-256 a8da6b73211990f8d6f6f7abf7f89f75dfa1feee06c8d64ee23bdbc76c0888fa
+Page 4: 2026-12-17T02:19:09.808Z to 2026-12-17T02:19:10.154Z, HTTP 200, SHA-256 fca1b37f16adc671d69900d8ed9c8580ed1d0151733771074c07841092b100e1
+Private snapshot SHA-256 (uncompressed): bb81d23513ef16a3d17ea5fb3b32bde6752dc7ee595b12d098f8d30e31f19054
