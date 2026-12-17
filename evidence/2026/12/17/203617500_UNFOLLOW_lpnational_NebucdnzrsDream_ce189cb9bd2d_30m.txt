@@ -1,0 +1,29 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 203617500_UNFOLLOW_lpnational_NebucdnzrsDream_ce189cb9bd2d.txt
+Original SHA-256: 1c722cba1b5693c6c908433f665f035a1273938597dd129e658abee27476e273
+Change: UNFOLLOW @lpnational (ID 31464977) -> @NebucdnzrsDream (ID 1776789844129206272)
+Original observation (UTC): 2026-12-17T20:36:17.500Z
+Verified at (UTC): 2026-12-17T21:06:27.844Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-17T20:36:23.037Z
+Profile response SHA-256: a7b9a51bf423e3dc046e2f5e23b8d07f23bf7d4f07723742d95288646cf0d7ba
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 6678
+GET https://api.twitter.com/2/users/31464977/following?max_results=1000
+Pages: 7 (no further token)
+Page 1: 2026-12-17T21:06:24.579Z to 2026-12-17T21:06:24.991Z, HTTP 200, SHA-256 3987698c43cf717525a6c718e609f827b33c42e57e659b1556756133d236a896
+Page 2: 2026-12-17T21:06:24.997Z to 2026-12-17T21:06:25.631Z, HTTP 200, SHA-256 ad0d4031762e8501c52621bf04c196f28a8982826c036d4285e99677b81d5a6d
+Page 3: 2026-12-17T21:06:25.639Z to 2026-12-17T21:06:26.021Z, HTTP 200, SHA-256 e62ab1e09aa06282678e61dcf7dfe867d1f902e0a354c7150fc03024ed4233ba
+Page 4: 2026-12-17T21:06:26.030Z to 2026-12-17T21:06:26.438Z, HTTP 200, SHA-256 61e2fe167d3634c22834b37e7ff0e8e7c2f9837509b5b5c60a19ba3488b87424
+Page 5: 2026-12-17T21:06:26.446Z to 2026-12-17T21:06:26.894Z, HTTP 200, SHA-256 23aa2cedb8e0f5f587637a9ac7a94d6e5b01c28910cfad720120555f7f381fa0
+Page 6: 2026-12-17T21:06:26.903Z to 2026-12-17T21:06:27.443Z, HTTP 200, SHA-256 ff7369f781db5045dcbc8d6cf01280077ea5239d45d6dd63bb4741d517348a71
+Page 7: 2026-12-17T21:06:27.454Z to 2026-12-17T21:06:27.844Z, HTTP 200, SHA-256 5178fc0c37ef88eb07a91c152b5bc1e7c68b0825c4e6d1924912bb54aa1f4699
+Private snapshot SHA-256 (uncompressed): f56a538684d4a34be593608ef5759efdb67c82d82360fe1b03ee3661dee289c6
