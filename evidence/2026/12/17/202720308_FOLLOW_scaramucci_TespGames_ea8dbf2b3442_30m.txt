@@ -1,0 +1,29 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 202720308_FOLLOW_scaramucci_TespGames_ea8dbf2b3442.txt
+Original SHA-256: 750cac3c176e269d8ac137b5831728df3e0e023f932ca6e211e4328d4782ebd8
+Change: FOLLOW @scaramucci (ID 24578794) -> @TespGames (ID 850132971483013121)
+Original observation (UTC): 2026-12-17T20:27:20.308Z
+Verified at (UTC): 2026-12-17T20:57:22.975Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: reactivated?
+Checked at (UTC): 2026-12-17T20:27:25.202Z
+Profile response SHA-256: 0bab2340a6dc4f14c3ba44ff47899f79ba24d846e22ed55af9a64476f4e1b517
+Latest visible post (UTC): 2018-05-15T16:10:13Z
+Post date derived from the most recent post ID returned by X.
+Possible reactivation only. No visible post in over 180 days does not establish reactivation.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4186
+GET https://api.twitter.com/2/users/24578794/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-17T20:57:20.853Z to 2026-12-17T20:57:21.283Z, HTTP 200, SHA-256 8d17e1854b8fda0ee302f67b4d0ec2c2ef9eca01937f7a62af6c2ff2c18ddfd2
+Page 2: 2026-12-17T20:57:21.285Z to 2026-12-17T20:57:21.914Z, HTTP 200, SHA-256 d20a4c6d459c01d6d279dc2c9ba653893fa030dd10390e28e0224b56805806f6
+Page 3: 2026-12-17T20:57:21.921Z to 2026-12-17T20:57:22.286Z, HTTP 200, SHA-256 a9de8ad967231a2aba01b095e3f5b2da78dd96d948d363ed1d486e741f1e6310
+Page 4: 2026-12-17T20:57:22.291Z to 2026-12-17T20:57:22.694Z, HTTP 200, SHA-256 c68f19319e743c972971d1b76653107325859d9ce5daa8c4acc4016e60e62b20
+Page 5: 2026-12-17T20:57:22.699Z to 2026-12-17T20:57:22.975Z, HTTP 200, SHA-256 43ac3b642ac6963119f78fcdc1555f5a80ed9cb49698bd8a4e5fab3abc86e73b
+Private snapshot SHA-256 (uncompressed): 18daca05c6e52b56a76b936a05a956b01fc2104f1ec62e89e35f37f57a1b364d
