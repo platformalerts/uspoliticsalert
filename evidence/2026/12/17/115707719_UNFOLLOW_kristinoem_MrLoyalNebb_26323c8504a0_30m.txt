@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 115707719_UNFOLLOW_kristinoem_MrLoyalNebb_26323c8504a0.txt
+Original SHA-256: 1db4f53fe3c5355bc8fd573ba6df31459aa9b3e334212c8ffa65a23099a1492e
+Change: UNFOLLOW @kristinoem (ID 114388293) -> @MrLoyalNebb (ID 170823197)
+Original observation (UTC): 2026-12-17T11:57:07.719Z
+Verified at (UTC): 2026-12-17T12:27:13.174Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: suspended
+Checked at (UTC): 2026-12-17T11:57:13.029Z
+Profile response SHA-256: 238026dbe39105c01de15d324d9985bf118a8d2361a3850de4a75cb0fc9fe04a
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2923
+GET https://api.twitter.com/2/users/114388293/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-17T12:27:11.843Z to 2026-12-17T12:27:12.353Z, HTTP 200, SHA-256 9799721c5a1281cd349796c5742f270f7fa1fe9006e5083329b5f4756ea456df
+Page 2: 2026-12-17T12:27:12.356Z to 2026-12-17T12:27:12.755Z, HTTP 200, SHA-256 7e583aedc21e427ce455741bdc0ba7e0befbca2a688d90c871c4245b8ea2e13f
+Page 3: 2026-12-17T12:27:12.760Z to 2026-12-17T12:27:13.174Z, HTTP 200, SHA-256 e31363c4491f4669247376784e30a230054c52ff91f939eb7b2ca0e0ca7973ce
+Private snapshot SHA-256 (uncompressed): 806c26d264ff53778d685fc1d8160534155a8a60a051b99dc9800d7adc677967
