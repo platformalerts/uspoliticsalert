@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 052450447_FOLLOW_benshapiro_kwelkernbc_f20dae4906a1.txt
+Original SHA-256: 49114416c96d51a91a19127209d41be708b81a5671586e8dbe3dce34c8c94179
+Change: FOLLOW @benshapiro (ID 17995040) -> @kwelkernbc (ID 297532865)
+Original observation (UTC): 2026-12-17T05:24:50.447Z
+Verified at (UTC): 2026-12-17T05:54:56.157Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-17T05:24:57.211Z
+Profile response SHA-256: 68ce2907c8a4ed4abe4b199531ccab81519300a9402f506fc0a4604a5f4acf52
+Latest visible post (UTC): 2026-12-16T23:36:56Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 551
+GET https://api.twitter.com/2/users/17995040/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T05:54:55.872Z to 2026-12-17T05:54:56.157Z, HTTP 200, SHA-256 7fc4539ee34b01a021cb17292d0b76a3de7d2db6711eeb54da4c7d54b106a2d3
+Private snapshot SHA-256 (uncompressed): e2791d6fc01c4b1fe27fbe37d46cca3e7c90be45a212a4f8ae6a8579bd9081d6
