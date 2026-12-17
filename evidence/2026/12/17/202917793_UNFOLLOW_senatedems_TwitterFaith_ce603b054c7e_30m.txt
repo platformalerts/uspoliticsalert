@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 202917793_UNFOLLOW_senatedems_TwitterFaith_ce603b054c7e.txt
+Original SHA-256: 441a7d76d918cc302ac4333885ad8e1d61359c88a962f42f8f5c82cbe830561f
+Change: UNFOLLOW @senatedems (ID 73238146) -> @TwitterFaith (ID 414869890)
+Original observation (UTC): 2026-12-17T20:29:17.793Z
+Verified at (UTC): 2026-12-17T20:59:23.876Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-17T20:29:26.107Z
+Profile response SHA-256: 007941ba8f648601d98ca1d0546601a8683251991cdf066ade1d17ca4fdb71f6
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1985
+GET https://api.twitter.com/2/users/73238146/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T20:59:22.855Z to 2026-12-17T20:59:23.351Z, HTTP 200, SHA-256 0774808e3e47067b76255021382e28126a38f9fa4956bc5fbe878f49a2bf735f
+Page 2: 2026-12-17T20:59:23.354Z to 2026-12-17T20:59:23.876Z, HTTP 200, SHA-256 92c3946ceb71f2e3ab87584b26fc14c0ee0e5bbe7aed308cd94c1d8036e1ae9b
+Private snapshot SHA-256 (uncompressed): f0572bb69ebc0c18514fb1094f142c2a820781250537ef644c79fda8689db059
