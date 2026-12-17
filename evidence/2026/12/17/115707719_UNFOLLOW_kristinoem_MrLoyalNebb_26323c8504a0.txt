@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 115707719_UNFOLLOW_kristinoem_MrLoyalNebb_26323c8504a0
+Change: UNFOLLOW (inferred from account IDs)
+Source: @kristinoem (ID 114388293) https://x.com/kristinoem
+Target: @MrLoyalNebb (ID 170823197) https://x.com/MrLoyalNebb
+X account fields (JSON extract): {"id":"170823197","name":"Fritz💕💕","username":"MrLoyalNebb"}
+Observed at (UTC): 2026-12-17T11:57:07.719Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2924
+GET https://api.twitter.com/2/users/114388293/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-16T11:20:10.936Z to 2026-12-16T11:20:11.548Z, HTTP 200, SHA-256 9799721c5a1281cd349796c5742f270f7fa1fe9006e5083329b5f4756ea456df
+Page 2: 2026-12-16T11:20:11.556Z to 2026-12-16T11:20:11.902Z, HTTP 200, SHA-256 7e583aedc21e427ce455741bdc0ba7e0befbca2a688d90c871c4245b8ea2e13f
+Page 3: 2026-12-16T11:20:11.907Z to 2026-12-16T11:20:12.384Z, HTTP 200, SHA-256 2de7e275127a403fb7c6e16b6ac0a3018fdda139b5481d7d4ba6fd890ed0ce12
+Private snapshot SHA-256 (uncompressed): 3144f50cb637fe80ef556b755798657298016d91baac505d5b93f56770c0b859
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2923
+GET https://api.twitter.com/2/users/114388293/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-17T11:57:06.418Z to 2026-12-17T11:57:06.862Z, HTTP 200, SHA-256 9799721c5a1281cd349796c5742f270f7fa1fe9006e5083329b5f4756ea456df
+Page 2: 2026-12-17T11:57:06.868Z to 2026-12-17T11:57:07.321Z, HTTP 200, SHA-256 7e583aedc21e427ce455741bdc0ba7e0befbca2a688d90c871c4245b8ea2e13f
+Page 3: 2026-12-17T11:57:07.326Z to 2026-12-17T11:57:07.719Z, HTTP 200, SHA-256 e31363c4491f4669247376784e30a230054c52ff91f939eb7b2ca0e0ca7973ce
+Private snapshot SHA-256 (uncompressed): f9459155363ec4924acc9f8161e75d23f34fde933c226c7cce54f21aa0bc2d4e
