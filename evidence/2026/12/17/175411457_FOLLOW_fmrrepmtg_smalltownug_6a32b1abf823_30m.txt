@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 175411457_FOLLOW_fmrrepmtg_smalltownug_6a32b1abf823.txt
+Original SHA-256: aa053f8d8319f4fb0ab734a4abbf729328ae3ec1a7d3be64f7bbaffbfbf3f117
+Change: FOLLOW @fmrrepmtg (ID 1344356576786866176) -> @smalltownug (ID 1518813147834064897)
+Original observation (UTC): 2026-12-17T17:54:11.457Z
+Verified at (UTC): 2026-12-17T18:24:17.488Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-17T17:54:19.523Z
+Profile response SHA-256: 769a8a7f4a4a0251a8b6c58dc5aa93f9eca2f615ce4d3beed333c901388051d2
+Latest visible post (UTC): 2026-12-17T16:17:49Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1022
+GET https://api.twitter.com/2/users/1344356576786866176/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T18:24:16.855Z to 2026-12-17T18:24:17.219Z, HTTP 200, SHA-256 91927e9f669c1da01abf5e4c34499383f81e2bcce7d02c8134bdb63c1485429a
+Page 2: 2026-12-17T18:24:17.222Z to 2026-12-17T18:24:17.488Z, HTTP 200, SHA-256 c72cae7e93682c9e2f52ca9124be45bdacc4c2c287edd3f262864f824ebf50b4
+Private snapshot SHA-256 (uncompressed): 7ec9a38d722dcab4497176607aacdad1a8a5a46cbd1448fe1602e80bc6d47d01
