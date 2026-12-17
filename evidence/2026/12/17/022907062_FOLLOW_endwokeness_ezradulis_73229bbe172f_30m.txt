@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 022907062_FOLLOW_endwokeness_ezradulis_73229bbe172f.txt
+Original SHA-256: 15060e32fb16a862b2113e4606240fad33241a5198bdc4ac2aae2bdeafba49a2
+Change: FOLLOW @endwokeness (ID 1552795969959636992) -> @ezradulis (ID 164467866)
+Original observation (UTC): 2026-12-17T02:29:07.062Z
+Verified at (UTC): 2026-12-17T02:59:13.603Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-17T02:29:17.293Z
+Profile response SHA-256: 22f005a812ef2572a2c42bd2895208826fd3f3676a4ce04825b82d4e30114461
+Latest visible post (UTC): 2026-12-16T22:48:38Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1438
+GET https://api.twitter.com/2/users/1552795969959636992/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T02:59:12.855Z to 2026-12-17T02:59:13.216Z, HTTP 200, SHA-256 79e0c6390c6de0879f61aa973223a91654c90899b81355301e14156018e9cb36
+Page 2: 2026-12-17T02:59:13.219Z to 2026-12-17T02:59:13.603Z, HTTP 200, SHA-256 08f5dcf623d6792c99c6c85b3cbc086e600d2de90add0b23bc0bf0378a516f31
+Private snapshot SHA-256 (uncompressed): 0db77d788ccc634d0dfec72a60c4c19f2efa8451e185a8f107c0497cfe7177b8
