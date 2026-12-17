@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 062818971_FOLLOW_rokhanna_wrmcduff_6e4950157740.txt
+Original SHA-256: e4cd10354e5114da9efcbb38bfc2abfad7d1fd99cfc816b07cab3b62aeb31684
+Change: FOLLOW @rokhanna (ID 771152516) -> @wrmcduff (ID 1196281855143809025)
+Original observation (UTC): 2026-12-17T06:28:18.971Z
+Verified at (UTC): 2026-12-17T06:58:26.270Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-17T06:28:20.048Z
+Profile response SHA-256: f9f10597b555c2f77467e1bbbeadc2ddde2133d091f32eec87cb8038cc8335fa
+Latest visible post (UTC): 2026-12-15T20:49:33Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 3208
+GET https://api.twitter.com/2/users/771152516/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-17T06:58:24.863Z to 2026-12-17T06:58:25.218Z, HTTP 200, SHA-256 255ea68f4f7d7b1e687c075acbc9b1498b7f5df73cbff98316c9c08f8c9e485d
+Page 2: 2026-12-17T06:58:25.221Z to 2026-12-17T06:58:25.591Z, HTTP 200, SHA-256 9135e374ad8bd86326700bc2c9f3cf5ad06ad835f7b05e41a2917e84644d3307
+Page 3: 2026-12-17T06:58:25.597Z to 2026-12-17T06:58:25.998Z, HTTP 200, SHA-256 9b026d25c82dfc82dca8d435952a7be20bc3bddcc9f3de07bd6768d2b1529607
+Page 4: 2026-12-17T06:58:26.002Z to 2026-12-17T06:58:26.270Z, HTTP 200, SHA-256 8a50827fa05ea61b6baee0ad14c35e72f6d30c3b087e9ddf120bd9c0217386b5
+Private snapshot SHA-256 (uncompressed): f777f1d075d5d5a2e5ad0c055ada0ab0b8844830c08fdd0f0fcc65fa42dc100a
