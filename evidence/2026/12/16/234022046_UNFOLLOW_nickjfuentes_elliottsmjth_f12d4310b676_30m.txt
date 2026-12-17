@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 234022046_UNFOLLOW_nickjfuentes_elliottsmjth_f12d4310b676.txt
+Original SHA-256: 1b82ccf8ba915395708e32eee34dcdf7ada150477d358d5aa2d963871f5abb9a
+Change: UNFOLLOW @nickjfuentes (ID 2442888666) -> @elliottsmjth (ID 1042563175827165184)
+Original observation (UTC): 2026-12-16T23:40:22.046Z
+Verified at (UTC): 2026-12-17T00:10:30.170Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-16T23:40:28.004Z
+Profile response SHA-256: aa997b1bf9596465c2c013af0f1e6fe51242e3a22686595da923880bbc79d8f2
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 531
+GET https://api.twitter.com/2/users/2442888666/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T00:10:29.845Z to 2026-12-17T00:10:30.170Z, HTTP 200, SHA-256 d795ab3759290da5d7627338ad84ecb106e06c0c9b39beea88c1282574ba562a
+Private snapshot SHA-256 (uncompressed): ce7f51d1a843a28783e34f50fc621045519c89940e11a5f53e25fac55abae0a6
