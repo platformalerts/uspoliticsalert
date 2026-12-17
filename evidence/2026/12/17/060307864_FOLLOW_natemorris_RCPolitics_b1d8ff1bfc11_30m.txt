@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 060307864_FOLLOW_natemorris_RCPolitics_b1d8ff1bfc11.txt
+Original SHA-256: 43819cbf81632b1f2a66704e36ec803db6c5c08e8328d3fcde8b44cbc8ccb40b
+Change: FOLLOW @natemorris (ID 18659230) -> @RCPolitics (ID 20094138)
+Original observation (UTC): 2026-12-17T06:03:07.864Z
+Verified at (UTC): 2026-12-17T06:33:11.627Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-17T06:03:12.075Z
+Profile response SHA-256: 54b04a126574d05b43ff46f1364e4d5e5751924f599d7a866f82e4923808f788
+Latest visible post (UTC): 2026-12-17T02:11:48Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1126
+GET https://api.twitter.com/2/users/18659230/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T06:33:10.840Z to 2026-12-17T06:33:11.394Z, HTTP 200, SHA-256 c36cb2055bbb194c3c9a076b61af58b12451cfb5b67dd34feb9db2ee3c2c0aa2
+Page 2: 2026-12-17T06:33:11.398Z to 2026-12-17T06:33:11.627Z, HTTP 200, SHA-256 aa394fe370b3087e1c28a32e8ee9e845154e4414eaa76fcc19edfd9de0a0fea2
+Private snapshot SHA-256 (uncompressed): 9798989cf4849ded6d36c960e3a0e5981280609399543b4fee66025377ce5834
