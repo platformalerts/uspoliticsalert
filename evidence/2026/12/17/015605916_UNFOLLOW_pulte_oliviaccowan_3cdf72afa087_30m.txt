@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 015605916_UNFOLLOW_pulte_oliviaccowan_3cdf72afa087.txt
+Original SHA-256: 9b4236a2d43a25ac7110e78d68d49bea5f70f300412473db5f4af84fdb1d0f5e
+Change: UNFOLLOW @pulte (ID 25029495) -> @oliviaccowan (ID 978178969043382272)
+Original observation (UTC): 2026-12-17T01:56:05.916Z
+Verified at (UTC): 2026-12-17T02:26:09.574Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: suspended
+Checked at (UTC): 2026-12-17T01:56:09.551Z
+Profile response SHA-256: 99f22ec2d938996487206047c8c74e298e08d037385b219ee32c6bc4aa306ff1
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1371
+GET https://api.twitter.com/2/users/25029495/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T02:26:08.924Z to 2026-12-17T02:26:09.299Z, HTTP 200, SHA-256 106550cddf133f461b97476ea47580dbf483c97a9811152940b3251afb74b3aa
+Page 2: 2026-12-17T02:26:09.302Z to 2026-12-17T02:26:09.574Z, HTTP 200, SHA-256 9e3039abd9f3ba5ae645337ca84a81abb0f4425d3fe63c8f29d19eda5d1c8141
+Private snapshot SHA-256 (uncompressed): 41530b8373c3862c6e8eca279c1432c6787733c16deb36f5dee9a6d229cb3d6c
