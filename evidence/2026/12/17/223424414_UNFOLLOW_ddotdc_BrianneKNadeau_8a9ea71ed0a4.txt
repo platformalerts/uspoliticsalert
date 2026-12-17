@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 223424414_UNFOLLOW_ddotdc_BrianneKNadeau_8a9ea71ed0a4
+Change: UNFOLLOW (inferred from account IDs)
+Source: @ddotdc (ID 21789369) https://x.com/ddotdc
+Target: @BrianneKNadeau (ID 56490073) https://x.com/BrianneKNadeau
+X account fields (JSON extract): {"id":"56490073","name":"Brianne K. Nadeau","username":"BrianneKNadeau"}
+Observed at (UTC): 2026-12-17T22:34:24.414Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1770
+GET https://api.twitter.com/2/users/21789369/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T14:53:05.958Z to 2026-12-17T14:53:06.388Z, HTTP 200, SHA-256 fd1f8d00c036617b2c4e489877514ad9765c3b6a746b26e52425d5fbaba5a133
+Page 2: 2026-12-17T14:53:06.393Z to 2026-12-17T14:53:06.854Z, HTTP 200, SHA-256 4b6fcb3704141d4ed19f294bce7676b71cff592881e3a66441191f62dbfb4d3a
+Private snapshot SHA-256 (uncompressed): b8fef084e995db88848f48ca1f6a3663d171e0ecdab3369c61849cafaf74262d
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1769
+GET https://api.twitter.com/2/users/21789369/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T22:34:23.506Z to 2026-12-17T22:34:23.946Z, HTTP 200, SHA-256 fd1f8d00c036617b2c4e489877514ad9765c3b6a746b26e52425d5fbaba5a133
+Page 2: 2026-12-17T22:34:23.949Z to 2026-12-17T22:34:24.414Z, HTTP 200, SHA-256 0e4d85a13a003ed7ecf9efe20962e456c1b5bb951b5cb9dff64025a1e02dd8f3
+Private snapshot SHA-256 (uncompressed): 09a5d761d7359bc7496834e1e85d6a4dc591c52209d576eb1e2fdfe3faee6499
