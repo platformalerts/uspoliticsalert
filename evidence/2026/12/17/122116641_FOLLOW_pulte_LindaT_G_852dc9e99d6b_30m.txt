@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 122116641_FOLLOW_pulte_LindaT_G_852dc9e99d6b.txt
+Original SHA-256: 8045282b70baab702a19eab5ff51c2240a679deeeaee82af0f5c7e8f6c6c0d5f
+Change: FOLLOW @pulte (ID 25029495) -> @LindaT_G (ID 737402868076969984)
+Original observation (UTC): 2026-12-17T12:21:16.641Z
+Verified at (UTC): 2026-12-17T12:51:21.566Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-17T12:21:25.086Z
+Profile response SHA-256: a2375697cebb1a6851f9283fa278c177b64aa509f0253aee76cbc91cd2dc297d
+Latest visible post (UTC): 2026-12-17T04:06:52Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1373
+GET https://api.twitter.com/2/users/25029495/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T12:51:20.846Z to 2026-12-17T12:51:21.261Z, HTTP 200, SHA-256 4fc9563e31a94e4a655243bf906a5d7035fc422997744710ada1644dfff24d94
+Page 2: 2026-12-17T12:51:21.265Z to 2026-12-17T12:51:21.566Z, HTTP 200, SHA-256 f1e66ba3a045e4bff6b50fc60b9edf560a3b0a051428a7f204586cffa56b1931
+Private snapshot SHA-256 (uncompressed): 98847f36ede6117d6fd4a91ed4ff8a35f249c8475090085e2345456d9ba90c06
