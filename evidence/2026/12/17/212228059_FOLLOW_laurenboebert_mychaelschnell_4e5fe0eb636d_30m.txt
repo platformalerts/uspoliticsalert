@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 212228059_FOLLOW_laurenboebert_mychaelschnell_4e5fe0eb636d.txt
+Original SHA-256: 1c252f386f88f623e7d4fc58035fc17fb5f624db280e34214b49720e06546c4a
+Change: FOLLOW @laurenboebert (ID 1201670995435646976) -> @mychaelschnell (ID 868549064195018752)
+Original observation (UTC): 2026-12-17T21:22:28.059Z
+Verified at (UTC): 2026-12-17T21:52:31.868Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-17T21:22:37.314Z
+Profile response SHA-256: b82b3e50c2a037276bb512ecf5453d75b3660d3efdc2e227fb1af74f7d0b2cab
+Latest visible post (UTC): 2026-12-17T12:26:07Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2039
+GET https://api.twitter.com/2/users/1201670995435646976/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-17T21:52:30.845Z to 2026-12-17T21:52:31.221Z, HTTP 200, SHA-256 89575a136e0841c27522174e04372cb3b9d5767a85bd0ef5d11f0222fcfa7464
+Page 2: 2026-12-17T21:52:31.224Z to 2026-12-17T21:52:31.631Z, HTTP 200, SHA-256 2da8e25b21d46622b861909b8b3b481fbd56cefde1d8e1bdefbce3fdbd12d489
+Page 3: 2026-12-17T21:52:31.634Z to 2026-12-17T21:52:31.868Z, HTTP 200, SHA-256 3a61efac99755be680f4d616a211e912127a79ccc127e4f70d76dda45cd9f5c1
+Private snapshot SHA-256 (uncompressed): 2b54c29b02037d724c85c2c789207b2748088a326400d98cdf953131980cf6dd
