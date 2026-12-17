@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 200624435_UNFOLLOW_jamesokeefeiii_Subscriptions___49df928e614a
+Change: UNFOLLOW (inferred from account IDs)
+Source: @jamesokeefeiii (ID 16989178) https://x.com/jamesokeefeiii
+Target: @Subscriptions__ (ID 1425859260248854535) https://x.com/Subscriptions__
+X account fields (JSON extract): {"id":"1425859260248854535","name":"Creator Subscriptions","username":"Subscriptions__"}
+Observed at (UTC): 2026-12-17T20:06:24.435Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2538
+GET https://api.twitter.com/2/users/16989178/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-17T09:09:05.587Z to 2026-12-17T09:09:06.013Z, HTTP 200, SHA-256 44e0c9e8735ff826383497b7c4ed2d61dbde4d9025cc7ab8da6b8652545216ae
+Page 2: 2026-12-17T09:09:06.016Z to 2026-12-17T09:09:06.378Z, HTTP 200, SHA-256 d6f1b84c6dc4526b92ebd1af207d12b8012dfeeb326f1d19a010f8df2af0ca72
+Page 3: 2026-12-17T09:09:06.383Z to 2026-12-17T09:09:06.718Z, HTTP 200, SHA-256 d2e5c264962f10907f5c00bb54d0ef70f9e80a4244af0ef132b43524f25d6d49
+Private snapshot SHA-256 (uncompressed): 623326dcc24cf840e9b59d2b819809d33e8f0af22552aecada8179f85dc8ea5b
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2537
+GET https://api.twitter.com/2/users/16989178/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-17T20:06:23.330Z to 2026-12-17T20:06:23.761Z, HTTP 200, SHA-256 44e0c9e8735ff826383497b7c4ed2d61dbde4d9025cc7ab8da6b8652545216ae
+Page 2: 2026-12-17T20:06:23.766Z to 2026-12-17T20:06:24.132Z, HTTP 200, SHA-256 0c6626e84822c388e76a5414a3e375891ee97461350127ce1a44d0b9ae0bc676
+Page 3: 2026-12-17T20:06:24.136Z to 2026-12-17T20:06:24.435Z, HTTP 200, SHA-256 1279454bb54182a0d5fa45b55e7858259e124d45b94e389f9d1e38c22fbe547d
+Private snapshot SHA-256 (uncompressed): d8dda101dccd8d7090454089b8b0ef878807112324ef7bb0a40f0f7ae8dac681
