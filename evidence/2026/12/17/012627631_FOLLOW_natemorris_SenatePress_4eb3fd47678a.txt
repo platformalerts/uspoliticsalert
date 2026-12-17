@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 012627631_FOLLOW_natemorris_SenatePress_4eb3fd47678a
+Change: FOLLOW (inferred from account IDs)
+Source: @natemorris (ID 18659230) https://x.com/natemorris
+Target: @SenatePress (ID 2375533844) https://x.com/SenatePress
+X account fields (JSON extract): {"id":"2375533844","name":"Senate Press Gallery","username":"SenatePress"}
+Observed at (UTC): 2026-12-17T01:26:27.631Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1122
+GET https://api.twitter.com/2/users/18659230/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-16T16:28:48.500Z to 2026-12-16T16:28:49.077Z, HTTP 200, SHA-256 abb18c8f8225977cb98a4bb5041ebc3948aca81146ff0c9743476fa3278df0e1
+Page 2: 2026-12-16T16:28:49.080Z to 2026-12-16T16:28:49.317Z, HTTP 200, SHA-256 d547874dfbb79eb0133497bdcd96416fbd32ad156864bd6346236279f941013f
+Private snapshot SHA-256 (uncompressed): 0ab63ba757145e16fb45054fae132e51fa1a44447100fe2cc0e4f388cdc12ff2
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1124
+GET https://api.twitter.com/2/users/18659230/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T01:26:26.809Z to 2026-12-17T01:26:27.363Z, HTTP 200, SHA-256 6f9f79ba6491533a9e94480e3ba4d2bfeecff0cf41e14723f773bb4a6f485db3
+Page 2: 2026-12-17T01:26:27.368Z to 2026-12-17T01:26:27.631Z, HTTP 200, SHA-256 7d08dc5a56791746c6e737dbbd41ef35689b470cd6fe5b0612865c1d1d0aea88
+Private snapshot SHA-256 (uncompressed): 507a830fa93f29369ece02c74c4b5121888fc11b39195cd7f747f5de9611b2f5
