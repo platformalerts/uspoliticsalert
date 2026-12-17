@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 231310705_FOLLOW_ourrevolution_baylisswagner_3d9bfec86bc6
+Change: FOLLOW (inferred from account IDs)
+Source: @ourrevolution (ID 753623149929869312) https://x.com/ourrevolution
+Target: @baylisswagner (ID 3154885623) https://x.com/baylisswagner
+X account fields (JSON extract): {"id":"3154885623","name":"Bayliss Wagner","username":"baylisswagner"}
+Observed at (UTC): 2026-12-17T23:13:10.705Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2758
+GET https://api.twitter.com/2/users/753623149929869312/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-17T07:52:20.912Z to 2026-12-17T07:52:21.297Z, HTTP 200, SHA-256 ca0544a9f600b3eee362c9b2a739804799ea29fe53e87f1e1566fac83c0933b2
+Page 2: 2026-12-17T07:52:21.302Z to 2026-12-17T07:52:21.662Z, HTTP 200, SHA-256 634e30aae406534c520cac5e25f376525199ebf57b7154f186518971348ad0ee
+Page 3: 2026-12-17T07:52:21.669Z to 2026-12-17T07:52:22.052Z, HTTP 200, SHA-256 e36c51f8f2c97fa52d4e0e3f9d86e3899af7a038f61502a00430a26c51b559b2
+Private snapshot SHA-256 (uncompressed): e13bb1066079e34e021afac70aed6e6c71cf3bf4ecf8c07831557b5174ef72a9
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2761
+GET https://api.twitter.com/2/users/753623149929869312/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-17T23:13:09.477Z to 2026-12-17T23:13:09.910Z, HTTP 200, SHA-256 e53b650eadc0621f84d24cad13a06e092c4b9f509a0ba06d1a083977bd9bad8b
+Page 2: 2026-12-17T23:13:09.915Z to 2026-12-17T23:13:10.359Z, HTTP 200, SHA-256 00a69f2f0a533f98ad20011912cb450df10ea4b3a06cd39c08eb6db0bae58e58
+Page 3: 2026-12-17T23:13:10.368Z to 2026-12-17T23:13:10.705Z, HTTP 200, SHA-256 39055c0dddfb0865a9b229cff8712405f58e2935af22a1560154d3af2c5f9190
+Private snapshot SHA-256 (uncompressed): 10c1c64c91fd3303a946ca1798d3b9bfdcbd14c20af10909cd6cabdedb880b3c
