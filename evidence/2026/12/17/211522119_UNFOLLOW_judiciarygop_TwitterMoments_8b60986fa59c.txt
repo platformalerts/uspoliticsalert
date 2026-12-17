@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 211522119_UNFOLLOW_judiciarygop_TwitterMoments_8b60986fa59c
+Change: UNFOLLOW (inferred from account IDs)
+Source: @judiciarygop (ID 1131917492) https://x.com/judiciarygop
+Target: @TwitterMoments (ID 3260518932) https://x.com/TwitterMoments
+X account fields (JSON extract): {"id":"3260518932","name":"Twitter Moments","username":"TwitterMoments"}
+Observed at (UTC): 2026-12-17T21:15:22.119Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 823
+GET https://api.twitter.com/2/users/1131917492/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T16:42:29.476Z to 2026-12-17T16:42:29.923Z, HTTP 200, SHA-256 5fce3f06d22648c21ae2b44b42f669622cbbc5012821bb83354f9c790b3c962e
+Private snapshot SHA-256 (uncompressed): 29ce21277cab7742c2e514687a10cc2f051177d969b30602bb1251d2b3700a4d
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 822
+GET https://api.twitter.com/2/users/1131917492/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T21:15:21.792Z to 2026-12-17T21:15:22.119Z, HTTP 200, SHA-256 ae6eb53081f3b17d25cba563e9df5e38ecea26555740d9528320f1a294e2dae9
+Private snapshot SHA-256 (uncompressed): d1fe7917e74b66be4d3decda8c786904bc27b1d96827e3f91d613246a26b786c
