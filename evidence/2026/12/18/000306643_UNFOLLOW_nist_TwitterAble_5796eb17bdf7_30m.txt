@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 000306643_UNFOLLOW_nist_TwitterAble_5796eb17bdf7.txt
+Original SHA-256: 635ac6303cc8c4698d1bd02188349507ccf4eb6235550d6b5d6c61f243c4a040
+Change: UNFOLLOW @nist (ID 46648807) -> @TwitterAble (ID 1168976680867762177)
+Original observation (UTC): 2026-12-18T00:03:06.643Z
+Verified at (UTC): 2026-12-18T00:33:10.142Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-18T00:03:17.077Z
+Profile response SHA-256: 8a3e9ddf91fed3bea8adcb7042fbc38d569d9929c6d4bed7ca11ed4d57eabba7
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 457
+GET https://api.twitter.com/2/users/46648807/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T00:33:09.862Z to 2026-12-18T00:33:10.142Z, HTTP 200, SHA-256 a0e11ec873e69471ca815a043200ba8c5f32c4e8009ca1de29c86b635bf09e40
+Private snapshot SHA-256 (uncompressed): cad400e222e5ea191eb721c620f8c72392aed4a0d20bff473fb53dc56f03724f
