@@ -1,0 +1,30 @@
+Platform Alerts | X following list observation
+Evidence ID: 014924316_UNFOLLOW_joshshapiropa_XData_b3b0fdb55f56
+Change: UNFOLLOW (inferred from account IDs)
+Source: @joshshapiropa (ID 24209167) https://x.com/joshshapiropa
+Target: @XData (ID 1526228120) https://x.com/XData
+X account fields (JSON extract): {"id":"1526228120","name":"Data","username":"XData"}
+Observed at (UTC): 2026-12-18T01:49:24.316Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 3503
+GET https://api.twitter.com/2/users/24209167/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-16T22:27:16.455Z to 2026-12-16T22:27:16.803Z, HTTP 200, SHA-256 ee78d98843074d738ef8842fcc91034911d57f9d297e3250f3b684e54fbaca24
+Page 2: 2026-12-16T22:27:16.808Z to 2026-12-16T22:27:17.414Z, HTTP 200, SHA-256 cbdf38696b57f81a6a483e0331d7eb4251b2f03e89b20389006e116041a64ee3
+Page 3: 2026-12-16T22:27:17.420Z to 2026-12-16T22:27:17.907Z, HTTP 200, SHA-256 5a34e32c80a3add7f06865337ad837164356b3c9511b544beb3ab45ceb21a3e4
+Page 4: 2026-12-16T22:27:17.911Z to 2026-12-16T22:27:18.242Z, HTTP 200, SHA-256 779367cad9479bd056a20eafdb8c5ab10aa89c33f8ad82a9e3de468dc570dc21
+Private snapshot SHA-256 (uncompressed): 60667dac86f3f5c06c442e993db70110ea169beca3ad49d0097d92991287b6ea
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 3502
+GET https://api.twitter.com/2/users/24209167/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-18T01:49:22.604Z to 2026-12-18T01:49:23.129Z, HTTP 200, SHA-256 93cb6e18486722a7755975d30ea9c84442bad6ccfbbcf2a99173d9d7c90b9e61
+Page 2: 2026-12-18T01:49:23.135Z to 2026-12-18T01:49:23.492Z, HTTP 200, SHA-256 cbdf38696b57f81a6a483e0331d7eb4251b2f03e89b20389006e116041a64ee3
+Page 3: 2026-12-18T01:49:23.498Z to 2026-12-18T01:49:24.002Z, HTTP 200, SHA-256 2eb36aeeb944e9e95e4a06b58d38ace140e11811b09b122fb360f73f9f787b1e
+Page 4: 2026-12-18T01:49:24.005Z to 2026-12-18T01:49:24.316Z, HTTP 200, SHA-256 0313e1ceb7138b96a740e030c004adc51d004292bc2d664c9e79d7defaa104a1
+Private snapshot SHA-256 (uncompressed): 3e57926c126d767556e4573e74a509bcf7ce1f7b1ee9c4627b63474b438700c7
