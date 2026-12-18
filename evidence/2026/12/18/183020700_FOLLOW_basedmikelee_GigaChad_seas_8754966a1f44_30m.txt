@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 183020700_FOLLOW_basedmikelee_GigaChad_seas_8754966a1f44.txt
+Original SHA-256: 9611b438c96aa62cdc66b8fb37deeec0b2175f5c31bb484d26d82c28510d88c8
+Change: FOLLOW @basedmikelee (ID 1551266822460162051) -> @GigaChad_seas (ID 1678835316663242777)
+Original observation (UTC): 2026-12-18T18:30:20.700Z
+Verified at (UTC): 2026-12-18T19:00:22.785Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-18T18:30:23.288Z
+Profile response SHA-256: 6d0de0a5fd897972f1a9dd3adbc9428000e103ef6fd242028bec6aba36bd0da0
+Latest visible post (UTC): 2026-12-15T03:21:12Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4096
+GET https://api.twitter.com/2/users/1551266822460162051/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-18T19:00:20.852Z to 2026-12-18T19:00:21.262Z, HTTP 200, SHA-256 31a00a1d186411711addc6943f9d8e463231a2705a1065b8ffbd2da11fce8f59
+Page 2: 2026-12-18T19:00:21.267Z to 2026-12-18T19:00:21.694Z, HTTP 200, SHA-256 185fa021e5321703855df657d416e66b57e1d6ae942d505838f0b456d40803d9
+Page 3: 2026-12-18T19:00:21.703Z to 2026-12-18T19:00:22.083Z, HTTP 200, SHA-256 189922bbbcf9d3d58d75923bf8d37e9b7c1f6fdee0b92918bf8b2166fabdea95
+Page 4: 2026-12-18T19:00:22.093Z to 2026-12-18T19:00:22.512Z, HTTP 200, SHA-256 22ffed2f28ff201f75f8c4cf9b2fd4102830537b680edd2d996ae27c777a6d5b
+Page 5: 2026-12-18T19:00:22.521Z to 2026-12-18T19:00:22.785Z, HTTP 200, SHA-256 b0a3bf9390c74c77f767c62c78de074b7b435331db633dee94848255867216aa
+Private snapshot SHA-256 (uncompressed): d7500dcd599fcd41a5c26aaa14853f059e276e0b49ae13c5707ed22d47a11d2e
