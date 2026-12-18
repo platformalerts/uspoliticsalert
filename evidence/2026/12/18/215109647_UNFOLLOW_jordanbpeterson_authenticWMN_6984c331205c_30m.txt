@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 215109647_UNFOLLOW_jordanbpeterson_authenticWMN_6984c331205c.txt
+Original SHA-256: 8c992b05ca6e3fe4d280e58a9969c70ddd2498f6ff017044720cd3ac8780597e
+Change: UNFOLLOW @jordanbpeterson (ID 95092020) -> @authenticWMN (ID 1623250242438045704)
+Original observation (UTC): 2026-12-18T21:51:09.647Z
+Verified at (UTC): 2026-12-18T22:21:18.791Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-18T21:51:17.172Z
+Profile response SHA-256: 0d07ed94138a477ef1d54b6352f2cbc865bec0540828ad0a343c7f322d31d4a5
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1644
+GET https://api.twitter.com/2/users/95092020/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-18T22:21:18.072Z to 2026-12-18T22:21:18.447Z, HTTP 200, SHA-256 90b7b31c839af9791ad0746cbe86924367005ec27dbf01564966c4370a6ec5fd
+Page 2: 2026-12-18T22:21:18.451Z to 2026-12-18T22:21:18.791Z, HTTP 200, SHA-256 f3288d2ab14da744077987c97079086262d6a1cb7d1d3aed516559e520633269
+Private snapshot SHA-256 (uncompressed): f6d08e16853d845e39c70bc70dbbd8eb82f5ff85c20e4e9cd959fcc16d7a3a32
