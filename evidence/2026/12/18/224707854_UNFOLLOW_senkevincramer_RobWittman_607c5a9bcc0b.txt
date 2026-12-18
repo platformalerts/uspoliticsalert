@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 224707854_UNFOLLOW_senkevincramer_RobWittman_607c5a9bcc0b
+Change: UNFOLLOW (inferred from account IDs)
+Source: @senkevincramer (ID 1048784496) https://x.com/senkevincramer
+Target: @RobWittman (ID 15356407) https://x.com/RobWittman
+X account fields (JSON extract): {"id":"15356407","name":"Rep. Rob Wittman","username":"RobWittman"}
+Observed at (UTC): 2026-12-18T22:47:07.854Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 740
+GET https://api.twitter.com/2/users/1048784496/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T21:06:16.547Z to 2026-12-17T21:06:16.918Z, HTTP 200, SHA-256 e4b6d0bc8082967045aa9fb06d9ab0cb4839548ab6d8fe323c5400a52b73ded2
+Private snapshot SHA-256 (uncompressed): 2aa21553190fc8e78048f29096237eb67fd17de5663d6c2c8f2be346e895a85a
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 739
+GET https://api.twitter.com/2/users/1048784496/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T22:47:07.504Z to 2026-12-18T22:47:07.854Z, HTTP 200, SHA-256 05e48bcbdee89290354d7ae87bafb9dd191019d28ed5adda65b93db4d1a6bb9a
+Private snapshot SHA-256 (uncompressed): 3502abe6060d883d1ac24e16fc7d40e92f4746c2ff3dda9bb21e6bc347d2b9ee
