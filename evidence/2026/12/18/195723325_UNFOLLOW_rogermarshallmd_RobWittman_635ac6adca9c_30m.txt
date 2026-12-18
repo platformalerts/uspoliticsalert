@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 195723325_UNFOLLOW_rogermarshallmd_RobWittman_635ac6adca9c.txt
+Original SHA-256: 9a31eeabd0c20a2f36fea0960f00a2652e505167ffbd2024fbbf68fc6b56ef9d
+Change: UNFOLLOW @rogermarshallmd (ID 1240107944) -> @RobWittman (ID 15356407)
+Original observation (UTC): 2026-12-18T19:57:23.325Z
+Verified at (UTC): 2026-12-18T20:27:34.115Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-18T19:57:26.064Z
+Profile response SHA-256: 8f54a281b0c02da57c7db964f63521a24b2ddd23bf898ee28b8c7a83a47d2716
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 334
+GET https://api.twitter.com/2/users/1240107944/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T20:27:33.858Z to 2026-12-18T20:27:34.115Z, HTTP 200, SHA-256 0ba9e0decf6a47d24970736beb4f4a962aac56418ff421add31f367e6ba61fde
+Private snapshot SHA-256 (uncompressed): 8e25fb5be53b723d58b921546cdebe4dd8465fd317b38ab0f8dd0e48e73feb3f
