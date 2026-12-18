@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 215131569_FOLLOW_alex_witkoff_CarolineWren_e44ef0090e2e.txt
+Original SHA-256: 67c15613293d9120f45192cf430454df0850a9aa2de2d8ef4bc32768f884fcf6
+Change: FOLLOW @alex_witkoff (ID 1813196080848265217) -> @CarolineWren (ID 22875103)
+Original observation (UTC): 2026-12-18T21:51:31.569Z
+Verified at (UTC): 2026-12-18T22:21:40.193Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-18T21:51:39.516Z
+Profile response SHA-256: 9decac8af207f8d0f7d634597da01c628c35d77fa0a5e9186ba68d006d81e271
+Latest visible post (UTC): 2026-12-18T18:41:10Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 688
+GET https://api.twitter.com/2/users/1813196080848265217/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T22:21:39.862Z to 2026-12-18T22:21:40.193Z, HTTP 200, SHA-256 82496516b9b74e4d282c6f6150ccb7d41f91c47ddeb26c0f980a7225fe0291be
+Private snapshot SHA-256 (uncompressed): 9d56aa1a83e0dbb01628c02f92a52e298dcf5382c2b2cdc7e1dbf1a5e9bf635d
