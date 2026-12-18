@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 234121894_UNFOLLOW_aipac_RobWittman_525962f178c3
+Change: UNFOLLOW (inferred from account IDs)
+Source: @aipac (ID 15987296) https://x.com/aipac
+Target: @RobWittman (ID 15356407) https://x.com/RobWittman
+X account fields (JSON extract): {"id":"15356407","name":"Rep. Rob Wittman","username":"RobWittman"}
+Observed at (UTC): 2026-12-18T23:41:21.894Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2860
+GET https://api.twitter.com/2/users/15987296/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-18T17:16:04.601Z to 2026-12-18T17:16:04.998Z, HTTP 200, SHA-256 7e332f903ebaaad7ed8bf5b8a88d95bb138193c19fc2e9eac26f5bc05c7bb1b8
+Page 2: 2026-12-18T17:16:05.003Z to 2026-12-18T17:16:05.423Z, HTTP 200, SHA-256 05636c871284c9fcf70dfc917072e29b0b9b22de67692627ded01e933a217de6
+Page 3: 2026-12-18T17:16:05.429Z to 2026-12-18T17:16:06.177Z, HTTP 200, SHA-256 7a8a7798f10e6c2571c347b08aaa74c2c72d885e46b26d5f052c5a901b3d9f4c
+Private snapshot SHA-256 (uncompressed): 80d6953f48b5101a71b31434cd375a4217752c8875de58126641a174e810d84b
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2859
+GET https://api.twitter.com/2/users/15987296/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-18T23:41:20.754Z to 2026-12-18T23:41:21.124Z, HTTP 200, SHA-256 7e332f903ebaaad7ed8bf5b8a88d95bb138193c19fc2e9eac26f5bc05c7bb1b8
+Page 2: 2026-12-18T23:41:21.126Z to 2026-12-18T23:41:21.484Z, HTTP 200, SHA-256 4231f9efe9b70c91af30d39e7a297bb24fbf5d0eb864fa7af294c5fbc1089533
+Page 3: 2026-12-18T23:41:21.488Z to 2026-12-18T23:41:21.894Z, HTTP 200, SHA-256 6e004f3cad455e07876835596ca2ea785c0699d78a7395c586473cdd3d7b2d6f
+Private snapshot SHA-256 (uncompressed): e6717f6723bfa8a1c7eb5cead09280fdfceca257bfb42e9c2e03265e2c6a6be3
