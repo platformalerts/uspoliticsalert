@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 121319477_UNFOLLOW_dbongino_TulsiGabbard_5f637b279bc3
+Change: UNFOLLOW (inferred from account IDs)
+Source: @dbongino (ID 232901331) https://x.com/dbongino
+Target: @TulsiGabbard (ID 26637348) https://x.com/TulsiGabbard
+X account fields (JSON extract): {"id":"26637348","name":"Tulsi Gabbard 🌺","username":"TulsiGabbard"}
+Observed at (UTC): 2026-12-18T12:13:19.477Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2753
+GET https://api.twitter.com/2/users/232901331/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-18T06:42:23.166Z to 2026-12-18T06:42:23.535Z, HTTP 200, SHA-256 318016f721512138d68608c1c153f51ab507cc35b8005d5757f5582865866642
+Page 2: 2026-12-18T06:42:23.539Z to 2026-12-18T06:42:24.038Z, HTTP 200, SHA-256 4c14c7288ac3d26d39f9d450d0feb1bcaaea4a55df001ec93501361564c5ffd6
+Page 3: 2026-12-18T06:42:24.046Z to 2026-12-18T06:42:24.352Z, HTTP 200, SHA-256 ead8e47556de038925b52c9f0e4d7d032f0678730ccc4a0c882c7d060fa88065
+Private snapshot SHA-256 (uncompressed): 8499740f8f0cb1b345d46de858608713caba45ed69cec22a344bb9c0ee34c08d
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2752
+GET https://api.twitter.com/2/users/232901331/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-18T12:13:17.942Z to 2026-12-18T12:13:18.323Z, HTTP 200, SHA-256 318016f721512138d68608c1c153f51ab507cc35b8005d5757f5582865866642
+Page 2: 2026-12-18T12:13:18.328Z to 2026-12-18T12:13:18.768Z, HTTP 200, SHA-256 e54085d888239748c562416244a67f75a1fe909cd2427508dad04f98f1e5d509
+Page 3: 2026-12-18T12:13:18.771Z to 2026-12-18T12:13:19.477Z, HTTP 200, SHA-256 088dbc9dae543884b173b2b83e6d97e0b742334b8e57071508f4f393b3e37f02
+Private snapshot SHA-256 (uncompressed): 56687caf82a04270b49073f3f04b85eb85cbd95433384a551d48a4cc27de43d9
