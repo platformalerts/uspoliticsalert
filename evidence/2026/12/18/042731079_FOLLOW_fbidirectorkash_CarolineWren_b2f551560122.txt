@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 042731079_FOLLOW_fbidirectorkash_CarolineWren_b2f551560122
+Change: FOLLOW (inferred from account IDs)
+Source: @fbidirectorkash (ID 1892594777075417088) https://x.com/fbidirectorkash
+Target: @CarolineWren (ID 22875103) https://x.com/CarolineWren
+X account fields (JSON extract): {"id":"22875103","name":"Caroline Wren","username":"CarolineWren"}
+Observed at (UTC): 2026-12-18T04:27:31.079Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 323
+GET https://api.twitter.com/2/users/1892594777075417088/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T08:35:14.231Z to 2026-12-17T08:35:14.501Z, HTTP 200, SHA-256 6d3560886595a270cb43177ef00de84b6e35a7098d9377a462dc211819fd3e69
+Private snapshot SHA-256 (uncompressed): 22a33673a28c4b46212fed5b2e9ddcedb64903bdb932a21b01379120f0402c4c
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 324
+GET https://api.twitter.com/2/users/1892594777075417088/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T04:27:30.794Z to 2026-12-18T04:27:31.079Z, HTTP 200, SHA-256 0fd102895fc03c0b1bd162fb19cf448fa3d09898368e781395795ea2d1c7326a
+Private snapshot SHA-256 (uncompressed): e398727050253300f05daf16e382708de50dccfb232f755cae25e0cda10a62a9
