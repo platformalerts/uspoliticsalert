@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 185316732_UNFOLLOW_ossoff_shelby_hallow_efb12cb84e4c.txt
+Original SHA-256: 53db9e790b80a336ade7a56047406fb81d7d8f4dbe5398b24b1602c374c70124
+Change: UNFOLLOW @ossoff (ID 521747968) -> @shelby_hallow (ID 27391888)
+Original observation (UTC): 2026-12-18T18:53:16.732Z
+Verified at (UTC): 2026-12-18T19:23:21.887Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-18T18:53:19.026Z
+Profile response SHA-256: 97a7aa6889ab789b79b972b0f011117580cad1b3fe0feb1789a05bbfe2a3819f
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1525
+GET https://api.twitter.com/2/users/521747968/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-18T19:23:21.148Z to 2026-12-18T19:23:21.543Z, HTTP 200, SHA-256 29f88d0b22e2c9f9a24ffc42e17745b79b9d546879babe6624634c8310ef3158
+Page 2: 2026-12-18T19:23:21.547Z to 2026-12-18T19:23:21.887Z, HTTP 200, SHA-256 002462b666c6148dff17d56e48641a02ac3bbc00f2f23de4d9a407514e723c4e
+Private snapshot SHA-256 (uncompressed): 0168be4734b0d45e4a121817ba8a902376ad8a56a7665c1b296a8a4061005ffe
