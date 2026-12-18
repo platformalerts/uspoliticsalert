@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 163312438_UNFOLLOW_mtgreenee_GianniDAngelo___dbb39cda5b69.txt
+Original SHA-256: 986b734fbcae66681224c7621f7de0eb563e1427aade354695dd73ad7da31e52
+Change: UNFOLLOW @mtgreenee (ID 826065164504006657) -> @GianniDAngelo__ (ID 3280132735)
+Original observation (UTC): 2026-12-18T16:33:12.438Z
+Verified at (UTC): 2026-12-18T17:03:14.752Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-18T16:33:22.046Z
+Profile response SHA-256: 68048f2761c161c6c5d27261a422ec7df06ae97cd2cf0e1a46692ca4e4d1d198
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1952
+GET https://api.twitter.com/2/users/826065164504006657/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-18T17:03:13.846Z to 2026-12-18T17:03:14.276Z, HTTP 200, SHA-256 2b11ad008943c72b3eefb10cc293436834093408b9e9364fd47bd38c57a47094
+Page 2: 2026-12-18T17:03:14.279Z to 2026-12-18T17:03:14.752Z, HTTP 200, SHA-256 2feb5c5247490a66f507889bfbf716bfa9618cba43897c1064d4b6c015037ac4
+Private snapshot SHA-256 (uncompressed): a233626965eeb9b71ae0f7afccad80b23c87ce0faef0c3afa2bbd471ad01a43a
