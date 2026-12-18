@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 031007777_UNFOLLOW_keishabottoms_TwitterMoments_690e22aa0273.txt
+Original SHA-256: b92dbcca31921ea2c9aa58485887f3478831d87acb6663c17ae3e6f4e46333e3
+Change: UNFOLLOW @keishabottoms (ID 305818748) -> @TwitterMoments (ID 3260518932)
+Original observation (UTC): 2026-12-18T03:10:07.777Z
+Verified at (UTC): 2026-12-18T03:40:18.300Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-18T03:10:18.073Z
+Profile response SHA-256: f539a1180b21caa376d8a48f3baa8dc5ee6c682c0f1420d41245df47856e46f9
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 984
+GET https://api.twitter.com/2/users/305818748/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T03:40:17.847Z to 2026-12-18T03:40:18.300Z, HTTP 200, SHA-256 9eb313b6dc1bde558a00ea973c94a0afacff9521f44fed2a70678a3804a0dd77
+Private snapshot SHA-256 (uncompressed): 0f6c0ddfb5726b7aabb8df857423f217f114f7916bbe373150d434824a3f4b5b
