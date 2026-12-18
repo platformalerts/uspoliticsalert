@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 023427571_FOLLOW_mikebenzcyber_angelaroosee_43e042c94348
+Change: FOLLOW (inferred from account IDs)
+Source: @mikebenzcyber (ID 1599510806680535042) https://x.com/mikebenzcyber
+Target: @angelaroosee (ID 1627725497621676046) https://x.com/angelaroosee
+X account fields (JSON extract): {"id":"1627725497621676046","name":"Angela Rose","username":"angelaroosee"}
+Observed at (UTC): 2026-12-18T02:34:27.571Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 831
+GET https://api.twitter.com/2/users/1599510806680535042/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T00:20:05.676Z to 2026-12-18T00:20:06.063Z, HTTP 200, SHA-256 9d8025c71216da1370312e9261196ce4a11fc33ee7c5505b399d65e32f3334cc
+Private snapshot SHA-256 (uncompressed): bce6ea6ae9a9533e5c8505c2bb04b123127fcf4b7cbb45a72b252faaef13e09a
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 832
+GET https://api.twitter.com/2/users/1599510806680535042/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T02:34:27.106Z to 2026-12-18T02:34:27.571Z, HTTP 200, SHA-256 04bd27266790f264fc6f4c965d3aaea3ae83216afa026deb50fef14d74bd393b
+Private snapshot SHA-256 (uncompressed): 02f65564253cc63309369b3a697575060ff740de44eae491de07c6343848b355
