@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 090610660_UNFOLLOW_erictrump_JosephFordCotto_4180e75e6265
+Change: UNFOLLOW (inferred from account IDs)
+Source: @erictrump (ID 39349894) https://x.com/erictrump
+Target: @JosephFordCotto (ID 1270489357208649728) https://x.com/JosephFordCotto
+X account fields (JSON extract): {"id":"1270489357208649728","name":"Dr. Joseph Ford Cotto","username":"JosephFordCotto"}
+Observed at (UTC): 2026-12-18T09:06:10.660Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1314
+GET https://api.twitter.com/2/users/39349894/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-16T13:17:10.186Z to 2026-12-16T13:17:10.584Z, HTTP 200, SHA-256 dc1f8f58724129c825afa030aea65215598fb0ff02682aa30c3a24bce908709e
+Page 2: 2026-12-16T13:17:10.588Z to 2026-12-16T13:17:10.876Z, HTTP 200, SHA-256 922502c604326fa40278dd7a1123ae0c38095f013db2714dd2251c9ff280bd41
+Private snapshot SHA-256 (uncompressed): b7482a48729a6809115f92936d9ba67d7075de5cd52795aa3de07001b35e5fb7
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1313
+GET https://api.twitter.com/2/users/39349894/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-18T09:06:09.845Z to 2026-12-18T09:06:10.354Z, HTTP 200, SHA-256 9020bf6297f65eb5fcc2185921367e03f94ba9a5f797cc1b9c40f381c6b35d18
+Page 2: 2026-12-18T09:06:10.362Z to 2026-12-18T09:06:10.660Z, HTTP 200, SHA-256 fd170e31b31fa78fa4f16c671453bd626249831dcace030296d9bf063c5f1f83
+Private snapshot SHA-256 (uncompressed): df93105fe3875dd1a86ae4e231f51a3514c3cede9cafca933a64482343abf300
