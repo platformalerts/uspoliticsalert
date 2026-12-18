@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 075107338_FOLLOW_mariabartiromo_TheRubberDuck78_ecfb2f3ddb43.txt
+Original SHA-256: 466257750d31195c637d59b779332d79f278406e076f6f411cd026dc3f322510
+Change: FOLLOW @mariabartiromo (ID 208155240) -> @TheRubberDuck78 (ID 1228061447428726812)
+Original observation (UTC): 2026-12-18T07:51:07.338Z
+Verified at (UTC): 2026-12-18T08:21:19.027Z
+Elapsed seconds: 1812
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-18T07:51:08.257Z
+Profile response SHA-256: 5f88cb0ce7d66ec526b62862fbdcba559865aafb75762ef395f5206148043c0a
+Latest visible post (UTC): 2026-12-18T03:57:19Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2277
+GET https://api.twitter.com/2/users/208155240/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-18T08:21:17.938Z to 2026-12-18T08:21:18.293Z, HTTP 200, SHA-256 4ce34a893748c16e9fed94baf100a776532e859453312ffc21ce9c2554af5935
+Page 2: 2026-12-18T08:21:18.296Z to 2026-12-18T08:21:18.735Z, HTTP 200, SHA-256 5c21b0b0b007123829f05f72fe030d0b317f8558fba3f119024c1c04a5210923
+Page 3: 2026-12-18T08:21:18.738Z to 2026-12-18T08:21:19.027Z, HTTP 200, SHA-256 37e735bdb1e1022183146f3a7bab86bfcfa038e140f17c6d7a49b4957165a6d7
+Private snapshot SHA-256 (uncompressed): 75b797bc85da8368d614e1ed23b0f56494ca8aa049e1fdd0023c2a6056d48a2a
