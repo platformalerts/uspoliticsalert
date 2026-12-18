@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 215131569_FOLLOW_alex_witkoff_CarolineWren_e44ef0090e2e
+Change: FOLLOW (inferred from account IDs)
+Source: @alex_witkoff (ID 1813196080848265217) https://x.com/alex_witkoff
+Target: @CarolineWren (ID 22875103) https://x.com/CarolineWren
+X account fields (JSON extract): {"id":"22875103","name":"Caroline Wren","username":"CarolineWren"}
+Observed at (UTC): 2026-12-18T21:51:31.569Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 687
+GET https://api.twitter.com/2/users/1813196080848265217/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T20:00:15.250Z to 2026-12-17T20:00:15.616Z, HTTP 200, SHA-256 5a8a9bce674f74d70d640cef44874435aa7eb68bcfaf9d887da724e37bcababa
+Private snapshot SHA-256 (uncompressed): 35ad05f7d21f4278db27d97b7428462decf409c3c2dc55cfc3c096d68af992a5
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 688
+GET https://api.twitter.com/2/users/1813196080848265217/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T21:51:31.265Z to 2026-12-18T21:51:31.569Z, HTTP 200, SHA-256 82496516b9b74e4d282c6f6150ccb7d41f91c47ddeb26c0f980a7225fe0291be
+Private snapshot SHA-256 (uncompressed): d8f2cc0c3effdc6dbd1c12484b4c5443c5fd007d6c04046e3ba161abafbbe274
