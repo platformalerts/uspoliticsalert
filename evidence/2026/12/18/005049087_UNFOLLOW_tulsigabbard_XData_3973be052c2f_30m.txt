@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 005049087_UNFOLLOW_tulsigabbard_XData_3973be052c2f.txt
+Original SHA-256: 07b45f043469da5230e1b7323545e827220aabad4eb69b326276a818f1b97c7d
+Change: UNFOLLOW @tulsigabbard (ID 26637348) -> @XData (ID unknown)
+Original observation (UTC): 2026-12-18T00:50:49.087Z
+Verified at (UTC): 2026-12-18T01:20:57.531Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+Provisional comparison by username only. A rename may change the result.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-18T00:50:54.800Z
+Profile response SHA-256: 835c0ea323cf5813ce1b90fb3726065c61b9b5bd71f2e31e64f573b8025ae097
+X profile lookup: resource-not-found. Permanent deletion is not established.
+Only the previous username was available. A handle change is possible.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1216
+GET https://api.twitter.com/2/users/26637348/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-18T01:20:56.863Z to 2026-12-18T01:20:57.267Z, HTTP 200, SHA-256 6a0a6c83c23066a76bbf25eafdfe6b5938a6ab7db2195f75b7becd6994fa9bbd
+Page 2: 2026-12-18T01:20:57.271Z to 2026-12-18T01:20:57.531Z, HTTP 200, SHA-256 b37ef58e964d709d3d4baa19c96f1257096a351b792e08ce0b4a477eb1a976e5
+Private snapshot SHA-256 (uncompressed): 842ace72dd40627b826e0d0ddd56dd9b53ea00219512c5f230afca4409dba86b
