@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 163312438_UNFOLLOW_mtgreenee_GianniDAngelo___dbb39cda5b69
+Change: UNFOLLOW (inferred from account IDs)
+Source: @mtgreenee (ID 826065164504006657) https://x.com/mtgreenee
+Target: @GianniDAngelo__ (ID 3280132735) https://x.com/GianniDAngelo__
+X account fields (JSON extract): {"id":"3280132735","name":"Gianni","username":"GianniDAngelo__"}
+Observed at (UTC): 2026-12-18T16:33:12.438Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1953
+GET https://api.twitter.com/2/users/826065164504006657/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-18T11:45:24.065Z to 2026-12-18T11:45:24.562Z, HTTP 200, SHA-256 144e8d70bca12c32a383b81dee0b8724a036e0ef9aca2d3553ea29a613c4b944
+Page 2: 2026-12-18T11:45:24.566Z to 2026-12-18T11:45:25.101Z, HTTP 200, SHA-256 1c2717dcbf165bbc467b9ae5eabfd48d53fa34814e2ae87ac1df2f8984acaa51
+Private snapshot SHA-256 (uncompressed): ec2dc0de6960d6278e8d8f5c697254c2e6d4e2dec3a55ccb9344d5bd0db8e19e
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1952
+GET https://api.twitter.com/2/users/826065164504006657/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-18T16:33:11.560Z to 2026-12-18T16:33:12.043Z, HTTP 200, SHA-256 2b11ad008943c72b3eefb10cc293436834093408b9e9364fd47bd38c57a47094
+Page 2: 2026-12-18T16:33:12.048Z to 2026-12-18T16:33:12.438Z, HTTP 200, SHA-256 2feb5c5247490a66f507889bfbf716bfa9618cba43897c1064d4b6c015037ac4
+Private snapshot SHA-256 (uncompressed): 0226127a4b065c984e41252ab550fe3e9ebd6bcea6b01c5920cd685bc1843d51
