@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 000306643_UNFOLLOW_nist_TwitterAble_5796eb17bdf7
+Change: UNFOLLOW (inferred from account IDs)
+Source: @nist (ID 46648807) https://x.com/nist
+Target: @TwitterAble (ID 1168976680867762177) https://x.com/TwitterAble
+X account fields (JSON extract): {"id":"1168976680867762177","name":"Twitter Able","username":"TwitterAble"}
+Observed at (UTC): 2026-12-18T00:03:06.643Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 458
+GET https://api.twitter.com/2/users/46648807/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T15:48:16.542Z to 2026-12-17T15:48:16.892Z, HTTP 200, SHA-256 ff32c86fbc8f17776b7421f2ff131a952cc66c2ae6fdc6e21dada58d57a7004d
+Private snapshot SHA-256 (uncompressed): 91545bbaf5770bd5dd741d7be2741b7b5fe61519be1246c1c0a43a98d10d3c62
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 457
+GET https://api.twitter.com/2/users/46648807/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T00:03:06.270Z to 2026-12-18T00:03:06.643Z, HTTP 200, SHA-256 a0e11ec873e69471ca815a043200ba8c5f32c4e8009ca1de29c86b635bf09e40
+Private snapshot SHA-256 (uncompressed): acc8951c84a705167fac66a5e60fd0ba670a755c4b4c7244354e785f68b90764
