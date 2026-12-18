@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 013813213_UNFOLLOW_senbooker_gus_888_ef7a7684bc9b.txt
+Original SHA-256: dc60aade06f340818cd2a4e7727ba30db38890023cd43d7aa4d40968c71b01a2
+Change: UNFOLLOW @senbooker (ID 2167097881) -> @gus_888 (ID 369173002)
+Original observation (UTC): 2026-12-18T01:38:13.213Z
+Verified at (UTC): 2026-12-18T02:08:17.751Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-18T01:38:13.977Z
+Profile response SHA-256: 3ef52d9fe5e5a5b068da92b7c2618c5e51bb2b5ddfb9ef13202df38aa2e948a3
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 4295
+GET https://api.twitter.com/2/users/2167097881/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-18T02:08:15.664Z to 2026-12-18T02:08:16.096Z, HTTP 200, SHA-256 acd27fb73bce674f26b41e7f7e7645766d6f5f105be4b9beceeb28d288de129a
+Page 2: 2026-12-18T02:08:16.097Z to 2026-12-18T02:08:16.468Z, HTTP 200, SHA-256 5cb4a163444747c02b39c779b240d7c5a1d2dc0717b39f1718e3752678285a29
+Page 3: 2026-12-18T02:08:16.473Z to 2026-12-18T02:08:16.958Z, HTTP 200, SHA-256 782edbf02eb670d9f345bb6489cf8eb328adf3189c57b6fc122f0825a99f8c5d
+Page 4: 2026-12-18T02:08:16.960Z to 2026-12-18T02:08:17.467Z, HTTP 200, SHA-256 9f2884bdec390fe34824f007fff54af8f2c16f206dc9f1383a9455f78474cf83
+Page 5: 2026-12-18T02:08:17.472Z to 2026-12-18T02:08:17.751Z, HTTP 200, SHA-256 8f6376e9075d0e2f5851d6191432da115dd95c52cadf2def7e393ee3b1f5d77d
+Private snapshot SHA-256 (uncompressed): 62841220e3c78d26da5ea2041d04561d98dfa81172ff5f89b7962cceb033858c
