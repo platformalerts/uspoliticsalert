@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 024906987_FOLLOW_aipac_nataliearbatman_0e7b0aeef326.txt
+Original SHA-256: 39932ae713c06bf71914b4cf57b8cd393c602bbdce22c9d3bfcece8fd5c02490
+Change: FOLLOW @aipac (ID 15987296) -> @nataliearbatman (ID 1935358894777450501)
+Original observation (UTC): 2026-12-18T02:49:06.987Z
+Verified at (UTC): 2026-12-18T03:19:18.169Z
+Elapsed seconds: 1812
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-18T02:49:12.445Z
+Profile response SHA-256: b94076c5e9e71053194f4739e212c72d3e8434a3678b34d70f5c83aca60cd09d
+Latest visible post (UTC): 2026-12-18T00:45:29Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2860
+GET https://api.twitter.com/2/users/15987296/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-18T03:19:16.852Z to 2026-12-18T03:19:17.303Z, HTTP 200, SHA-256 7e332f903ebaaad7ed8bf5b8a88d95bb138193c19fc2e9eac26f5bc05c7bb1b8
+Page 2: 2026-12-18T03:19:17.306Z to 2026-12-18T03:19:17.738Z, HTTP 200, SHA-256 05636c871284c9fcf70dfc917072e29b0b9b22de67692627ded01e933a217de6
+Page 3: 2026-12-18T03:19:17.744Z to 2026-12-18T03:19:18.169Z, HTTP 200, SHA-256 7a8a7798f10e6c2571c347b08aaa74c2c72d885e46b26d5f052c5a901b3d9f4c
+Private snapshot SHA-256 (uncompressed): 573f1f4d18d406ba39894a09f5b5550f401e662e138dcc86bb0008f8d62b2802
