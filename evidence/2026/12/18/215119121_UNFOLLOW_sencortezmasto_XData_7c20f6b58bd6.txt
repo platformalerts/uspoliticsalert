@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 215119121_UNFOLLOW_sencortezmasto_XData_7c20f6b58bd6
+Change: UNFOLLOW (inferred from account IDs)
+Source: @sencortezmasto (ID 811313565760163844) https://x.com/sencortezmasto
+Target: @XData (ID 1526228120) https://x.com/XData
+X account fields (JSON extract): {"id":"1526228120","name":"Data","username":"XData"}
+Observed at (UTC): 2026-12-18T21:51:19.121Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 923
+GET https://api.twitter.com/2/users/811313565760163844/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T10:54:01.086Z to 2026-12-17T10:54:01.456Z, HTTP 200, SHA-256 aa4cd26f5d062395459f1794dd7c3c680772d70b5960b7f53d7d5366a73ca928
+Private snapshot SHA-256 (uncompressed): 94dff200d58c33d60d094890199b58c2201804245516457374245585a77f02d4
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 922
+GET https://api.twitter.com/2/users/811313565760163844/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T21:51:18.798Z to 2026-12-18T21:51:19.121Z, HTTP 200, SHA-256 6b8c5e170138e5ab53496cf38aebd3a9c69cc93f8541d2c5aeca780de0341951
+Private snapshot SHA-256 (uncompressed): 59e055e330722986e3695791fd1fb23869d2736919326936c299ea78dc3746e5
