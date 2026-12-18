@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 045228483_FOLLOW_nickjfuentes_lilpump_24efd28027b3
+Change: FOLLOW (inferred from account IDs)
+Source: @nickjfuentes (ID 2442888666) https://x.com/nickjfuentes
+Target: @lilpump (ID 770949865169883136) https://x.com/lilpump
+X account fields (JSON extract): {"id":"770949865169883136","name":"Lil Pump","username":"lilpump"}
+Observed at (UTC): 2026-12-18T04:52:28.483Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 519
+GET https://api.twitter.com/2/users/2442888666/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T11:11:04.269Z to 2026-12-17T11:11:04.568Z, HTTP 200, SHA-256 c75ae30259bfb4897a826e83b2a1b127f18c345ca22718d30a95bdd6afcfc767
+Private snapshot SHA-256 (uncompressed): 0ef0c2affa947430d340ef1359ec40fab50f4f37634a0695e2401cf670c5839d
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 520
+GET https://api.twitter.com/2/users/2442888666/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T04:52:28.156Z to 2026-12-18T04:52:28.483Z, HTTP 200, SHA-256 f51d9d12eb386ea33657b535e37e1b854b5b69012baeddd9e90fe3d0affc0ba8
+Private snapshot SHA-256 (uncompressed): 078a65fb617124865349f69c9448d939bb48fab6e5b7d017cb3e40b23f33a9e2
