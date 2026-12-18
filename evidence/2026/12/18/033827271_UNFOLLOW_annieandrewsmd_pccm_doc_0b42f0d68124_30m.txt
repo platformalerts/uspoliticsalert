@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 033827271_UNFOLLOW_annieandrewsmd_pccm_doc_0b42f0d68124.txt
+Original SHA-256: a646a5a0864372e8f8b6d8c9279a1c195c3fe9a2c7132a6a66d653a376a2ea9a
+Change: UNFOLLOW @annieandrewsmd (ID 3698187494) -> @pccm_doc (ID 921432523)
+Original observation (UTC): 2026-12-18T03:38:27.271Z
+Verified at (UTC): 2026-12-18T04:08:34.938Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-18T03:38:30.168Z
+Profile response SHA-256: 5be01ee415789929424cfff7d94ec3abb5f23ff7d9c2d7f107a9239cbc943c6b
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2374
+GET https://api.twitter.com/2/users/3698187494/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-18T04:08:33.850Z to 2026-12-18T04:08:34.200Z, HTTP 200, SHA-256 82e1e0850fa5a30e0a50350b6b755a9939242ba7c34a05880c134e2a163c01cd
+Page 2: 2026-12-18T04:08:34.203Z to 2026-12-18T04:08:34.655Z, HTTP 200, SHA-256 4c5a7d8789f358ca4fee590cf7395ccb9b7d1c0183cbe5710111877efa8a7b88
+Page 3: 2026-12-18T04:08:34.662Z to 2026-12-18T04:08:34.938Z, HTTP 200, SHA-256 26079184ed9da1fe49f8a0baf979cc1708343580add7334871a345351757a36d
+Private snapshot SHA-256 (uncompressed): 25b330e4d9e0f3fc289c7791975543d290720a58afc6d6f632e54d4a51528a36
