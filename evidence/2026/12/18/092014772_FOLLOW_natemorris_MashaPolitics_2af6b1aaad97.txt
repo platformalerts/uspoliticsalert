@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 092014772_FOLLOW_natemorris_MashaPolitics_2af6b1aaad97
+Change: FOLLOW (inferred from account IDs)
+Source: @natemorris (ID 18659230) https://x.com/natemorris
+Target: @MashaPolitics (ID 1603459506020749319) https://x.com/MashaPolitics
+X account fields (JSON extract): {"id":"1603459506020749319","name":"Granite","username":"MashaPolitics"}
+Observed at (UTC): 2026-12-18T09:20:14.772Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1126
+GET https://api.twitter.com/2/users/18659230/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T06:03:07.194Z to 2026-12-17T06:03:07.618Z, HTTP 200, SHA-256 c36cb2055bbb194c3c9a076b61af58b12451cfb5b67dd34feb9db2ee3c2c0aa2
+Page 2: 2026-12-17T06:03:07.623Z to 2026-12-17T06:03:07.864Z, HTTP 200, SHA-256 aa394fe370b3087e1c28a32e8ee9e845154e4414eaa76fcc19edfd9de0a0fea2
+Private snapshot SHA-256 (uncompressed): 18058c405e0c29d45606b3f83407ba8bb79086eb3a647d40a57c7edfef6257da
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1127
+GET https://api.twitter.com/2/users/18659230/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-18T09:20:14.040Z to 2026-12-18T09:20:14.505Z, HTTP 200, SHA-256 f977e8e71fe1534c481133e76cd44057ca26a45dcf6d15b9a0e59188493b6bd9
+Page 2: 2026-12-18T09:20:14.511Z to 2026-12-18T09:20:14.772Z, HTTP 200, SHA-256 958a8c8d27428c56d516f92fda3561bc89be03bfb6a9f3e10e4fd55ff4f18066
+Private snapshot SHA-256 (uncompressed): 75460ad5446c3246f531282113330c7db249bcf2d528181d95c03c28e4a5868e
