@@ -1,0 +1,30 @@
+Platform Alerts | X following list observation
+Evidence ID: 194505814_FOLLOW_rokhanna_DelaneyMarsco_4f27faff2f31
+Change: FOLLOW (inferred from account IDs)
+Source: @rokhanna (ID 771152516) https://x.com/rokhanna
+Target: @DelaneyMarsco (ID 940958810885312513) https://x.com/DelaneyMarsco
+X account fields (JSON extract): {"id":"940958810885312513","name":"Delaney Marsco","username":"DelaneyMarsco"}
+Observed at (UTC): 2026-12-18T19:45:05.814Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 3208
+GET https://api.twitter.com/2/users/771152516/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-17T18:45:17.551Z to 2026-12-17T18:45:17.966Z, HTTP 200, SHA-256 255ea68f4f7d7b1e687c075acbc9b1498b7f5df73cbff98316c9c08f8c9e485d
+Page 2: 2026-12-17T18:45:17.974Z to 2026-12-17T18:45:18.380Z, HTTP 200, SHA-256 9135e374ad8bd86326700bc2c9f3cf5ad06ad835f7b05e41a2917e84644d3307
+Page 3: 2026-12-17T18:45:18.385Z to 2026-12-17T18:45:18.956Z, HTTP 200, SHA-256 b44a7f91addf26066ddb500a0f1cf8ab8b36ace73753af730f06dfc4fe6f7462
+Page 4: 2026-12-17T18:45:18.962Z to 2026-12-17T18:45:19.225Z, HTTP 200, SHA-256 8a50827fa05ea61b6baee0ad14c35e72f6d30c3b087e9ddf120bd9c0217386b5
+Private snapshot SHA-256 (uncompressed): b56a5be441835731978433bf8856ca2dbce1048719b3c148d6c3979111e39b42
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 3209
+GET https://api.twitter.com/2/users/771152516/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-18T19:45:04.330Z to 2026-12-18T19:45:04.708Z, HTTP 200, SHA-256 514312d76c413f391310076b33c7363af20378613e285fb31b62ecb86c230c5b
+Page 2: 2026-12-18T19:45:04.712Z to 2026-12-18T19:45:05.162Z, HTTP 200, SHA-256 8c710f7720319e8bebb2bcc73372df9965c02fe3d818a152f92f7b3be2d77832
+Page 3: 2026-12-18T19:45:05.165Z to 2026-12-18T19:45:05.518Z, HTTP 200, SHA-256 b9b471b70e1e4d4a4520e7dcff14101f007c68823fabbdcf12a32d98e39eebb1
+Page 4: 2026-12-18T19:45:05.523Z to 2026-12-18T19:45:05.814Z, HTTP 200, SHA-256 141c848f44ddd502eb2fbb2db21cf51d9940ce80d14ce81aead0289d6fe6ef39
+Private snapshot SHA-256 (uncompressed): a47682a1c68ce274645ac66684de83299f17d03d1d5fff1f95eed8fdc43dea5c
