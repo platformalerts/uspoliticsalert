@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 104445223_UNFOLLOW_hasanthehun__danielle_carr_c847e0088722
+Change: UNFOLLOW (inferred from account IDs)
+Source: @hasanthehun (ID 326756275) https://x.com/hasanthehun
+Target: @_danielle_carr (ID 1072315255517298688) https://x.com/_danielle_carr
+X account fields (JSON extract): {"id":"1072315255517298688","name":"danielle","username":"_danielle_carr"}
+Observed at (UTC): 2026-12-18T10:44:45.223Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2674
+GET https://api.twitter.com/2/users/326756275/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-17T11:23:10.079Z to 2026-12-17T11:23:10.501Z, HTTP 200, SHA-256 51091c2d359b6e1116db7ddb3c8598e789352199d3416c521c673f421c1a9912
+Page 2: 2026-12-17T11:23:10.505Z to 2026-12-17T11:23:11.063Z, HTTP 200, SHA-256 c2d695e1036822cdd99a3e059d9b11f916e060cdec8aeb88b35179e232cbcd28
+Page 3: 2026-12-17T11:23:11.069Z to 2026-12-17T11:23:11.378Z, HTTP 200, SHA-256 b0375d8f9888872e387d1a598a72faf601274ab409af9ff11b6fc13e164f9e13
+Private snapshot SHA-256 (uncompressed): d2433b52d3c7d3f96919cfb21f61ed8c4f5545f1960aa647e2156a318191626e
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2673
+GET https://api.twitter.com/2/users/326756275/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-18T10:44:44.185Z to 2026-12-18T10:44:44.505Z, HTTP 200, SHA-256 948bcf0a8646a580928b539a69a9b9098cdd1ec80b519b097f153aab7f7175b4
+Page 2: 2026-12-18T10:44:44.510Z to 2026-12-18T10:44:44.902Z, HTTP 200, SHA-256 7dde7cf0a76c88365aaab0cc2bfa6b35ac61de9354bb16525636e8dff26aa877
+Page 3: 2026-12-18T10:44:44.908Z to 2026-12-18T10:44:45.223Z, HTTP 200, SHA-256 a569c46e30c7e04eda20471207281b517f94ad1cea64158f32cc5a8ecf527275
+Private snapshot SHA-256 (uncompressed): 786fd5c29737e188c9a01f652b58cedc413e74aac9ba37d88a086fe2806def3b
