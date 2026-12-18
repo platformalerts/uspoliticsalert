@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 050726990_UNFOLLOW_deptofwar_TwitterStripes_ad664d5a0b8a
+Change: UNFOLLOW (inferred from account IDs)
+Source: @deptofwar (ID 66369181) https://x.com/deptofwar
+Target: @TwitterStripes (ID 738118115595165697) https://x.com/TwitterStripes
+X account fields (JSON extract): {"id":"738118115595165697","name":"Twitter Stripes","username":"TwitterStripes"}
+Observed at (UTC): 2026-12-18T05:07:26.990Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 642
+GET https://api.twitter.com/2/users/66369181/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T08:25:45.815Z to 2026-12-17T08:25:46.168Z, HTTP 200, SHA-256 f55f616b5ac1c5aed3e2165608afef51c12978b797ae903b0e09f2e952a1ce49
+Private snapshot SHA-256 (uncompressed): 0f34be14fa89c8eca2b0df7c8504ba4b5e3775a3825b25ace29859f8e00b68ee
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 641
+GET https://api.twitter.com/2/users/66369181/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T05:07:26.661Z to 2026-12-18T05:07:26.990Z, HTTP 200, SHA-256 ff4788b0f69001de20317d85d3f763f9b85383c2e05590d8df73fd0cdefe496a
+Private snapshot SHA-256 (uncompressed): deac452b95e3236c624a3061a630bd4c7f1fbfc29fc5076167c46c9cde625079
