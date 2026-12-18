@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 224707854_UNFOLLOW_senkevincramer_RobWittman_607c5a9bcc0b.txt
+Original SHA-256: 1ca399a01a049f9fc776a8f58957acfad12e675a9346ec00528ac5ad69e6913c
+Change: UNFOLLOW @senkevincramer (ID 1048784496) -> @RobWittman (ID 15356407)
+Original observation (UTC): 2026-12-18T22:47:07.854Z
+Verified at (UTC): 2026-12-18T23:17:10.281Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-18T22:47:13.036Z
+Profile response SHA-256: 8f54a281b0c02da57c7db964f63521a24b2ddd23bf898ee28b8c7a83a47d2716
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 739
+GET https://api.twitter.com/2/users/1048784496/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T23:17:09.971Z to 2026-12-18T23:17:10.281Z, HTTP 200, SHA-256 05e48bcbdee89290354d7ae87bafb9dd191019d28ed5adda65b93db4d1a6bb9a
+Private snapshot SHA-256 (uncompressed): 18ae4f38a6235b00eae2b6d76790572095be05a5ef3042045204d43e96f05d1c
