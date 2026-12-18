@@ -1,0 +1,29 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 141809224_UNFOLLOW_nickiminaj_ItsClaraMinaj_298cbe667c38.txt
+Original SHA-256: 8a1b6afd4f510125fc3809458f1b3f8a984fd7b2b1cb1558d0117220a0e07529
+Change: UNFOLLOW @nickiminaj (ID 35787166) -> @ItsClaraMinaj (ID 1540724165929422848)
+Original observation (UTC): 2026-12-18T14:18:09.224Z
+Verified at (UTC): 2026-12-18T14:48:15.589Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-18T14:18:16.134Z
+Profile response SHA-256: 589b171b65915d2a7c44406778b4ba3461bfad55ad1a059618d1bae35f1eff81
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 6909
+GET https://api.twitter.com/2/users/35787166/following?max_results=1000
+Pages: 7 (no further token)
+Page 1: 2026-12-18T14:48:11.855Z to 2026-12-18T14:48:12.303Z, HTTP 200, SHA-256 5d9921e0a1e6c8c20fa0aed3a4fedd02f69abf8a0fbaaf895d2f63dacbe73179
+Page 2: 2026-12-18T14:48:12.305Z to 2026-12-18T14:48:12.716Z, HTTP 200, SHA-256 1c245e27867279a73522151f81c148b7e0f75ebcfb564d1989a8bdd2f1a4b40c
+Page 3: 2026-12-18T14:48:12.726Z to 2026-12-18T14:48:13.144Z, HTTP 200, SHA-256 ec0d9df5facd77bdd06326eb9c557c995deecb2a8d07a861b32e635b2ff2aa6e
+Page 4: 2026-12-18T14:48:13.156Z to 2026-12-18T14:48:13.970Z, HTTP 200, SHA-256 f3767569e2ee0df1f61ea84888ac827f554adecefa4d0cbc9bbed2f2ae64711b
+Page 5: 2026-12-18T14:48:13.988Z to 2026-12-18T14:48:14.376Z, HTTP 200, SHA-256 566659ebea986635c3186e0fe9c49780b26a5dcac2ecabfb558ecfad12f2e7ca
+Page 6: 2026-12-18T14:48:14.382Z to 2026-12-18T14:48:15.016Z, HTTP 200, SHA-256 eb1e449c820253f5d88b2d48226b9efe74a2ef4e57f19ce66cfbb7efa9a550ba
+Page 7: 2026-12-18T14:48:15.020Z to 2026-12-18T14:48:15.589Z, HTTP 200, SHA-256 74b99ff9e93b2d5b7d8fd11fedff9084832be21ad52cb8089aea22d309538c1b
+Private snapshot SHA-256 (uncompressed): 6cbe70412a52652be50abe31859b1f70a3cc02cf502f4f15fca3f123f33e8758
