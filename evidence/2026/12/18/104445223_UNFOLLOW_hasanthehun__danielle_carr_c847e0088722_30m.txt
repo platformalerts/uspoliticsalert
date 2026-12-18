@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 104445223_UNFOLLOW_hasanthehun__danielle_carr_c847e0088722.txt
+Original SHA-256: 37fa81ebf08caf3da5a381a7c2cec1787071e85c33a41538df52e05a16b513dd
+Change: UNFOLLOW @hasanthehun (ID 326756275) -> @_danielle_carr (ID 1072315255517298688)
+Original observation (UTC): 2026-12-18T10:44:45.223Z
+Verified at (UTC): 2026-12-18T11:14:53.188Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-18T10:44:53.158Z
+Profile response SHA-256: 10e20d7459e6dbffeaede0dda3e28fe0734176f0da72d3dde58864c6a90a75f5
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2673
+GET https://api.twitter.com/2/users/326756275/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-18T11:14:51.854Z to 2026-12-18T11:14:52.309Z, HTTP 200, SHA-256 948bcf0a8646a580928b539a69a9b9098cdd1ec80b519b097f153aab7f7175b4
+Page 2: 2026-12-18T11:14:52.312Z to 2026-12-18T11:14:52.821Z, HTTP 200, SHA-256 7dde7cf0a76c88365aaab0cc2bfa6b35ac61de9354bb16525636e8dff26aa877
+Page 3: 2026-12-18T11:14:52.827Z to 2026-12-18T11:14:53.188Z, HTTP 200, SHA-256 a569c46e30c7e04eda20471207281b517f94ad1cea64158f32cc5a8ecf527275
+Private snapshot SHA-256 (uncompressed): a9675fd5799f4a12dfb168013a4ed17b2888ee8775289ea47581ef13e268c2df
