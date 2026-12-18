@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 014924316_UNFOLLOW_joshshapiropa_XData_b3b0fdb55f56.txt
+Original SHA-256: 54bded87a6b422234d4e724ed1c4ecc9c1be3997c26726fa3009dd4df02cbe94
+Change: UNFOLLOW @joshshapiropa (ID 24209167) -> @XData (ID 1526228120)
+Original observation (UTC): 2026-12-18T01:49:24.316Z
+Verified at (UTC): 2026-12-18T02:19:36.306Z
+Elapsed seconds: 1812
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-18T01:49:27.037Z
+Profile response SHA-256: a1ac98e2849242d865a441bb29037e24c27966ee682b92c05b95025fdf3d802a
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 3502
+GET https://api.twitter.com/2/users/24209167/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-18T02:19:34.851Z to 2026-12-18T02:19:35.195Z, HTTP 200, SHA-256 93cb6e18486722a7755975d30ea9c84442bad6ccfbbcf2a99173d9d7c90b9e61
+Page 2: 2026-12-18T02:19:35.198Z to 2026-12-18T02:19:35.567Z, HTTP 200, SHA-256 cbdf38696b57f81a6a483e0331d7eb4251b2f03e89b20389006e116041a64ee3
+Page 3: 2026-12-18T02:19:35.571Z to 2026-12-18T02:19:35.936Z, HTTP 200, SHA-256 2eb36aeeb944e9e95e4a06b58d38ace140e11811b09b122fb360f73f9f787b1e
+Page 4: 2026-12-18T02:19:35.938Z to 2026-12-18T02:19:36.306Z, HTTP 200, SHA-256 0313e1ceb7138b96a740e030c004adc51d004292bc2d664c9e79d7defaa104a1
+Private snapshot SHA-256 (uncompressed): fc6010ac6badef7a857ec00b5ccb991d6423c6024b3e3082b837e874a218a4aa
