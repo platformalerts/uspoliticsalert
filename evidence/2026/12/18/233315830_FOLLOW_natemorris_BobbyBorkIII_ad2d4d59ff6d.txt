@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 233315830_FOLLOW_natemorris_BobbyBorkIII_ad2d4d59ff6d
+Change: FOLLOW (inferred from account IDs)
+Source: @natemorris (ID 18659230) https://x.com/natemorris
+Target: @BobbyBorkIII (ID 805094288) https://x.com/BobbyBorkIII
+X account fields (JSON extract): {"id":"805094288","name":"Robert Bork III","username":"BobbyBorkIII"}
+Observed at (UTC): 2026-12-18T23:33:15.830Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1127
+GET https://api.twitter.com/2/users/18659230/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-18T18:28:15.066Z to 2026-12-18T18:28:15.555Z, HTTP 200, SHA-256 f977e8e71fe1534c481133e76cd44057ca26a45dcf6d15b9a0e59188493b6bd9
+Page 2: 2026-12-18T18:28:15.560Z to 2026-12-18T18:28:15.840Z, HTTP 200, SHA-256 958a8c8d27428c56d516f92fda3561bc89be03bfb6a9f3e10e4fd55ff4f18066
+Private snapshot SHA-256 (uncompressed): 876164232762b74b1cd7c7387bbaa7e92677bf10514122dbc63ed46b7d77147f
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1128
+GET https://api.twitter.com/2/users/18659230/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-18T23:33:15.101Z to 2026-12-18T23:33:15.547Z, HTTP 200, SHA-256 13edd7ba0032977b2aa2bcde5a885c976ebce756c8753c62ae638fc8f6a1aa34
+Page 2: 2026-12-18T23:33:15.552Z to 2026-12-18T23:33:15.830Z, HTTP 200, SHA-256 0216962e123f00eb097b4b58a357d38beef89396763f7b91abc7853b96ba943f
+Private snapshot SHA-256 (uncompressed): a4ee98bc540ddac9a158701db9d7fc09f6437fb415265a48c56e4c4f49be8f32
