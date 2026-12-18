@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 194505814_FOLLOW_rokhanna_DelaneyMarsco_4f27faff2f31.txt
+Original SHA-256: 609715ffe6db1540affc4e31071f7429f8fbe874e6d665bbe48bfc83ef3c5c11
+Change: FOLLOW @rokhanna (ID 771152516) -> @DelaneyMarsco (ID 940958810885312513)
+Original observation (UTC): 2026-12-18T19:45:05.814Z
+Verified at (UTC): 2026-12-18T20:15:10.339Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: reactivated?
+Checked at (UTC): 2026-12-18T19:45:11.499Z
+Profile response SHA-256: ce20daeda8143c3e58f8f8ed4f301ca55fba22955fb7f26905a63e059d7d8c6c
+Latest visible post (UTC): 2023-11-13T20:02:29Z
+Post date derived from the most recent post ID returned by X.
+Possible reactivation only. No visible post in over 180 days does not establish reactivation.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 3209
+GET https://api.twitter.com/2/users/771152516/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-18T20:15:08.844Z to 2026-12-18T20:15:09.230Z, HTTP 200, SHA-256 9659b8d3daaa85d32fba47989cef64d847cc0e1a9bbf1380dbe4bedcc8bc7e19
+Page 2: 2026-12-18T20:15:09.233Z to 2026-12-18T20:15:09.613Z, HTTP 200, SHA-256 8c710f7720319e8bebb2bcc73372df9965c02fe3d818a152f92f7b3be2d77832
+Page 3: 2026-12-18T20:15:09.619Z to 2026-12-18T20:15:10.053Z, HTTP 200, SHA-256 b9b471b70e1e4d4a4520e7dcff14101f007c68823fabbdcf12a32d98e39eebb1
+Page 4: 2026-12-18T20:15:10.055Z to 2026-12-18T20:15:10.339Z, HTTP 200, SHA-256 141c848f44ddd502eb2fbb2db21cf51d9940ce80d14ce81aead0289d6fe6ef39
+Private snapshot SHA-256 (uncompressed): 1ef3249cb2de9b32030c93e4ded989d0620d4f7738253ee633b4d545b1c1bfcf
