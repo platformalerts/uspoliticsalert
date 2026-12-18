@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 135318195_UNFOLLOW_jaredkushner_AlexandreFiles_f4d427f2192b.txt
+Original SHA-256: 9b7e60386325985568b815f4aec9263e46efb6289ca5cb50a3f553bc4e9fdafc
+Change: UNFOLLOW @jaredkushner (ID 29547260) -> @AlexandreFiles (ID 1829656520662925312)
+Original observation (UTC): 2026-12-18T13:53:18.195Z
+Verified at (UTC): 2026-12-18T14:23:20.383Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-18T13:53:22.589Z
+Profile response SHA-256: 5498a4006ca05a90880339e42e83e16132591713d92f549e9deaca8320193a18
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 3282
+GET https://api.twitter.com/2/users/29547260/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-18T14:23:18.855Z to 2026-12-18T14:23:19.356Z, HTTP 200, SHA-256 f3a4a7dd221b5ce924e012d500bbeba19541d886dcea1bc5d8caf092a2189c68
+Page 2: 2026-12-18T14:23:19.361Z to 2026-12-18T14:23:19.731Z, HTTP 200, SHA-256 4e55f4de2de57ab6eae39ddec8c16645cbf8ce1b24c96ef60ebc8cc0dd3bf6ae
+Page 3: 2026-12-18T14:23:19.739Z to 2026-12-18T14:23:20.091Z, HTTP 200, SHA-256 9887c646579eae70ce2094b87995d5d9beabd9496f736a61c421b27af0e1ad92
+Page 4: 2026-12-18T14:23:20.094Z to 2026-12-18T14:23:20.383Z, HTTP 200, SHA-256 81c3c7331aed63227f4f941a512ef99d6bbdaa86cbb551929400c6ad06b89744
+Private snapshot SHA-256 (uncompressed): 9c1e5013c6fc137bf4cb34cbb8b75a1b53697512ed512658812098bfc9c2e372
