@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 011407520_FOLLOW_tpusa_MusicByCdy_9b7d2492f9b4.txt
+Original SHA-256: 51e1ad536265ac701393a03eb9e44ce47310e2fbf794234a0c93d5bab425fcf7
+Change: FOLLOW @tpusa (ID 491719838) -> @MusicByCdy (ID 1645045915)
+Original observation (UTC): 2026-12-18T01:14:07.520Z
+Verified at (UTC): 2026-12-18T01:44:12.696Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-18T01:14:15.154Z
+Profile response SHA-256: 9518f14b9dc5b72c1d0a30ebada782bb696f3da70680be58225a45b8c8a8d6f8
+Latest visible post (UTC): 2026-12-18T01:07:41Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1874
+GET https://api.twitter.com/2/users/491719838/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-18T01:44:11.860Z to 2026-12-18T01:44:12.347Z, HTTP 200, SHA-256 28347f8a06f1d9a4361474008fb117b2f18da325e7248229a28867b3f92f3d3a
+Page 2: 2026-12-18T01:44:12.350Z to 2026-12-18T01:44:12.696Z, HTTP 200, SHA-256 7aef8b4bc556b59250f21d0d56df797c91e1530689bcdfc676efc3d2bfba58c0
+Private snapshot SHA-256 (uncompressed): 659b76f03b510b6d60521a7a9749a50069f441e30ebdf2f172695f514437bdfa
