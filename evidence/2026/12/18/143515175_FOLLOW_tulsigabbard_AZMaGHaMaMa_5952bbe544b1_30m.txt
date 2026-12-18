@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 143515175_FOLLOW_tulsigabbard_AZMaGHaMaMa_5952bbe544b1.txt
+Original SHA-256: 8c9cd317ccacfa1a7b59470732262c849fbe017dfdddbeb6badd90151d433ce3
+Change: FOLLOW @tulsigabbard (ID 26637348) -> @AZMaGHaMaMa (ID 1336854958725951490)
+Original observation (UTC): 2026-12-18T14:35:15.175Z
+Verified at (UTC): 2026-12-18T15:05:21.608Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-18T14:35:24.566Z
+Profile response SHA-256: b2ab7914d92c547cd215fd346cabece5bdc75f9e2a3feaec0dfa73679f8ac6f1
+Latest visible post (UTC): 2026-12-18T05:53:25Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1219
+GET https://api.twitter.com/2/users/26637348/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-18T15:05:20.866Z to 2026-12-18T15:05:21.294Z, HTTP 200, SHA-256 8f4df59ee6b92e1dd97fcd3589d8f76366c9de3f5db5c03622c2e0125c146068
+Page 2: 2026-12-18T15:05:21.296Z to 2026-12-18T15:05:21.608Z, HTTP 200, SHA-256 b79839e66866a3553dbe8df23721bc069d968a2e9763766f8d48581654879ca0
+Private snapshot SHA-256 (uncompressed): 5a97427d20c62948aced2555965daa0d955b0ae853ec49576c49a8d0c75e607a
