@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 203709088_FOLLOW_sarahemcbride_JonahA59_8ba95d94ec04.txt
+Original SHA-256: 5f91cbf529d2c9c6c7bc47f53f0254abf8e00899b380caaa9c5c315c3bff0b7e
+Change: FOLLOW @sarahemcbride (ID 272191896) -> @JonahA59 (ID 534433475)
+Original observation (UTC): 2026-12-18T20:37:09.088Z
+Verified at (UTC): 2026-12-18T21:07:14.551Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-18T20:37:17.625Z
+Profile response SHA-256: 03a737b7f0115cd39d0add1f7bdf5f1bdc76397f9d528f44a486ea0696e797b6
+Latest visible post (UTC): 2026-12-18T19:00:14Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 3916
+GET https://api.twitter.com/2/users/272191896/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-18T21:07:12.990Z to 2026-12-18T21:07:13.386Z, HTTP 200, SHA-256 4a736745b13d889411e393fd9bca3df2e3f914a0397291cfb657405da30e96bc
+Page 2: 2026-12-18T21:07:13.388Z to 2026-12-18T21:07:13.794Z, HTTP 200, SHA-256 2f1198e9e618f4a9c1b861f7c8c65f559c5e62cbcca23ccd307170fc436cb0bb
+Page 3: 2026-12-18T21:07:13.800Z to 2026-12-18T21:07:14.243Z, HTTP 200, SHA-256 a3a3be91a12311ba11648446c9e6aca84c820f4f77b14c99bf66d54ab8069c30
+Page 4: 2026-12-18T21:07:14.247Z to 2026-12-18T21:07:14.551Z, HTTP 200, SHA-256 595eed0c06523b8b9562aef407a0dd328e77a3c3c2cb78cc3c4616590683f60c
+Private snapshot SHA-256 (uncompressed): 38484db5a3f0954d90a0f5e77b6eb7dbd427cddfd543da65d8e7fd96d3d640e1
