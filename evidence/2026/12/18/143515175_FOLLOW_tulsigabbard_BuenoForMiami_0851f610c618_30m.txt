@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 143515175_FOLLOW_tulsigabbard_BuenoForMiami_0851f610c618.txt
+Original SHA-256: 8e0ae440c3b47b9ab973d4d2d10ab38e8b6d567b040720c38facf4ca1f431df9
+Change: FOLLOW @tulsigabbard (ID 26637348) -> @BuenoForMiami (ID 829443865065185281)
+Original observation (UTC): 2026-12-18T14:35:15.175Z
+Verified at (UTC): 2026-12-18T15:05:21.608Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-18T14:35:24.769Z
+Profile response SHA-256: 9cb94b0edd1defd5fe69e17a9ac2f76a92cfec6a175dd2532fcada03755c9a5b
+Latest visible post (UTC): 2026-12-18T10:47:58Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1219
+GET https://api.twitter.com/2/users/26637348/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-18T15:05:20.866Z to 2026-12-18T15:05:21.294Z, HTTP 200, SHA-256 8f4df59ee6b92e1dd97fcd3589d8f76366c9de3f5db5c03622c2e0125c146068
+Page 2: 2026-12-18T15:05:21.296Z to 2026-12-18T15:05:21.608Z, HTTP 200, SHA-256 b79839e66866a3553dbe8df23721bc069d968a2e9763766f8d48581654879ca0
+Private snapshot SHA-256 (uncompressed): 5a97427d20c62948aced2555965daa0d955b0ae853ec49576c49a8d0c75e607a
