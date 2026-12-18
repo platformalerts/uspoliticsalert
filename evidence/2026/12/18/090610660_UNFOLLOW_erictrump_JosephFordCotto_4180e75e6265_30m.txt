@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 090610660_UNFOLLOW_erictrump_JosephFordCotto_4180e75e6265.txt
+Original SHA-256: a134b05aab3a43f86601449905a7c32d9fb60c4bfb3860aa87ffeefc6a11704d
+Change: UNFOLLOW @erictrump (ID 39349894) -> @JosephFordCotto (ID 1270489357208649728)
+Original observation (UTC): 2026-12-18T09:06:10.660Z
+Verified at (UTC): 2026-12-18T09:36:11.599Z
+Elapsed seconds: 1801
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-18T09:06:12.030Z
+Profile response SHA-256: e833d3de3ef22fdb366d466e5259838284666f8ac76d0982022b8f4f79cb2fc3
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1313
+GET https://api.twitter.com/2/users/39349894/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-18T09:36:10.858Z to 2026-12-18T09:36:11.265Z, HTTP 200, SHA-256 9020bf6297f65eb5fcc2185921367e03f94ba9a5f797cc1b9c40f381c6b35d18
+Page 2: 2026-12-18T09:36:11.267Z to 2026-12-18T09:36:11.599Z, HTTP 200, SHA-256 fd170e31b31fa78fa4f16c671453bd626249831dcace030296d9bf063c5f1f83
+Private snapshot SHA-256 (uncompressed): a9fef4dc9d98a47aa671b72ad9908e59dd76dd7cf2b002e98c2ebc74f3c8a309
