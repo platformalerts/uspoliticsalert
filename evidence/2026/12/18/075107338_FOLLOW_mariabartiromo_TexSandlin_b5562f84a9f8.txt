@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 075107338_FOLLOW_mariabartiromo_TexSandlin_b5562f84a9f8
+Change: FOLLOW (inferred from account IDs)
+Source: @mariabartiromo (ID 208155240) https://x.com/mariabartiromo
+Target: @TexSandlin (ID 53719380) https://x.com/TexSandlin
+X account fields (JSON extract): {"id":"53719380","name":"Tex Sandlin","username":"TexSandlin"}
+Observed at (UTC): 2026-12-18T07:51:07.338Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2274
+GET https://api.twitter.com/2/users/208155240/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-18T04:01:11.488Z to 2026-12-18T04:01:11.929Z, HTTP 200, SHA-256 536c185a576b9bdf0b319ca0eae10593fe8d320657873df4d7d09f34e26ec1a9
+Page 2: 2026-12-18T04:01:11.934Z to 2026-12-18T04:01:12.319Z, HTTP 200, SHA-256 b2884bf9adb1ced7571fc4e191fc5a9413aecb5b417f20f6b75b9fbd10b0d24c
+Page 3: 2026-12-18T04:01:12.324Z to 2026-12-18T04:01:12.830Z, HTTP 200, SHA-256 a7c21686acd3aada9e73d4a7fb36eed22a5ae37b8c177d1553ccb01d2ac6338d
+Private snapshot SHA-256 (uncompressed): 1f62f933bc635187ea0a16f96e170aeeb1993d258ee811d41f6fb390bcec50f6
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2277
+GET https://api.twitter.com/2/users/208155240/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-18T07:51:06.227Z to 2026-12-18T07:51:06.626Z, HTTP 200, SHA-256 4ce34a893748c16e9fed94baf100a776532e859453312ffc21ce9c2554af5935
+Page 2: 2026-12-18T07:51:06.631Z to 2026-12-18T07:51:07.073Z, HTTP 200, SHA-256 5c21b0b0b007123829f05f72fe030d0b317f8558fba3f119024c1c04a5210923
+Page 3: 2026-12-18T07:51:07.076Z to 2026-12-18T07:51:07.338Z, HTTP 200, SHA-256 37e735bdb1e1022183146f3a7bab86bfcfa038e140f17c6d7a49b4957165a6d7
+Private snapshot SHA-256 (uncompressed): 2b74e706d50b9f69e2ff31571445f642302f94c533e8de2cf92375706bc2a17a
