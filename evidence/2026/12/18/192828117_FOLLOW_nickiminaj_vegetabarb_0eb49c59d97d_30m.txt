@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 192828117_FOLLOW_nickiminaj_vegetabarb_0eb49c59d97d.txt
+Original SHA-256: 40280c482aca8c0f99f97b4b4603ff717a17fbf14b9baf83e2eded9b9744d6f9
+Change: FOLLOW @nickiminaj (ID 35787166) -> @vegetabarb (ID 1759336630807416832)
+Original observation (UTC): 2026-12-18T19:28:28.117Z
+Verified at (UTC): 2026-12-18T19:58:33.374Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-18T19:28:33.048Z
+Profile response SHA-256: d97f3faf4fda9ba397ac958b2805730885e03f41203fd34df315a1fb3cdd3904
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 6910
+GET https://api.twitter.com/2/users/35787166/following?max_results=1000
+Pages: 7 (no further token)
+Page 1: 2026-12-18T19:58:30.274Z to 2026-12-18T19:58:30.757Z, HTTP 200, SHA-256 a238410d09cb928a1e9f28e2cd4002cab2cec4c789786827abb23dab2f0b6ff5
+Page 2: 2026-12-18T19:58:30.761Z to 2026-12-18T19:58:31.225Z, HTTP 200, SHA-256 38973da5f920695a4392a2a1719cebb67206b85231d51f5b41a35ec068201829
+Page 3: 2026-12-18T19:58:31.237Z to 2026-12-18T19:58:31.643Z, HTTP 200, SHA-256 ed2a947c476d61cccb796fc50a83854d88c6dc841ec8b1c9fbc1ce72277517b9
+Page 4: 2026-12-18T19:58:31.656Z to 2026-12-18T19:58:32.077Z, HTTP 200, SHA-256 4a4e9665770d59455aca96718e4a786dc46764dbb68299387a5381c89153ef47
+Page 5: 2026-12-18T19:58:32.088Z to 2026-12-18T19:58:32.463Z, HTTP 200, SHA-256 1f18788a56e6e0e66b360f36c2ce8908a9d31c9a82d843ad5b5bdcc2a9870058
+Page 6: 2026-12-18T19:58:32.466Z to 2026-12-18T19:58:32.861Z, HTTP 200, SHA-256 d8029ccd2ac33b97fff4523b8aa7a9661efd75ee4294f50f27f0ea4a5b8c5cd7
+Page 7: 2026-12-18T19:58:32.865Z to 2026-12-18T19:58:33.374Z, HTTP 200, SHA-256 a1378a66a697b5a398c47aa9bfe9ba7f9b9a07c98d412bfd2cb73bcf97db9f95
+Private snapshot SHA-256 (uncompressed): 75366645f8f0c94762fb4c44cb4e6f74143615b7e04f41fe02603eaa8316fc4c
