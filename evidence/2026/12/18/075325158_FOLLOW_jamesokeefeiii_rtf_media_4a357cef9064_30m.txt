@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 075325158_FOLLOW_jamesokeefeiii_rtf_media_4a357cef9064.txt
+Original SHA-256: b8caadbe126e23486660213c2dd5b32338ae4f4474eccd1d6ac6af8f3b5ccb9d
+Change: FOLLOW @jamesokeefeiii (ID 16989178) -> @rtf_media (ID 1129241465878667264)
+Original observation (UTC): 2026-12-18T07:53:25.158Z
+Verified at (UTC): 2026-12-18T08:23:28.916Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-18T07:53:28.186Z
+Profile response SHA-256: 3c65075c5e29cd575dfa886c34c85e7d9cbca28a3c50ec4d9c733e5fc25921fa
+Latest visible post (UTC): 2026-10-01T02:14:32Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2538
+GET https://api.twitter.com/2/users/16989178/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-18T08:23:27.857Z to 2026-12-18T08:23:28.181Z, HTTP 200, SHA-256 9d29ea21019b1c24467abcd6b57828603d3ef5bb096ccfcf54f1f6cf0f4642cc
+Page 2: 2026-12-18T08:23:28.183Z to 2026-12-18T08:23:28.527Z, HTTP 200, SHA-256 cdeaaecc6d4983634efcce49760874b18ea71f87559ea34b5302768eb7a9ad21
+Page 3: 2026-12-18T08:23:28.533Z to 2026-12-18T08:23:28.916Z, HTTP 200, SHA-256 768410df56a4c903aa56b5f0d9556c60d9300fc61e4aba8e6f13d90d09a38bd0
+Private snapshot SHA-256 (uncompressed): 171e936e0d08503983c8e37044c76f3af1fe257c00329108cf108657ae7575f0
