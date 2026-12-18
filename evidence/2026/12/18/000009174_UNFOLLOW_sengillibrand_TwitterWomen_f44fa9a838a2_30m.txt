@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 000009174_UNFOLLOW_sengillibrand_TwitterWomen_f44fa9a838a2.txt
+Original SHA-256: 2b5104db510c7816884098599a7472ed022ed83e3dd6fc29fce97db74d7d13f4
+Change: UNFOLLOW @sengillibrand (ID 72198806) -> @TwitterWomen (ID 2328002822)
+Original observation (UTC): 2026-12-18T00:00:09.174Z
+Verified at (UTC): 2026-12-18T00:30:16.502Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-18T00:00:10.050Z
+Profile response SHA-256: cea7e9e20b9c20f298039331ccdf11cd61726d609d79d83115a36c5b3f596d2b
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1002
+GET https://api.twitter.com/2/users/72198806/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-18T00:30:15.876Z to 2026-12-18T00:30:16.299Z, HTTP 200, SHA-256 c3e9d2bb7d14a5f10a3f9e026214c63764cbfe5e13457000b8883c136f9f8c67
+Page 2: 2026-12-18T00:30:16.301Z to 2026-12-18T00:30:16.502Z, HTTP 200, SHA-256 e0ae357ae0918c93770630803a5b961980cd83a98b7b04908cedccc79e8a35a4
+Private snapshot SHA-256 (uncompressed): 293c3816c75d6326319b2091ed3e03d0101de95905e9c21e49e1f81bc73dde15
