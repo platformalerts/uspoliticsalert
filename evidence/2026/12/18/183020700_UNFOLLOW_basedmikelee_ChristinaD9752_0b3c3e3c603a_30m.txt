@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 183020700_UNFOLLOW_basedmikelee_ChristinaD9752_0b3c3e3c603a.txt
+Original SHA-256: cd57a4b78c2a81a0000b2b2c1d5f67933f37c47e16173d0c313b24b54e38522a
+Change: UNFOLLOW @basedmikelee (ID 1551266822460162051) -> @ChristinaD9752 (ID 1826429647879380992)
+Original observation (UTC): 2026-12-18T18:30:20.700Z
+Verified at (UTC): 2026-12-18T19:00:22.785Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: suspended
+Checked at (UTC): 2026-12-18T18:30:24.337Z
+Profile response SHA-256: 0d2b3e6e312720e4d7af1367d08da34988a5bdb4c3f6b175be01f16f4e2e8b7e
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 4096
+GET https://api.twitter.com/2/users/1551266822460162051/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-18T19:00:20.852Z to 2026-12-18T19:00:21.262Z, HTTP 200, SHA-256 31a00a1d186411711addc6943f9d8e463231a2705a1065b8ffbd2da11fce8f59
+Page 2: 2026-12-18T19:00:21.267Z to 2026-12-18T19:00:21.694Z, HTTP 200, SHA-256 185fa021e5321703855df657d416e66b57e1d6ae942d505838f0b456d40803d9
+Page 3: 2026-12-18T19:00:21.703Z to 2026-12-18T19:00:22.083Z, HTTP 200, SHA-256 189922bbbcf9d3d58d75923bf8d37e9b7c1f6fdee0b92918bf8b2166fabdea95
+Page 4: 2026-12-18T19:00:22.093Z to 2026-12-18T19:00:22.512Z, HTTP 200, SHA-256 22ffed2f28ff201f75f8c4cf9b2fd4102830537b680edd2d996ae27c777a6d5b
+Page 5: 2026-12-18T19:00:22.521Z to 2026-12-18T19:00:22.785Z, HTTP 200, SHA-256 b0a3bf9390c74c77f767c62c78de074b7b435331db633dee94848255867216aa
+Private snapshot SHA-256 (uncompressed): d7500dcd599fcd41a5c26aaa14853f059e276e0b49ae13c5707ed22d47a11d2e
