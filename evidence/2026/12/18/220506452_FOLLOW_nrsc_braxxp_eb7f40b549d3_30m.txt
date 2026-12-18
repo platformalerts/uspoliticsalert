@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 220506452_FOLLOW_nrsc_braxxp_eb7f40b549d3.txt
+Original SHA-256: 08a380f2a9845273940eb4de4a4895e967a2de0867138395d5be57c74428d736
+Change: FOLLOW @nrsc (ID 5693842) -> @braxxp (ID 415231553)
+Original observation (UTC): 2026-12-18T22:05:06.452Z
+Verified at (UTC): 2026-12-18T22:35:07.752Z
+Elapsed seconds: 1801
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-18T22:05:14.779Z
+Profile response SHA-256: 90a6f31d2aee931fa10a1d375333f91efc4e21c6366360592eccf90d3fa8444c
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2886
+GET https://api.twitter.com/2/users/5693842/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-18T22:35:06.549Z to 2026-12-18T22:35:06.979Z, HTTP 200, SHA-256 61caf90857704a0e76a994449c474a47546bed6b52b77a3526e0c451aa262826
+Page 2: 2026-12-18T22:35:06.982Z to 2026-12-18T22:35:07.343Z, HTTP 200, SHA-256 94fd1e2df152f3d9dc55ebba960699a01babd81ec69665c504c9c04d97697bf7
+Page 3: 2026-12-18T22:35:07.345Z to 2026-12-18T22:35:07.752Z, HTTP 200, SHA-256 ab525020aecb68086d7e09ed16feb31de321470753883869605e63a2a8701337
+Private snapshot SHA-256 (uncompressed): bd156b07e8c4fd94665a7b77e3dd59be471678df595caf282a41fc8a81f50ed6
