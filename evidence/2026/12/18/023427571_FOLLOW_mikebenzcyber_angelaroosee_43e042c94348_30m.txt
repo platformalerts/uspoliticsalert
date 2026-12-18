@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 023427571_FOLLOW_mikebenzcyber_angelaroosee_43e042c94348.txt
+Original SHA-256: fe2db475de9c16b8277ccf77df4f935f823553b4547a771ba4f66d1031f67d3a
+Change: FOLLOW @mikebenzcyber (ID 1599510806680535042) -> @angelaroosee (ID 1627725497621676046)
+Original observation (UTC): 2026-12-18T02:34:27.571Z
+Verified at (UTC): 2026-12-18T03:04:34.149Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-18T02:34:37.753Z
+Profile response SHA-256: 775efdc9ce277308986e3936efc26cc9faaa15d355a6fb3ca92c87f61cbd8b14
+Latest visible post (UTC): 2026-12-17T22:33:33Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 832
+GET https://api.twitter.com/2/users/1599510806680535042/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T03:04:33.857Z to 2026-12-18T03:04:34.149Z, HTTP 200, SHA-256 04bd27266790f264fc6f4c965d3aaea3ae83216afa026deb50fef14d74bd393b
+Private snapshot SHA-256 (uncompressed): e01ffed2594de5fa5053b4b322c9e7b7d6142d0a0f4c6f0a5864a4dc31def73a
