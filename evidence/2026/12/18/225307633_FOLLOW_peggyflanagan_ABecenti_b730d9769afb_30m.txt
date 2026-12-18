@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 225307633_FOLLOW_peggyflanagan_ABecenti_b730d9769afb.txt
+Original SHA-256: b666dfb459a8969d3217089bce604e81ca6ec394bcffb466db3cb1d3f40b2429
+Change: FOLLOW @peggyflanagan (ID 15059667) -> @ABecenti (ID 3239191982)
+Original observation (UTC): 2026-12-18T22:53:07.633Z
+Verified at (UTC): 2026-12-18T23:23:11.467Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-18T22:53:10.112Z
+Profile response SHA-256: 0c814b6530ad5aab045e41f84bf7aba9de440df55cc04ea0e489ed46c9491c7e
+Latest visible post (UTC): 2026-12-18T17:47:28Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 3992
+GET https://api.twitter.com/2/users/15059667/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-18T23:23:09.876Z to 2026-12-18T23:23:10.235Z, HTTP 200, SHA-256 d11ae5fbdee092597795365deacb693fa7dffa511d4b7a5f4bd8b5ca2da49d09
+Page 2: 2026-12-18T23:23:10.238Z to 2026-12-18T23:23:10.617Z, HTTP 200, SHA-256 9a3a4b86e496e32cf483b99120a70a8b2539517085dacdf9fb7257b1f2572752
+Page 3: 2026-12-18T23:23:10.624Z to 2026-12-18T23:23:11.021Z, HTTP 200, SHA-256 bc03ecd45d044cee111ef7b5f3f76b9ce5cc94d4ce5f7485201ff10bd1aef56d
+Page 4: 2026-12-18T23:23:11.025Z to 2026-12-18T23:23:11.467Z, HTTP 200, SHA-256 dde5319aaacc1168aa96a77ee625fd382fa7d5c5703eda6ded3b878b2193216c
+Private snapshot SHA-256 (uncompressed): 8cdfd8fcc76525f18f4cd1b5cda07a36b35c8d7027674f0c76524bf8e788884c
