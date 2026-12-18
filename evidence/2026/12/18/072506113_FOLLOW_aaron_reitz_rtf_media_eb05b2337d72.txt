@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 072506113_FOLLOW_aaron_reitz_rtf_media_eb05b2337d72
+Change: FOLLOW (inferred from account IDs)
+Source: @aaron_reitz (ID 2697193014) https://x.com/aaron_reitz
+Target: @rtf_media (ID 1129241465878667264) https://x.com/rtf_media
+X account fields (JSON extract): {"id":"1129241465878667264","name":"ℜ𝔢𝔰𝔱𝔬𝔯𝔦𝔫𝔤 𝔱𝔥𝔢 𝔉𝔞𝔦𝔱𝔥","username":"rtf_media"}
+Observed at (UTC): 2026-12-18T07:25:06.113Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2988
+GET https://api.twitter.com/2/users/2697193014/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-17T16:00:03.927Z to 2026-12-17T16:00:04.440Z, HTTP 200, SHA-256 d30b2ab5683aaa839d89b05f1b982ce0f242efde01c7f451f31b473f40c4dfa7
+Page 2: 2026-12-17T16:00:04.445Z to 2026-12-17T16:00:05.039Z, HTTP 200, SHA-256 407894d15dffb96eac3997e5c8daf2d0c18570cbd8972b01b9542fc7cf26c5e6
+Page 3: 2026-12-17T16:00:05.049Z to 2026-12-17T16:00:05.480Z, HTTP 200, SHA-256 5fb8160d8475cb0c8cff824188ff15ee3f59556b1e974b6ff0d9437b3c931e49
+Private snapshot SHA-256 (uncompressed): 867dbb2fef657b33022dcc8ec07caada82eea84d4c9be05ad4e2ceff9e8f4bab
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2989
+GET https://api.twitter.com/2/users/2697193014/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-18T07:25:04.612Z to 2026-12-18T07:25:04.977Z, HTTP 200, SHA-256 5ea49a2eb0d23c440df424f69a051c3f6d0f799dc383a7612cb55a6d17ed12b0
+Page 2: 2026-12-18T07:25:04.983Z to 2026-12-18T07:25:05.530Z, HTTP 200, SHA-256 407894d15dffb96eac3997e5c8daf2d0c18570cbd8972b01b9542fc7cf26c5e6
+Page 3: 2026-12-18T07:25:05.540Z to 2026-12-18T07:25:06.113Z, HTTP 200, SHA-256 444cd9b9a9c252382172dc42d2c526c4e89b64c366bcae7c616cf5947ee74226
+Private snapshot SHA-256 (uncompressed): 300fe7eb94cb5f77cd685f7f0f058451058e0db67c708c0e51f98205c8a38948
