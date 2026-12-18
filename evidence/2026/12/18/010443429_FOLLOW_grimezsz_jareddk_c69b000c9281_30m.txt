@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 010443429_FOLLOW_grimezsz_jareddk_c69b000c9281.txt
+Original SHA-256: 19db0f5868ec215e1af530196315ef5191a66f04d40c0a8d35995affb371b1c0
+Change: FOLLOW @grimezsz (ID 276540738) -> @jareddk (ID 18786500)
+Original observation (UTC): 2026-12-18T01:04:43.429Z
+Verified at (UTC): 2026-12-18T01:34:48.452Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-18T01:04:47.425Z
+Profile response SHA-256: 9042a9afc0dea1fa602a8dc2a735bb3ae6f5456381a1bc4883b571323add5cc5
+Latest visible post (UTC): 2026-12-17T17:36:21Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 3852
+GET https://api.twitter.com/2/users/276540738/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-18T01:34:46.852Z to 2026-12-18T01:34:47.231Z, HTTP 200, SHA-256 795734f43dff3a608006b002d49833b93d71a1d1a8e7eb7d4ef12f6d9ac340d2
+Page 2: 2026-12-18T01:34:47.234Z to 2026-12-18T01:34:47.627Z, HTTP 200, SHA-256 f2b65ea4a6d68f61d0f950d52cfe795690df8f232a749018c6d2f87b36472c77
+Page 3: 2026-12-18T01:34:47.633Z to 2026-12-18T01:34:48.025Z, HTTP 200, SHA-256 dfbd305def99ef568ee10935687823c75ed65be3d6e70093a10b18dd26693f8e
+Page 4: 2026-12-18T01:34:48.033Z to 2026-12-18T01:34:48.452Z, HTTP 200, SHA-256 ab9d08bdb0d30e992e574218f241eeeaad0079ede3c2a4fac57b99f44c2ba096
+Private snapshot SHA-256 (uncompressed): d5fc4c795895771e22333e510aecb8399ce8d1c82374c11b5ee366c416656bfb
