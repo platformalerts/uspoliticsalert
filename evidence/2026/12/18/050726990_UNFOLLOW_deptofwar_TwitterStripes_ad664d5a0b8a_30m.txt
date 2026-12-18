@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 050726990_UNFOLLOW_deptofwar_TwitterStripes_ad664d5a0b8a.txt
+Original SHA-256: 2dbadea8ec2f8aa1f2da31864f102ef02422d58c2def291fa9a9b51529ce1512
+Change: UNFOLLOW @deptofwar (ID 66369181) -> @TwitterStripes (ID 738118115595165697)
+Original observation (UTC): 2026-12-18T05:07:26.990Z
+Verified at (UTC): 2026-12-18T05:37:29.185Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-18T05:07:31.023Z
+Profile response SHA-256: 5247fef0c1312a7a9fef1cf0248f99f30afe140256626f3bebf002564ec06bc8
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 641
+GET https://api.twitter.com/2/users/66369181/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T05:37:28.855Z to 2026-12-18T05:37:29.185Z, HTTP 200, SHA-256 ff4788b0f69001de20317d85d3f763f9b85383c2e05590d8df73fd0cdefe496a
+Private snapshot SHA-256 (uncompressed): 0e741ce3fa0696c27cd18251fb1b01740788d3d5577a767c5bb942167883978d
