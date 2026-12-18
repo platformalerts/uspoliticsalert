@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 040910764_FOLLOW_benshapiro_kittypurrzog_a0d00609c0af.txt
+Original SHA-256: 15d8c54be6064691436dee19299c6f9dbcf6a3c8ff307bbdc335138e79506cf2
+Change: FOLLOW @benshapiro (ID 17995040) -> @kittypurrzog (ID 14994676)
+Original observation (UTC): 2026-12-18T04:09:10.764Z
+Verified at (UTC): 2026-12-18T04:39:13.872Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-18T04:09:18.312Z
+Profile response SHA-256: 47bf7ef8daf942ae99c6863dd3c3e4c45e2a4a553872407ead95f05b27e42935
+Latest visible post (UTC): 2026-12-18T03:46:12Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 552
+GET https://api.twitter.com/2/users/17995040/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T04:39:13.607Z to 2026-12-18T04:39:13.872Z, HTTP 200, SHA-256 97f2815880e27437181c05a6438c3c295d4cba46149ab2bf6da9dbb911d4ebfe
+Private snapshot SHA-256 (uncompressed): da7cf95719b768c847c6362e82277f457359881eaf9b00bf30d018d13820b0bb
