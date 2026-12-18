@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 051519000_FOLLOW_sarahemcbride_MassJumbo_c18161d72d3c.txt
+Original SHA-256: 6f5a968924ef888b8f43e5abee4a55bbf3a317ac7cad57500451d9ea007e63a0
+Change: FOLLOW @sarahemcbride (ID 272191896) -> @MassJumbo (ID 1319331619837079557)
+Original observation (UTC): 2026-12-18T05:15:19.000Z
+Verified at (UTC): 2026-12-18T05:45:28.484Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-18T05:15:21.891Z
+Profile response SHA-256: 0550a77f3d244afd7aed2f255d77fa95f22c9c70fdc33b7d81f7623798ec28ab
+Latest visible post (UTC): 2026-12-18T03:53:13Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 3915
+GET https://api.twitter.com/2/users/272191896/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-18T05:45:26.950Z to 2026-12-18T05:45:27.319Z, HTTP 200, SHA-256 67e0e244cd6d516c241e84d45c4900e122ab9e1c25dc34d832dbc03d7080c5e9
+Page 2: 2026-12-18T05:45:27.322Z to 2026-12-18T05:45:27.688Z, HTTP 200, SHA-256 49b323a94f510b3f2dc8d2ea6ae6b96d2850fa2f683fbd35c87e268160990f31
+Page 3: 2026-12-18T05:45:27.691Z to 2026-12-18T05:45:28.036Z, HTTP 200, SHA-256 dada7eb1719adbe9211c9d9a89e89699391189c0c6b219be8d95796e15445c2c
+Page 4: 2026-12-18T05:45:28.041Z to 2026-12-18T05:45:28.484Z, HTTP 200, SHA-256 c97bcb06209f2ef4389f159e185dc827ef334d4823147d08057ac408e5a28fbb
+Private snapshot SHA-256 (uncompressed): f837cdea09ea196d13c713467da9d09b2f79b22ece827a96578e5a74e2a2f57f
