@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 205921277_UNFOLLOW_senalexpadilla_harrisonjaime_be206857c337
+Change: UNFOLLOW (inferred from account IDs)
+Source: @senalexpadilla (ID 1351236267707654145) https://x.com/senalexpadilla
+Target: @harrisonjaime (ID 73754019) https://x.com/harrisonjaime
+X account fields (JSON extract): {"id":"73754019","name":"Jaime Harrison","username":"harrisonjaime"}
+Observed at (UTC): 2026-12-18T20:59:21.277Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 392
+GET https://api.twitter.com/2/users/1351236267707654145/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T19:59:09.876Z to 2026-12-17T19:59:10.217Z, HTTP 200, SHA-256 cd85a7deea6816b92131dde0260000f529ca6844c20883b3a9c7c7ba0f17d755
+Private snapshot SHA-256 (uncompressed): 5d7a9bcae5d73944fa743c50a5790d889fb4332c8813b4db80d11053ab383953
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 391
+GET https://api.twitter.com/2/users/1351236267707654145/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T20:59:21.020Z to 2026-12-18T20:59:21.277Z, HTTP 200, SHA-256 6c96143cb5d2b1ec37bb7042cfd7510210cb2b19c05c842fd2ad02ce839a3467
+Private snapshot SHA-256 (uncompressed): fc386fdd9483adf20dd90abf7060fdf5856f6b5c6f1626cde7faf73d4e9bb8ee
