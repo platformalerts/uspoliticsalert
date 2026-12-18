@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 222417047_UNFOLLOW_cpac_RobWittman_d3de70f5516a.txt
+Original SHA-256: c64ce4f99af1bb050177c429aac30024927e078a2ead857ace989446a1f165d5
+Change: UNFOLLOW @cpac (ID 120295432) -> @RobWittman (ID 15356407)
+Original observation (UTC): 2026-12-18T22:24:17.047Z
+Verified at (UTC): 2026-12-18T22:54:27.884Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-18T22:24:20.275Z
+Profile response SHA-256: 8f54a281b0c02da57c7db964f63521a24b2ddd23bf898ee28b8c7a83a47d2716
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 4999
+GET https://api.twitter.com/2/users/120295432/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-18T22:54:25.857Z to 2026-12-18T22:54:26.206Z, HTTP 200, SHA-256 fcb3c8123eb388fb9e7971133fdfe78536773cf4a5d1d01339625169ce8c0d14
+Page 2: 2026-12-18T22:54:26.209Z to 2026-12-18T22:54:26.545Z, HTTP 200, SHA-256 622a0770dde74ad12519f2d37f74058935bb33f9df8b078e0813149391a9f636
+Page 3: 2026-12-18T22:54:26.551Z to 2026-12-18T22:54:27.020Z, HTTP 200, SHA-256 7a6e4925a4641065228db2c18a3f72c6b433775fb1435383d7d436c29f77fe37
+Page 4: 2026-12-18T22:54:27.023Z to 2026-12-18T22:54:27.449Z, HTTP 200, SHA-256 6b6c8bc329149a421e6e72891a2418396c2c334b44a1508ae6cb1553fc98450f
+Page 5: 2026-12-18T22:54:27.453Z to 2026-12-18T22:54:27.884Z, HTTP 200, SHA-256 e751499f3fd761f077e9ca0c0e943af72a23db956280431bbc308852fac88f50
+Private snapshot SHA-256 (uncompressed): a21a559339b70416742115e8f8113022aef42ec84c5373ea7e57c6512da37609
