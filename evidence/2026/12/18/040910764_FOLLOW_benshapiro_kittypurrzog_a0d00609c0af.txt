@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 040910764_FOLLOW_benshapiro_kittypurrzog_a0d00609c0af
+Change: FOLLOW (inferred from account IDs)
+Source: @benshapiro (ID 17995040) https://x.com/benshapiro
+Target: @kittypurrzog (ID 14994676) https://x.com/kittypurrzog
+X account fields (JSON extract): {"id":"14994676","name":"Katie Herzog","username":"kittypurrzog"}
+Observed at (UTC): 2026-12-18T04:09:10.764Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 551
+GET https://api.twitter.com/2/users/17995040/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T01:32:10.847Z to 2026-12-18T01:32:11.236Z, HTTP 200, SHA-256 7fc4539ee34b01a021cb17292d0b76a3de7d2db6711eeb54da4c7d54b106a2d3
+Private snapshot SHA-256 (uncompressed): cce6d46ca69aa2b7634700e4e31d25605f2e83acad14a0b3fcfe6532c4ef7f43
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 552
+GET https://api.twitter.com/2/users/17995040/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T04:09:10.422Z to 2026-12-18T04:09:10.764Z, HTTP 200, SHA-256 97f2815880e27437181c05a6438c3c295d4cba46149ab2bf6da9dbb911d4ebfe
+Private snapshot SHA-256 (uncompressed): 7708d453396880981b5e3fa873e25a88e53402fdf0eea37716a27236dce39439
