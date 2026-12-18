@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 143515175_FOLLOW_tulsigabbard_AZMaGHaMaMa_5952bbe544b1
+Change: FOLLOW (inferred from account IDs)
+Source: @tulsigabbard (ID 26637348) https://x.com/tulsigabbard
+Target: @AZMaGHaMaMa (ID 1336854958725951490) https://x.com/AZMaGHaMaMa
+X account fields (JSON extract): {"id":"1336854958725951490","name":"SickOfWar","username":"AZMaGHaMaMa"}
+Observed at (UTC): 2026-12-18T14:35:15.175Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1216
+GET https://api.twitter.com/2/users/26637348/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-18T00:50:48.364Z to 2026-12-18T00:50:48.769Z, HTTP 200, SHA-256 6a0a6c83c23066a76bbf25eafdfe6b5938a6ab7db2195f75b7becd6994fa9bbd
+Page 2: 2026-12-18T00:50:48.770Z to 2026-12-18T00:50:49.087Z, HTTP 200, SHA-256 b37ef58e964d709d3d4baa19c96f1257096a351b792e08ce0b4a477eb1a976e5
+Private snapshot SHA-256 (uncompressed): d2128e6848720cd395e65f10d1e9ff647d50707a3f192d500cc7a06b7d850a13
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1219
+GET https://api.twitter.com/2/users/26637348/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-18T14:35:14.421Z to 2026-12-18T14:35:14.856Z, HTTP 200, SHA-256 8f4df59ee6b92e1dd97fcd3589d8f76366c9de3f5db5c03622c2e0125c146068
+Page 2: 2026-12-18T14:35:14.860Z to 2026-12-18T14:35:15.175Z, HTTP 200, SHA-256 b79839e66866a3553dbe8df23721bc069d968a2e9763766f8d48581654879ca0
+Private snapshot SHA-256 (uncompressed): 44ab8e8cd567e5a05d1a676a0a2fe3f0c67d3e616354ca7eb971f7ee2bc34dba
