@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 220506452_UNFOLLOW_nrsc_RobWittman_098e4fa170bf.txt
+Original SHA-256: a2478663b6236cff5fb7b6301becf5c2e2a42a427006b7d22ccb39699b1ba50f
+Change: UNFOLLOW @nrsc (ID 5693842) -> @RobWittman (ID 15356407)
+Original observation (UTC): 2026-12-18T22:05:06.452Z
+Verified at (UTC): 2026-12-18T22:35:07.752Z
+Elapsed seconds: 1801
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-18T22:05:14.974Z
+Profile response SHA-256: 8f54a281b0c02da57c7db964f63521a24b2ddd23bf898ee28b8c7a83a47d2716
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2886
+GET https://api.twitter.com/2/users/5693842/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-18T22:35:06.549Z to 2026-12-18T22:35:06.979Z, HTTP 200, SHA-256 61caf90857704a0e76a994449c474a47546bed6b52b77a3526e0c451aa262826
+Page 2: 2026-12-18T22:35:06.982Z to 2026-12-18T22:35:07.343Z, HTTP 200, SHA-256 94fd1e2df152f3d9dc55ebba960699a01babd81ec69665c504c9c04d97697bf7
+Page 3: 2026-12-18T22:35:07.345Z to 2026-12-18T22:35:07.752Z, HTTP 200, SHA-256 ab525020aecb68086d7e09ed16feb31de321470753883869605e63a2a8701337
+Private snapshot SHA-256 (uncompressed): bd156b07e8c4fd94665a7b77e3dd59be471678df595caf282a41fc8a81f50ed6
