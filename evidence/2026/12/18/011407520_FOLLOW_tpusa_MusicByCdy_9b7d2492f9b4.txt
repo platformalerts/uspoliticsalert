@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 011407520_FOLLOW_tpusa_MusicByCdy_9b7d2492f9b4
+Change: FOLLOW (inferred from account IDs)
+Source: @tpusa (ID 491719838) https://x.com/tpusa
+Target: @MusicByCdy (ID 1645045915) https://x.com/MusicByCdy
+X account fields (JSON extract): {"id":"1645045915","name":"Cdy","username":"MusicByCdy"}
+Observed at (UTC): 2026-12-18T01:14:07.520Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1873
+GET https://api.twitter.com/2/users/491719838/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T17:49:44.566Z to 2026-12-17T17:49:45.098Z, HTTP 200, SHA-256 28347f8a06f1d9a4361474008fb117b2f18da325e7248229a28867b3f92f3d3a
+Page 2: 2026-12-17T17:49:45.100Z to 2026-12-17T17:49:45.475Z, HTTP 200, SHA-256 6a3425d49f7510797c751c262f271b365b1508edfd57f17d390bc28845294cda
+Private snapshot SHA-256 (uncompressed): 30eb2f554c8d31afa969de59325add39f96eadf4ec3118482ec01c7547dfd7e0
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1874
+GET https://api.twitter.com/2/users/491719838/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-18T01:14:06.687Z to 2026-12-18T01:14:07.038Z, HTTP 200, SHA-256 28347f8a06f1d9a4361474008fb117b2f18da325e7248229a28867b3f92f3d3a
+Page 2: 2026-12-18T01:14:07.043Z to 2026-12-18T01:14:07.520Z, HTTP 200, SHA-256 7aef8b4bc556b59250f21d0d56df797c91e1530689bcdfc676efc3d2bfba58c0
+Private snapshot SHA-256 (uncompressed): ab0d267a54627f1c4684cee8fa15c9aea0bbf2360f67265bf8731ce270a4a793
