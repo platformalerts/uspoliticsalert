@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 220506452_FOLLOW_nrsc_braxxp_eb7f40b549d3
+Change: FOLLOW (inferred from account IDs)
+Source: @nrsc (ID 5693842) https://x.com/nrsc
+Target: @braxxp (ID 415231553) https://x.com/braxxp
+X account fields (JSON extract): {"id":"415231553","name":"braxton","username":"braxxp"}
+Observed at (UTC): 2026-12-18T22:05:06.452Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2886
+GET https://api.twitter.com/2/users/5693842/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-18T14:42:15.055Z to 2026-12-18T14:42:15.690Z, HTTP 200, SHA-256 db176d35bf58e10281f9674420224084c4aa8ac1ac45a95c8d1c01a483fd59ba
+Page 2: 2026-12-18T14:42:15.694Z to 2026-12-18T14:42:16.082Z, HTTP 200, SHA-256 574777c2e240d50262a754436d741bd8f9a5362cec3a5285fa06cd42b1627e99
+Page 3: 2026-12-18T14:42:16.087Z to 2026-12-18T14:42:16.488Z, HTTP 200, SHA-256 debdcc6fe6a0a2e8a0331bfbe2b4a9428738269488a5d2936faca20af1bb872d
+Private snapshot SHA-256 (uncompressed): e0c8adf1d8261f98362258c221adbf170b6a93f660a10eb342446b63756edf0c
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2886
+GET https://api.twitter.com/2/users/5693842/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-18T22:05:05.225Z to 2026-12-18T22:05:05.615Z, HTTP 200, SHA-256 61caf90857704a0e76a994449c474a47546bed6b52b77a3526e0c451aa262826
+Page 2: 2026-12-18T22:05:05.618Z to 2026-12-18T22:05:05.993Z, HTTP 200, SHA-256 94fd1e2df152f3d9dc55ebba960699a01babd81ec69665c504c9c04d97697bf7
+Page 3: 2026-12-18T22:05:05.996Z to 2026-12-18T22:05:06.452Z, HTTP 200, SHA-256 ab525020aecb68086d7e09ed16feb31de321470753883869605e63a2a8701337
+Private snapshot SHA-256 (uncompressed): a05af2d6b5990d27898fa3e0e53089574fe240b51762f767b706468cbbaed41e
