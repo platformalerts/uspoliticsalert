@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 194116370_UNFOLLOW_faanews_RobWittman_4620e0169ef0
+Change: UNFOLLOW (inferred from account IDs)
+Source: @faanews (ID 160946337) https://x.com/faanews
+Target: @RobWittman (ID 15356407) https://x.com/RobWittman
+X account fields (JSON extract): {"id":"15356407","name":"Rep. Rob Wittman","username":"RobWittman"}
+Observed at (UTC): 2026-12-18T19:41:16.370Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1664
+GET https://api.twitter.com/2/users/160946337/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-18T13:58:13.372Z to 2026-12-18T13:58:13.973Z, HTTP 200, SHA-256 3ffd43f4d098541e078906b5b07c1b903ecaa31868833eb0653076fbd71f7141
+Page 2: 2026-12-18T13:58:13.977Z to 2026-12-18T13:58:14.453Z, HTTP 200, SHA-256 2d18d1d681c0b2f1e912e242844832e8fa956f88d16318945d3b2b617e105cae
+Private snapshot SHA-256 (uncompressed): 4504ff30d3308b6e30ef90f79e9e91db71d064e8b0829971bfa355586b9d663e
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1663
+GET https://api.twitter.com/2/users/160946337/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-18T19:41:15.616Z to 2026-12-18T19:41:16.027Z, HTTP 200, SHA-256 12cdf0087548615c200030a7ffb375414b431843b6546085beba7c02fcb5e74f
+Page 2: 2026-12-18T19:41:16.032Z to 2026-12-18T19:41:16.370Z, HTTP 200, SHA-256 56663f5c932722dec340e319d542cb701d30b8d96ec59f3b4617487fe86e0c72
+Private snapshot SHA-256 (uncompressed): 57de32235bf02fd52ef8334701c61a2afe93bc3e91dc171f6cd4d6a906e584ca
