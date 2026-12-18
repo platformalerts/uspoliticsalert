@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 042731079_FOLLOW_fbidirectorkash_CarolineWren_b2f551560122.txt
+Original SHA-256: 039e5a69d876d02e336ce971f49159a3d876e47265d0b496002a690ed1d9c867
+Change: FOLLOW @fbidirectorkash (ID 1892594777075417088) -> @CarolineWren (ID 22875103)
+Original observation (UTC): 2026-12-18T04:27:31.079Z
+Verified at (UTC): 2026-12-18T04:57:35.172Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-18T04:27:41.070Z
+Profile response SHA-256: 3d82f58011581662834f0fdb0bdb33c178a08ff14453c6d2386268a91ae7e03f
+Latest visible post (UTC): 2026-12-18T00:59:59Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 324
+GET https://api.twitter.com/2/users/1892594777075417088/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T04:57:34.850Z to 2026-12-18T04:57:35.172Z, HTTP 200, SHA-256 0fd102895fc03c0b1bd162fb19cf448fa3d09898368e781395795ea2d1c7326a
+Private snapshot SHA-256 (uncompressed): 0f564c65d580332084a4815bb1536a7ea3f9889cea6a4e817f5ba78685a35667
