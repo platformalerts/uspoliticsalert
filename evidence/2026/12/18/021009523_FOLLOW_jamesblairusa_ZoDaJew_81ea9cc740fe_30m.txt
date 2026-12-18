@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 021009523_FOLLOW_jamesblairusa_ZoDaJew_81ea9cc740fe.txt
+Original SHA-256: 354f13193ab0694cc96fa2ae71746d624334105bb6e56a94c6957be90ef4c69a
+Change: FOLLOW @jamesblairusa (ID 1061762696) -> @ZoDaJew (ID 1892975288776359936)
+Original observation (UTC): 2026-12-18T02:10:09.523Z
+Verified at (UTC): 2026-12-18T02:40:17.880Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-18T02:10:15.619Z
+Profile response SHA-256: c1a6a2b5be0ae8a7f0e805cf3b28d4173d3df6d80f0854eba19bf3add147cca0
+Latest visible post (UTC): 2026-12-15T22:09:33Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2086
+GET https://api.twitter.com/2/users/1061762696/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-18T02:40:16.852Z to 2026-12-18T02:40:17.257Z, HTTP 200, SHA-256 781aab3e17d7ae9f83039905b9550d7727f3defcb824051ef9b994e7d8fe68fe
+Page 2: 2026-12-18T02:40:17.259Z to 2026-12-18T02:40:17.646Z, HTTP 200, SHA-256 9eb88c8546a4d0cef4d4ba20bd35edc76a5490c838c3a9a01fc4b70180c679b4
+Page 3: 2026-12-18T02:40:17.648Z to 2026-12-18T02:40:17.880Z, HTTP 200, SHA-256 f047b5d44034879ab7d40a0138253f2ec751220390249614aeb25699cd0be747
+Private snapshot SHA-256 (uncompressed): 4cd273b581ccbb1af995536361bb5fed9661c18f92254ba74729cf4944e12076
