@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 215119121_UNFOLLOW_sencortezmasto_XData_7c20f6b58bd6.txt
+Original SHA-256: 1bf325a48d3c4dede6c1b65b54973b4d63a382bca08c8d8aa784984716b5b36f
+Change: UNFOLLOW @sencortezmasto (ID 811313565760163844) -> @XData (ID 1526228120)
+Original observation (UTC): 2026-12-18T21:51:19.121Z
+Verified at (UTC): 2026-12-18T22:21:29.469Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-18T21:51:28.045Z
+Profile response SHA-256: a1ac98e2849242d865a441bb29037e24c27966ee682b92c05b95025fdf3d802a
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 922
+GET https://api.twitter.com/2/users/811313565760163844/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T22:21:29.101Z to 2026-12-18T22:21:29.469Z, HTTP 200, SHA-256 6b8c5e170138e5ab53496cf38aebd3a9c69cc93f8541d2c5aeca780de0341951
+Private snapshot SHA-256 (uncompressed): ff36e6abe0e4bf94ce1b1f590a7cc2eae1959930cd54c2992bc97f3598ce9693
