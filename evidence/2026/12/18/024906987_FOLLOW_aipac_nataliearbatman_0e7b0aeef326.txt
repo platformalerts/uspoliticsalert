@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 024906987_FOLLOW_aipac_nataliearbatman_0e7b0aeef326
+Change: FOLLOW (inferred from account IDs)
+Source: @aipac (ID 15987296) https://x.com/aipac
+Target: @nataliearbatman (ID 1935358894777450501) https://x.com/nataliearbatman
+X account fields (JSON extract): {"id":"1935358894777450501","name":"Natalie Arbatman","username":"nataliearbatman"}
+Observed at (UTC): 2026-12-18T02:49:06.987Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2859
+GET https://api.twitter.com/2/users/15987296/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-17T00:41:29.968Z to 2026-12-17T00:41:30.369Z, HTTP 200, SHA-256 68f415ced9e1e7cae0054baa5de9c9d561ca2bdc50c22009b3d04174c83f70e9
+Page 2: 2026-12-17T00:41:30.375Z to 2026-12-17T00:41:30.754Z, HTTP 200, SHA-256 81c6639717b9efb757fefd7c081a48c0dc6bdb5b2dfc3b04b3cb8a65b31c32f7
+Page 3: 2026-12-17T00:41:30.759Z to 2026-12-17T00:41:31.275Z, HTTP 200, SHA-256 04c60caa388857e23b21418c78db912da7dd0f359cf4daab202398fb0a99a17a
+Private snapshot SHA-256 (uncompressed): 1271a7223cc86b0e0f18bde707d7871151885c636266ec3dd0dac01b178bb068
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2860
+GET https://api.twitter.com/2/users/15987296/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-18T02:49:05.661Z to 2026-12-18T02:49:06.109Z, HTTP 200, SHA-256 7e332f903ebaaad7ed8bf5b8a88d95bb138193c19fc2e9eac26f5bc05c7bb1b8
+Page 2: 2026-12-18T02:49:06.114Z to 2026-12-18T02:49:06.514Z, HTTP 200, SHA-256 05636c871284c9fcf70dfc917072e29b0b9b22de67692627ded01e933a217de6
+Page 3: 2026-12-18T02:49:06.520Z to 2026-12-18T02:49:06.987Z, HTTP 200, SHA-256 7a8a7798f10e6c2571c347b08aaa74c2c72d885e46b26d5f052c5a901b3d9f4c
+Private snapshot SHA-256 (uncompressed): 31ae50b19ff4b22afd1f993a8d12dd6c693b5f18f6997fc885ea0d08d6c36502
