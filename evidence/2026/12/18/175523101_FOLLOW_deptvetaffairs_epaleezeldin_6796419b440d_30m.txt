@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 175523101_FOLLOW_deptvetaffairs_epaleezeldin_6796419b440d.txt
+Original SHA-256: d9c9446404f15501c0fb15d7330d17a63513108d73b0933d399203a849dfca5c
+Change: FOLLOW @deptvetaffairs (ID 78408666) -> @epaleezeldin (ID 1882543731179495424)
+Original observation (UTC): 2026-12-18T17:55:23.101Z
+Verified at (UTC): 2026-12-18T18:25:32.232Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-18T17:55:32.043Z
+Profile response SHA-256: 5afccb767007266130b88176fa03c4e86e111a081c0750b4f7b0b1337600dfe5
+Latest visible post (UTC): 2026-12-17T23:20:27Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 660
+GET https://api.twitter.com/2/users/78408666/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T18:25:31.864Z to 2026-12-18T18:25:32.232Z, HTTP 200, SHA-256 5a13433c9249e87ce2131c58afd65da1f67c84fb86918027b19a13f5a9a9929f
+Private snapshot SHA-256 (uncompressed): b264ae30aa0358095cb5a9c2255e2fec3aecbb50b1115e1cff85607443e6ad61
