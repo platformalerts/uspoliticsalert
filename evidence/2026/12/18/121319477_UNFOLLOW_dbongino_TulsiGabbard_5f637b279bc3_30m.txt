@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 121319477_UNFOLLOW_dbongino_TulsiGabbard_5f637b279bc3.txt
+Original SHA-256: b183326a9f849b567b6cb1e88a9cf31be42e58e0d1e00bdcea390f6779226d83
+Change: UNFOLLOW @dbongino (ID 232901331) -> @TulsiGabbard (ID 26637348)
+Original observation (UTC): 2026-12-18T12:13:19.477Z
+Verified at (UTC): 2026-12-18T12:43:26.050Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-18T12:13:20.061Z
+Profile response SHA-256: 7680a559546ce28d1d7f3d6f34bf2208619e1e39037645e70bdefb1abfd178b2
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2752
+GET https://api.twitter.com/2/users/232901331/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-18T12:43:24.853Z to 2026-12-18T12:43:25.255Z, HTTP 200, SHA-256 318016f721512138d68608c1c153f51ab507cc35b8005d5757f5582865866642
+Page 2: 2026-12-18T12:43:25.257Z to 2026-12-18T12:43:25.624Z, HTTP 200, SHA-256 e54085d888239748c562416244a67f75a1fe909cd2427508dad04f98f1e5d509
+Page 3: 2026-12-18T12:43:25.632Z to 2026-12-18T12:43:26.050Z, HTTP 200, SHA-256 088dbc9dae543884b173b2b83e6d97e0b742334b8e57071508f4f393b3e37f02
+Private snapshot SHA-256 (uncompressed): 38be13cc0f9098dbdba156f92487c56a24647a69f1095bc616d326462db738fc
