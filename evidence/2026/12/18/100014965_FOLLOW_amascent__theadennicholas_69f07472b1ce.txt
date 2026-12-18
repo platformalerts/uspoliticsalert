@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 100014965_FOLLOW_amascent__theadennicholas_69f07472b1ce
+Change: FOLLOW (inferred from account IDs)
+Source: @amascent_ (ID 2093121681237708800) https://x.com/amascent_
+Target: @theadennicholas (ID 1986548695366836225) https://x.com/theadennicholas
+X account fields (JSON extract): {"id":"1986548695366836225","name":"Aden R. Nicholas","username":"theadennicholas"}
+Observed at (UTC): 2026-12-18T10:00:14.965Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 17
+GET https://api.twitter.com/2/users/2093121681237708800/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T02:40:11.575Z to 2026-12-18T02:40:11.799Z, HTTP 200, SHA-256 8cdb7b07aa9cbadcc53ffa27329b36f4d08bbb1c34ae6912a2076c80a1e88314
+Private snapshot SHA-256 (uncompressed): b0411c1cef0bef0f7f586113a9bc82682819503f83dc70510a33b8d034a05c0f
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 19
+GET https://api.twitter.com/2/users/2093121681237708800/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T10:00:14.716Z to 2026-12-18T10:00:14.965Z, HTTP 200, SHA-256 2c2b8abcc6d0804cdae5267173f6b26026449b0bc6e07a2306b0dee0585f8b2b
+Private snapshot SHA-256 (uncompressed): 1857e4e61646dbbc32e6205696aad285379b47b5d9b4ff857129a39b6a15f058
