@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 021009523_FOLLOW_jamesblairusa_NickAdamsinUSA_18b3cf0fb257
+Change: FOLLOW (inferred from account IDs)
+Source: @jamesblairusa (ID 1061762696) https://x.com/jamesblairusa
+Target: @NickAdamsinUSA (ID 91583544) https://x.com/NickAdamsinUSA
+X account fields (JSON extract): {"id":"91583544","name":"Nick Adams","username":"NickAdamsinUSA"}
+Observed at (UTC): 2026-12-18T02:10:09.523Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2084
+GET https://api.twitter.com/2/users/1061762696/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-16T13:59:18.038Z to 2026-12-16T13:59:18.491Z, HTTP 200, SHA-256 2f54a69d48eb7341a1d6c4c6a8d7e2fcf71ab7c3ba79bc13414b81e7e26420b4
+Page 2: 2026-12-16T13:59:18.495Z to 2026-12-16T13:59:18.974Z, HTTP 200, SHA-256 5d21ffee4bc83b65b700bae36e5fb2c75b7890de188aa82c161f05bdb9c290b8
+Page 3: 2026-12-16T13:59:18.977Z to 2026-12-16T13:59:19.218Z, HTTP 200, SHA-256 714d059e5b469ef0152648c330f4b7f820f6f28068f7aebb01bb2fdce6904763
+Private snapshot SHA-256 (uncompressed): 8170eba4ea1eb2444d8e2b4135f4a0c677b0ff7ae0ae202007af4b6e09f72a29
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2086
+GET https://api.twitter.com/2/users/1061762696/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-18T02:10:08.366Z to 2026-12-18T02:10:08.924Z, HTTP 200, SHA-256 781aab3e17d7ae9f83039905b9550d7727f3defcb824051ef9b994e7d8fe68fe
+Page 2: 2026-12-18T02:10:08.927Z to 2026-12-18T02:10:09.289Z, HTTP 200, SHA-256 9eb88c8546a4d0cef4d4ba20bd35edc76a5490c838c3a9a01fc4b70180c679b4
+Page 3: 2026-12-18T02:10:09.290Z to 2026-12-18T02:10:09.523Z, HTTP 200, SHA-256 f047b5d44034879ab7d40a0138253f2ec751220390249614aeb25699cd0be747
+Private snapshot SHA-256 (uncompressed): fd32ded6484098cacbb463c8a84d2285a9496a48c1365ce8f07ddbe0fcd45156
