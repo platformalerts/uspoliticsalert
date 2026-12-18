@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 224225549_FOLLOW_mariabartiromo_CarolineWren_93e019ca2e3d
+Change: FOLLOW (inferred from account IDs)
+Source: @mariabartiromo (ID 208155240) https://x.com/mariabartiromo
+Target: @CarolineWren (ID 22875103) https://x.com/CarolineWren
+X account fields (JSON extract): {"id":"22875103","name":"Caroline Wren","username":"CarolineWren"}
+Observed at (UTC): 2026-12-18T22:42:25.549Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2277
+GET https://api.twitter.com/2/users/208155240/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-18T08:16:05.077Z to 2026-12-18T08:16:05.436Z, HTTP 200, SHA-256 4ce34a893748c16e9fed94baf100a776532e859453312ffc21ce9c2554af5935
+Page 2: 2026-12-18T08:16:05.441Z to 2026-12-18T08:16:05.821Z, HTTP 200, SHA-256 5c21b0b0b007123829f05f72fe030d0b317f8558fba3f119024c1c04a5210923
+Page 3: 2026-12-18T08:16:05.826Z to 2026-12-18T08:16:06.127Z, HTTP 200, SHA-256 37e735bdb1e1022183146f3a7bab86bfcfa038e140f17c6d7a49b4957165a6d7
+Private snapshot SHA-256 (uncompressed): b34a772d5e0dd9f4f5e6b9d855fd2c50c2b2b4a7d48418ab09b8ea00d5c74b05
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2282
+GET https://api.twitter.com/2/users/208155240/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-18T22:42:24.314Z to 2026-12-18T22:42:24.762Z, HTTP 200, SHA-256 2c74a6d0e46d8bad3ef9d504bc29c227b770f0dc7000802ab4900f952307df66
+Page 2: 2026-12-18T22:42:24.767Z to 2026-12-18T22:42:25.209Z, HTTP 200, SHA-256 b7c3a2f19bde54da31df5f7999fe0a4ec27a7674040af72431933e1d14c9932b
+Page 3: 2026-12-18T22:42:25.213Z to 2026-12-18T22:42:25.549Z, HTTP 200, SHA-256 d0f10b0ac5a8e4dafd7c7bef2e91d42a98b2d4e1677fe5c625713d752671e7f0
+Private snapshot SHA-256 (uncompressed): 97f87bff845da7ecdc20cefbf2e9c519d8162afd752281c6d49c27458292134d
