@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 000009174_UNFOLLOW_sengillibrand_TwitterWomen_f44fa9a838a2
+Change: UNFOLLOW (inferred from account IDs)
+Source: @sengillibrand (ID 72198806) https://x.com/sengillibrand
+Target: @TwitterWomen (ID 2328002822) https://x.com/TwitterWomen
+X account fields (JSON extract): {"id":"2328002822","name":"Twitter Women","username":"TwitterWomen"}
+Observed at (UTC): 2026-12-18T00:00:09.174Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1003
+GET https://api.twitter.com/2/users/72198806/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T15:54:05.634Z to 2026-12-17T15:54:06.073Z, HTTP 200, SHA-256 b213bf904206a265a4f628d1a12f03e20ff71192214747218dc9ca56d0062ad4
+Page 2: 2026-12-17T15:54:06.078Z to 2026-12-17T15:54:06.300Z, HTTP 200, SHA-256 a2e7bda73c573da23bcb53f56cc9ca7f9070f368bc512c37f2e0d3339f1642fc
+Private snapshot SHA-256 (uncompressed): b24ec3d499c45c2f73023ed504615e4d3f56768c00be0f3596a6e5ef20868f87
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1002
+GET https://api.twitter.com/2/users/72198806/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-18T00:00:08.507Z to 2026-12-18T00:00:08.982Z, HTTP 200, SHA-256 c3e9d2bb7d14a5f10a3f9e026214c63764cbfe5e13457000b8883c136f9f8c67
+Page 2: 2026-12-18T00:00:08.985Z to 2026-12-18T00:00:09.174Z, HTTP 200, SHA-256 e0ae357ae0918c93770630803a5b961980cd83a98b7b04908cedccc79e8a35a4
+Private snapshot SHA-256 (uncompressed): 336ccceabc3f55497b41db728984b3b9405219a166c46252bb9f7a818df0af40
