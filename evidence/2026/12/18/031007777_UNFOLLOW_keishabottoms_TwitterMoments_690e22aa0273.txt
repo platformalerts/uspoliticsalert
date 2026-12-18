@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 031007777_UNFOLLOW_keishabottoms_TwitterMoments_690e22aa0273
+Change: UNFOLLOW (inferred from account IDs)
+Source: @keishabottoms (ID 305818748) https://x.com/keishabottoms
+Target: @TwitterMoments (ID 3260518932) https://x.com/TwitterMoments
+X account fields (JSON extract): {"id":"3260518932","name":"Twitter Moments","username":"TwitterMoments"}
+Observed at (UTC): 2026-12-18T03:10:07.777Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 985
+GET https://api.twitter.com/2/users/305818748/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T09:39:54.552Z to 2026-12-17T09:39:54.938Z, HTTP 200, SHA-256 cbe7852f233000adcaaa0528e7dd625cb9398ad50fa5a9a224ae2e5862563313
+Private snapshot SHA-256 (uncompressed): 680a17b6d90c78d188ac4f2b4280f01275698a8eefd745bc9bffad37704ca0d3
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 984
+GET https://api.twitter.com/2/users/305818748/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T03:10:07.261Z to 2026-12-18T03:10:07.777Z, HTTP 200, SHA-256 9eb313b6dc1bde558a00ea973c94a0afacff9521f44fed2a70678a3804a0dd77
+Private snapshot SHA-256 (uncompressed): eca0ad670f1b6d7acbe31154d56327aa2f49de536cd96e5102e7796c4e82a12a
