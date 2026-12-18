@@ -1,0 +1,29 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 053740398_UNFOLLOW_jamestalarico_OsitaNwanevu_78fc06a56365.txt
+Original SHA-256: 1f631e87d09a6221b5b077b237ba98b32ea9a954f05cd375bbd23d05986f9055
+Change: UNFOLLOW @jamestalarico (ID 77098233) -> @OsitaNwanevu (ID 435571397)
+Original observation (UTC): 2026-12-18T05:37:40.398Z
+Verified at (UTC): 2026-12-18T06:07:43.575Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-18T05:37:51.540Z
+Profile response SHA-256: b9c5c9e2e9a21e135807ecafcec07cc973d39b93d06083e01713f62cfbc5fcab
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 6154
+GET https://api.twitter.com/2/users/77098233/following?max_results=1000
+Pages: 7 (no further token)
+Page 1: 2026-12-18T06:07:40.842Z to 2026-12-18T06:07:41.283Z, HTTP 200, SHA-256 10def6c21b04429021eb6f051bd7a78eaecead5260b2fc86d9507a93bbd582b2
+Page 2: 2026-12-18T06:07:41.288Z to 2026-12-18T06:07:41.684Z, HTTP 200, SHA-256 6c387a1d42eb35854bf6b30cf9ca4add2928e02a681b70d29cf4dc06570b106b
+Page 3: 2026-12-18T06:07:41.687Z to 2026-12-18T06:07:42.053Z, HTTP 200, SHA-256 670104c5d5caade251f2824e06151377f9be34e0a1e65a1fc42b3b3592907c8c
+Page 4: 2026-12-18T06:07:42.059Z to 2026-12-18T06:07:42.490Z, HTTP 200, SHA-256 7e74c234751a47b791a461f7fe071324fcc2c8a2c4d14559aceed4c36e1e27f2
+Page 5: 2026-12-18T06:07:42.497Z to 2026-12-18T06:07:42.877Z, HTTP 200, SHA-256 216d8ff53d13bb44abc224203956ebe14e942a5694adc914bdb719c2697c95ba
+Page 6: 2026-12-18T06:07:42.880Z to 2026-12-18T06:07:43.319Z, HTTP 200, SHA-256 78a70a204789830f5f25ae65ddc3c4466a100baa6169ca9e59756812731be65e
+Page 7: 2026-12-18T06:07:43.322Z to 2026-12-18T06:07:43.575Z, HTTP 200, SHA-256 6685339ce60bc70274da5cb3729a97abf9cf77151c7d19100e0c97823a1d2964
+Private snapshot SHA-256 (uncompressed): 0d91143f9e658ed35b1109be1153463bf06cb58be83b732db5693f71ad7ba48d
