@@ -1,0 +1,30 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 085628969_FOLLOW_jamestalarico_MaximLevoshin_4cfa1f891b41.txt
+Original SHA-256: cf07b6d2ca6c89f971d969ed7d3d9be50a21b79b454a54d3c6011b25c933f440
+Change: FOLLOW @jamestalarico (ID 77098233) -> @MaximLevoshin (ID 1553503975)
+Original observation (UTC): 2026-12-18T08:56:28.969Z
+Verified at (UTC): 2026-12-18T09:26:38.797Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-18T08:56:38.198Z
+Profile response SHA-256: c7f21910041dd022dcf36c18ce9aacceea8c71383d6d5a384dc1eac52df16f9c
+Latest visible post (UTC): 2026-12-18T03:36:42Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 6155
+GET https://api.twitter.com/2/users/77098233/following?max_results=1000
+Pages: 7 (no further token)
+Page 1: 2026-12-18T09:26:35.849Z to 2026-12-18T09:26:36.329Z, HTTP 200, SHA-256 faaeafd2299df02264af359a9260a6813d9f405e9281ab4be9a1b48811e83cc3
+Page 2: 2026-12-18T09:26:36.333Z to 2026-12-18T09:26:36.713Z, HTTP 200, SHA-256 5467e902e22f900bfefcb3f02abf2c6896de563375a9fa8eb9c884b4708460a7
+Page 3: 2026-12-18T09:26:36.718Z to 2026-12-18T09:26:37.130Z, HTTP 200, SHA-256 711788006e7f296e4d453163b05ff33c77975e30b670f2203ee79a0c3e98405e
+Page 4: 2026-12-18T09:26:37.136Z to 2026-12-18T09:26:37.609Z, HTTP 200, SHA-256 26c56950815caf31cf9bdb73a24f45ba2ae3c322160a9d49f618e31509e57039
+Page 5: 2026-12-18T09:26:37.615Z to 2026-12-18T09:26:38.043Z, HTTP 200, SHA-256 d7d1b0fa3c05bd7c2a54870c7b3aab05e56ba53b69ccdf621d02dfe671977613
+Page 6: 2026-12-18T09:26:38.049Z to 2026-12-18T09:26:38.530Z, HTTP 200, SHA-256 da6ccbc0abaa54a42c31d2c0f2b7c784d4d96360f78788f86466dbd0bf282080
+Page 7: 2026-12-18T09:26:38.534Z to 2026-12-18T09:26:38.797Z, HTTP 200, SHA-256 3e777c5e43bb48e5122e890af476f4e10599ad60c1e38687b141f4f91e0f6a47
+Private snapshot SHA-256 (uncompressed): 6c890a67c54a86b18cfd4f6df558ffa615855d5c46b5fbda1a5691669c0e25eb
