@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 175523101_FOLLOW_deptvetaffairs_epaleezeldin_6796419b440d
+Change: FOLLOW (inferred from account IDs)
+Source: @deptvetaffairs (ID 78408666) https://x.com/deptvetaffairs
+Target: @epaleezeldin (ID 1882543731179495424) https://x.com/epaleezeldin
+X account fields (JSON extract): {"id":"1882543731179495424","name":"Lee Zeldin","username":"epaleezeldin"}
+Observed at (UTC): 2026-12-18T17:55:23.101Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 659
+GET https://api.twitter.com/2/users/78408666/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-16T06:22:07.867Z to 2026-12-16T06:22:08.195Z, HTTP 200, SHA-256 bb0922e530c4f5b5dc4b0745234752e3b0f10af25d4dd3e1d4cef8b9351943bb
+Private snapshot SHA-256 (uncompressed): 055c794b0ffc03f3da89e4919f5df0e03a8d431435d2d85b67f77cbc8e4e6a26
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 660
+GET https://api.twitter.com/2/users/78408666/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T17:55:22.797Z to 2026-12-18T17:55:23.101Z, HTTP 200, SHA-256 5a13433c9249e87ce2131c58afd65da1f67c84fb86918027b19a13f5a9a9929f
+Private snapshot SHA-256 (uncompressed): f0177ebef1d0cc06c4496695e6e25d7a5cb08899f269be0f5c1850c9a0216a0e
