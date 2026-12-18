@@ -1,0 +1,22 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 205921277_UNFOLLOW_senalexpadilla_harrisonjaime_be206857c337.txt
+Original SHA-256: bc66f80a27bd27c4393c9f3a20e36d1ffe21ea0e027029ba47e677912d2ae3a6
+Change: UNFOLLOW @senalexpadilla (ID 1351236267707654145) -> @harrisonjaime (ID 73754019)
+Original observation (UTC): 2026-12-18T20:59:21.277Z
+Verified at (UTC): 2026-12-18T21:29:23.366Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-18T20:59:34.334Z
+Profile response SHA-256: a1efb0427ddc7cfee87b8c645e34d4648784935ca72648105f9ed9650302c3c4
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 391
+GET https://api.twitter.com/2/users/1351236267707654145/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T21:29:23.081Z to 2026-12-18T21:29:23.366Z, HTTP 200, SHA-256 6c96143cb5d2b1ec37bb7042cfd7510210cb2b19c05c842fd2ad02ce839a3467
+Private snapshot SHA-256 (uncompressed): 5ff9e80906cab3e109ed53bdb59ece7faa6e155a1b9159f74b2b1088a2e64adc
