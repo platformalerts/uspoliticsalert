@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 224225549_FOLLOW_mariabartiromo_terri4436166795_e7c72a13eb2e.txt
+Original SHA-256: c48d6d74e2762b4fb667f285a3d34553156f04f46973712dcd9e1450d752ad02
+Change: FOLLOW @mariabartiromo (ID 208155240) -> @terri4436166795 (ID 1885922827229859840)
+Original observation (UTC): 2026-12-18T22:42:25.549Z
+Verified at (UTC): 2026-12-18T23:12:30.975Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-18T22:42:32.413Z
+Profile response SHA-256: 684da984ca6ff4625a4b42596a4140fa5a72bf59aaeb3281bc6619c108618b9f
+Latest visible post (UTC): 2026-12-18T18:53:57Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2282
+GET https://api.twitter.com/2/users/208155240/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-18T23:12:29.847Z to 2026-12-18T23:12:30.271Z, HTTP 200, SHA-256 2c74a6d0e46d8bad3ef9d504bc29c227b770f0dc7000802ab4900f952307df66
+Page 2: 2026-12-18T23:12:30.274Z to 2026-12-18T23:12:30.681Z, HTTP 200, SHA-256 b7c3a2f19bde54da31df5f7999fe0a4ec27a7674040af72431933e1d14c9932b
+Page 3: 2026-12-18T23:12:30.685Z to 2026-12-18T23:12:30.975Z, HTTP 200, SHA-256 d0f10b0ac5a8e4dafd7c7bef2e91d42a98b2d4e1677fe5c625713d752671e7f0
+Private snapshot SHA-256 (uncompressed): 29bf48c9bef3889c682042e77f3290ce924ea86ceea34b8e19795ee3fb9a140d
