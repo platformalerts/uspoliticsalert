@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 025820337_FOLLOW_jacobkschneider_JulianCasciano6_e17e4af67342.txt
+Original SHA-256: 7a74ed1ce2cf601f31f9c9083fb6cacaa27e1d6724e9b601ab47e4257213c7e2
+Change: FOLLOW @jacobkschneider (ID 18501983) -> @JulianCasciano6 (ID 1985920305270046720)
+Original observation (UTC): 2026-12-18T02:58:20.337Z
+Verified at (UTC): 2026-12-18T03:28:30.554Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-18T02:58:23.200Z
+Profile response SHA-256: 353d6cbd3fe4c392e998c8348773b8eb5504ad2d72c6ba8324c6e82a5671f756
+Latest visible post (UTC): 2026-12-13T03:34:14Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4063
+GET https://api.twitter.com/2/users/18501983/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-18T03:28:28.855Z to 2026-12-18T03:28:29.198Z, HTTP 200, SHA-256 fe10ea44230b6ba1a32771f7dbe5717f621d5e61ad1c18d4a8d8b0f06ac197be
+Page 2: 2026-12-18T03:28:29.201Z to 2026-12-18T03:28:29.539Z, HTTP 200, SHA-256 56432afcbbf2e18383d86a96512e9dbbebe088bd3d188d98febd067fb739782b
+Page 3: 2026-12-18T03:28:29.545Z to 2026-12-18T03:28:29.890Z, HTTP 200, SHA-256 13d68eb5371d73dfdb78802be5611583e6367efc2b424b28726a797a88ac55c4
+Page 4: 2026-12-18T03:28:29.896Z to 2026-12-18T03:28:30.319Z, HTTP 200, SHA-256 3cb3b8c7135b029982e4d351eab33a53e4f5e50393ffd60acc241233a8cf2c2a
+Page 5: 2026-12-18T03:28:30.324Z to 2026-12-18T03:28:30.554Z, HTTP 200, SHA-256 feb400fb72675b631b7c1b499fee527d81a0167df3f0723a2d785ab7e1bc85c3
+Private snapshot SHA-256 (uncompressed): d2d35dc3e9585cc2b99c21d1f1e042b45d203f4a2f791b90a1e20cea1e851c4c
