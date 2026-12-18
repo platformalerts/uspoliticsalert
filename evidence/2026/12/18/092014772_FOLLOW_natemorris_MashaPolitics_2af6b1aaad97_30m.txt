@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 092014772_FOLLOW_natemorris_MashaPolitics_2af6b1aaad97.txt
+Original SHA-256: be8be1d898a7c486dadea9e9d63ecc8cc1125eb324a8f37d5306f84e15bd09e1
+Change: FOLLOW @natemorris (ID 18659230) -> @MashaPolitics (ID 1603459506020749319)
+Original observation (UTC): 2026-12-18T09:20:14.772Z
+Verified at (UTC): 2026-12-18T09:50:18.540Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-18T09:20:24.085Z
+Profile response SHA-256: 19c84d948160c6f399294af0249a337318974d3f18079ee568e7ea9611b9a29f
+Latest visible post (UTC): 2026-11-27T15:30:43Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1127
+GET https://api.twitter.com/2/users/18659230/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-18T09:50:17.857Z to 2026-12-18T09:50:18.238Z, HTTP 200, SHA-256 f977e8e71fe1534c481133e76cd44057ca26a45dcf6d15b9a0e59188493b6bd9
+Page 2: 2026-12-18T09:50:18.241Z to 2026-12-18T09:50:18.540Z, HTTP 200, SHA-256 958a8c8d27428c56d516f92fda3561bc89be03bfb6a9f3e10e4fd55ff4f18066
+Private snapshot SHA-256 (uncompressed): a73dc278e63eb34b30fb253a1161d3afdbec7669c61f7fcb5f4458e646fb38db
