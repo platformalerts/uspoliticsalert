@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 151827907_UNFOLLOW_jessebwatters_FrankBeard_17b713bb2755.txt
+Original SHA-256: d3cea279c0e8ca6864e44865148ebbced69c58d0274a224c527cc2868cb16d19
+Change: UNFOLLOW @jessebwatters (ID 56561449) -> @FrankBeard (ID 5474002)
+Original observation (UTC): 2026-12-18T15:18:27.907Z
+Verified at (UTC): 2026-12-18T15:48:37.608Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-18T15:18:35.618Z
+Profile response SHA-256: 03fbc7baa96ed9a1230f7e018ed88f988b856a418ae6c7d30377289cc8161122
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1906
+GET https://api.twitter.com/2/users/56561449/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-18T15:48:36.844Z to 2026-12-18T15:48:37.219Z, HTTP 200, SHA-256 2ccc1ef313adb1e14dc4e206d76444f1a5dcf74a3a0aff9ccde641fc102a65b6
+Page 2: 2026-12-18T15:48:37.222Z to 2026-12-18T15:48:37.608Z, HTTP 200, SHA-256 95227cc7732ac6d77cd0425bf9d8ec4c78a31cd49932c9d6c63ac5492de1cc2f
+Private snapshot SHA-256 (uncompressed): 16304078a614391bd01b9f74b137bc07d761abe284ea795b1743ed5a3a7d2a31
