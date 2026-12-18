@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 214718962_FOLLOW_pulte_Brutal_clip_be72c827e2eb.txt
+Original SHA-256: e4277c6edcef73ddf9f925e13505047450d3379326c59ece70f3ee5b17581090
+Change: FOLLOW @pulte (ID 25029495) -> @Brutal_clip (ID 2098578919234662400)
+Original observation (UTC): 2026-12-18T21:47:18.962Z
+Verified at (UTC): 2026-12-18T22:17:29.508Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-18T21:47:20.066Z
+Profile response SHA-256: 4f26f867ff52f67dd45897761cf5289ddbd87b16fb4d4a990d9ed500262b08d0
+Latest visible post (UTC): 2026-12-18T16:06:02Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1374
+GET https://api.twitter.com/2/users/25029495/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-18T22:17:28.848Z to 2026-12-18T22:17:29.208Z, HTTP 200, SHA-256 36453ac5daed23788c59f3cab2956a1d7937148cbe5ec6988adb3465830716ae
+Page 2: 2026-12-18T22:17:29.211Z to 2026-12-18T22:17:29.508Z, HTTP 200, SHA-256 0acfea77ec5772f509257bf95148945924eecfb2f4c93f2fd07c0f5fdf4f09cc
+Private snapshot SHA-256 (uncompressed): 2029906ef4c40e3351c83cdd2d0f23e5ec2996914008148c81b07b8f2b47e14b
