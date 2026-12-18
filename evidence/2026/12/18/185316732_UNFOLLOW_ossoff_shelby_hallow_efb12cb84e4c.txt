@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 185316732_UNFOLLOW_ossoff_shelby_hallow_efb12cb84e4c
+Change: UNFOLLOW (inferred from account IDs)
+Source: @ossoff (ID 521747968) https://x.com/ossoff
+Target: @shelby_hallow (ID 27391888) https://x.com/shelby_hallow
+X account fields (JSON extract): {"id":"27391888","name":"Shelby Hallow","username":"shelby_hallow"}
+Observed at (UTC): 2026-12-18T18:53:16.732Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1526
+GET https://api.twitter.com/2/users/521747968/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-18T15:48:10.529Z to 2026-12-18T15:48:11.013Z, HTTP 200, SHA-256 0332d841adfae09d2f756c4b757400884f2a423bd6083a852fbf88ad5dc788ec
+Page 2: 2026-12-18T15:48:11.018Z to 2026-12-18T15:48:11.312Z, HTTP 200, SHA-256 535d2d78ba6e2702b382dad3a4eb37a58dd118082039d8f83f9dbcbe2925f6ef
+Private snapshot SHA-256 (uncompressed): e760c0080a5a4b3ad0e6dabf523e74e8dfac7f45e34c69f3c213f1313d471499
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1525
+GET https://api.twitter.com/2/users/521747968/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-18T18:53:15.760Z to 2026-12-18T18:53:16.260Z, HTTP 200, SHA-256 29f88d0b22e2c9f9a24ffc42e17745b79b9d546879babe6624634c8310ef3158
+Page 2: 2026-12-18T18:53:16.265Z to 2026-12-18T18:53:16.732Z, HTTP 200, SHA-256 002462b666c6148dff17d56e48641a02ac3bbc00f2f23de4d9a407514e723c4e
+Private snapshot SHA-256 (uncompressed): d5f37bd5696e71c6a362e93caa4ba10de3da785df3504142251172a3581c7b23
