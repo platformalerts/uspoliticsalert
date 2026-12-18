@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 195723325_UNFOLLOW_rogermarshallmd_RobWittman_635ac6adca9c
+Change: UNFOLLOW (inferred from account IDs)
+Source: @rogermarshallmd (ID 1240107944) https://x.com/rogermarshallmd
+Target: @RobWittman (ID 15356407) https://x.com/RobWittman
+X account fields (JSON extract): {"id":"15356407","name":"Rep. Rob Wittman","username":"RobWittman"}
+Observed at (UTC): 2026-12-18T19:57:23.325Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 335
+GET https://api.twitter.com/2/users/1240107944/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T16:11:20.867Z to 2026-12-18T16:11:21.144Z, HTTP 200, SHA-256 73876ae486299fbfaad5eb1580322423fe931fde164b6a72b001d48ba68463a3
+Private snapshot SHA-256 (uncompressed): 853dda30c6be2c212cb22a8080761dea2893137bc971946039d8c81516b82c1a
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 334
+GET https://api.twitter.com/2/users/1240107944/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T19:57:23.034Z to 2026-12-18T19:57:23.325Z, HTTP 200, SHA-256 0ba9e0decf6a47d24970736beb4f4a962aac56418ff421add31f367e6ba61fde
+Private snapshot SHA-256 (uncompressed): 2ea7d2d9c13bcb37bcf31b61c1ff1c67cee49fd2efaec350901ab55625caee13
