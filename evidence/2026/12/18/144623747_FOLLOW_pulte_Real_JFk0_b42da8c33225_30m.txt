@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 144623747_FOLLOW_pulte_Real_JFk0_b42da8c33225.txt
+Original SHA-256: acae267b1c4eeb64a6d99024df4f1b2ac56a81dba760a3ab95069e01a8f84b67
+Change: FOLLOW @pulte (ID 25029495) -> @Real_JFk0 (ID 1954846485604085760)
+Original observation (UTC): 2026-12-18T14:46:23.747Z
+Verified at (UTC): 2026-12-18T15:16:24.550Z
+Elapsed seconds: 1801
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-18T14:46:24.305Z
+Profile response SHA-256: 0f6f1283ea0ac7bc903903fc7dd36e7479158e04727003e55550dbb43eb56eb9
+Latest visible post (UTC): 2026-12-18T03:19:03Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1373
+GET https://api.twitter.com/2/users/25029495/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-18T15:16:23.818Z to 2026-12-18T15:16:24.210Z, HTTP 200, SHA-256 469b15e5ddfebd74a8f3314027fe3c638152e78d139b73692f89d1adddd0e510
+Page 2: 2026-12-18T15:16:24.213Z to 2026-12-18T15:16:24.550Z, HTTP 200, SHA-256 06d976bd8bf568c9d14425e913100f5b6bdf6d2c013993d26f21d5ea41aa7e82
+Private snapshot SHA-256 (uncompressed): 6fc4c8f795b4d2a9bf92e6cc15e1ab6af738fcdb712f82dabe912cc3e95ed76b
