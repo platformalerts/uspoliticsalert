@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 202112437_UNFOLLOW_tulsigabbard_mtracey_fe048b3a01c3.txt
+Original SHA-256: eed220be1ec86a2585cc6f1527a75db80c75c65e175bf71c9b384a9a0e4ead2b
+Change: UNFOLLOW @tulsigabbard (ID 26637348) -> @mtracey (ID 24127811)
+Original observation (UTC): 2026-12-18T20:21:12.437Z
+Verified at (UTC): 2026-12-18T20:51:22.624Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-18T20:21:18.621Z
+Profile response SHA-256: 580d70b63ac8978eb054a34aa0b4aa4ca6749dcbe352ba2c63022aef70038768
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1219
+GET https://api.twitter.com/2/users/26637348/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-18T20:51:21.901Z to 2026-12-18T20:51:22.367Z, HTTP 200, SHA-256 0367c8d41e092ff3816b577dc5aee8af3624f026f0452aeece62790fd744ac7b
+Page 2: 2026-12-18T20:51:22.369Z to 2026-12-18T20:51:22.624Z, HTTP 200, SHA-256 b79839e66866a3553dbe8df23721bc069d968a2e9763766f8d48581654879ca0
+Private snapshot SHA-256 (uncompressed): f9b15eee1fc75f40af9fffd67b095bb31a86f04347565bfc581d51570642294c
