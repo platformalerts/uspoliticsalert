@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 214718962_FOLLOW_pulte_Brutal_clip_be72c827e2eb
+Change: FOLLOW (inferred from account IDs)
+Source: @pulte (ID 25029495) https://x.com/pulte
+Target: @Brutal_clip (ID 2098578919234662400) https://x.com/Brutal_clip
+X account fields (JSON extract): {"id":"2098578919234662400","name":"Brutal clip_01","username":"Brutal_clip"}
+Observed at (UTC): 2026-12-18T21:47:18.962Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1373
+GET https://api.twitter.com/2/users/25029495/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-18T14:46:23.075Z to 2026-12-18T14:46:23.460Z, HTTP 200, SHA-256 469b15e5ddfebd74a8f3314027fe3c638152e78d139b73692f89d1adddd0e510
+Page 2: 2026-12-18T14:46:23.466Z to 2026-12-18T14:46:23.747Z, HTTP 200, SHA-256 06d976bd8bf568c9d14425e913100f5b6bdf6d2c013993d26f21d5ea41aa7e82
+Private snapshot SHA-256 (uncompressed): 246663b3ae544210cd19a5a8b7c74af41aea05fc1a350cd953ab9e876420c938
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1374
+GET https://api.twitter.com/2/users/25029495/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-18T21:47:18.241Z to 2026-12-18T21:47:18.669Z, HTTP 200, SHA-256 36453ac5daed23788c59f3cab2956a1d7937148cbe5ec6988adb3465830716ae
+Page 2: 2026-12-18T21:47:18.673Z to 2026-12-18T21:47:18.962Z, HTTP 200, SHA-256 0acfea77ec5772f509257bf95148945924eecfb2f4c93f2fd07c0f5fdf4f09cc
+Private snapshot SHA-256 (uncompressed): 707888e230c0ddefb7386adf83d90043bb7714b60c1062aa92a7d923d4660031
