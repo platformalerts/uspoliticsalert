@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 183218902_UNFOLLOW_nrcc_RobWittman_d16480064f79
+Change: UNFOLLOW (inferred from account IDs)
+Source: @nrcc (ID 5496932) https://x.com/nrcc
+Target: @RobWittman (ID 15356407) https://x.com/RobWittman
+X account fields (JSON extract): {"id":"15356407","name":"Rep. Rob Wittman","username":"RobWittman"}
+Observed at (UTC): 2026-12-18T18:32:18.902Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 796
+GET https://api.twitter.com/2/users/5496932/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T10:19:14.888Z to 2026-12-18T10:19:15.253Z, HTTP 200, SHA-256 6c4b4586e104640404e648de72eda10f1fecbb9dd32b823efb72be8a191c3257
+Private snapshot SHA-256 (uncompressed): 2338c0a11df7c8898d4e2347f914e191b2392c464b1a2a29577abc6c7bd96f47
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 795
+GET https://api.twitter.com/2/users/5496932/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T18:32:18.509Z to 2026-12-18T18:32:18.902Z, HTTP 200, SHA-256 0700afd111c4eb7345765103057953feffe0983995489b111c19c14c0fd1857e
+Private snapshot SHA-256 (uncompressed): 057d7519c730c9d57efd9c1be4168208a7892e087d1255b2cca95c1588e373c3
