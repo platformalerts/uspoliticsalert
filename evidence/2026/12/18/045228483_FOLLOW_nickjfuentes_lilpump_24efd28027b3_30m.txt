@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 045228483_FOLLOW_nickjfuentes_lilpump_24efd28027b3.txt
+Original SHA-256: c7bba24c517895e7d47a2da66ef6210e163da3cee9840893fd5da5eba7b862cb
+Change: FOLLOW @nickjfuentes (ID 2442888666) -> @lilpump (ID 770949865169883136)
+Original observation (UTC): 2026-12-18T04:52:28.483Z
+Verified at (UTC): 2026-12-18T05:22:35.404Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-18T04:52:32.337Z
+Profile response SHA-256: 1b12203c8a2292c53541c51bece6e46c28b69f2a6939a697c2c31eb96ea5fba7
+Latest visible post (UTC): 2026-12-17T18:25:42Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 520
+GET https://api.twitter.com/2/users/2442888666/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T05:22:34.854Z to 2026-12-18T05:22:35.404Z, HTTP 200, SHA-256 f51d9d12eb386ea33657b535e37e1b854b5b69012baeddd9e90fe3d0affc0ba8
+Private snapshot SHA-256 (uncompressed): b1b7b2f7a4d256b1b3fc80d076fdab7c2e726e05124cb6e3589c71cb7d09b501
