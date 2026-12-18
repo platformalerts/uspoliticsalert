@@ -1,0 +1,30 @@
+Platform Alerts | X following list observation
+Evidence ID: 051519000_FOLLOW_sarahemcbride_MassJumbo_c18161d72d3c
+Change: FOLLOW (inferred from account IDs)
+Source: @sarahemcbride (ID 272191896) https://x.com/sarahemcbride
+Target: @MassJumbo (ID 1319331619837079557) https://x.com/MassJumbo
+X account fields (JSON extract): {"id":"1319331619837079557","name":"MaineJumbo🌲🦞","username":"MassJumbo"}
+Observed at (UTC): 2026-12-18T05:15:19.000Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 3914
+GET https://api.twitter.com/2/users/272191896/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-18T01:32:14.251Z to 2026-12-18T01:32:14.674Z, HTTP 200, SHA-256 3d6ccb7c2deb916217ef63f87fe26fffd300fba0f59561b142e40f10749bbc77
+Page 2: 2026-12-18T01:32:14.679Z to 2026-12-18T01:32:15.158Z, HTTP 200, SHA-256 e182fbaa7cd208306eb6ac7489928b095e2ae37f85db54a3e30b5546eb577ad0
+Page 3: 2026-12-18T01:32:15.164Z to 2026-12-18T01:32:15.605Z, HTTP 200, SHA-256 85c1d0235355be489afb17a3f882eed69e124134d85746a0a75e5abea36f582a
+Page 4: 2026-12-18T01:32:15.607Z to 2026-12-18T01:32:16.009Z, HTTP 200, SHA-256 049019a0741d94a67214396691f4d8b7e01d8fcdb3ed8d0900a8ffdaa71d5654
+Private snapshot SHA-256 (uncompressed): 3cbe5a9c3e187d94a5f4416a0e9821dac3484d5042eef3e32bdb22613c843436
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 3915
+GET https://api.twitter.com/2/users/272191896/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-18T05:15:17.296Z to 2026-12-18T05:15:17.736Z, HTTP 200, SHA-256 67e0e244cd6d516c241e84d45c4900e122ab9e1c25dc34d832dbc03d7080c5e9
+Page 2: 2026-12-18T05:15:17.740Z to 2026-12-18T05:15:18.120Z, HTTP 200, SHA-256 89a97ffadfd7cd6dc79150889d270e71a10a615679f0c055bbfaa660ad3888ee
+Page 3: 2026-12-18T05:15:18.126Z to 2026-12-18T05:15:18.659Z, HTTP 200, SHA-256 dada7eb1719adbe9211c9d9a89e89699391189c0c6b219be8d95796e15445c2c
+Page 4: 2026-12-18T05:15:18.665Z to 2026-12-18T05:15:19.000Z, HTTP 200, SHA-256 c97bcb06209f2ef4389f159e185dc827ef334d4823147d08057ac408e5a28fbb
+Private snapshot SHA-256 (uncompressed): 713155cfa4869a1dd0e48e8c9e0c586bcb048b42127fa40041151d52b535c419
