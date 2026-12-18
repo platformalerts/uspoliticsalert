@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 052014429_UNFOLLOW_pulte_Real_JFk0_1541d018974b.txt
+Original SHA-256: cb421d3fa5b3cdea5d7dfef4cfdf8581e15014e1ddb7ab7edce33cae91111d1a
+Change: UNFOLLOW @pulte (ID 25029495) -> @Real_JFk0 (ID 1954846485604085760)
+Original observation (UTC): 2026-12-18T05:20:14.429Z
+Verified at (UTC): 2026-12-18T05:50:22.480Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: suspended
+Checked at (UTC): 2026-12-18T05:20:25.036Z
+Profile response SHA-256: 06356da5dbee3816ae9aea0a27ac366398319ac5467c1b3c11b5c260cd6215e9
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1372
+GET https://api.twitter.com/2/users/25029495/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-18T05:50:21.839Z to 2026-12-18T05:50:22.201Z, HTTP 200, SHA-256 3a31ca7f51946f04350221fc9488469add8639a5ff8f66f4edae40934951922c
+Page 2: 2026-12-18T05:50:22.205Z to 2026-12-18T05:50:22.480Z, HTTP 200, SHA-256 b5be3dcac6d2bbaa3f076fd79ad01e5627dbdabcc6f0dbee4e33fddbbb3b085f
+Private snapshot SHA-256 (uncompressed): 059574b7809ea53e8cc558c6b4b85a599d19a422ab4a99f082564b30ef862ec6
