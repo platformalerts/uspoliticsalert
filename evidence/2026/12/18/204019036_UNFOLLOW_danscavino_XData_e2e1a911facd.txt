@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 204019036_UNFOLLOW_danscavino_XData_e2e1a911facd
+Change: UNFOLLOW (inferred from account IDs)
+Source: @danscavino (ID 620571475) https://x.com/danscavino
+Target: @XData (ID 1526228120) https://x.com/XData
+X account fields (JSON extract): {"id":"1526228120","name":"Data","username":"XData"}
+Observed at (UTC): 2026-12-18T20:40:19.036Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1010
+GET https://api.twitter.com/2/users/620571475/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T17:31:05.454Z to 2026-12-17T17:31:05.958Z, HTTP 200, SHA-256 0a5f942a8722c8b3e79770b3dd3fb1292aec59d86303314937d99f50dfc52681
+Page 2: 2026-12-17T17:31:05.961Z to 2026-12-17T17:31:06.186Z, HTTP 200, SHA-256 06d52ebd21ab6aca1b5a538a5de4611b7b55e69829c9cd7005b141c55781765d
+Private snapshot SHA-256 (uncompressed): 46e4cd04121b7dfe7fd5678fb0f15ad52accee7dfe7df592fe594bd9b86a580a
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1009
+GET https://api.twitter.com/2/users/620571475/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-18T20:40:18.416Z to 2026-12-18T20:40:18.809Z, HTTP 200, SHA-256 69bd9312aa0eb7ed4be18bfec251696b6523960afef1fd42d3e7de6b58ec40ab
+Page 2: 2026-12-18T20:40:18.813Z to 2026-12-18T20:40:19.036Z, HTTP 200, SHA-256 3e75bdee561daa8c63cba417c2a7646686e67b620e63110a03fbb8921e9e6d02
+Private snapshot SHA-256 (uncompressed): fc109c9f4f046a6b19e44f6ea995bb869efb479f1eb2f81b3a86c1a647f9deb1
