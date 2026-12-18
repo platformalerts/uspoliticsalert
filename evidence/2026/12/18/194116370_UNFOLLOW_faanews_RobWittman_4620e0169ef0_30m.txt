@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 194116370_UNFOLLOW_faanews_RobWittman_4620e0169ef0.txt
+Original SHA-256: 265c9f82d00e1fb7c304216f93ab71b733989108fee84ef25fa2a60b2a9a8a21
+Change: UNFOLLOW @faanews (ID 160946337) -> @RobWittman (ID 15356407)
+Original observation (UTC): 2026-12-18T19:41:16.370Z
+Verified at (UTC): 2026-12-18T20:11:21.587Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-18T19:41:24.026Z
+Profile response SHA-256: 8f54a281b0c02da57c7db964f63521a24b2ddd23bf898ee28b8c7a83a47d2716
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1663
+GET https://api.twitter.com/2/users/160946337/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-18T20:11:20.846Z to 2026-12-18T20:11:21.255Z, HTTP 200, SHA-256 12cdf0087548615c200030a7ffb375414b431843b6546085beba7c02fcb5e74f
+Page 2: 2026-12-18T20:11:21.257Z to 2026-12-18T20:11:21.587Z, HTTP 200, SHA-256 56663f5c932722dec340e319d542cb701d30b8d96ec59f3b4617487fe86e0c72
+Private snapshot SHA-256 (uncompressed): 6eb357d40551c0b8cbf48aedbd19140be85c9a06c7e2913b92602a27141d9db3
