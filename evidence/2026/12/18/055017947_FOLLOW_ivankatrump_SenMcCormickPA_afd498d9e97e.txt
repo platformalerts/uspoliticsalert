@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 055017947_FOLLOW_ivankatrump_SenMcCormickPA_afd498d9e97e
+Change: FOLLOW (inferred from account IDs)
+Source: @ivankatrump (ID 52544275) https://x.com/ivankatrump
+Target: @SenMcCormickPA (ID 1875267238309351424) https://x.com/SenMcCormickPA
+X account fields (JSON extract): {"id":"1875267238309351424","name":"Senator Dave McCormick","username":"SenMcCormickPA"}
+Observed at (UTC): 2026-12-18T05:50:17.947Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1830
+GET https://api.twitter.com/2/users/52544275/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T16:19:05.820Z to 2026-12-17T16:19:06.251Z, HTTP 200, SHA-256 d16cc6fb6b0fdb43551d569474cd02fed9fdf9fa1889a704a96af2c80ce5aea7
+Page 2: 2026-12-17T16:19:06.253Z to 2026-12-17T16:19:06.785Z, HTTP 200, SHA-256 09a62466e179af897c3dd63f26fe84c7a90b46fad1bc2399aa5ce83d76d4b650
+Private snapshot SHA-256 (uncompressed): 1966fb4181868c92918064aefa4d8f85e4a7b473492a2ad6b0aec9645396e6b2
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1831
+GET https://api.twitter.com/2/users/52544275/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-18T05:50:17.236Z to 2026-12-18T05:50:17.583Z, HTTP 200, SHA-256 2310c8d39e7a39b294b98ea9e69157a0c3f116891ec6162742d516ee0a3a8324
+Page 2: 2026-12-18T05:50:17.588Z to 2026-12-18T05:50:17.947Z, HTTP 200, SHA-256 afab68312eb52eead66e83a29f8622e0ccf047cf954fdff9f62a12905efe1b16
+Private snapshot SHA-256 (uncompressed): 75b3792ab7ca108dbff765034c3227804f5c30e70a6e06be1ea90df1505fc724
