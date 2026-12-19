@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 040031926_UNFOLLOW_marshablackburn_RobWittman_73e187fab255
+Change: UNFOLLOW (inferred from account IDs)
+Source: @marshablackburn (ID 278145569) https://x.com/marshablackburn
+Target: @RobWittman (ID 15356407) https://x.com/RobWittman
+X account fields (JSON extract): {"id":"15356407","name":"Rep. Rob Wittman","username":"RobWittman"}
+Observed at (UTC): 2026-12-19T04:00:31.926Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2045
+GET https://api.twitter.com/2/users/278145569/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-18T05:26:25.067Z to 2026-12-18T05:26:25.605Z, HTTP 200, SHA-256 aaa9bedbf1be7dfce9d47ffc5e1888f650959bcac0b97ae340f4bbdace82cc95
+Page 2: 2026-12-18T05:26:25.609Z to 2026-12-18T05:26:25.983Z, HTTP 200, SHA-256 05020e3f48e55ed9a3b29c4ce7750e0788311b0f2ffbfada4dbbb2a0380ff77f
+Page 3: 2026-12-18T05:26:25.988Z to 2026-12-18T05:26:26.215Z, HTTP 200, SHA-256 595971d6f2b69f122e14fca0158527c936e0ef3f3b1ba747c689e23772f3c872
+Private snapshot SHA-256 (uncompressed): 200dc5846413b84d2e12386a0ee7f5fde3a5b7697fcf4bb4a1b4ac603981c5b7
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2044
+GET https://api.twitter.com/2/users/278145569/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-19T04:00:30.795Z to 2026-12-19T04:00:31.250Z, HTTP 200, SHA-256 aaa9bedbf1be7dfce9d47ffc5e1888f650959bcac0b97ae340f4bbdace82cc95
+Page 2: 2026-12-19T04:00:31.254Z to 2026-12-19T04:00:31.669Z, HTTP 200, SHA-256 05020e3f48e55ed9a3b29c4ce7750e0788311b0f2ffbfada4dbbb2a0380ff77f
+Page 3: 2026-12-19T04:00:31.675Z to 2026-12-19T04:00:31.926Z, HTTP 200, SHA-256 e30f72da378d13f3e471b73a96d7de7355bc12b9507bbd1db8bf8c949635d378
+Private snapshot SHA-256 (uncompressed): f0505d3b4b6f77965d8c96d2f9f617d49d516d44bafe7c57f2501c0b16e2ac01
