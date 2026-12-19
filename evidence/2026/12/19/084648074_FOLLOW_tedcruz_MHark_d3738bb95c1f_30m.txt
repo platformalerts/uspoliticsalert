@@ -1,0 +1,29 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 084648074_FOLLOW_tedcruz_MHark_d3738bb95c1f.txt
+Original SHA-256: 410526327e15ecc1d5ec282bb3b52f815d74c3166eac22a8093d9ce8b5d333f2
+Change: FOLLOW @tedcruz (ID 23022687) -> @MHark (ID 20407882)
+Original observation (UTC): 2026-12-19T08:46:48.074Z
+Verified at (UTC): 2026-12-19T09:16:58.049Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-19T08:46:56.063Z
+Profile response SHA-256: dce29bcc8f3f984287bf02fa8a5415a53aac2c12465aad9d1e0e0e15bf870da5
+Latest visible post (UTC): 2026-12-15T00:51:37Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 5427
+GET https://api.twitter.com/2/users/23022687/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2026-12-19T09:16:55.843Z to 2026-12-19T09:16:56.152Z, HTTP 200, SHA-256 f3d6f497cc1a0c754c3e6fbfedc402c3dfd76ac06d00e947e91bcfd5db5f36dd
+Page 2: 2026-12-19T09:16:56.154Z to 2026-12-19T09:16:56.574Z, HTTP 200, SHA-256 1dc054036bcd6aaaf8302c72bfd623817d3bde474ffd71a925fc61d154cb346f
+Page 3: 2026-12-19T09:16:56.582Z to 2026-12-19T09:16:56.937Z, HTTP 200, SHA-256 1c0a40c6f60fd1c7dc1e33763b9319d4c4988c62b812cc6751be848affe5991f
+Page 4: 2026-12-19T09:16:56.941Z to 2026-12-19T09:16:57.352Z, HTTP 200, SHA-256 ebb1a04c6bb768766ccb5d1fd784c1c785e7245b025262657d9254c07635da81
+Page 5: 2026-12-19T09:16:57.355Z to 2026-12-19T09:16:57.711Z, HTTP 200, SHA-256 46ffd9e23a9ea7e47b464dba35c2740676d4f4c5923bb876b2002b1f13042c5a
+Page 6: 2026-12-19T09:16:57.714Z to 2026-12-19T09:16:58.049Z, HTTP 200, SHA-256 a7e13b4fe967f87cebf57ac46d22ad69c0c1fa796b8a626e6ee76e1a9e275732
+Private snapshot SHA-256 (uncompressed): 427cf48653f4675ecc5102aa95339a0cfaa4a6f48dc9d1bee1c1149d4db4f0d0
