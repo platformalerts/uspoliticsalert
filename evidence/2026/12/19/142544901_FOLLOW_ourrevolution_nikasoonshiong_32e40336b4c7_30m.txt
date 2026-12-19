@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 142544901_FOLLOW_ourrevolution_nikasoonshiong_32e40336b4c7.txt
+Original SHA-256: e6ec612641c237a7f677624f0005b3ebbac3f9e62b364e34a8da3ab0315bf291
+Change: FOLLOW @ourrevolution (ID 753623149929869312) -> @nikasoonshiong (ID 782343956424253440)
+Original observation (UTC): 2026-12-19T14:25:44.901Z
+Verified at (UTC): 2026-12-19T14:55:55.000Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-19T14:25:54.964Z
+Profile response SHA-256: 456a4f26836e69dc23882b2c672fc86317d31088fdadfbdcf629862360f7706d
+Latest visible post (UTC): 2026-12-18T22:25:28Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2762
+GET https://api.twitter.com/2/users/753623149929869312/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-19T14:55:53.872Z to 2026-12-19T14:55:54.251Z, HTTP 200, SHA-256 e4bfabd0e9c6d078ebacd08e1c14e95fcf2a23f655d07aca7905b0fe1388ef1b
+Page 2: 2026-12-19T14:55:54.255Z to 2026-12-19T14:55:54.607Z, HTTP 200, SHA-256 cb290ca47f79d70d64e9d6c03b253f58d6bcb37dbd24cdafd6cd67e6f47ed901
+Page 3: 2026-12-19T14:55:54.616Z to 2026-12-19T14:55:55.000Z, HTTP 200, SHA-256 aadafbe61c03f8da8886170bcb8538a861d8a985955bdbca8cc8886fde6a479a
+Private snapshot SHA-256 (uncompressed): 4761246eeae6e66f202b51bf90551fc5f845af764852457530b4993d6175023c
