@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 001112471_FOLLOW_ingrahamangle_Gnar1104_2662cdc8ff6b.txt
+Original SHA-256: dd49377b3573a4566c695444f4643a656efe5e684793e05b857ce92fc084701d
+Change: FOLLOW @ingrahamangle (ID 50769180) -> @Gnar1104 (ID 1543720187630845958)
+Original observation (UTC): 2026-12-19T00:11:12.471Z
+Verified at (UTC): 2026-12-19T00:41:17.985Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-19T00:11:16.062Z
+Profile response SHA-256: 4b07240cfef94bffdd94da7f08a7e664934fe4f123d3bcfd5c550e0c3e188474
+Latest visible post (UTC): 2026-12-18T19:30:21Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 904
+GET https://api.twitter.com/2/users/50769180/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-19T00:41:17.335Z to 2026-12-19T00:41:17.985Z, HTTP 200, SHA-256 60b5c28c1f59c6e3ced565d27d909e7f7dee4d9af324c5a2143dd8821d320f9d
+Private snapshot SHA-256 (uncompressed): dbc673add9680b070e65733c8aa6b9d8a345729b53d80d30510627d402a298be
