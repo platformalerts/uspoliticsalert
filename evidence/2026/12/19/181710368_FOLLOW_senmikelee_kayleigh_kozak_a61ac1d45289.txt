@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 181710368_FOLLOW_senmikelee_kayleigh_kozak_a61ac1d45289
+Change: FOLLOW (inferred from account IDs)
+Source: @senmikelee (ID 88784440) https://x.com/senmikelee
+Target: @kayleigh_kozak (ID 1678063539708391424) https://x.com/kayleigh_kozak
+X account fields (JSON extract): {"id":"1678063539708391424","name":"Kayleigh Kozak","username":"kayleigh_kozak"}
+Observed at (UTC): 2026-12-19T18:17:10.368Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2063
+GET https://api.twitter.com/2/users/88784440/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-19T10:05:24.503Z to 2026-12-19T10:05:25.149Z, HTTP 200, SHA-256 24e811e83400702cfcf66e9f3d5b16964080f47620da5f136aae1c8611efc3b1
+Page 2: 2026-12-19T10:05:25.153Z to 2026-12-19T10:05:25.523Z, HTTP 200, SHA-256 6993551eb32d15809ad25087614ed53e939121d7e19d13cbeff5c70149cb4353
+Page 3: 2026-12-19T10:05:25.526Z to 2026-12-19T10:05:25.750Z, HTTP 200, SHA-256 f4f51a9d1b56c13bcfcde8e67e5f7aba41a8d396b3bf563d613d4d270eaeaec1
+Private snapshot SHA-256 (uncompressed): 24abf445aaf445bd445a3d538d965a43e729d10684b48c6ae156180a5e40dff3
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2064
+GET https://api.twitter.com/2/users/88784440/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-19T18:17:09.412Z to 2026-12-19T18:17:09.764Z, HTTP 200, SHA-256 f4d38511c0e738559d88938f3a2129138e7112bfad1d37b4b99f9012d620f297
+Page 2: 2026-12-19T18:17:09.766Z to 2026-12-19T18:17:10.108Z, HTTP 200, SHA-256 ced9c1e08c9587af13cfcf9ceae606cee46110d8922b07b9bcb3bf4f29c8c0c3
+Page 3: 2026-12-19T18:17:10.113Z to 2026-12-19T18:17:10.368Z, HTTP 200, SHA-256 22c29a3545edb6f87d6a013a2525f9bf7244997c30e068f2216bdffd32cfcf54
+Private snapshot SHA-256 (uncompressed): cbd5a475da1519a601268d96cf2fe9627ac3565396dfea8dc27ce198ac502b55
