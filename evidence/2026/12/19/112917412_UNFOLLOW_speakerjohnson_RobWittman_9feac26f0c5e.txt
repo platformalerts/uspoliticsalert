@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 112917412_UNFOLLOW_speakerjohnson_RobWittman_9feac26f0c5e
+Change: UNFOLLOW (inferred from account IDs)
+Source: @speakerjohnson (ID 827279765287559171) https://x.com/speakerjohnson
+Target: @RobWittman (ID 15356407) https://x.com/RobWittman
+X account fields (JSON extract): {"id":"15356407","name":"Rep. Rob Wittman","username":"RobWittman"}
+Observed at (UTC): 2026-12-19T11:29:17.412Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 751
+GET https://api.twitter.com/2/users/827279765287559171/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T06:00:10.609Z to 2026-12-18T06:00:10.988Z, HTTP 200, SHA-256 9a9c44e21a2ad3aa2bab371e3ab9a4439cac8b429998039eba9ce3049e9ceffb
+Private snapshot SHA-256 (uncompressed): 5b782dec5bc48add310d0dad8b7e9e3aa60912f376efa1ff7d51960f65ea2a38
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 750
+GET https://api.twitter.com/2/users/827279765287559171/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-19T11:29:17.105Z to 2026-12-19T11:29:17.412Z, HTTP 200, SHA-256 aa4be9fa77cf74be8916efd35c2025666d31d21dc34305d17893842b1e8d351f
+Private snapshot SHA-256 (uncompressed): e7378fdce101ded37dfec7f9eb72af2858d95acdf11a9b0e5547d72f38319076
