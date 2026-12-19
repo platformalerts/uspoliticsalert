@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 010529902_FOLLOW_katiemiller_BBCNews_d9977431c150.txt
+Original SHA-256: f39a25646c0ebee3536025d9c8885bfb41eb2985f2b46d9560bc7c5cb4daa52b
+Change: FOLLOW @katiemiller (ID 240504013) -> @BBCNews (ID 612473)
+Original observation (UTC): 2026-12-19T01:05:29.902Z
+Verified at (UTC): 2026-12-19T01:35:38.367Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-19T01:05:31.666Z
+Profile response SHA-256: 9633673d4b7cd860b15f3658909daabc50743e9f2dd619f623b91233ef7ef0d6
+Latest visible post (UTC): 2026-12-18T22:55:44Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 922
+GET https://api.twitter.com/2/users/240504013/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-19T01:35:37.838Z to 2026-12-19T01:35:38.367Z, HTTP 200, SHA-256 b95f91ee4363de10db65ae74e54f7613e07be40993994315a68de832a3429e60
+Private snapshot SHA-256 (uncompressed): 634d05d36b5b72778c4509933c89f423e870d836695401e7b80ec98cd1b0f9a5
