@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 220926065_FOLLOW_aaron_reitz_markmaggior_45153456a7fe
+Change: FOLLOW (inferred from account IDs)
+Source: @aaron_reitz (ID 2697193014) https://x.com/aaron_reitz
+Target: @markmaggior (ID 3291593797) https://x.com/markmaggior
+X account fields (JSON extract): {"id":"3291593797","name":"MM","username":"markmaggior"}
+Observed at (UTC): 2026-12-19T22:09:26.065Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2989
+GET https://api.twitter.com/2/users/2697193014/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-19T14:26:12.047Z to 2026-12-19T14:26:12.468Z, HTTP 200, SHA-256 8e33db4436b98639b84c821f030d0e1c6c7653df43f48c5199ff6d4efbb889f1
+Page 2: 2026-12-19T14:26:12.471Z to 2026-12-19T14:26:12.909Z, HTTP 200, SHA-256 407894d15dffb96eac3997e5c8daf2d0c18570cbd8972b01b9542fc7cf26c5e6
+Page 3: 2026-12-19T14:26:12.919Z to 2026-12-19T14:26:13.480Z, HTTP 200, SHA-256 444cd9b9a9c252382172dc42d2c526c4e89b64c366bcae7c616cf5947ee74226
+Private snapshot SHA-256 (uncompressed): 239a9694fd124e04cbbc8e1197492dcef97d9337fc3e784dde3916b9c64f6c61
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2990
+GET https://api.twitter.com/2/users/2697193014/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-19T22:09:24.778Z to 2026-12-19T22:09:25.198Z, HTTP 200, SHA-256 6319ef430050419bc51f9b1e81fd00ea9b4a9ae5e34905b7ffa6d1998187b9e4
+Page 2: 2026-12-19T22:09:25.202Z to 2026-12-19T22:09:25.628Z, HTTP 200, SHA-256 d09c51fd65dd287517f75ee7fc9f248b2385cb85e47cd6a5fa0f7a6731d67212
+Page 3: 2026-12-19T22:09:25.638Z to 2026-12-19T22:09:26.065Z, HTTP 200, SHA-256 e7aee0c096c6d8976f819b2471cea1a86f84f590af486f98f097a1aa8c2b26fb
+Private snapshot SHA-256 (uncompressed): 2bce760ddd4bcc2c5efff51d622d2ed40e52b368089510f53dc2a081bc114f97
