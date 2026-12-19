@@ -1,0 +1,22 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 195817774_UNFOLLOW_pambondi_Benioff_e2198b40a3d5.txt
+Original SHA-256: 23de5ba037bbf5785be8b289502756a554295d6cb98142ff1316e6b99920eb95
+Change: UNFOLLOW @pambondi (ID 93755660) -> @Benioff (ID 22330739)
+Original observation (UTC): 2026-12-19T19:58:17.774Z
+Verified at (UTC): 2026-12-19T20:28:23.106Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-19T19:58:19.056Z
+Profile response SHA-256: a5fa121c12b18e1f6ed22de0d709a5a39d0e658cf905ca05751119e6ffaa6620
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 522
+GET https://api.twitter.com/2/users/93755660/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-19T20:28:22.839Z to 2026-12-19T20:28:23.106Z, HTTP 200, SHA-256 d9326213fe096e0b54f4f9033ee0466998a39c9c854e253a7314c50951634ff1
+Private snapshot SHA-256 (uncompressed): c5c031f8c7ac8c7380ecfe6600614b16d1829046a26be1a0eec1f843b760d837
