@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 015953577_FOLLOW_megynkelly_BobbyBorkIII_170a9ac2ac36.txt
+Original SHA-256: dd50412fdf3b9deca0373c49564fd4c20fdc5d41446dcbd860c438c43682a062
+Change: FOLLOW @megynkelly (ID 110445334) -> @BobbyBorkIII (ID 805094288)
+Original observation (UTC): 2026-12-19T01:59:53.577Z
+Verified at (UTC): 2026-12-19T02:30:01.842Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-19T01:59:58.051Z
+Profile response SHA-256: 8b9101fed18045e20cd67c9de7197c88324faa4bc7338fdf308de44d7d08dcca
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4315
+GET https://api.twitter.com/2/users/110445334/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-19T02:29:59.862Z to 2026-12-19T02:30:00.266Z, HTTP 200, SHA-256 546adc1e711ff90a7478a6020b74c4ea3d62a9c6f8db85cac3f09388aab5074d
+Page 2: 2026-12-19T02:30:00.269Z to 2026-12-19T02:30:00.680Z, HTTP 200, SHA-256 abeb982fa300d12070016244f80218ea54b806771f7d7797f7e9b914fa0ca4e6
+Page 3: 2026-12-19T02:30:00.687Z to 2026-12-19T02:30:01.139Z, HTTP 200, SHA-256 2cf920aee1e451ef7e24b2f9c6585a69e47ccc87c9a4b6a6ecc4262002f21a9e
+Page 4: 2026-12-19T02:30:01.141Z to 2026-12-19T02:30:01.564Z, HTTP 200, SHA-256 2434de0d001a9141e5388cc38d6c97b70c89071dcf802ef61929b7c0e16ce199
+Page 5: 2026-12-19T02:30:01.568Z to 2026-12-19T02:30:01.842Z, HTTP 200, SHA-256 2c85226b42291d949c6c055f987d78f86579cb0efedb815a55ffc4bf7ee7cc86
+Private snapshot SHA-256 (uncompressed): 4bb0e01b3cf9d19cd47d023a85a264dbf777169a89406d1442730818b12b053a
