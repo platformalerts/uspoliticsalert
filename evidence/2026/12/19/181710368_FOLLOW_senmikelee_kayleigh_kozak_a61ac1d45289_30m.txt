@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 181710368_FOLLOW_senmikelee_kayleigh_kozak_a61ac1d45289.txt
+Original SHA-256: f541bf7aa0af775560a499f8caf029ce37049eaf4247bf8f8bc0eff8d998073c
+Change: FOLLOW @senmikelee (ID 88784440) -> @kayleigh_kozak (ID 1678063539708391424)
+Original observation (UTC): 2026-12-19T18:17:10.368Z
+Verified at (UTC): 2026-12-19T18:47:14.059Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-19T18:17:12.101Z
+Profile response SHA-256: 0f9636e153f8ddfd0834604ae20941955522255329718d9113f200e4a31e87c6
+Latest visible post (UTC): 2026-12-19T17:51:37Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2064
+GET https://api.twitter.com/2/users/88784440/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-19T18:47:12.874Z to 2026-12-19T18:47:13.361Z, HTTP 200, SHA-256 f4d38511c0e738559d88938f3a2129138e7112bfad1d37b4b99f9012d620f297
+Page 2: 2026-12-19T18:47:13.365Z to 2026-12-19T18:47:13.838Z, HTTP 200, SHA-256 ced9c1e08c9587af13cfcf9ceae606cee46110d8922b07b9bcb3bf4f29c8c0c3
+Page 3: 2026-12-19T18:47:13.841Z to 2026-12-19T18:47:14.059Z, HTTP 200, SHA-256 22c29a3545edb6f87d6a013a2525f9bf7244997c30e068f2216bdffd32cfcf54
+Private snapshot SHA-256 (uncompressed): 27f413f2526681b2e7177fbe5ad03f939e405b9dec919da312ddb443a0fb5e52
