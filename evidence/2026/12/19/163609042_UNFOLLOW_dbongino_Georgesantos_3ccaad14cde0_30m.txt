@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 163609042_UNFOLLOW_dbongino_Georgesantos_3ccaad14cde0.txt
+Original SHA-256: 21a01ecf4ab223837ebfbf74b805036dde49a73d6a983959e35698cf31b5be1e
+Change: UNFOLLOW @dbongino (ID 232901331) -> @Georgesantos (ID 1174153996363345921)
+Original observation (UTC): 2026-12-19T16:36:09.042Z
+Verified at (UTC): 2026-12-19T17:06:18.045Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-19T16:36:12.790Z
+Profile response SHA-256: 47f7ddbaaa140e05637af97e0b718c9e674dffaaa8bf484ebbe08e85da4aa48b
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2753
+GET https://api.twitter.com/2/users/232901331/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-19T17:06:16.866Z to 2026-12-19T17:06:17.232Z, HTTP 200, SHA-256 a260284ace3ec0fdeae1042e592277c94c67ad78547e7075498149ddfea8784b
+Page 2: 2026-12-19T17:06:17.234Z to 2026-12-19T17:06:17.593Z, HTTP 200, SHA-256 476e1f4defb2a7878034b4b221e5adf5edee1cca7287faaa7b454d99425a6499
+Page 3: 2026-12-19T17:06:17.599Z to 2026-12-19T17:06:18.045Z, HTTP 200, SHA-256 ead8e47556de038925b52c9f0e4d7d032f0678730ccc4a0c882c7d060fa88065
+Private snapshot SHA-256 (uncompressed): ec33fb3c881a1678a4b8408febec90abe44c2fe8e7628015048e990a0eca85df
