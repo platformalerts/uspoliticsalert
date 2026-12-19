@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 042607509_FOLLOW_grimezsz_roisinmurphy_d3193958bfb1.txt
+Original SHA-256: 105f5934a40ea2c697b5634413fd96243ff3cf5bba7172ee21bd84b772969103
+Change: FOLLOW @grimezsz (ID 276540738) -> @roisinmurphy (ID 93909067)
+Original observation (UTC): 2026-12-19T04:26:07.509Z
+Verified at (UTC): 2026-12-19T04:56:17.349Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-19T04:26:09.841Z
+Profile response SHA-256: 56d8e2f82f30136fd0798a7b1a2a5dc890a2b631ffdb75d262fa834c432f491c
+Latest visible post (UTC): 2026-12-19T00:23:40Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 3861
+GET https://api.twitter.com/2/users/276540738/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-19T04:56:15.854Z to 2026-12-19T04:56:16.263Z, HTTP 200, SHA-256 fe26c32e96bd219e86281029ac837051ae4eeeac1819728b9ef93b6a448b1354
+Page 2: 2026-12-19T04:56:16.267Z to 2026-12-19T04:56:16.604Z, HTTP 200, SHA-256 10a3df29821cf3aa6e3ba7fbd5cd9dd93a91e6d2f95afa4c2548152bd622f243
+Page 3: 2026-12-19T04:56:16.616Z to 2026-12-19T04:56:16.976Z, HTTP 200, SHA-256 ee981b51b55964c0e665424872d2bd1f4cfcd769f4b23ebc87a46b5f0d49f113
+Page 4: 2026-12-19T04:56:16.982Z to 2026-12-19T04:56:17.349Z, HTTP 200, SHA-256 00f1043ff33f7fbb92da14a18049a53ab504ba1711da6824231bdf842ccb8b4a
+Private snapshot SHA-256 (uncompressed): 52ce66f97e5f6adee16f119b888b74eae88d6f58b74bd070d8d26875061ebdf8
