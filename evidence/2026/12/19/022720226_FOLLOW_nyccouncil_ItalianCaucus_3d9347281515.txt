@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 022720226_FOLLOW_nyccouncil_ItalianCaucus_3d9347281515
+Change: FOLLOW (inferred from account IDs)
+Source: @nyccouncil (ID 18906097) https://x.com/nyccouncil
+Target: @ItalianCaucus (ID 2036633390456115200) https://x.com/ItalianCaucus
+X account fields (JSON extract): {"id":"2036633390456115200","name":"NYC Council Italian Caucus","username":"ItalianCaucus"}
+Observed at (UTC): 2026-12-19T02:27:20.226Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 695
+GET https://api.twitter.com/2/users/18906097/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T15:31:05.011Z to 2026-12-17T15:31:05.423Z, HTTP 200, SHA-256 1cb2826003d50a1fd55a34e082c50b040fd52784da3c1587adc74e5f2d4136b6
+Private snapshot SHA-256 (uncompressed): d5557d2cd515f997bb4a598617f2c12278e1763e91e958e91265322b6c6b4a04
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 696
+GET https://api.twitter.com/2/users/18906097/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-19T02:27:19.762Z to 2026-12-19T02:27:20.226Z, HTTP 200, SHA-256 1493c12aafbf7b264b7fa0b9446bbb61ffa05b110fdacc9d52046f82e0735052
+Private snapshot SHA-256 (uncompressed): 1e5fa25ccf6198fad9844716787fcf263342f13e4726c860100d052b6d13a814
