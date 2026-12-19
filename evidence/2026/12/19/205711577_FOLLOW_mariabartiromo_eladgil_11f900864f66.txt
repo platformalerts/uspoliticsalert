@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 205711577_FOLLOW_mariabartiromo_eladgil_11f900864f66
+Change: FOLLOW (inferred from account IDs)
+Source: @mariabartiromo (ID 208155240) https://x.com/mariabartiromo
+Target: @eladgil (ID 6535212) https://x.com/eladgil
+X account fields (JSON extract): {"id":"6535212","name":"Elad Gil","username":"eladgil"}
+Observed at (UTC): 2026-12-19T20:57:11.577Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2282
+GET https://api.twitter.com/2/users/208155240/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-19T05:56:16.245Z to 2026-12-19T05:56:16.598Z, HTTP 200, SHA-256 2c74a6d0e46d8bad3ef9d504bc29c227b770f0dc7000802ab4900f952307df66
+Page 2: 2026-12-19T05:56:16.604Z to 2026-12-19T05:56:16.994Z, HTTP 200, SHA-256 b7c3a2f19bde54da31df5f7999fe0a4ec27a7674040af72431933e1d14c9932b
+Page 3: 2026-12-19T05:56:17.001Z to 2026-12-19T05:56:17.273Z, HTTP 200, SHA-256 d0f10b0ac5a8e4dafd7c7bef2e91d42a98b2d4e1677fe5c625713d752671e7f0
+Private snapshot SHA-256 (uncompressed): 6ae888e02ee4d853316db6dcfba018613cc76f35a370c262195645c9d6764edb
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2284
+GET https://api.twitter.com/2/users/208155240/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-19T20:57:10.215Z to 2026-12-19T20:57:10.643Z, HTTP 200, SHA-256 a5759f98c233c44fef115e6bd9d5112bf1a08cf48967ffb357155433f4c0443a
+Page 2: 2026-12-19T20:57:10.649Z to 2026-12-19T20:57:11.110Z, HTTP 200, SHA-256 56bd5ae2586beffe0aa1b3e65bb95f6fd8a97884f02f9414d0f9e76ee38cf625
+Page 3: 2026-12-19T20:57:11.115Z to 2026-12-19T20:57:11.577Z, HTTP 200, SHA-256 b93c0c738b24005668c6bf9a52c9332e850719cc0cffd244645dcb0120469bb1
+Private snapshot SHA-256 (uncompressed): 8ad04afb695cf0a7140d295294c87962aa0ca4cf553e0ee3046ff38814d93ea9
