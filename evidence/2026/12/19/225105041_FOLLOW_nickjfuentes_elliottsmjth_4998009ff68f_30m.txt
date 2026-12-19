@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 225105041_FOLLOW_nickjfuentes_elliottsmjth_4998009ff68f.txt
+Original SHA-256: 35d35276a4f2d1d11de54f30e6c0faeaa5a1b371afb519a1d6fbd1c63e762fed
+Change: FOLLOW @nickjfuentes (ID 2442888666) -> @elliottsmjth (ID 1042563175827165184)
+Original observation (UTC): 2026-12-19T22:51:05.041Z
+Verified at (UTC): 2026-12-19T23:21:12.191Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-19T22:51:06.665Z
+Profile response SHA-256: 496e55a521e694b561a5fb26d0925debd3a10e10e22b78901aff42e50bb0de61
+Latest visible post (UTC): 2026-12-19T21:06:29Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 521
+GET https://api.twitter.com/2/users/2442888666/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-19T23:21:11.855Z to 2026-12-19T23:21:12.191Z, HTTP 200, SHA-256 01cac6c8666a238132f92962be9213505759c388937cf4948045d2f2949d8478
+Private snapshot SHA-256 (uncompressed): 2c56251ce9cc878d71b859187e6a5290980ec0913fde016d0b9e9cdb6fdafae3
