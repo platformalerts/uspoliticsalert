@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 135420687_UNFOLLOW_housegop_RobWittman_f18921410aab
+Change: UNFOLLOW (inferred from account IDs)
+Source: @housegop (ID 15207668) https://x.com/housegop
+Target: @RobWittman (ID 15356407) https://x.com/RobWittman
+X account fields (JSON extract): {"id":"15356407","name":"Rep. Rob Wittman","username":"RobWittman"}
+Observed at (UTC): 2026-12-19T13:54:20.687Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 674
+GET https://api.twitter.com/2/users/15207668/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T15:14:25.023Z to 2026-12-18T15:14:25.510Z, HTTP 200, SHA-256 caee8aa8d205659d99bdf3379e57b7618282bdca4b5aaf39b6f26fb7ce517644
+Private snapshot SHA-256 (uncompressed): ae4249f97803bbb68733e169eb7c0204aabdb6772724bbf15ada008e43872a07
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 673
+GET https://api.twitter.com/2/users/15207668/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-19T13:54:20.328Z to 2026-12-19T13:54:20.687Z, HTTP 200, SHA-256 e6eacf8e611f1e35eb1bfb8daac340ab50cb64609e4a9c177a80f9439130c615
+Private snapshot SHA-256 (uncompressed): f627a2c390373dceade0b15b70f75c82450b871947a463a2590cd48556d32cb1
