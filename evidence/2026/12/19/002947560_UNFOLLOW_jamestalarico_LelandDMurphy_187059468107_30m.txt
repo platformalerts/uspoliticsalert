@@ -1,0 +1,29 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 002947560_UNFOLLOW_jamestalarico_LelandDMurphy_187059468107.txt
+Original SHA-256: dffe8e1a4f41b2320d46a924b806ed170492d59e183d661a0072ad5d52485a1b
+Change: UNFOLLOW @jamestalarico (ID 77098233) -> @LelandDMurphy (ID 4345578262)
+Original observation (UTC): 2026-12-19T00:29:47.560Z
+Verified at (UTC): 2026-12-19T00:59:51.706Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-19T00:29:54.274Z
+Profile response SHA-256: 9a292fb3098ab32a37e6aa1ed38e338f8453328010bcad4bf2ca0978524c672f
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 6152
+GET https://api.twitter.com/2/users/77098233/following?max_results=1000
+Pages: 7 (no further token)
+Page 1: 2026-12-19T00:59:49.014Z to 2026-12-19T00:59:49.556Z, HTTP 200, SHA-256 faaeafd2299df02264af359a9260a6813d9f405e9281ab4be9a1b48811e83cc3
+Page 2: 2026-12-19T00:59:49.560Z to 2026-12-19T00:59:50.001Z, HTTP 200, SHA-256 3c5a72331bf62912039d49eb71fc85023a30bdbc938c6dbd888f1ffbaa0569da
+Page 3: 2026-12-19T00:59:50.008Z to 2026-12-19T00:59:50.376Z, HTTP 200, SHA-256 6d6289fd48c00c330cbd413a9cf659f0ef95b47f5d4339ca38ad1497fb1e04f1
+Page 4: 2026-12-19T00:59:50.382Z to 2026-12-19T00:59:50.733Z, HTTP 200, SHA-256 6e815c8470719462d7cd51e3151eaf1a02f55f697e0a58561e6b10924a94f25e
+Page 5: 2026-12-19T00:59:50.739Z to 2026-12-19T00:59:51.104Z, HTTP 200, SHA-256 32542676f31f8a4818f16326ec8c5e04c41113cafb2e46b994c8d79d58ea48ac
+Page 6: 2026-12-19T00:59:51.112Z to 2026-12-19T00:59:51.454Z, HTTP 200, SHA-256 3653c75f415a5337e50dab5c606fc0a344ada9c63515de30ac6ae01553d1cc3c
+Page 7: 2026-12-19T00:59:51.459Z to 2026-12-19T00:59:51.706Z, HTTP 200, SHA-256 003c5fa23a0663c900070a53ca714c820957dcc8baef0f93950776e065931abc
+Private snapshot SHA-256 (uncompressed): 66ca6e29cbcdfdecdc73e0eb5aecb5d4dc8c2ed1163f6dea3aa31658405a5788
