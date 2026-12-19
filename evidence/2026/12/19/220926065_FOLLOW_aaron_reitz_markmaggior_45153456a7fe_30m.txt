@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 220926065_FOLLOW_aaron_reitz_markmaggior_45153456a7fe.txt
+Original SHA-256: 766235553818ed1b64a4d96af5b0d12b73afa942d617e078f0f161d92a42cefd
+Change: FOLLOW @aaron_reitz (ID 2697193014) -> @markmaggior (ID 3291593797)
+Original observation (UTC): 2026-12-19T22:09:26.065Z
+Verified at (UTC): 2026-12-19T22:39:31.890Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-19T22:09:31.068Z
+Profile response SHA-256: ef02553865cb9ca53900cfc431bc3bfd1e7360ce65a0d9f9e11bc8106746597c
+Latest visible post (UTC): 2026-12-14T18:51:04Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2990
+GET https://api.twitter.com/2/users/2697193014/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-19T22:39:30.843Z to 2026-12-19T22:39:31.195Z, HTTP 200, SHA-256 6319ef430050419bc51f9b1e81fd00ea9b4a9ae5e34905b7ffa6d1998187b9e4
+Page 2: 2026-12-19T22:39:31.201Z to 2026-12-19T22:39:31.528Z, HTTP 200, SHA-256 d09c51fd65dd287517f75ee7fc9f248b2385cb85e47cd6a5fa0f7a6731d67212
+Page 3: 2026-12-19T22:39:31.539Z to 2026-12-19T22:39:31.890Z, HTTP 200, SHA-256 e7aee0c096c6d8976f819b2471cea1a86f84f590af486f98f097a1aa8c2b26fb
+Private snapshot SHA-256 (uncompressed): badfeb0a1308154ff50b81602155ecb9e89997d0417533a2a6493be0e3f71c82
