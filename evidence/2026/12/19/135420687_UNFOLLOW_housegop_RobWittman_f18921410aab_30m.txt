@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 135420687_UNFOLLOW_housegop_RobWittman_f18921410aab.txt
+Original SHA-256: d28a550353988ebc5c010222e99e7b94ca60f89ad2abdfdc547c930ad640877a
+Change: UNFOLLOW @housegop (ID 15207668) -> @RobWittman (ID 15356407)
+Original observation (UTC): 2026-12-19T13:54:20.687Z
+Verified at (UTC): 2026-12-19T14:24:28.183Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-19T13:54:21.077Z
+Profile response SHA-256: 8f54a281b0c02da57c7db964f63521a24b2ddd23bf898ee28b8c7a83a47d2716
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 673
+GET https://api.twitter.com/2/users/15207668/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-19T14:24:27.863Z to 2026-12-19T14:24:28.183Z, HTTP 200, SHA-256 e6eacf8e611f1e35eb1bfb8daac340ab50cb64609e4a9c177a80f9439130c615
+Private snapshot SHA-256 (uncompressed): fa6cef37521b58adc27808a91335dde043ae1f189558f6fca6263bc9a01a0f79
