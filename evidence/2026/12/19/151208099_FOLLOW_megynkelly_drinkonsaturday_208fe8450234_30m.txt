@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 151208099_FOLLOW_megynkelly_drinkonsaturday_208fe8450234.txt
+Original SHA-256: b4a7be3511eefbe0dfd64a98295b1215f8b27b178d42737de96f299f59625200
+Change: FOLLOW @megynkelly (ID 110445334) -> @drinkonsaturday (ID 1311053973890232321)
+Original observation (UTC): 2026-12-19T15:12:08.099Z
+Verified at (UTC): 2026-12-19T15:42:16.707Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-19T15:12:10.083Z
+Profile response SHA-256: 2eb1dd38df1c47fb1701c47217d05ebc23344fa82190f7b084899e2019426da1
+Latest visible post (UTC): 2026-12-17T05:08:09Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4316
+GET https://api.twitter.com/2/users/110445334/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-19T15:42:14.859Z to 2026-12-19T15:42:15.256Z, HTTP 200, SHA-256 7d2cca21e45da2b3ace6e1d78816c544ccf966a605a9a0c4887789de1eb362b0
+Page 2: 2026-12-19T15:42:15.258Z to 2026-12-19T15:42:15.629Z, HTTP 200, SHA-256 f5ee1d2039acd3fddb99a7ea309970c92a8dce216706e15150a4426f357524ff
+Page 3: 2026-12-19T15:42:15.636Z to 2026-12-19T15:42:16.012Z, HTTP 200, SHA-256 e8f9552b6560119a02d7c1ed9972c8ef740afa2fa57b94c701f792d6fda99060
+Page 4: 2026-12-19T15:42:16.017Z to 2026-12-19T15:42:16.410Z, HTTP 200, SHA-256 60388272f06c4833242ab9776d74897d99eaf8fd0cf82bc95525a9019f4bb5d9
+Page 5: 2026-12-19T15:42:16.413Z to 2026-12-19T15:42:16.707Z, HTTP 200, SHA-256 a84cc2475bd8b58b98dc5cfb9ff57528111c567fcf19a2d029fd1ff7a9bb346d
+Private snapshot SHA-256 (uncompressed): 4bef5a78f79f75846443881cf6e2a8917cfef61736e477fc0b5edb2e0525dd70
