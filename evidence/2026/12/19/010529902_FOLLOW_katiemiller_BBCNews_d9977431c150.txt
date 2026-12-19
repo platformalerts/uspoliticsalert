@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 010529902_FOLLOW_katiemiller_BBCNews_d9977431c150
+Change: FOLLOW (inferred from account IDs)
+Source: @katiemiller (ID 240504013) https://x.com/katiemiller
+Target: @BBCNews (ID 612473) https://x.com/BBCNews
+X account fields (JSON extract): {"id":"612473","name":"BBC News (UK)","username":"BBCNews"}
+Observed at (UTC): 2026-12-19T01:05:29.902Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 921
+GET https://api.twitter.com/2/users/240504013/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T22:36:24.241Z to 2026-12-18T22:36:24.665Z, HTTP 200, SHA-256 c31ebf862effd3f14d2e9b53dc599dd7a723bdca1f83d1268c526ab46c538f31
+Private snapshot SHA-256 (uncompressed): f6b570063d6344c78daa74482505f7e491ccff2ab417fa71c952d1ea066b401b
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 922
+GET https://api.twitter.com/2/users/240504013/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-19T01:05:29.511Z to 2026-12-19T01:05:29.902Z, HTTP 200, SHA-256 b95f91ee4363de10db65ae74e54f7613e07be40993994315a68de832a3429e60
+Private snapshot SHA-256 (uncompressed): f3d03224492ec6c2e183ff1ab7e364d6940da40786de7a8257c482aa5eed8b34
