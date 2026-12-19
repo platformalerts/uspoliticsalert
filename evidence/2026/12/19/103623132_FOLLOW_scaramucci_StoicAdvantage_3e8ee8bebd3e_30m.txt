@@ -1,0 +1,29 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 103623132_FOLLOW_scaramucci_StoicAdvantage_3e8ee8bebd3e.txt
+Original SHA-256: bc0198eb810d80db4810b4002175f453559ce60f0252e768e164b2c1fc108ff9
+Change: FOLLOW @scaramucci (ID 24578794) -> @StoicAdvantage (ID 331755529)
+Original observation (UTC): 2026-12-19T10:36:23.132Z
+Verified at (UTC): 2026-12-19T11:06:34.871Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: reactivated?
+Checked at (UTC): 2026-12-19T10:36:28.115Z
+Profile response SHA-256: 876df5f5be9d352a9afd3aa19da6bf1ac68c1850d60b0bb08e1f5b6eeb7d0d76
+Latest visible post (UTC): 2017-12-31T22:10:54Z
+Post date derived from the most recent post ID returned by X.
+Possible reactivation only. No visible post in over 180 days does not establish reactivation.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4188
+GET https://api.twitter.com/2/users/24578794/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-19T11:06:32.862Z to 2026-12-19T11:06:33.311Z, HTTP 200, SHA-256 b22e813a69af9b452b0506c23ac7fbc5aa2e3ba4da2bc2a2697fc0dd2873992c
+Page 2: 2026-12-19T11:06:33.314Z to 2026-12-19T11:06:33.765Z, HTTP 200, SHA-256 a2540c6bdc12efa10b5002000041c36e49c2a223d430d2815741017d5e8f1329
+Page 3: 2026-12-19T11:06:33.773Z to 2026-12-19T11:06:34.197Z, HTTP 200, SHA-256 f9e988eece358fe1c91df696b42a9579d8ad62271412e570201ca01f7d269384
+Page 4: 2026-12-19T11:06:34.205Z to 2026-12-19T11:06:34.545Z, HTTP 200, SHA-256 f56c5531bc10fbd8fbf648e87c9c54ced204507b6a3ded26b4cd078b1986e220
+Page 5: 2026-12-19T11:06:34.550Z to 2026-12-19T11:06:34.871Z, HTTP 200, SHA-256 ff438a4cdead2039b126ac0fb689798fc175292dccc44bfbb8b1919e35ecb8fe
+Private snapshot SHA-256 (uncompressed): f9fd85b23beb7b594689eee8f3139d63763dd7a130064adc7ee02e3bd993d288
