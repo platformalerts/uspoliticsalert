@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 130018228_UNFOLLOW_ronaldreagan_Hendricksjay017_70377870ee96.txt
+Original SHA-256: 25e466bbf1b9f978b91b2b736bba149104a7d227a55cd72840729dd9502a4952
+Change: UNFOLLOW @ronaldreagan (ID 26548841) -> @Hendricksjay017 (ID 1684872007681265665)
+Original observation (UTC): 2026-12-19T13:00:18.228Z
+Verified at (UTC): 2026-12-19T13:30:28.043Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: suspended
+Checked at (UTC): 2026-12-19T13:00:20.031Z
+Profile response SHA-256: c4e7766a8db7f73f402ebe40653f672edb729f07a91078d9def265db8129ab85
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 4668
+GET https://api.twitter.com/2/users/26548841/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-19T13:30:25.590Z to 2026-12-19T13:30:25.996Z, HTTP 200, SHA-256 9dba243d559aa45ffaedc29ac48563e7d4cfb2ebad0aeb1f1a03b2eae7a97411
+Page 2: 2026-12-19T13:30:25.999Z to 2026-12-19T13:30:26.559Z, HTTP 200, SHA-256 7589e0facc96fbc3f6b5c15f51c7b6435b3ba8afba023dc010ec27e469a6ca38
+Page 3: 2026-12-19T13:30:26.566Z to 2026-12-19T13:30:26.944Z, HTTP 200, SHA-256 235a1acd24b2bc3b0531787a0ebf6303e9c4c65f34ca8b9f691a0c8802c480a6
+Page 4: 2026-12-19T13:30:26.947Z to 2026-12-19T13:30:27.661Z, HTTP 200, SHA-256 cb383cd692fd86737bcb3b3fff878435baa8f7b73d5ab9fe3bdb0900ac3b7f7f
+Page 5: 2026-12-19T13:30:27.664Z to 2026-12-19T13:30:28.043Z, HTTP 200, SHA-256 02a02bc477d0c5249695f2522972708b336c8f942b5832fcc91aafbc9135ad7f
+Private snapshot SHA-256 (uncompressed): 917c65309ed070def32e0cce9b9d49b8885d147364e2681c7e1fec6ce9d836df
