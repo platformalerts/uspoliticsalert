@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 161218013_FOLLOW_jamesokeefeiii_VerminSupreme_fbf816a93930.txt
+Original SHA-256: e0d671d47a520743f976c3f60f890d105cdac5eef245a5752433133142a470c6
+Change: FOLLOW @jamesokeefeiii (ID 16989178) -> @VerminSupreme (ID 394746333)
+Original observation (UTC): 2026-12-19T16:12:18.013Z
+Verified at (UTC): 2026-12-19T16:42:22.137Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-19T16:12:23.052Z
+Profile response SHA-256: 7567586d36ab0c6e656dbe930eb06529321d60d349f21ca6a8599425c4269f7c
+Latest visible post (UTC): 2026-12-19T04:30:25Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2539
+GET https://api.twitter.com/2/users/16989178/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-19T16:42:20.856Z to 2026-12-19T16:42:21.357Z, HTTP 200, SHA-256 deca2a711f2a946917132dae5a0525b2d845ba29ed57d76568b8e1d13830f6e1
+Page 2: 2026-12-19T16:42:21.360Z to 2026-12-19T16:42:21.755Z, HTTP 200, SHA-256 0368fcb5d051cc8ca9630e56c525f1d533cce72a2fa1bc1cadc1d3da683255f0
+Page 3: 2026-12-19T16:42:21.761Z to 2026-12-19T16:42:22.137Z, HTTP 200, SHA-256 24c08a58f24693eedc5d41d12f9dc7e9bf738dd9c70372c79d0db7b3e00da7da
+Private snapshot SHA-256 (uncompressed): 192b65ee17df0a523d9cfaf0d355fe62ee5eae0c131810389d6695cc679317fa
