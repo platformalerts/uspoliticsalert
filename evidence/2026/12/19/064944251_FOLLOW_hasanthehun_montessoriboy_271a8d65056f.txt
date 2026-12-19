@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 064944251_FOLLOW_hasanthehun_montessoriboy_271a8d65056f
+Change: FOLLOW (inferred from account IDs)
+Source: @hasanthehun (ID 326756275) https://x.com/hasanthehun
+Target: @montessoriboy (ID 1743330331413929984) https://x.com/montessoriboy
+X account fields (JSON extract): {"id":"1743330331413929984","name":"Montessori Boy","username":"montessoriboy"}
+Observed at (UTC): 2026-12-19T06:49:44.251Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2673
+GET https://api.twitter.com/2/users/326756275/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-19T05:03:07.916Z to 2026-12-19T05:03:08.292Z, HTTP 200, SHA-256 e2f19af59d9da162a154c67539640238dbf4d203b213466b147de310ea20f7c9
+Page 2: 2026-12-19T05:03:08.295Z to 2026-12-19T05:03:08.617Z, HTTP 200, SHA-256 7dde7cf0a76c88365aaab0cc2bfa6b35ac61de9354bb16525636e8dff26aa877
+Page 3: 2026-12-19T05:03:08.620Z to 2026-12-19T05:03:08.956Z, HTTP 200, SHA-256 d5c2755b03474e8d5285e8bc7179493eb34c7a213cf1ad4f1c34e4a81e4098fe
+Private snapshot SHA-256 (uncompressed): 73c076a7996f6894bc6031aae537af0127509368dceb8b237f917c0827f05ee9
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2674
+GET https://api.twitter.com/2/users/326756275/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-19T06:49:43.089Z to 2026-12-19T06:49:43.449Z, HTTP 200, SHA-256 f489f6b2756e44ba96ada16c7fe13f9987b33708e7d23e7393cd4bc45a51bafb
+Page 2: 2026-12-19T06:49:43.453Z to 2026-12-19T06:49:43.883Z, HTTP 200, SHA-256 e79764388acd87c37e33e14a57ef7e3bbd2efc686f4154a63d400d1070e7ffa4
+Page 3: 2026-12-19T06:49:43.888Z to 2026-12-19T06:49:44.251Z, HTTP 200, SHA-256 acf40e730db825cb1cc81185ff04b3c927cff8a030c4f415d4c51cdc961815e7
+Private snapshot SHA-256 (uncompressed): 81dbad5c0b3304dc8a89d2eca85ba10329f2c6b2e2dac32ae67d8ba7c735bd54
