@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 233315830_FOLLOW_natemorris_BobbyBorkIII_ad2d4d59ff6d.txt
+Original SHA-256: 19a049cb9ca9bb625ae6ec5dce771af3949b8bafb0f76ab7e2a1bd9522d291f3
+Change: FOLLOW @natemorris (ID 18659230) -> @BobbyBorkIII (ID 805094288)
+Original observation (UTC): 2026-12-18T23:33:15.830Z
+Verified at (UTC): 2026-12-19T00:03:24.557Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-18T23:33:23.046Z
+Profile response SHA-256: 8b9101fed18045e20cd67c9de7197c88324faa4bc7338fdf308de44d7d08dcca
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1128
+GET https://api.twitter.com/2/users/18659230/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-19T00:03:23.850Z to 2026-12-19T00:03:24.300Z, HTTP 200, SHA-256 13edd7ba0032977b2aa2bcde5a885c976ebce756c8753c62ae638fc8f6a1aa34
+Page 2: 2026-12-19T00:03:24.304Z to 2026-12-19T00:03:24.557Z, HTTP 200, SHA-256 0216962e123f00eb097b4b58a357d38beef89396763f7b91abc7853b96ba943f
+Private snapshot SHA-256 (uncompressed): d6667ebb3024964c5daa952c3219110c0b8ccc4c263b4ffb7b53a33610890458
