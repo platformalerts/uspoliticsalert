@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 064944251_FOLLOW_hasanthehun_montessoriboy_271a8d65056f.txt
+Original SHA-256: ade5ebe8526da2bb10c3ca76327e79c0f55156097c19777670f20f6566c9a9b8
+Change: FOLLOW @hasanthehun (ID 326756275) -> @montessoriboy (ID 1743330331413929984)
+Original observation (UTC): 2026-12-19T06:49:44.251Z
+Verified at (UTC): 2026-12-19T07:19:51.189Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-19T06:49:54.035Z
+Profile response SHA-256: d14db6b104b22ebb398efce28a9599d125ad2524444290bc188a33f1c68cd513
+Latest visible post (UTC): 2026-12-19T03:32:49Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2674
+GET https://api.twitter.com/2/users/326756275/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-19T07:19:49.861Z to 2026-12-19T07:19:50.429Z, HTTP 200, SHA-256 f489f6b2756e44ba96ada16c7fe13f9987b33708e7d23e7393cd4bc45a51bafb
+Page 2: 2026-12-19T07:19:50.432Z to 2026-12-19T07:19:50.851Z, HTTP 200, SHA-256 e79764388acd87c37e33e14a57ef7e3bbd2efc686f4154a63d400d1070e7ffa4
+Page 3: 2026-12-19T07:19:50.857Z to 2026-12-19T07:19:51.189Z, HTTP 200, SHA-256 acf40e730db825cb1cc81185ff04b3c927cff8a030c4f415d4c51cdc961815e7
+Private snapshot SHA-256 (uncompressed): 43df7a084d338466d11f30761c3843ccc651e4be569ac1df4c434c455712b69d
