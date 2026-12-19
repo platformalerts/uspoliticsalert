@@ -1,0 +1,32 @@
+Platform Alerts | X following list observation
+Evidence ID: 103623132_FOLLOW_scaramucci_StoicAdvantage_3e8ee8bebd3e
+Change: FOLLOW (inferred from account IDs)
+Source: @scaramucci (ID 24578794) https://x.com/scaramucci
+Target: @StoicAdvantage (ID 331755529) https://x.com/StoicAdvantage
+X account fields (JSON extract): {"id":"331755529","name":"The Stoic","username":"StoicAdvantage"}
+Observed at (UTC): 2026-12-19T10:36:23.132Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 4187
+GET https://api.twitter.com/2/users/24578794/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-19T05:12:06.651Z to 2026-12-19T05:12:07.043Z, HTTP 200, SHA-256 c96122d2828e07f947b841773974eda9cd92c8637f25bf55e64f66e6ea2db21a
+Page 2: 2026-12-19T05:12:07.048Z to 2026-12-19T05:12:07.421Z, HTTP 200, SHA-256 a2540c6bdc12efa10b5002000041c36e49c2a223d430d2815741017d5e8f1329
+Page 3: 2026-12-19T05:12:07.424Z to 2026-12-19T05:12:07.788Z, HTTP 200, SHA-256 f9e988eece358fe1c91df696b42a9579d8ad62271412e570201ca01f7d269384
+Page 4: 2026-12-19T05:12:07.790Z to 2026-12-19T05:12:08.255Z, HTTP 200, SHA-256 5be528064b7d0bd17d2d64dedb698d4f421b12abaa561bee31245013beaeca4b
+Page 5: 2026-12-19T05:12:08.257Z to 2026-12-19T05:12:08.489Z, HTTP 200, SHA-256 dec157a6e4035ebb68818069038ccc4722a10ebdb1e8dfe6e148edb84589c1e4
+Private snapshot SHA-256 (uncompressed): 9689a4b99a2332b109a7c3fb0ec52d8a16e992cca51bcfa8c4daa240c8418d32
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 4188
+GET https://api.twitter.com/2/users/24578794/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-19T10:36:21.245Z to 2026-12-19T10:36:21.647Z, HTTP 200, SHA-256 b22e813a69af9b452b0506c23ac7fbc5aa2e3ba4da2bc2a2697fc0dd2873992c
+Page 2: 2026-12-19T10:36:21.651Z to 2026-12-19T10:36:22.054Z, HTTP 200, SHA-256 a2540c6bdc12efa10b5002000041c36e49c2a223d430d2815741017d5e8f1329
+Page 3: 2026-12-19T10:36:22.061Z to 2026-12-19T10:36:22.478Z, HTTP 200, SHA-256 f9e988eece358fe1c91df696b42a9579d8ad62271412e570201ca01f7d269384
+Page 4: 2026-12-19T10:36:22.483Z to 2026-12-19T10:36:22.897Z, HTTP 200, SHA-256 f56c5531bc10fbd8fbf648e87c9c54ced204507b6a3ded26b4cd078b1986e220
+Page 5: 2026-12-19T10:36:22.901Z to 2026-12-19T10:36:23.132Z, HTTP 200, SHA-256 ff438a4cdead2039b126ac0fb689798fc175292dccc44bfbb8b1919e35ecb8fe
+Private snapshot SHA-256 (uncompressed): 415b2e8f06f94564d559c280ca9069a84e8687f11d72832831067a94266c1160
