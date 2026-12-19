@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 225614588_FOLLOW_grimezsz_michaelmiraflor_ec31a538728f.txt
+Original SHA-256: 2f7434aa5ab30bb57c3ef4891b457ab4139090791fe11374494b5267e6a1aaf3
+Change: FOLLOW @grimezsz (ID 276540738) -> @michaelmiraflor (ID 14626360)
+Original observation (UTC): 2026-12-19T22:56:14.588Z
+Verified at (UTC): 2026-12-19T23:26:25.346Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-19T22:56:20.685Z
+Profile response SHA-256: 5749f1fd91cc384e4ae1322fc5bb0dedda0c85e8942e0a0cdcb8ab038d955156
+Latest visible post (UTC): 2026-12-19T22:42:44Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 3862
+GET https://api.twitter.com/2/users/276540738/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-19T23:26:23.855Z to 2026-12-19T23:26:24.182Z, HTTP 200, SHA-256 d336a0e6d2ee1f50f503c55171d427ef5a119db8b20aa4850963bc473d0c00a3
+Page 2: 2026-12-19T23:26:24.185Z to 2026-12-19T23:26:24.623Z, HTTP 200, SHA-256 b11631da33488a97115e417f9558c9f3abecc301ad670ae570bba13801f183cf
+Page 3: 2026-12-19T23:26:24.629Z to 2026-12-19T23:26:25.014Z, HTTP 200, SHA-256 59874eae7087e50f6c14c19249e280ed0c8cfe7063d3bc9b1aa7db6807e008cd
+Page 4: 2026-12-19T23:26:25.019Z to 2026-12-19T23:26:25.346Z, HTTP 200, SHA-256 f7a48af3902452b4c062ca8420dfbaa04fab56fbcff35accc39b1dbbbfbcf0cb
+Private snapshot SHA-256 (uncompressed): a75d3959171ea3651d6ba3574fa2f6c7c06c84914d30b641fa3c93ea8acda71e
