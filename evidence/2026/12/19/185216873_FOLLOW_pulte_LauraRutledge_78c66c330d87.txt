@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 185216873_FOLLOW_pulte_LauraRutledge_78c66c330d87
+Change: FOLLOW (inferred from account IDs)
+Source: @pulte (ID 25029495) https://x.com/pulte
+Target: @LauraRutledge (ID 28419276) https://x.com/LauraRutledge
+X account fields (JSON extract): {"id":"28419276","name":"Laura Rutledge","username":"LauraRutledge"}
+Observed at (UTC): 2026-12-19T18:52:16.873Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1374
+GET https://api.twitter.com/2/users/25029495/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-18T21:47:18.241Z to 2026-12-18T21:47:18.669Z, HTTP 200, SHA-256 36453ac5daed23788c59f3cab2956a1d7937148cbe5ec6988adb3465830716ae
+Page 2: 2026-12-18T21:47:18.673Z to 2026-12-18T21:47:18.962Z, HTTP 200, SHA-256 0acfea77ec5772f509257bf95148945924eecfb2f4c93f2fd07c0f5fdf4f09cc
+Private snapshot SHA-256 (uncompressed): 707888e230c0ddefb7386adf83d90043bb7714b60c1062aa92a7d923d4660031
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1375
+GET https://api.twitter.com/2/users/25029495/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-19T18:52:16.104Z to 2026-12-19T18:52:16.529Z, HTTP 200, SHA-256 f560cf8af4080416d7a5667fbfd5d3a3706480638fd55642aaeaf553e28db63a
+Page 2: 2026-12-19T18:52:16.531Z to 2026-12-19T18:52:16.873Z, HTTP 200, SHA-256 3115ed90dd5bbae4a3941a7e6e60bf6d12d0786c782e1cd093a84a174f7988da
+Private snapshot SHA-256 (uncompressed): 9fae16d071bacd6eb96c01cf6c12d0df0d23abcca81441b2618beed723fd287c
