@@ -1,0 +1,30 @@
+Platform Alerts | X following list observation
+Evidence ID: 034832272_UNFOLLOW_adl_RobWittman_5e59a6ff169b
+Change: UNFOLLOW (inferred from account IDs)
+Source: @adl (ID 19670226) https://x.com/adl
+Target: @RobWittman (ID 15356407) https://x.com/RobWittman
+X account fields (JSON extract): {"id":"15356407","name":"Rep. Rob Wittman","username":"RobWittman"}
+Observed at (UTC): 2026-12-19T03:48:32.272Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 3821
+GET https://api.twitter.com/2/users/19670226/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-18T05:25:07.900Z to 2026-12-18T05:25:08.220Z, HTTP 200, SHA-256 f70cd620e1ea7abdc058912528b70e353e1cb8aca99c98ecb8691418dda05598
+Page 2: 2026-12-18T05:25:08.225Z to 2026-12-18T05:25:08.562Z, HTTP 200, SHA-256 cf112dbfd03c14e46f6f85def6c3bfa10762fe585e8a56b033a1aac8beac04c6
+Page 3: 2026-12-18T05:25:08.571Z to 2026-12-18T05:25:09.242Z, HTTP 200, SHA-256 939c77432a4ae3433e19fee455ef332fb2d86b2ceff2dda15024889b003199c1
+Page 4: 2026-12-18T05:25:09.246Z to 2026-12-18T05:25:09.588Z, HTTP 200, SHA-256 97baf10207907d94ada3101ad889d3398dcaacfdfa426feea1bedb358a95562d
+Private snapshot SHA-256 (uncompressed): af8ee40f7b94a8b334f0a73c5c35858a67cec9dab6f913538641e20319e1024a
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 3820
+GET https://api.twitter.com/2/users/19670226/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-19T03:48:30.719Z to 2026-12-19T03:48:31.114Z, HTTP 200, SHA-256 f70cd620e1ea7abdc058912528b70e353e1cb8aca99c98ecb8691418dda05598
+Page 2: 2026-12-19T03:48:31.117Z to 2026-12-19T03:48:31.483Z, HTTP 200, SHA-256 cf112dbfd03c14e46f6f85def6c3bfa10762fe585e8a56b033a1aac8beac04c6
+Page 3: 2026-12-19T03:48:31.486Z to 2026-12-19T03:48:31.873Z, HTTP 200, SHA-256 b6e07f12e2c87c0b9fa9f203a716e48185212d637d1ba3042dbfaf138d873a86
+Page 4: 2026-12-19T03:48:31.876Z to 2026-12-19T03:48:32.272Z, HTTP 200, SHA-256 507200cef0ee0e2dc8492f3563f1d68ceb229b3ff3033720f54967589719f03d
+Private snapshot SHA-256 (uncompressed): f3068b55d166e9eb18f9f8e1c55369e48b6961b23ee326153c7b13856361adfd
