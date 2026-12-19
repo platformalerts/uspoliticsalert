@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 042607509_FOLLOW_grimezsz_moonsandhues_270da674fb57.txt
+Original SHA-256: 4d67669c740e5ba4dc78fe17346ee68df3d07d6a35955e0b0468b17163171be4
+Change: FOLLOW @grimezsz (ID 276540738) -> @moonsandhues (ID 1567870977651970060)
+Original observation (UTC): 2026-12-19T04:26:07.509Z
+Verified at (UTC): 2026-12-19T04:56:17.349Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-19T04:26:09.369Z
+Profile response SHA-256: 8aa1cc72889f9c53364810b339bee8a0adddbf20061db42322d64fefc4f25729
+Latest visible post (UTC): 2026-12-19T03:18:25Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 3861
+GET https://api.twitter.com/2/users/276540738/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-19T04:56:15.854Z to 2026-12-19T04:56:16.263Z, HTTP 200, SHA-256 fe26c32e96bd219e86281029ac837051ae4eeeac1819728b9ef93b6a448b1354
+Page 2: 2026-12-19T04:56:16.267Z to 2026-12-19T04:56:16.604Z, HTTP 200, SHA-256 10a3df29821cf3aa6e3ba7fbd5cd9dd93a91e6d2f95afa4c2548152bd622f243
+Page 3: 2026-12-19T04:56:16.616Z to 2026-12-19T04:56:16.976Z, HTTP 200, SHA-256 ee981b51b55964c0e665424872d2bd1f4cfcd769f4b23ebc87a46b5f0d49f113
+Page 4: 2026-12-19T04:56:16.982Z to 2026-12-19T04:56:17.349Z, HTTP 200, SHA-256 00f1043ff33f7fbb92da14a18049a53ab504ba1711da6824231bdf842ccb8b4a
+Private snapshot SHA-256 (uncompressed): 52ce66f97e5f6adee16f119b888b74eae88d6f58b74bd070d8d26875061ebdf8
