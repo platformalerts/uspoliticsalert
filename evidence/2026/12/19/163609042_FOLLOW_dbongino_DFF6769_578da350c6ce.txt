@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 163609042_FOLLOW_dbongino_DFF6769_578da350c6ce
+Change: FOLLOW (inferred from account IDs)
+Source: @dbongino (ID 232901331) https://x.com/dbongino
+Target: @DFF6769 (ID 1909680396557824000) https://x.com/DFF6769
+X account fields (JSON extract): {"id":"1909680396557824000","name":"DFF","username":"DFF6769"}
+Observed at (UTC): 2026-12-19T16:36:09.042Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2752
+GET https://api.twitter.com/2/users/232901331/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-18T15:47:10.436Z to 2026-12-18T15:47:10.970Z, HTTP 200, SHA-256 318016f721512138d68608c1c153f51ab507cc35b8005d5757f5582865866642
+Page 2: 2026-12-18T15:47:10.975Z to 2026-12-18T15:47:11.463Z, HTTP 200, SHA-256 e54085d888239748c562416244a67f75a1fe909cd2427508dad04f98f1e5d509
+Page 3: 2026-12-18T15:47:11.466Z to 2026-12-18T15:47:11.792Z, HTTP 200, SHA-256 088dbc9dae543884b173b2b83e6d97e0b742334b8e57071508f4f393b3e37f02
+Private snapshot SHA-256 (uncompressed): 3c04d5a865a016e6c847baf74a8aa0ccdc38f35e73dbc803dea34a3bb035bc3b
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2753
+GET https://api.twitter.com/2/users/232901331/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-19T16:36:07.741Z to 2026-12-19T16:36:08.103Z, HTTP 200, SHA-256 a260284ace3ec0fdeae1042e592277c94c67ad78547e7075498149ddfea8784b
+Page 2: 2026-12-19T16:36:08.108Z to 2026-12-19T16:36:08.597Z, HTTP 200, SHA-256 476e1f4defb2a7878034b4b221e5adf5edee1cca7287faaa7b454d99425a6499
+Page 3: 2026-12-19T16:36:08.604Z to 2026-12-19T16:36:09.042Z, HTTP 200, SHA-256 ead8e47556de038925b52c9f0e4d7d032f0678730ccc4a0c882c7d060fa88065
+Private snapshot SHA-256 (uncompressed): 003fa940d6d98071f873f6d8d4536f6f9e49891cd63fada234207bccfc163132
