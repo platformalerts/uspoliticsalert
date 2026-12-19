@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 073721300_FOLLOW_jacobkschneider_RyanHetrick3_8618438f3a5a.txt
+Original SHA-256: 8d7a7aa4bf4dde28b3b249e62d50633482299de5a444c11aaaeb473e0338fa4d
+Change: FOLLOW @jacobkschneider (ID 18501983) -> @RyanHetrick3 (ID 1190354059175366656)
+Original observation (UTC): 2026-12-19T07:37:21.300Z
+Verified at (UTC): 2026-12-19T08:07:28.664Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-19T07:37:27.031Z
+Profile response SHA-256: bbf52884515494510e6644eb9ab0e65a583081b2864b0b9285bc1f0c929ee392
+Latest visible post (UTC): 2026-12-18T23:45:13Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4064
+GET https://api.twitter.com/2/users/18501983/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-19T08:07:26.846Z to 2026-12-19T08:07:27.325Z, HTTP 200, SHA-256 5196ceb75349ed07d26891dce599b7143a1cd360df484dc38db3b6d2a379f189
+Page 2: 2026-12-19T08:07:27.328Z to 2026-12-19T08:07:27.755Z, HTTP 200, SHA-256 e6d4f04f091929471ca2590f6924e0bd34b6298932533494d9245216c1c20489
+Page 3: 2026-12-19T08:07:27.761Z to 2026-12-19T08:07:28.091Z, HTTP 200, SHA-256 2a54419e25bdd65c96191fa0bf5c34097c80e0a88a12063bb1fe60d2d5c38b87
+Page 4: 2026-12-19T08:07:28.095Z to 2026-12-19T08:07:28.436Z, HTTP 200, SHA-256 106d29d290f4dabd189a9aaf3be14e6a3a16658a35dc28dc213572535e949434
+Page 5: 2026-12-19T08:07:28.441Z to 2026-12-19T08:07:28.664Z, HTTP 200, SHA-256 62d86cb31718c0ef6a9950c5fbab5084acffc6d2b84d7d08ed8cd5f541caeabd
+Private snapshot SHA-256 (uncompressed): 960f13dcd42ca90408f052981ae265fe14b29217c219552798bcabf4c8884687
