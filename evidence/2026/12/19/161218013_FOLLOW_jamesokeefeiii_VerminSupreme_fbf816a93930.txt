@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 161218013_FOLLOW_jamesokeefeiii_VerminSupreme_fbf816a93930
+Change: FOLLOW (inferred from account IDs)
+Source: @jamesokeefeiii (ID 16989178) https://x.com/jamesokeefeiii
+Target: @VerminSupreme (ID 394746333) https://x.com/VerminSupreme
+X account fields (JSON extract): {"id":"394746333","name":"Vermin Supreme (TM) KING of PRESIDENT America USA","username":"VerminSupreme"}
+Observed at (UTC): 2026-12-19T16:12:18.013Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2538
+GET https://api.twitter.com/2/users/16989178/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-19T08:53:15.274Z to 2026-12-19T08:53:15.793Z, HTTP 200, SHA-256 9d29ea21019b1c24467abcd6b57828603d3ef5bb096ccfcf54f1f6cf0f4642cc
+Page 2: 2026-12-19T08:53:15.797Z to 2026-12-19T08:53:16.204Z, HTTP 200, SHA-256 cdeaaecc6d4983634efcce49760874b18ea71f87559ea34b5302768eb7a9ad21
+Page 3: 2026-12-19T08:53:16.207Z to 2026-12-19T08:53:16.555Z, HTTP 200, SHA-256 768410df56a4c903aa56b5f0d9556c60d9300fc61e4aba8e6f13d90d09a38bd0
+Private snapshot SHA-256 (uncompressed): 1be819a41391f93406a0e2e70c8f868f4d843dcd0cdac3f26c5181c3fa64284f
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2539
+GET https://api.twitter.com/2/users/16989178/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-19T16:12:16.795Z to 2026-12-19T16:12:17.240Z, HTTP 200, SHA-256 deca2a711f2a946917132dae5a0525b2d845ba29ed57d76568b8e1d13830f6e1
+Page 2: 2026-12-19T16:12:17.245Z to 2026-12-19T16:12:17.658Z, HTTP 200, SHA-256 0368fcb5d051cc8ca9630e56c525f1d533cce72a2fa1bc1cadc1d3da683255f0
+Page 3: 2026-12-19T16:12:17.664Z to 2026-12-19T16:12:18.013Z, HTTP 200, SHA-256 24c08a58f24693eedc5d41d12f9dc7e9bf738dd9c70372c79d0db7b3e00da7da
+Private snapshot SHA-256 (uncompressed): d69f29f436090a0bf8c13ac5285b0021a149a1e9be3cd676676642120ecaf796
