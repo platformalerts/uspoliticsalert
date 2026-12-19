@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 105816251_FOLLOW_tpusa_Baron_Montalvo_aa45aa173f53.txt
+Original SHA-256: 1e100fa8366d5ad754d8c0110e02217fdda13dd88eb7efc99cedab9ef48c483c
+Change: FOLLOW @tpusa (ID 491719838) -> @Baron_Montalvo (ID 859236339212058624)
+Original observation (UTC): 2026-12-19T10:58:16.251Z
+Verified at (UTC): 2026-12-19T11:28:22.560Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-19T10:58:20.052Z
+Profile response SHA-256: f83f0edf4693006a7808a899aec45db552a554a48cbee747bd0c8c7a96f831d6
+Latest visible post (UTC): 2026-12-18T23:20:06Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1872
+GET https://api.twitter.com/2/users/491719838/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-19T11:28:21.849Z to 2026-12-19T11:28:22.220Z, HTTP 200, SHA-256 28347f8a06f1d9a4361474008fb117b2f18da325e7248229a28867b3f92f3d3a
+Page 2: 2026-12-19T11:28:22.223Z to 2026-12-19T11:28:22.560Z, HTTP 200, SHA-256 3bdba5a054359dfc4fc391563e9b598eb7e8c44ae3cb35c976f0ce4a4db6be4d
+Private snapshot SHA-256 (uncompressed): fa4af8feaca17df4d5d21a4a7330eb82a079c48af41b1b54db7e5e2c8f709f12
