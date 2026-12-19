@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 085522302_FOLLOW_laurenboebert_Maloney_714f0176f1b4
+Change: FOLLOW (inferred from account IDs)
+Source: @laurenboebert (ID 1201670995435646976) https://x.com/laurenboebert
+Target: @Maloney (ID 308525859) https://x.com/Maloney
+X account fields (JSON extract): {"id":"308525859","name":"Cliff Maloney","username":"Maloney"}
+Observed at (UTC): 2026-12-19T08:55:22.302Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2039
+GET https://api.twitter.com/2/users/1201670995435646976/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-18T11:49:12.051Z to 2026-12-18T11:49:12.463Z, HTTP 200, SHA-256 89575a136e0841c27522174e04372cb3b9d5767a85bd0ef5d11f0222fcfa7464
+Page 2: 2026-12-18T11:49:12.468Z to 2026-12-18T11:49:12.858Z, HTTP 200, SHA-256 2da8e25b21d46622b861909b8b3b481fbd56cefde1d8e1bdefbce3fdbd12d489
+Page 3: 2026-12-18T11:49:12.862Z to 2026-12-18T11:49:13.106Z, HTTP 200, SHA-256 3a61efac99755be680f4d616a211e912127a79ccc127e4f70d76dda45cd9f5c1
+Private snapshot SHA-256 (uncompressed): 82f93500a6461c4de40f640055a03667618eaa5eed92ca035bc4e05003cff522
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2040
+GET https://api.twitter.com/2/users/1201670995435646976/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-19T08:55:21.219Z to 2026-12-19T08:55:21.704Z, HTTP 200, SHA-256 2bdb15380705c90ab4918f91dc0af31f946c2393b27eb0cc866931d068aae3e7
+Page 2: 2026-12-19T08:55:21.706Z to 2026-12-19T08:55:22.049Z, HTTP 200, SHA-256 db0d187f9ff298f4855e388a46f9cb8f477f3d26341b7e6cff2793129b08631c
+Page 3: 2026-12-19T08:55:22.056Z to 2026-12-19T08:55:22.302Z, HTTP 200, SHA-256 97885ed3f332d887769368a8238cd692b69d3f6198bdeaef5fe82c83270554d1
+Private snapshot SHA-256 (uncompressed): ff633acb9b3a1c75eceaeca57a1954452a264002eac2eec8a8ce64cc358fd894
