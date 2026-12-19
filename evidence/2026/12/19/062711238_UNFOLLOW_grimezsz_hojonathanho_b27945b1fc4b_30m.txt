@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 062711238_UNFOLLOW_grimezsz_hojonathanho_b27945b1fc4b.txt
+Original SHA-256: cdc44ba16a5acaa097bb1aa40cbdf751b0e70bbfa5688d75d9df622e218a8c03
+Change: UNFOLLOW @grimezsz (ID 276540738) -> @hojonathanho (ID 1476702158)
+Original observation (UTC): 2026-12-19T06:27:11.238Z
+Verified at (UTC): 2026-12-19T06:57:22.478Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-19T06:27:16.477Z
+Profile response SHA-256: c1066c431a1630e6473e6c6cd92a25e4aabbccff3e1027b50da82c7226e83808
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 3859
+GET https://api.twitter.com/2/users/276540738/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-19T06:57:20.851Z to 2026-12-19T06:57:21.336Z, HTTP 200, SHA-256 4aa1a0effff007b9893d1a85ddcbf4e5167d467af56dd23231787c74b65ada44
+Page 2: 2026-12-19T06:57:21.343Z to 2026-12-19T06:57:21.728Z, HTTP 200, SHA-256 10a3df29821cf3aa6e3ba7fbd5cd9dd93a91e6d2f95afa4c2548152bd622f243
+Page 3: 2026-12-19T06:57:21.734Z to 2026-12-19T06:57:22.118Z, HTTP 200, SHA-256 cf8d76eed62e275fb20473ae04ad93a697dd93ba878f7630b55e4c14c0544a77
+Page 4: 2026-12-19T06:57:22.126Z to 2026-12-19T06:57:22.478Z, HTTP 200, SHA-256 93b1d44be50d1dced01893733ebe82f3f1957d78e5098ad30ae6f81709be5913
+Private snapshot SHA-256 (uncompressed): 0f5e8d6213a1d69237ddb769d28e4d607edb5d6ce1db11eeadc23c5cf81fc91c
