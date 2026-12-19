@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 140030676_UNFOLLOW_abdulelsayed_elmessidi_19703bf6fd3b.txt
+Original SHA-256: b1b31e49c60ebda628ce9040773b20fdf0bd16d489eabcb1da2d71bc7c50df51
+Change: UNFOLLOW @abdulelsayed (ID 35516339) -> @elmessidi (ID 1462168788)
+Original observation (UTC): 2026-12-19T14:00:30.676Z
+Verified at (UTC): 2026-12-19T14:30:40.260Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-19T14:00:42.311Z
+Profile response SHA-256: f298412d5686e67810c398bbfaa9196fc563b996b1140c8b5c4ff8ae0181cfd9
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 5902
+GET https://api.twitter.com/2/users/35516339/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2026-12-19T14:30:37.961Z to 2026-12-19T14:30:38.401Z, HTTP 200, SHA-256 b316d769b4df64afe23a60acf0a466b4cef95f891ba0e6201ce25b2a32f86f6c
+Page 2: 2026-12-19T14:30:38.405Z to 2026-12-19T14:30:38.782Z, HTTP 200, SHA-256 3db85703f3d0b4bce10e79b8fc47750871deb2803e5d8299f8c13158989fbdf3
+Page 3: 2026-12-19T14:30:38.791Z to 2026-12-19T14:30:39.175Z, HTTP 200, SHA-256 689b092982da50830871300266199329b255c156cc8b19d97e33e5cc900081c1
+Page 4: 2026-12-19T14:30:39.180Z to 2026-12-19T14:30:39.536Z, HTTP 200, SHA-256 81b280964fe67587add58f5e5b1806433fcbdf1b71e3b9f3566652d514d12fa0
+Page 5: 2026-12-19T14:30:39.540Z to 2026-12-19T14:30:39.902Z, HTTP 200, SHA-256 f2ee4c1f66e0cbc26b38ee3b2615df1c07b274351207e019c5c12dcd3a54b7a6
+Page 6: 2026-12-19T14:30:39.904Z to 2026-12-19T14:30:40.260Z, HTTP 200, SHA-256 7e8725c311b5903d7d69fdf2ee2ff8c25bb02df38c5e116d44a1c37a95eabd48
+Private snapshot SHA-256 (uncompressed): 42feb73a4b18b4b3031e7e343187e9541b95c0480d72c214ddb970592402f9c0
