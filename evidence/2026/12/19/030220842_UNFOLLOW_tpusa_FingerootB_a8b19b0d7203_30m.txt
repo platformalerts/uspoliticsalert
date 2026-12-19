@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 030220842_UNFOLLOW_tpusa_FingerootB_a8b19b0d7203.txt
+Original SHA-256: 62a9d4d995ca5813e3abc9c6802f966da702cf03448eb9fe6a87d61c3f61be45
+Change: UNFOLLOW @tpusa (ID 491719838) -> @FingerootB (ID 116534252)
+Original observation (UTC): 2026-12-19T03:02:20.842Z
+Verified at (UTC): 2026-12-19T03:32:25.697Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: suspended
+Checked at (UTC): 2026-12-19T03:02:25.764Z
+Profile response SHA-256: ef812e31742715e2fa88a6f5003b1a2a713e6fd8be1a96f844193da78800ee3c
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1871
+GET https://api.twitter.com/2/users/491719838/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-19T03:32:24.912Z to 2026-12-19T03:32:25.312Z, HTTP 200, SHA-256 aabc8dd33221d78e19c082e7aaaa88cacf1609926ee3c12c69555383901e8b7a
+Page 2: 2026-12-19T03:32:25.315Z to 2026-12-19T03:32:25.697Z, HTTP 200, SHA-256 bcda0bc36f4fb3d14f62c9bb292e009f45396d2630834eab313971bd9c53033e
+Private snapshot SHA-256 (uncompressed): fc4dacfc150fcb016c40918b80cd44997f17b44898a252381335114f78bae424
