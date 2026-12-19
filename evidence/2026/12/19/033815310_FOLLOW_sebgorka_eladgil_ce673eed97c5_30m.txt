@@ -1,0 +1,31 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 033815310_FOLLOW_sebgorka_eladgil_ce673eed97c5.txt
+Original SHA-256: 1630cecc749127f03e3bd179b3201f4b5a45308c87b4f95a67c982aee679fd40
+Change: FOLLOW @sebgorka (ID 2417586104) -> @eladgil (ID 6535212)
+Original observation (UTC): 2026-12-19T03:38:15.310Z
+Verified at (UTC): 2026-12-19T04:08:26.964Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-19T03:38:25.349Z
+Profile response SHA-256: d2664cb7024bf0ae6e36aaf661144a59c9616593adb723cd88a1b603d88e6379
+Latest visible post (UTC): 2026-12-18T22:17:34Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 7541
+GET https://api.twitter.com/2/users/2417586104/following?max_results=1000
+Pages: 8 (no further token)
+Page 1: 2026-12-19T04:08:23.851Z to 2026-12-19T04:08:24.157Z, HTTP 200, SHA-256 e564b748fa03cc2d45666fcb309a97254e12f556db046ad4bf05e76bc9665d71
+Page 2: 2026-12-19T04:08:24.162Z to 2026-12-19T04:08:24.477Z, HTTP 200, SHA-256 d8dcdf27c1befd4047c6191e095b294ed7106f37465d1559fe8ae0952eb5ed61
+Page 3: 2026-12-19T04:08:24.491Z to 2026-12-19T04:08:24.897Z, HTTP 200, SHA-256 81d0f8208894ea01b8f8e154667e9090fd357507f9e3da285f2bf5edff9e2ca1
+Page 4: 2026-12-19T04:08:24.901Z to 2026-12-19T04:08:25.360Z, HTTP 200, SHA-256 34ea25d1c8e0dd175e828ec9ac371ba88b8d949ce2b19ad8faca4930c2c8594f
+Page 5: 2026-12-19T04:08:25.363Z to 2026-12-19T04:08:25.786Z, HTTP 200, SHA-256 3f98328d24fe1ff9cedef3881952b8f412d7f1017765b0f692341e681e6480dc
+Page 6: 2026-12-19T04:08:25.795Z to 2026-12-19T04:08:26.257Z, HTTP 200, SHA-256 3f2bd2df3788f055e7f35debf2af53f8f9b0619b6c4332d8f5c6d5c224ca24b7
+Page 7: 2026-12-19T04:08:26.260Z to 2026-12-19T04:08:26.618Z, HTTP 200, SHA-256 d0187ee7f51b3f3f26f525fbebfd690f7adc45a3e05ddde697c3336275d22266
+Page 8: 2026-12-19T04:08:26.623Z to 2026-12-19T04:08:26.964Z, HTTP 200, SHA-256 ebe8c54c06c2ae8e16c3f516b3b9c6bf82ac6dd31009e68f1c7a104db179e610
+Private snapshot SHA-256 (uncompressed): 3c820e69773bfde80d0c215ff9963a48f8d0b83824694b34d00a9b7e6b0b5be9
