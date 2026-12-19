@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 092319726_UNFOLLOW_cpac_FingerootB_8120f2f1319f.txt
+Original SHA-256: f9718b5979bb786b5115729af4bf5dc04c6d3aeb84830a5c19711ee1ccf870e9
+Change: UNFOLLOW @cpac (ID 120295432) -> @FingerootB (ID 116534252)
+Original observation (UTC): 2026-12-19T09:23:19.726Z
+Verified at (UTC): 2026-12-19T09:53:22.865Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: suspended
+Checked at (UTC): 2026-12-19T09:23:28.018Z
+Profile response SHA-256: ef812e31742715e2fa88a6f5003b1a2a713e6fd8be1a96f844193da78800ee3c
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 4999
+GET https://api.twitter.com/2/users/120295432/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-19T09:53:20.850Z to 2026-12-19T09:53:21.288Z, HTTP 200, SHA-256 fcb3c8123eb388fb9e7971133fdfe78536773cf4a5d1d01339625169ce8c0d14
+Page 2: 2026-12-19T09:53:21.290Z to 2026-12-19T09:53:21.795Z, HTTP 200, SHA-256 622a0770dde74ad12519f2d37f74058935bb33f9df8b078e0813149391a9f636
+Page 3: 2026-12-19T09:53:21.800Z to 2026-12-19T09:53:22.122Z, HTTP 200, SHA-256 7a6e4925a4641065228db2c18a3f72c6b433775fb1435383d7d436c29f77fe37
+Page 4: 2026-12-19T09:53:22.125Z to 2026-12-19T09:53:22.505Z, HTTP 200, SHA-256 6b6c8bc329149a421e6e72891a2418396c2c334b44a1508ae6cb1553fc98450f
+Page 5: 2026-12-19T09:53:22.509Z to 2026-12-19T09:53:22.865Z, HTTP 200, SHA-256 e751499f3fd761f077e9ca0c0e943af72a23db956280431bbc308852fac88f50
+Private snapshot SHA-256 (uncompressed): 5d338517ff2bbc65a2ccb50c475b13ef439351589a8c92b1ddf1092abd86493e
