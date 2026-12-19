@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 015311568_UNFOLLOW_jamesblairusa_RobWittman_28baa11f49ed.txt
+Original SHA-256: 3b9fb95f466bfc9ccc4881a080ac4347da9011dea2e73ad9b684d34009676831
+Change: UNFOLLOW @jamesblairusa (ID 1061762696) -> @RobWittman (ID 15356407)
+Original observation (UTC): 2026-12-19T01:53:11.568Z
+Verified at (UTC): 2026-12-19T02:23:12.878Z
+Elapsed seconds: 1801
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-19T01:53:18.686Z
+Profile response SHA-256: 8f54a281b0c02da57c7db964f63521a24b2ddd23bf898ee28b8c7a83a47d2716
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2085
+GET https://api.twitter.com/2/users/1061762696/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-19T02:23:11.854Z to 2026-12-19T02:23:12.228Z, HTTP 200, SHA-256 781aab3e17d7ae9f83039905b9550d7727f3defcb824051ef9b994e7d8fe68fe
+Page 2: 2026-12-19T02:23:12.231Z to 2026-12-19T02:23:12.633Z, HTTP 200, SHA-256 c3714a77fcd010ce4b177974582d64fc1e0af32de168309fe985944b5eac6f46
+Page 3: 2026-12-19T02:23:12.638Z to 2026-12-19T02:23:12.878Z, HTTP 200, SHA-256 d6919939fdb69f87887c3f33c3d54860097df0db02f5148caa041e2277f933d0
+Private snapshot SHA-256 (uncompressed): 666ca8c22de7e9a20c17eaa16db3e8df3e72d32d7c226830fa322bcbccfec5fe
