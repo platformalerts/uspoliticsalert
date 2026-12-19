@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 231511723_UNFOLLOW_joshshapiropa_EliAfriatISR_699bf824a031.txt
+Original SHA-256: 0be29596e60eb53e03706fd56fa65b72a9781ed66851ab82f24746271c046035
+Change: UNFOLLOW @joshshapiropa (ID 24209167) -> @EliAfriatISR (ID 1632538868359606277)
+Original observation (UTC): 2026-12-19T23:15:11.723Z
+Verified at (UTC): 2026-12-19T23:45:19.316Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-19T23:15:19.049Z
+Profile response SHA-256: 2d6716f0256e70aea507b17696acfa62ac2689444bbf76e6f2eb6e453d38d826
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 3501
+GET https://api.twitter.com/2/users/24209167/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-19T23:45:17.847Z to 2026-12-19T23:45:18.230Z, HTTP 200, SHA-256 a19a4bebcbabe108c1eb932984d135b3d6e2ea7d3a105e53265f612f1cb7a829
+Page 2: 2026-12-19T23:45:18.233Z to 2026-12-19T23:45:18.585Z, HTTP 200, SHA-256 a12caa75e7b18ba17564aed60a7b5a2967900726f159bbb07b6a690d3feb6e40
+Page 3: 2026-12-19T23:45:18.590Z to 2026-12-19T23:45:19.002Z, HTTP 200, SHA-256 7659cdc39ceecdf73aa48bd5cea653e58a77908b9826f3404c847074cdb65051
+Page 4: 2026-12-19T23:45:19.003Z to 2026-12-19T23:45:19.316Z, HTTP 200, SHA-256 c1bc68a36d32a1eda04e718fe7cad29baa12dcc066c53c195a5617b39024ecc1
+Private snapshot SHA-256 (uncompressed): 0f5d82cd5f31db3c13cf6a027e6e427fa00dccbf1d2ce4471c038beb1fcb02b8
