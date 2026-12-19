@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 211510575_FOLLOW_senatedems_IndianCommittee_68a67f22d7a7.txt
+Original SHA-256: 237addab40dcb71808f0ce899b3fbfebd36346fb532677d7a1fff8e1fcb17825
+Change: FOLLOW @senatedems (ID 73238146) -> @IndianCommittee (ID 329761746)
+Original observation (UTC): 2026-12-19T21:15:10.575Z
+Verified at (UTC): 2026-12-19T21:45:11.776Z
+Elapsed seconds: 1801
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-19T21:15:17.303Z
+Profile response SHA-256: f9f6118e075f0eb14411dac227b1750dedede168e692eae98185498bd4d3c92b
+Latest visible post (UTC): 2026-12-19T00:09:12Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1987
+GET https://api.twitter.com/2/users/73238146/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-19T21:45:10.845Z to 2026-12-19T21:45:11.308Z, HTTP 200, SHA-256 d17135c8a063ca9d4be4c36102002d3259efa54667d51202e7d76c4fa7003d35
+Page 2: 2026-12-19T21:45:11.310Z to 2026-12-19T21:45:11.776Z, HTTP 200, SHA-256 5ecc978da4b3cb409ae832b059e4e1903fa052298d20e3168d4c946682f74122
+Private snapshot SHA-256 (uncompressed): 302cce9ff045e32298b9dfe81af4b839a71d2661fe66a4d80b14799de9b785ee
