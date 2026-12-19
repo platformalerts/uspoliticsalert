@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 185216873_FOLLOW_pulte_LauraRutledge_78c66c330d87.txt
+Original SHA-256: a4d325f7644ce635378ce5705cf0ed2a8c9a779046b730234f836c0da52c3d4d
+Change: FOLLOW @pulte (ID 25029495) -> @LauraRutledge (ID 28419276)
+Original observation (UTC): 2026-12-19T18:52:16.873Z
+Verified at (UTC): 2026-12-19T19:22:21.472Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-19T18:52:29.341Z
+Profile response SHA-256: 7af7d4c795b2bd74bee79c614c11c12db6c17b4093000e6405950b312c0db27c
+Latest visible post (UTC): 2026-12-19T15:02:38Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1375
+GET https://api.twitter.com/2/users/25029495/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-19T19:22:20.763Z to 2026-12-19T19:22:21.155Z, HTTP 200, SHA-256 f560cf8af4080416d7a5667fbfd5d3a3706480638fd55642aaeaf553e28db63a
+Page 2: 2026-12-19T19:22:21.159Z to 2026-12-19T19:22:21.472Z, HTTP 200, SHA-256 3115ed90dd5bbae4a3941a7e6e60bf6d12d0786c782e1cd093a84a174f7988da
+Private snapshot SHA-256 (uncompressed): 8d81fb1639cefff6b995856642ff15dfbeca0155ccc064e6f0ca883e7c25a303
