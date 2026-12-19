@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 211510575_FOLLOW_senatedems_commercedems_1718b2378785
+Change: FOLLOW (inferred from account IDs)
+Source: @senatedems (ID 73238146) https://x.com/senatedems
+Target: @commercedems (ID 1097141276552630272) https://x.com/commercedems
+X account fields (JSON extract): {"id":"1097141276552630272","name":"Senate Commerce, Science, Transportation Committee","username":"commercedems"}
+Observed at (UTC): 2026-12-19T21:15:10.575Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1985
+GET https://api.twitter.com/2/users/73238146/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-19T08:36:12.756Z to 2026-12-19T08:36:13.226Z, HTTP 200, SHA-256 0774808e3e47067b76255021382e28126a38f9fa4956bc5fbe878f49a2bf735f
+Page 2: 2026-12-19T08:36:13.231Z to 2026-12-19T08:36:13.610Z, HTTP 200, SHA-256 92c3946ceb71f2e3ab87584b26fc14c0ee0e5bbe7aed308cd94c1d8036e1ae9b
+Private snapshot SHA-256 (uncompressed): 16b7bda2b28e9b5fe95c8c48916e656ef044bbd5da656c4737b00317b1fb61c4
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1987
+GET https://api.twitter.com/2/users/73238146/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-19T21:15:09.733Z to 2026-12-19T21:15:10.101Z, HTTP 200, SHA-256 d17135c8a063ca9d4be4c36102002d3259efa54667d51202e7d76c4fa7003d35
+Page 2: 2026-12-19T21:15:10.105Z to 2026-12-19T21:15:10.575Z, HTTP 200, SHA-256 5ecc978da4b3cb409ae832b059e4e1903fa052298d20e3168d4c946682f74122
+Private snapshot SHA-256 (uncompressed): e396ffe9e6bfce19645f78317c1800cb8d9c7cc747cc01464f508ee45b92b09b
