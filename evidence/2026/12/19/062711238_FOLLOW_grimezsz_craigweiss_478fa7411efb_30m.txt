@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 062711238_FOLLOW_grimezsz_craigweiss_478fa7411efb.txt
+Original SHA-256: d11efb1dd1fbf51986de4f3685619539fcb90abea8b0360d836ace588485e414
+Change: FOLLOW @grimezsz (ID 276540738) -> @craigweiss (ID 3829085608)
+Original observation (UTC): 2026-12-19T06:27:11.238Z
+Verified at (UTC): 2026-12-19T06:57:22.478Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-19T06:27:16.285Z
+Profile response SHA-256: a83a69f1d317eda8886c15c4179bad923bbd73ee0cb3fca60eb44ac9161d01bb
+Latest visible post (UTC): 2026-12-19T05:26:54Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 3859
+GET https://api.twitter.com/2/users/276540738/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-19T06:57:20.851Z to 2026-12-19T06:57:21.336Z, HTTP 200, SHA-256 4aa1a0effff007b9893d1a85ddcbf4e5167d467af56dd23231787c74b65ada44
+Page 2: 2026-12-19T06:57:21.343Z to 2026-12-19T06:57:21.728Z, HTTP 200, SHA-256 10a3df29821cf3aa6e3ba7fbd5cd9dd93a91e6d2f95afa4c2548152bd622f243
+Page 3: 2026-12-19T06:57:21.734Z to 2026-12-19T06:57:22.118Z, HTTP 200, SHA-256 cf8d76eed62e275fb20473ae04ad93a697dd93ba878f7630b55e4c14c0544a77
+Page 4: 2026-12-19T06:57:22.126Z to 2026-12-19T06:57:22.478Z, HTTP 200, SHA-256 93b1d44be50d1dced01893733ebe82f3f1957d78e5098ad30ae6f81709be5913
+Private snapshot SHA-256 (uncompressed): 0f5e8d6213a1d69237ddb769d28e4d607edb5d6ce1db11eeadc23c5cf81fc91c
