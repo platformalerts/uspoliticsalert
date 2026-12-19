@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 142544901_FOLLOW_ourrevolution_nikasoonshiong_32e40336b4c7
+Change: FOLLOW (inferred from account IDs)
+Source: @ourrevolution (ID 753623149929869312) https://x.com/ourrevolution
+Target: @nikasoonshiong (ID 782343956424253440) https://x.com/nikasoonshiong
+X account fields (JSON extract): {"id":"782343956424253440","name":"Dr. Nika Soon-Shiong","username":"nikasoonshiong"}
+Observed at (UTC): 2026-12-19T14:25:44.901Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2761
+GET https://api.twitter.com/2/users/753623149929869312/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-17T23:13:09.477Z to 2026-12-17T23:13:09.910Z, HTTP 200, SHA-256 e53b650eadc0621f84d24cad13a06e092c4b9f509a0ba06d1a083977bd9bad8b
+Page 2: 2026-12-17T23:13:09.915Z to 2026-12-17T23:13:10.359Z, HTTP 200, SHA-256 00a69f2f0a533f98ad20011912cb450df10ea4b3a06cd39c08eb6db0bae58e58
+Page 3: 2026-12-17T23:13:10.368Z to 2026-12-17T23:13:10.705Z, HTTP 200, SHA-256 39055c0dddfb0865a9b229cff8712405f58e2935af22a1560154d3af2c5f9190
+Private snapshot SHA-256 (uncompressed): 10c1c64c91fd3303a946ca1798d3b9bfdcbd14c20af10909cd6cabdedb880b3c
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2762
+GET https://api.twitter.com/2/users/753623149929869312/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-19T14:25:43.471Z to 2026-12-19T14:25:43.827Z, HTTP 200, SHA-256 e4bfabd0e9c6d078ebacd08e1c14e95fcf2a23f655d07aca7905b0fe1388ef1b
+Page 2: 2026-12-19T14:25:43.830Z to 2026-12-19T14:25:44.542Z, HTTP 200, SHA-256 cb290ca47f79d70d64e9d6c03b253f58d6bcb37dbd24cdafd6cd67e6f47ed901
+Page 3: 2026-12-19T14:25:44.550Z to 2026-12-19T14:25:44.901Z, HTTP 200, SHA-256 aadafbe61c03f8da8886170bcb8538a861d8a985955bdbca8cc8886fde6a479a
+Private snapshot SHA-256 (uncompressed): 7e4ea7859d95d8ff236da36703bdcf11ece2126e1818aad00778fa6b10023219
