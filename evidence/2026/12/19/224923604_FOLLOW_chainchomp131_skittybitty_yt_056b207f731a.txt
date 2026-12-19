@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 224923604_FOLLOW_chainchomp131_skittybitty_yt_056b207f731a
+Change: FOLLOW (inferred from account IDs)
+Source: @chainchomp131 (ID 1559964571741302784) https://x.com/chainchomp131
+Target: @skittybitty_yt (ID 1283921589562757122) https://x.com/skittybitty_yt
+X account fields (JSON extract): {"id":"1283921589562757122","name":"skittybitty 🐑","username":"skittybitty_yt"}
+Observed at (UTC): 2026-12-19T22:49:23.604Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 414
+GET https://api.twitter.com/2/users/1559964571741302784/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-19T15:22:37.857Z to 2026-12-19T15:22:38.166Z, HTTP 200, SHA-256 bfef158181b2e99996615525ec769f2960dbce1100842b8b3fa7e6619d67f995
+Private snapshot SHA-256 (uncompressed): 9229e02e9d1c5b583a1d5e70f249c2f3ca3f4d9878bff957f9a3c6ff9f416aa5
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 415
+GET https://api.twitter.com/2/users/1559964571741302784/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-19T22:49:23.320Z to 2026-12-19T22:49:23.604Z, HTTP 200, SHA-256 de8d64491ae607203192c6d128a6739188a7485dedaa69787b8447d43f3a9ac0
+Private snapshot SHA-256 (uncompressed): 7aaee7c84ed055670161d9d7de70887986b32f63b1ee3aa6e1f6d4d29fe26811
