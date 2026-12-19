@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 012907720_UNFOLLOW_davidhogg111_evilemilie_51cc6ac73f63.txt
+Original SHA-256: d989caf2d8627c061f543a6fb0c1f4ac6f1a3b8b09197b2ef3917d31c741af9e
+Change: UNFOLLOW @davidhogg111 (ID 1915033663) -> @evilemilie (ID 769822446)
+Original observation (UTC): 2026-12-19T01:29:07.720Z
+Verified at (UTC): 2026-12-19T01:59:15.126Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-19T01:29:15.151Z
+Profile response SHA-256: 8f8a4223caf44ceb530028f9eab65c3caf58dc00ee2ef062d3112e6ee52e0635
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2814
+GET https://api.twitter.com/2/users/1915033663/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-19T01:59:13.851Z to 2026-12-19T01:59:14.313Z, HTTP 200, SHA-256 f3ca631325864fe7fe08249312709b968d6ef25eaa10fecf97a2064775b22d42
+Page 2: 2026-12-19T01:59:14.317Z to 2026-12-19T01:59:14.743Z, HTTP 200, SHA-256 8d4ff56b263df4f571ca3b91616c2f770d714d701133c71004f8c55a90ebb3a8
+Page 3: 2026-12-19T01:59:14.749Z to 2026-12-19T01:59:15.126Z, HTTP 200, SHA-256 a4f318f2c463a0fab25689f12b6f29eb9445cfeb0ba43223786d08802fd41a1a
+Private snapshot SHA-256 (uncompressed): fac5cbf3f679f74801066fd2f786b53faea067409cf4ab15b8497d48c2afc89c
