@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 195417814_FOLLOW_sarahemcbride_mikedarner_b1d19c76c0ff.txt
+Original SHA-256: 8e044645795268804dfcbad5c883cd9bdbfd3c7c176914f1cfa2145041afe805
+Change: FOLLOW @sarahemcbride (ID 272191896) -> @mikedarner (ID 75449182)
+Original observation (UTC): 2026-12-19T19:54:17.814Z
+Verified at (UTC): 2026-12-19T20:24:27.121Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-19T19:54:28.028Z
+Profile response SHA-256: 0928cd81f951dbc2faba28c152060b7cd59b23627a2a278f734cd610f858ef88
+Latest visible post (UTC): 2026-12-19T19:39:40Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 3917
+GET https://api.twitter.com/2/users/272191896/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-19T20:24:25.603Z to 2026-12-19T20:24:25.948Z, HTTP 200, SHA-256 4326665f0e5f9da81e370c081a39ce53a04b1f6006d9e8718301f02072c3112d
+Page 2: 2026-12-19T20:24:25.951Z to 2026-12-19T20:24:26.323Z, HTTP 200, SHA-256 39950856c047bf7d3d7b41c7db361a7a546e22b05ef65523eec47e21f6a4888f
+Page 3: 2026-12-19T20:24:26.330Z to 2026-12-19T20:24:26.712Z, HTTP 200, SHA-256 62106d97dd7358747b0475188c1e54383e6ee68980e1381876da6a5776c8a611
+Page 4: 2026-12-19T20:24:26.717Z to 2026-12-19T20:24:27.121Z, HTTP 200, SHA-256 758a8a45bc6358340fe541727a97ed6f1a5767f564fce44b0e10fb823928c803
+Private snapshot SHA-256 (uncompressed): d29b59b7f21bef63c18608031dd39a50ed1f5fbba93020cc52efa15775675c22
