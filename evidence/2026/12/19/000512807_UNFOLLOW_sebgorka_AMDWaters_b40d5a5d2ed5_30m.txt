@@ -1,0 +1,30 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 000512807_UNFOLLOW_sebgorka_AMDWaters_b40d5a5d2ed5.txt
+Original SHA-256: 8fca57fdb13f8ea7fb6ee7f384f83514fb40c3991eaed2af9b0175fa3982d61f
+Change: UNFOLLOW @sebgorka (ID 2417586104) -> @AMDWaters (ID 244452577)
+Original observation (UTC): 2026-12-19T00:05:12.807Z
+Verified at (UTC): 2026-12-19T00:35:18.856Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-19T00:05:27.583Z
+Profile response SHA-256: 7d8d62f93bcd25410ec6329ec886549b7ae8fd9ecaf6cd8d210b66478091db8d
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 7540
+GET https://api.twitter.com/2/users/2417586104/following?max_results=1000
+Pages: 8 (no further token)
+Page 1: 2026-12-19T00:35:15.863Z to 2026-12-19T00:35:16.224Z, HTTP 200, SHA-256 4cc3ca79fffa0bca745ce96e18daea886d080660d5653506722f88dac447c088
+Page 2: 2026-12-19T00:35:16.227Z to 2026-12-19T00:35:16.571Z, HTTP 200, SHA-256 e4d4618f9e724d7c3454d07ccd8f431b8730b45c6eca27cd95b689e718ad25e0
+Page 3: 2026-12-19T00:35:16.577Z to 2026-12-19T00:35:16.988Z, HTTP 200, SHA-256 a69484f7e12a0e46c7026c3a5107d6e84aa93a773298a5e22ad21bfb0f5b2f45
+Page 4: 2026-12-19T00:35:16.993Z to 2026-12-19T00:35:17.346Z, HTTP 200, SHA-256 84c8a05c9643f3b1fe89521d2e575fb0468153191edd75e90d794394cc542a5e
+Page 5: 2026-12-19T00:35:17.350Z to 2026-12-19T00:35:17.705Z, HTTP 200, SHA-256 4d1785bfee2264f151beab1871914546edbfc782fa2dc518b1b7adf8cded03d3
+Page 6: 2026-12-19T00:35:17.711Z to 2026-12-19T00:35:18.190Z, HTTP 200, SHA-256 b66b579d5ad65fc6b153f9a94e79f10996a6f90344ad65844026fd461571f12d
+Page 7: 2026-12-19T00:35:18.195Z to 2026-12-19T00:35:18.552Z, HTTP 200, SHA-256 229b921cd9e62b636825ec95a914310ae6e88bf81af7f1b1d9be4cf60a342e87
+Page 8: 2026-12-19T00:35:18.554Z to 2026-12-19T00:35:18.856Z, HTTP 200, SHA-256 f497bc7434da692fa99ad874624323ba36501bd86eb05e067f98e3e6ffc6da35
+Private snapshot SHA-256 (uncompressed): 4028d47bf3ad021dea860b8b493794709562a634a8141460947136e7ec684293
