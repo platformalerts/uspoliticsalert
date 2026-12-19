@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 030220842_UNFOLLOW_tpusa_Baron_Montalvo_62f5f956e3b7
+Change: UNFOLLOW (inferred from account IDs)
+Source: @tpusa (ID 491719838) https://x.com/tpusa
+Target: @Baron_Montalvo (ID 859236339212058624) https://x.com/Baron_Montalvo
+X account fields (JSON extract): {"id":"859236339212058624","name":"セックス❌??سِِكُسْ","username":"Baron_Montalvo"}
+Observed at (UTC): 2026-12-19T03:02:20.842Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1874
+GET https://api.twitter.com/2/users/491719838/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-18T07:53:14.887Z to 2026-12-18T07:53:15.343Z, HTTP 200, SHA-256 28347f8a06f1d9a4361474008fb117b2f18da325e7248229a28867b3f92f3d3a
+Page 2: 2026-12-18T07:53:15.349Z to 2026-12-18T07:53:15.771Z, HTTP 200, SHA-256 7aef8b4bc556b59250f21d0d56df797c91e1530689bcdfc676efc3d2bfba58c0
+Private snapshot SHA-256 (uncompressed): a22e6e6d12e916f2994134f4ec61c7761afb4075c4e9d96f2b8eb56c1b2b2ec7
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1871
+GET https://api.twitter.com/2/users/491719838/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-19T03:02:19.826Z to 2026-12-19T03:02:20.281Z, HTTP 200, SHA-256 aabc8dd33221d78e19c082e7aaaa88cacf1609926ee3c12c69555383901e8b7a
+Page 2: 2026-12-19T03:02:20.288Z to 2026-12-19T03:02:20.842Z, HTTP 200, SHA-256 bcda0bc36f4fb3d14f62c9bb292e009f45396d2630834eab313971bd9c53033e
+Private snapshot SHA-256 (uncompressed): e8f4350b48268e9df807fcdde33bed3aa2cb1c6c1a483d28dd5110f054a99105
