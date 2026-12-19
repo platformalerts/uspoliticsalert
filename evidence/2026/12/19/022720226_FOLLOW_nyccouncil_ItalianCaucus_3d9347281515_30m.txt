@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 022720226_FOLLOW_nyccouncil_ItalianCaucus_3d9347281515.txt
+Original SHA-256: 8c407b1af28291e665b975a15ffdda4db96761ac38ba30bcf3cdd1f5cec1903f
+Change: FOLLOW @nyccouncil (ID 18906097) -> @ItalianCaucus (ID 2036633390456115200)
+Original observation (UTC): 2026-12-19T02:27:20.226Z
+Verified at (UTC): 2026-12-19T02:57:23.172Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-19T02:27:24.037Z
+Profile response SHA-256: ecf1989d826730c54d5c105892f4631dd29bf9ddd1b683009d9380278868e22c
+Latest visible post (UTC): 2026-12-19T01:01:16Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 696
+GET https://api.twitter.com/2/users/18906097/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-19T02:57:22.861Z to 2026-12-19T02:57:23.172Z, HTTP 200, SHA-256 1493c12aafbf7b264b7fa0b9446bbb61ffa05b110fdacc9d52046f82e0735052
+Private snapshot SHA-256 (uncompressed): ad7555387265b72f351edb78c94d401c7bf36dea2aa8ff752fe77150fb2a78d5
