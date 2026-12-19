@@ -1,0 +1,29 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 010709908_UNFOLLOW_lpnational_LewAyotte_02c15fbb4757.txt
+Original SHA-256: 5e6857da804f55284c4817b0c2fe804116eaf4e1b7ca790d214aec0f5aaba7cf
+Change: UNFOLLOW @lpnational (ID 31464977) -> @LewAyotte (ID 23948902)
+Original observation (UTC): 2026-12-19T01:07:09.908Z
+Verified at (UTC): 2026-12-19T01:37:18.547Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-19T01:07:21.452Z
+Profile response SHA-256: d53b0547aeae8a6e84f3ea54b3dd0064146367a115796a7f87d85d276750e7b5
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 6679
+GET https://api.twitter.com/2/users/31464977/following?max_results=1000
+Pages: 7 (no further token)
+Page 1: 2026-12-19T01:37:15.845Z to 2026-12-19T01:37:16.225Z, HTTP 200, SHA-256 69c1ce6ab6780936096ef9d01c86ff1e57b939bc05084dd3a38b6c26260670b4
+Page 2: 2026-12-19T01:37:16.227Z to 2026-12-19T01:37:16.669Z, HTTP 200, SHA-256 a0ddd3ec6a1c561ce04e2f2a4510be62719ead9a28529f59eba8e8345c4ab061
+Page 3: 2026-12-19T01:37:16.678Z to 2026-12-19T01:37:17.082Z, HTTP 200, SHA-256 47235082049ecf04743f6f8b7d7630c940c546112855934a8603c6573b6bc0a6
+Page 4: 2026-12-19T01:37:17.090Z to 2026-12-19T01:37:17.466Z, HTTP 200, SHA-256 69cd09e21ab2abe544cf86c2ff3d56681ecf898ef9dd0ad694e530ea944b4a2b
+Page 5: 2026-12-19T01:37:17.477Z to 2026-12-19T01:37:17.860Z, HTTP 200, SHA-256 b73aeafc98a3346a66ac045987dd65af126247a2c115d54d5234246f844e3751
+Page 6: 2026-12-19T01:37:17.870Z to 2026-12-19T01:37:18.234Z, HTTP 200, SHA-256 197e8713a8f894b6ccaca664b5358be4fd4d3ad9f6c5e63ecda79d421fd4db9f
+Page 7: 2026-12-19T01:37:18.244Z to 2026-12-19T01:37:18.547Z, HTTP 200, SHA-256 5eb28c020c8e83a21aa7de9b42e162a564ceaad863d1b559729720cde53b34b3
+Private snapshot SHA-256 (uncompressed): de0a5f4e0a012716377992599f4628462884cc6c1f469277f5aef2aa89419d58
