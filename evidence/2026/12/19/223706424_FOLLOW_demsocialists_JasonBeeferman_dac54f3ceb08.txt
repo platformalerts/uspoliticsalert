@@ -1,0 +1,32 @@
+Platform Alerts | X following list observation
+Evidence ID: 223706424_FOLLOW_demsocialists_JasonBeeferman_dac54f3ceb08
+Change: FOLLOW (inferred from account IDs)
+Source: @demsocialists (ID 355591226) https://x.com/demsocialists
+Target: @JasonBeeferman (ID 1244024901608095744) https://x.com/JasonBeeferman
+X account fields (JSON extract): {"id":"1244024901608095744","name":"Jason Beeferman","username":"JasonBeeferman"}
+Observed at (UTC): 2026-12-19T22:37:06.424Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 4633
+GET https://api.twitter.com/2/users/355591226/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-18T18:19:17.307Z to 2026-12-18T18:19:17.749Z, HTTP 200, SHA-256 6d5c4f00b5e418c15f45d48413fa193bd8fc45673645d211f52b0be100d5a7a7
+Page 2: 2026-12-18T18:19:17.754Z to 2026-12-18T18:19:18.201Z, HTTP 200, SHA-256 a61fca9749724b912283d44eaa6cd1c2f01d40ad6a102981fbf6f63fa6269452
+Page 3: 2026-12-18T18:19:18.207Z to 2026-12-18T18:19:18.614Z, HTTP 200, SHA-256 f35138e40c95bff0e8b332374bcf407c78067c4ed5ecd90580faecc4cd500d6f
+Page 4: 2026-12-18T18:19:18.618Z to 2026-12-18T18:19:19.097Z, HTTP 200, SHA-256 47c0fc04f0a633e384d1a0a358de50d271785b27af35a38a4de1d1416447cf7c
+Page 5: 2026-12-18T18:19:19.101Z to 2026-12-18T18:19:19.397Z, HTTP 200, SHA-256 a2c9ea898ff3dafc2a224b1a97bfc86184fbb604fd649a02c0c9de8b7973a403
+Private snapshot SHA-256 (uncompressed): e8e44298f870abc2ef1adc2d2f13a46bd89484df2dacfd6de7f48abe899af443
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 4636
+GET https://api.twitter.com/2/users/355591226/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-19T22:37:04.555Z to 2026-12-19T22:37:04.996Z, HTTP 200, SHA-256 0c1cfbdfa4cc8b3957dda1417887df3257d5ca9ff81d88a3340d8519f28a8b6b
+Page 2: 2026-12-19T22:37:05.004Z to 2026-12-19T22:37:05.374Z, HTTP 200, SHA-256 2345dc96ef0e09dd488eb1512f0065fc87069ccc5abec28def6363a18d526b32
+Page 3: 2026-12-19T22:37:05.377Z to 2026-12-19T22:37:05.747Z, HTTP 200, SHA-256 dae17aa4a76537e2f10bfc78c24fef2126b55f6c66ce73f29342843379231b86
+Page 4: 2026-12-19T22:37:05.751Z to 2026-12-19T22:37:06.113Z, HTTP 200, SHA-256 b9bf51c1d1339c5ff45a4d22ca4ba7967fd12c03988fd179cdc9ce20ad200911
+Page 5: 2026-12-19T22:37:06.117Z to 2026-12-19T22:37:06.424Z, HTTP 200, SHA-256 407731334936255fd894f7448ff8f9a4616ca3176fec3cbc0af3fd89087e1f0b
+Private snapshot SHA-256 (uncompressed): f02a37e4e9a81422e12011a1f06d6cb4665404e1ddcf8faf40390acda779b566
