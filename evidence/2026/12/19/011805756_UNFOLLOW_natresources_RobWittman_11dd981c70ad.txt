@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 011805756_UNFOLLOW_natresources_RobWittman_11dd981c70ad
+Change: UNFOLLOW (inferred from account IDs)
+Source: @natresources (ID 41445718) https://x.com/natresources
+Target: @RobWittman (ID 15356407) https://x.com/RobWittman
+X account fields (JSON extract): {"id":"15356407","name":"Rep. Rob Wittman","username":"RobWittman"}
+Observed at (UTC): 2026-12-19T01:18:05.756Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1367
+GET https://api.twitter.com/2/users/41445718/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-18T13:05:10.101Z to 2026-12-18T13:05:10.734Z, HTTP 200, SHA-256 2ee7254b2b94208a60926202e499c9b0e3ee086b80edd7169f047d5b13038939
+Page 2: 2026-12-18T13:05:10.736Z to 2026-12-18T13:05:11.047Z, HTTP 200, SHA-256 665eaae1a5637db926d451812afc6a617e5b4d82051e4ff9ebbc936b6de6b753
+Private snapshot SHA-256 (uncompressed): 684ed2b6bba4a79374697d5524e9211f5fbf3326284ad4a6f22ae687bc95c3c1
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1366
+GET https://api.twitter.com/2/users/41445718/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-19T01:18:04.944Z to 2026-12-19T01:18:05.471Z, HTTP 200, SHA-256 d0df9338e66b905f223d256e9f2ca96b826464e42d00efc9fcc524120025474b
+Page 2: 2026-12-19T01:18:05.475Z to 2026-12-19T01:18:05.756Z, HTTP 200, SHA-256 ef9b21ab0e50ecd9cd6b0675a60c1dd61fe5b6281add10b2918fa658b9d41ce0
+Private snapshot SHA-256 (uncompressed): 5976c771e79c65f360680149aff1d6ae1f39dc8e5dd75f42af7c66a3adc1c911
