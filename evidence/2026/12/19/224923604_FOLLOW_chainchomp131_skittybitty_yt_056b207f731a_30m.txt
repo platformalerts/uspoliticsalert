@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 224923604_FOLLOW_chainchomp131_skittybitty_yt_056b207f731a.txt
+Original SHA-256: 1e990d2aa938756e95c44d675c153ba889728b65e12a2c82273da8640b4ce57d
+Change: FOLLOW @chainchomp131 (ID 1559964571741302784) -> @skittybitty_yt (ID 1283921589562757122)
+Original observation (UTC): 2026-12-19T22:49:23.604Z
+Verified at (UTC): 2026-12-19T23:19:26.115Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-19T22:49:31.084Z
+Profile response SHA-256: ea665811fb73362006aabbab25bbb799fdad79b6cee776867348c0d40f91c440
+Latest visible post (UTC): 2026-12-19T20:42:16Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 415
+GET https://api.twitter.com/2/users/1559964571741302784/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-19T23:19:25.849Z to 2026-12-19T23:19:26.115Z, HTTP 200, SHA-256 de8d64491ae607203192c6d128a6739188a7485dedaa69787b8447d43f3a9ac0
+Private snapshot SHA-256 (uncompressed): 5987fc2c307912879e5f0f8774cf16f25a4a0d2a6cac39ce79bed61c19d022d0
