@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 204916592_FOLLOW_jaredkushner_natemook_aead05ee585d.txt
+Original SHA-256: 49798f9e537d2454e18075217907ea4445c27d59729d85cacd904870172f00d2
+Change: FOLLOW @jaredkushner (ID 29547260) -> @natemook (ID 14522537)
+Original observation (UTC): 2026-12-19T20:49:16.592Z
+Verified at (UTC): 2026-12-19T21:19:27.393Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-19T20:49:20.460Z
+Profile response SHA-256: f63f2fedfb0ba0098a9dfaf7aaff3756107d4cfbe1f227778908c8d0ef6f2f58
+Latest visible post (UTC): 2026-12-19T17:56:48Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 3283
+GET https://api.twitter.com/2/users/29547260/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-19T21:19:25.833Z to 2026-12-19T21:19:26.225Z, HTTP 200, SHA-256 720c031ce3ab3b7287b3413ac8037cd1a9e078d4e4a151f70b88e638b26e73c8
+Page 2: 2026-12-19T21:19:26.229Z to 2026-12-19T21:19:26.740Z, HTTP 200, SHA-256 0e9570140228fdc87ded64979d32079dea7334fd6d7d801181dd49a0b5e24c4c
+Page 3: 2026-12-19T21:19:26.745Z to 2026-12-19T21:19:27.119Z, HTTP 200, SHA-256 ef15cc0b24e51815cb58a523dd441c177a2acd1b2b4d2a9689dc2838f1653824
+Page 4: 2026-12-19T21:19:27.125Z to 2026-12-19T21:19:27.393Z, HTTP 200, SHA-256 f93ed66f2b0fb96c52f0303a20882a2efcedcd3a98aa2a05aa31dbb42fbc5a08
+Private snapshot SHA-256 (uncompressed): e3b98551e7ca7193351852b105097c5eedbbd69522e063b51413f69994daf9a3
