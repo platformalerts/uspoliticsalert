@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 205711577_FOLLOW_mariabartiromo_seankelly63_f41df841ec36.txt
+Original SHA-256: c12000581c83e5fed4039702eabbaf502efe2d2c85918198afdeab74fefd0533
+Change: FOLLOW @mariabartiromo (ID 208155240) -> @seankelly63 (ID 20299198)
+Original observation (UTC): 2026-12-19T20:57:11.577Z
+Verified at (UTC): 2026-12-19T21:27:21.566Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-19T20:57:17.032Z
+Profile response SHA-256: 83b7301acc44140d4895f7780c051a394016dea79f330e5c39967bd1f7a18e7d
+Latest visible post (UTC): 2026-12-19T20:11:57Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2284
+GET https://api.twitter.com/2/users/208155240/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-19T21:27:20.449Z to 2026-12-19T21:27:20.881Z, HTTP 200, SHA-256 a5759f98c233c44fef115e6bd9d5112bf1a08cf48967ffb357155433f4c0443a
+Page 2: 2026-12-19T21:27:20.887Z to 2026-12-19T21:27:21.279Z, HTTP 200, SHA-256 56bd5ae2586beffe0aa1b3e65bb95f6fd8a97884f02f9414d0f9e76ee38cf625
+Page 3: 2026-12-19T21:27:21.284Z to 2026-12-19T21:27:21.566Z, HTTP 200, SHA-256 b93c0c738b24005668c6bf9a52c9332e850719cc0cffd244645dcb0120469bb1
+Private snapshot SHA-256 (uncompressed): b689e3af299850186767e531b9e6816c4adefc6f0c9c16961ad9aa50b9c31eba
