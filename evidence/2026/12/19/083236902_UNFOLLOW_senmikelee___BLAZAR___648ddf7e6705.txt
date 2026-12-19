@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 083236902_UNFOLLOW_senmikelee___BLAZAR___648ddf7e6705
+Change: UNFOLLOW (inferred from account IDs)
+Source: @senmikelee (ID 88784440) https://x.com/senmikelee
+Target: @__BLAZAR__ (ID 42008257) https://x.com/__BLAZAR__
+X account fields (JSON extract): {"id":"42008257","name":"BLAZAR (🌎 title “Jerad Finck”)","username":"__BLAZAR__"}
+Observed at (UTC): 2026-12-19T08:32:36.902Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2064
+GET https://api.twitter.com/2/users/88784440/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-18T13:01:17.159Z to 2026-12-18T13:01:17.567Z, HTTP 200, SHA-256 24e811e83400702cfcf66e9f3d5b16964080f47620da5f136aae1c8611efc3b1
+Page 2: 2026-12-18T13:01:17.571Z to 2026-12-18T13:01:17.980Z, HTTP 200, SHA-256 63fecfb98d3c2376459c84d7d9ad49b0b519c8d214569b4672f08823f202ff0a
+Page 3: 2026-12-18T13:01:17.985Z to 2026-12-18T13:01:18.229Z, HTTP 200, SHA-256 22c29a3545edb6f87d6a013a2525f9bf7244997c30e068f2216bdffd32cfcf54
+Private snapshot SHA-256 (uncompressed): 50407819554a34d881b86164bde88c80d732282df0f978e4c8fa109e1de7fd88
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2063
+GET https://api.twitter.com/2/users/88784440/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-19T08:32:35.883Z to 2026-12-19T08:32:36.253Z, HTTP 200, SHA-256 24e811e83400702cfcf66e9f3d5b16964080f47620da5f136aae1c8611efc3b1
+Page 2: 2026-12-19T08:32:36.257Z to 2026-12-19T08:32:36.659Z, HTTP 200, SHA-256 6993551eb32d15809ad25087614ed53e939121d7e19d13cbeff5c70149cb4353
+Page 3: 2026-12-19T08:32:36.662Z to 2026-12-19T08:32:36.902Z, HTTP 200, SHA-256 f4f51a9d1b56c13bcfcde8e67e5f7aba41a8d396b3bf563d613d4d270eaeaec1
+Private snapshot SHA-256 (uncompressed): 6ca70b44fb5cdced2b00ad903fec96555e9a0430db408a511c12846053a97952
