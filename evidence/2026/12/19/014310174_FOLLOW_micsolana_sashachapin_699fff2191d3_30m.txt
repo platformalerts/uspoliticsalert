@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 014310174_FOLLOW_micsolana_sashachapin_699fff2191d3.txt
+Original SHA-256: dec8b309c90af0990b8d993a8645c666036d8c441c0003f77b37550eae2c47a2
+Change: FOLLOW @micsolana (ID 18989355) -> @sashachapin (ID 2568851817)
+Original observation (UTC): 2026-12-19T01:43:10.174Z
+Verified at (UTC): 2026-12-19T02:13:14.809Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: reactivated?
+Checked at (UTC): 2026-12-19T01:43:13.294Z
+Profile response SHA-256: d3fe592fd7481b025536af4c8a754031b4cb57e2a92428ea4ce4605ebad01778
+Latest visible post (UTC): 2024-12-01T19:30:59Z
+Post date derived from the most recent post ID returned by X.
+Possible reactivation only. No visible post in over 180 days does not establish reactivation.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1549
+GET https://api.twitter.com/2/users/18989355/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-19T02:13:14.088Z to 2026-12-19T02:13:14.489Z, HTTP 200, SHA-256 42dfa85fbf5228a838d06f0cbfb5b06b32180a92ed5703d8245fc9b99085ddbc
+Page 2: 2026-12-19T02:13:14.492Z to 2026-12-19T02:13:14.809Z, HTTP 200, SHA-256 f60ee441d017d8a495da9b919920086deed9d35f684ff1e7e18b0787ccf45c64
+Private snapshot SHA-256 (uncompressed): 986e086506acdfbabaa340d2f08e36b3aa1b4ce83b2c447ed432ed03f7f59256
