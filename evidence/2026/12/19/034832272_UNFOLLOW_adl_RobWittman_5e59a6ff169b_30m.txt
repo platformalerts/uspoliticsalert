@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 034832272_UNFOLLOW_adl_RobWittman_5e59a6ff169b.txt
+Original SHA-256: 9841e442ed9510070746d9b045fb9f53f77342abdbdcb41b4b8a3781ab901eda
+Change: UNFOLLOW @adl (ID 19670226) -> @RobWittman (ID 15356407)
+Original observation (UTC): 2026-12-19T03:48:32.272Z
+Verified at (UTC): 2026-12-19T04:18:40.846Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-19T03:48:40.221Z
+Profile response SHA-256: 8f54a281b0c02da57c7db964f63521a24b2ddd23bf898ee28b8c7a83a47d2716
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 3820
+GET https://api.twitter.com/2/users/19670226/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-19T04:18:38.851Z to 2026-12-19T04:18:39.257Z, HTTP 200, SHA-256 f70cd620e1ea7abdc058912528b70e353e1cb8aca99c98ecb8691418dda05598
+Page 2: 2026-12-19T04:18:39.260Z to 2026-12-19T04:18:39.594Z, HTTP 200, SHA-256 cf112dbfd03c14e46f6f85def6c3bfa10762fe585e8a56b033a1aac8beac04c6
+Page 3: 2026-12-19T04:18:39.596Z to 2026-12-19T04:18:40.213Z, HTTP 200, SHA-256 b6e07f12e2c87c0b9fa9f203a716e48185212d637d1ba3042dbfaf138d873a86
+Page 4: 2026-12-19T04:18:40.218Z to 2026-12-19T04:18:40.846Z, HTTP 200, SHA-256 507200cef0ee0e2dc8492f3563f1d68ceb229b3ff3033720f54967589719f03d
+Private snapshot SHA-256 (uncompressed): f778ce373202992c6aa79d021eb0e26a1fd82ec8c5a2fd6cf05385f282e63fc9
