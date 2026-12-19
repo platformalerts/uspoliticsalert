@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 021222008_FOLLOW_scaramucci_Hikari_3D_a78e4ce3c291.txt
+Original SHA-256: 97a92a29b40944d21a663c126fccb3d50237fe6de1eeae88373539932c57a2cb
+Change: FOLLOW @scaramucci (ID 24578794) -> @Hikari_3D (ID 1887258902150193153)
+Original observation (UTC): 2026-12-19T02:12:22.008Z
+Verified at (UTC): 2026-12-19T02:42:32.920Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-19T02:12:31.029Z
+Profile response SHA-256: 30e875512267062038e9300186c3e5a9a833a571dd5ddb75fdcb8cc681f0f52d
+Latest visible post (UTC): 2026-12-18T15:01:34Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4187
+GET https://api.twitter.com/2/users/24578794/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-19T02:42:30.968Z to 2026-12-19T02:42:31.427Z, HTTP 200, SHA-256 c96122d2828e07f947b841773974eda9cd92c8637f25bf55e64f66e6ea2db21a
+Page 2: 2026-12-19T02:42:31.433Z to 2026-12-19T02:42:31.852Z, HTTP 200, SHA-256 a2540c6bdc12efa10b5002000041c36e49c2a223d430d2815741017d5e8f1329
+Page 3: 2026-12-19T02:42:31.859Z to 2026-12-19T02:42:32.223Z, HTTP 200, SHA-256 f9e988eece358fe1c91df696b42a9579d8ad62271412e570201ca01f7d269384
+Page 4: 2026-12-19T02:42:32.228Z to 2026-12-19T02:42:32.653Z, HTTP 200, SHA-256 5be528064b7d0bd17d2d64dedb698d4f421b12abaa561bee31245013beaeca4b
+Page 5: 2026-12-19T02:42:32.657Z to 2026-12-19T02:42:32.920Z, HTTP 200, SHA-256 dec157a6e4035ebb68818069038ccc4722a10ebdb1e8dfe6e148edb84589c1e4
+Private snapshot SHA-256 (uncompressed): ce8b9b7950fdc14f99bac39ba12245a42a06becfe2750b75543a9c45dee81b4b
