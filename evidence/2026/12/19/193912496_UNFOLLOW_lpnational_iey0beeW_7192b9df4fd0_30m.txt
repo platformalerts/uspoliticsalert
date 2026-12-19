@@ -1,0 +1,29 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 193912496_UNFOLLOW_lpnational_iey0beeW_7192b9df4fd0.txt
+Original SHA-256: c4d8206fb721dcc6ab983af14ae976c53fe6fa30b23a2c58274ba67ae11ad4d5
+Change: UNFOLLOW @lpnational (ID 31464977) -> @iey0beeW (ID 1720505952590266368)
+Original observation (UTC): 2026-12-19T19:39:12.496Z
+Verified at (UTC): 2026-12-19T20:09:23.933Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-19T19:39:17.109Z
+Profile response SHA-256: 923ec7b7ccda0c9af0fee16de087e8308abd5fd80d31a4af8627ff7b5f1a3b3b
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 6678
+GET https://api.twitter.com/2/users/31464977/following?max_results=1000
+Pages: 7 (no further token)
+Page 1: 2026-12-19T20:09:20.858Z to 2026-12-19T20:09:21.444Z, HTTP 200, SHA-256 69c1ce6ab6780936096ef9d01c86ff1e57b939bc05084dd3a38b6c26260670b4
+Page 2: 2026-12-19T20:09:21.448Z to 2026-12-19T20:09:21.829Z, HTTP 200, SHA-256 ffcc5c4a44dad61c3f20926e6acdce80350d77c4ec7d8885267d143d3686b5a9
+Page 3: 2026-12-19T20:09:21.838Z to 2026-12-19T20:09:22.247Z, HTTP 200, SHA-256 7b87cdfa4e323d4d6562dc185df5ee2d966c8707c8e83a5a69c5d8f5073680a4
+Page 4: 2026-12-19T20:09:22.252Z to 2026-12-19T20:09:22.675Z, HTTP 200, SHA-256 5a4266a7f73fe2587154f850f74a8d8213cf5c4fd78f0f34a9f84c78c1323a65
+Page 5: 2026-12-19T20:09:22.687Z to 2026-12-19T20:09:23.049Z, HTTP 200, SHA-256 9242182d2b77ba57c57fb8fe11c197a1d17a6686f731a96736e09a7c273159b6
+Page 6: 2026-12-19T20:09:23.059Z to 2026-12-19T20:09:23.508Z, HTTP 200, SHA-256 c41ad13324652627499f0f6decb8c4dc5f3fd1890320eeb4a954e2e7f80df0ea
+Page 7: 2026-12-19T20:09:23.518Z to 2026-12-19T20:09:23.933Z, HTTP 200, SHA-256 5178fc0c37ef88eb07a91c152b5bc1e7c68b0825c4e6d1924912bb54aa1f4699
+Private snapshot SHA-256 (uncompressed): 96ec60ca23b06c534a2ea7f801531e0526f6187ca7d1a41234d1fb0cc37e69f7
