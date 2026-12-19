@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 012907720_UNFOLLOW_davidhogg111_evilemilie_51cc6ac73f63
+Change: UNFOLLOW (inferred from account IDs)
+Source: @davidhogg111 (ID 1915033663) https://x.com/davidhogg111
+Target: @evilemilie (ID 769822446) https://x.com/evilemilie
+X account fields (JSON extract): {"id":"769822446","name":"emilie","username":"evilemilie"}
+Observed at (UTC): 2026-12-19T01:29:07.720Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2815
+GET https://api.twitter.com/2/users/1915033663/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-18T15:04:10.927Z to 2026-12-18T15:04:11.480Z, HTTP 200, SHA-256 f3ca631325864fe7fe08249312709b968d6ef25eaa10fecf97a2064775b22d42
+Page 2: 2026-12-18T15:04:11.485Z to 2026-12-18T15:04:11.916Z, HTTP 200, SHA-256 8d4ff56b263df4f571ca3b91616c2f770d714d701133c71004f8c55a90ebb3a8
+Page 3: 2026-12-18T15:04:11.922Z to 2026-12-18T15:04:12.350Z, HTTP 200, SHA-256 44e6f789fb45731e1b0ecb09581a57ca7655f32fd17f9ea54d84460018093d62
+Private snapshot SHA-256 (uncompressed): 030db84c2ce16b693fb14e9cd76f0fcd3d2c7ab21adb35644c365743993a58e4
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2814
+GET https://api.twitter.com/2/users/1915033663/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-19T01:29:06.290Z to 2026-12-19T01:29:06.750Z, HTTP 200, SHA-256 f3ca631325864fe7fe08249312709b968d6ef25eaa10fecf97a2064775b22d42
+Page 2: 2026-12-19T01:29:06.756Z to 2026-12-19T01:29:07.308Z, HTTP 200, SHA-256 8d4ff56b263df4f571ca3b91616c2f770d714d701133c71004f8c55a90ebb3a8
+Page 3: 2026-12-19T01:29:07.312Z to 2026-12-19T01:29:07.720Z, HTTP 200, SHA-256 a4f318f2c463a0fab25689f12b6f29eb9445cfeb0ba43223786d08802fd41a1a
+Private snapshot SHA-256 (uncompressed): a5631e96c83c10fbccb2c0f2d31399a6bb1e00eb3036da135e488a0436024dc9
