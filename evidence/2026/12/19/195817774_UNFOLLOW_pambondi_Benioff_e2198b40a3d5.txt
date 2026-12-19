@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 195817774_UNFOLLOW_pambondi_Benioff_e2198b40a3d5
+Change: UNFOLLOW (inferred from account IDs)
+Source: @pambondi (ID 93755660) https://x.com/pambondi
+Target: @Benioff (ID 22330739) https://x.com/Benioff
+X account fields (JSON extract): {"id":"22330739","name":"Marc Benioff","username":"Benioff"}
+Observed at (UTC): 2026-12-19T19:58:17.774Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 523
+GET https://api.twitter.com/2/users/93755660/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-19T06:05:07.846Z to 2026-12-19T06:05:08.169Z, HTTP 200, SHA-256 728c40f2bdc03691e48bfe00e00c877c3f42ac4575f75c1824c854e3e8e7ef5d
+Private snapshot SHA-256 (uncompressed): 0af7358a3cbe8757d8e94ec624238efc5125e92dc2f042feb00ac2c1643a681f
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 522
+GET https://api.twitter.com/2/users/93755660/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-19T19:58:17.415Z to 2026-12-19T19:58:17.774Z, HTTP 200, SHA-256 d9326213fe096e0b54f4f9033ee0466998a39c9c854e253a7314c50951634ff1
+Private snapshot SHA-256 (uncompressed): 474716285891a617998ad39c59ca071d28be7be1c21232cde93cd5f083276054
