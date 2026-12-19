@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 020213277_FOLLOW_rubengallego_ABecenti_365c5b6b08f9
+Change: FOLLOW (inferred from account IDs)
+Source: @rubengallego (ID 49217025) https://x.com/rubengallego
+Target: @ABecenti (ID 3239191982) https://x.com/ABecenti
+X account fields (JSON extract): {"id":"3239191982","name":"Arlyssa D. Becenti","username":"ABecenti"}
+Observed at (UTC): 2026-12-19T02:02:13.277Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2778
+GET https://api.twitter.com/2/users/49217025/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-18T16:55:15.769Z to 2026-12-18T16:55:16.171Z, HTTP 200, SHA-256 70d4cc9cb3a760f156646b602683b5d754d359bccde8c8d5606f23919772a7c5
+Page 2: 2026-12-18T16:55:16.175Z to 2026-12-18T16:55:16.516Z, HTTP 200, SHA-256 90e40251187889ceb4cd163eab949e9d4d9adc996e64addd279718c476443d4c
+Page 3: 2026-12-18T16:55:16.519Z to 2026-12-18T16:55:16.894Z, HTTP 200, SHA-256 312e22ae3ab494c76d1213b2e72e83ac3de6d3d0507e407349748167ce92c006
+Private snapshot SHA-256 (uncompressed): 1488623c6005e320c72eaf4755d5ae29e9f8e18eea448f714f477210dcb75b48
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2779
+GET https://api.twitter.com/2/users/49217025/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-19T02:02:11.969Z to 2026-12-19T02:02:12.477Z, HTTP 200, SHA-256 d11ecd1272bd320bd11e6ce8628e3dfd70a34f46c884d6f491c561d6ca874afc
+Page 2: 2026-12-19T02:02:12.484Z to 2026-12-19T02:02:12.937Z, HTTP 200, SHA-256 5912a53db566a9e5091a925d309e5ac156abd64168d00103be99e4f5cbba43b4
+Page 3: 2026-12-19T02:02:12.940Z to 2026-12-19T02:02:13.277Z, HTTP 200, SHA-256 77567dce7319ea1e2ede9ec65be7a893300d63ac0e2b6572bb8ee6c6c2c5ba07
+Private snapshot SHA-256 (uncompressed): 8a5573307525c32f28d0ba5ef07209c48749f0c582fc05148a96457be8618142
