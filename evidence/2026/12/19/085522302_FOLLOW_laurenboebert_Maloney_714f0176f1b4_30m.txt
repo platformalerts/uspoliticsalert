@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 085522302_FOLLOW_laurenboebert_Maloney_714f0176f1b4.txt
+Original SHA-256: aeed7b18d0c93e7eb7c52ea8b530eca5046e9fd27031d8b320a6c0bd1c9eeefe
+Change: FOLLOW @laurenboebert (ID 1201670995435646976) -> @Maloney (ID 308525859)
+Original observation (UTC): 2026-12-19T08:55:22.302Z
+Verified at (UTC): 2026-12-19T09:25:29.929Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-19T08:55:28.320Z
+Profile response SHA-256: 3c399505f43fec6200d711cf30aa0872540c5daf4ccfb2d161ef860ebcbb3bc2
+Latest visible post (UTC): 2026-12-19T00:04:50Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2040
+GET https://api.twitter.com/2/users/1201670995435646976/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-19T09:25:28.854Z to 2026-12-19T09:25:29.232Z, HTTP 200, SHA-256 2bdb15380705c90ab4918f91dc0af31f946c2393b27eb0cc866931d068aae3e7
+Page 2: 2026-12-19T09:25:29.235Z to 2026-12-19T09:25:29.650Z, HTTP 200, SHA-256 db0d187f9ff298f4855e388a46f9cb8f477f3d26341b7e6cff2793129b08631c
+Page 3: 2026-12-19T09:25:29.658Z to 2026-12-19T09:25:29.929Z, HTTP 200, SHA-256 97885ed3f332d887769368a8238cd692b69d3f6198bdeaef5fe82c83270554d1
+Private snapshot SHA-256 (uncompressed): 86634fba81b8dc6b34c36fe51a8d58ef2a0248c35df06363bac0d9c9fc5ab69a
