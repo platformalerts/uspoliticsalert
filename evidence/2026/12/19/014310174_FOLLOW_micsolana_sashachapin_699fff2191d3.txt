@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 014310174_FOLLOW_micsolana_sashachapin_699fff2191d3
+Change: FOLLOW (inferred from account IDs)
+Source: @micsolana (ID 18989355) https://x.com/micsolana
+Target: @sashachapin (ID 2568851817) https://x.com/sashachapin
+X account fields (JSON extract): {"id":"2568851817","name":"Sasha Chapin","username":"sashachapin"}
+Observed at (UTC): 2026-12-19T01:43:10.174Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1548
+GET https://api.twitter.com/2/users/18989355/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-18T19:38:23.818Z to 2026-12-18T19:38:24.164Z, HTTP 200, SHA-256 a81b5fa46c3fb5003de87fbf1eca6ca7bd56a768a20622ed195361ccf8d5dd76
+Page 2: 2026-12-18T19:38:24.169Z to 2026-12-18T19:38:24.474Z, HTTP 200, SHA-256 a7ecefe2a70a80cbc0bca2e5c4c74ca172bfef6e23e0804070b7a7e7a577516c
+Private snapshot SHA-256 (uncompressed): 685c0c40c48b798d222ff251cfe24de7b33b502420460e709038dacde3e6082e
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1549
+GET https://api.twitter.com/2/users/18989355/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-19T01:43:09.491Z to 2026-12-19T01:43:09.857Z, HTTP 200, SHA-256 42dfa85fbf5228a838d06f0cbfb5b06b32180a92ed5703d8245fc9b99085ddbc
+Page 2: 2026-12-19T01:43:09.864Z to 2026-12-19T01:43:10.174Z, HTTP 200, SHA-256 f60ee441d017d8a495da9b919920086deed9d35f684ff1e7e18b0787ccf45c64
+Private snapshot SHA-256 (uncompressed): e6d7ee54b8bb7f538398c84167e4e025f5ff5b7ae5602ff84ac9dcb2056b5f91
