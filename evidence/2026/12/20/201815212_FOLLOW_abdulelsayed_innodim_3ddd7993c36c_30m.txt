@@ -1,0 +1,30 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 201815212_FOLLOW_abdulelsayed_innodim_3ddd7993c36c.txt
+Original SHA-256: 01fcf2382d47dbd364f8f6130842fb6cf3bba3b8c3d51ae472b2873c17c905ab
+Change: FOLLOW @abdulelsayed (ID 35516339) -> @innodim (ID 56092688)
+Original observation (UTC): 2026-12-20T20:18:15.212Z
+Verified at (UTC): 2026-12-20T20:48:28.399Z
+Elapsed seconds: 1813
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: reactivated?
+Checked at (UTC): 2026-12-20T20:18:21.480Z
+Profile response SHA-256: ee9c79c021330256a6c8b4d9b11e131965e838e67c3fa4d9738a9f9ce0512b1d
+Latest visible post (UTC): 2025-04-19T22:08:59Z
+Post date derived from the most recent post ID returned by X.
+Possible reactivation only. No visible post in over 180 days does not establish reactivation.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 5902
+GET https://api.twitter.com/2/users/35516339/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2026-12-20T20:48:25.852Z to 2026-12-20T20:48:26.244Z, HTTP 200, SHA-256 ec18856220586f30f39344a656e573a0c1fb5a4c51e66b202d004818a0979b60
+Page 2: 2026-12-20T20:48:26.249Z to 2026-12-20T20:48:26.634Z, HTTP 200, SHA-256 08f6f99e4dc996df0ab0cc5f5b436cc9126711b15f1abbed2578ad02eb456a01
+Page 3: 2026-12-20T20:48:26.639Z to 2026-12-20T20:48:27.096Z, HTTP 200, SHA-256 fed887e37c8d06791c38346a05fcf93e3921d0ad336320e90ef9d46d7d2a95a2
+Page 4: 2026-12-20T20:48:27.101Z to 2026-12-20T20:48:27.500Z, HTTP 200, SHA-256 81b280964fe67587add58f5e5b1806433fcbdf1b71e3b9f3566652d514d12fa0
+Page 5: 2026-12-20T20:48:27.505Z to 2026-12-20T20:48:27.948Z, HTTP 200, SHA-256 f2ee4c1f66e0cbc26b38ee3b2615df1c07b274351207e019c5c12dcd3a54b7a6
+Page 6: 2026-12-20T20:48:27.952Z to 2026-12-20T20:48:28.399Z, HTTP 200, SHA-256 7e8725c311b5903d7d69fdf2ee2ff8c25bb02df38c5e116d44a1c37a95eabd48
+Private snapshot SHA-256 (uncompressed): 22f1d2b2fae0d64d539f4c54f62589c1041d7d8891b90e6a8c132b8e285878fd
