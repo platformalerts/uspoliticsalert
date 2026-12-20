@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 023753197_FOLLOW_fbidirectorkash_MELANIATRUMP_966db5ede9a3.txt
+Original SHA-256: 31a2165ba627a3bde5ee85db54303f2c5ed6e64d9303c513908fa710168c1d5b
+Change: FOLLOW @fbidirectorkash (ID 1892594777075417088) -> @MELANIATRUMP (ID 108471631)
+Original observation (UTC): 2026-12-20T02:37:53.197Z
+Verified at (UTC): 2026-12-20T03:07:56.123Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-20T02:38:03.435Z
+Profile response SHA-256: 5134af4e368818d77c1fa962dc2589c5d6d44e31dc5eeac55612cda31d86e513
+Latest visible post (UTC): 2026-12-19T18:55:07Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 325
+GET https://api.twitter.com/2/users/1892594777075417088/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-20T03:07:55.840Z to 2026-12-20T03:07:56.123Z, HTTP 200, SHA-256 0f40f4408c69d29dd30a4aea79d703a14dbce3a3f8f6b8afd4b971d57a027718
+Private snapshot SHA-256 (uncompressed): b69e295c58ebc649d50fea48a89416bad6d4bb23f41d784559df2fa80c5b8e0d
