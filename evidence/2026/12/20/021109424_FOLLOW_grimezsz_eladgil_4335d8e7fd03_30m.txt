@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 021109424_FOLLOW_grimezsz_eladgil_4335d8e7fd03.txt
+Original SHA-256: b1f562ad2179664bd21c087098103280f25332ab377544b201cafe871ab722b7
+Change: FOLLOW @grimezsz (ID 276540738) -> @eladgil (ID 6535212)
+Original observation (UTC): 2026-12-20T02:11:09.424Z
+Verified at (UTC): 2026-12-20T02:41:16.261Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-20T02:11:12.041Z
+Profile response SHA-256: 0b4e148b6394a310d341bb233592e656db0ed6eedc9779d72b4b021656d08f32
+Latest visible post (UTC): 2026-12-19T18:10:19Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 3864
+GET https://api.twitter.com/2/users/276540738/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-20T02:41:14.862Z to 2026-12-20T02:41:15.222Z, HTTP 200, SHA-256 1367a7c75600b571f897b557cedd2684756504af324f2bbee849c45ad1394c6b
+Page 2: 2026-12-20T02:41:15.226Z to 2026-12-20T02:41:15.584Z, HTTP 200, SHA-256 c2686bb36660d106290b941fb1f69223aa37b59298e485e00e86d4c083684985
+Page 3: 2026-12-20T02:41:15.596Z to 2026-12-20T02:41:15.916Z, HTTP 200, SHA-256 ea4274af7fe66d9f134efc49a555cf35a3688dce8ef509382eb5fdb3e7ad00dd
+Page 4: 2026-12-20T02:41:15.924Z to 2026-12-20T02:41:16.261Z, HTTP 200, SHA-256 1350623d3f8c3bed82004eaa025117b973e60b7b0b3fa8e402768ca2539f7ab0
+Private snapshot SHA-256 (uncompressed): eabcaf4723444a92fe102512588a4b778a02b88d80fc480a5c8d18803b5a6ed5
