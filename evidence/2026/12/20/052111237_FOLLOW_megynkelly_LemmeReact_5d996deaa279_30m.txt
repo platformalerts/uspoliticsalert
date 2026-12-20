@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 052111237_FOLLOW_megynkelly_LemmeReact_5d996deaa279.txt
+Original SHA-256: 000458aa199fb0e3bce3af59b3217fbfdadf90a3177fc7fe6d8318d65c8e4a7a
+Change: FOLLOW @megynkelly (ID 110445334) -> @LemmeReact (ID 1975370922115715072)
+Original observation (UTC): 2026-12-20T05:21:11.237Z
+Verified at (UTC): 2026-12-20T05:51:14.802Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-20T05:21:22.040Z
+Profile response SHA-256: 82c14ad85601f54f915419e8dc9c50740a321db8691e55a9d3f483937795f460
+Latest visible post (UTC): 2026-12-20T03:32:56Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4317
+GET https://api.twitter.com/2/users/110445334/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-20T05:51:12.970Z to 2026-12-20T05:51:13.371Z, HTTP 200, SHA-256 2b13882008978c16442f4d51bcee7bb4722722cb486de973413df8765fe370ab
+Page 2: 2026-12-20T05:51:13.374Z to 2026-12-20T05:51:13.836Z, HTTP 200, SHA-256 b6de82249763655ff5e9201f4b4e61ba33c93d918e515fac1241cf23cf0d5a39
+Page 3: 2026-12-20T05:51:13.840Z to 2026-12-20T05:51:14.144Z, HTTP 200, SHA-256 a02a83213500d621d5b008272fd267adadc6b051bf3249fca247f17ed71f9ed7
+Page 4: 2026-12-20T05:51:14.149Z to 2026-12-20T05:51:14.537Z, HTTP 200, SHA-256 8e9f032348b18670391a53fe564e5b96067edf0a2af7248a083566b38bd65037
+Page 5: 2026-12-20T05:51:14.540Z to 2026-12-20T05:51:14.802Z, HTTP 200, SHA-256 d163e1da1950a70aeaa088028a0b49abb3336748f7bebf9e39a0dc3f9b647d4b
+Private snapshot SHA-256 (uncompressed): c47e21a663f3fb48569900a5d5a576e5dbb0e81e5affd61a82d26c68528e7e7a
