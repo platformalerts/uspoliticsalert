@@ -1,0 +1,30 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 232721521_FOLLOW_acyn_Noah_Galloway_a9197625a830.txt
+Original SHA-256: 4903a997846af3112abe48cd4030c0fec60722cf38b4a22ce812f7e93d7c8db7
+Change: FOLLOW @acyn (ID 16635277) -> @Noah_Galloway (ID 22175800)
+Original observation (UTC): 2026-12-20T23:27:21.521Z
+Verified at (UTC): 2026-12-20T23:57:33.140Z
+Elapsed seconds: 1812
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: reactivated?
+Checked at (UTC): 2026-12-20T23:27:25.066Z
+Profile response SHA-256: 7b19ae5513e252a1cbc12c87d2918ca6c5a6746c0007246f0ec787c8583bae63
+Latest visible post (UTC): 2022-12-11T16:29:18Z
+Post date derived from the most recent post ID returned by X.
+Possible reactivation only. No visible post in over 180 days does not establish reactivation.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 5480
+GET https://api.twitter.com/2/users/16635277/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2026-12-20T23:57:30.916Z to 2026-12-20T23:57:31.300Z, HTTP 200, SHA-256 64f46670a1b5085781671d092cedb2c9079b0d3f9f39dce6f9eebcd4d4dc0da9
+Page 2: 2026-12-20T23:57:31.304Z to 2026-12-20T23:57:31.672Z, HTTP 200, SHA-256 ad0c017c95797dfec2928d4314721bb009bf99153ff0aa2a5b4ab273ae2cd953
+Page 3: 2026-12-20T23:57:31.675Z to 2026-12-20T23:57:32.081Z, HTTP 200, SHA-256 fc77c3e27f03a5863c24d9d4700d25e1bfc9fee7a4c169bf8f6ebe093b013ce7
+Page 4: 2026-12-20T23:57:32.083Z to 2026-12-20T23:57:32.489Z, HTTP 200, SHA-256 be0d76e16fb32555a846e62881456f014a39979b429eae18558bf9b2b9debcab
+Page 5: 2026-12-20T23:57:32.496Z to 2026-12-20T23:57:32.860Z, HTTP 200, SHA-256 d0c2822f2667f04245b43d80fc7b04afbdaee080170b63f580cdd9ec9f41773f
+Page 6: 2026-12-20T23:57:32.866Z to 2026-12-20T23:57:33.140Z, HTTP 200, SHA-256 8db1974b577dc3dbbad211298a572d2018ec5e71d8aa7a693f95f14bc4376f5e
+Private snapshot SHA-256 (uncompressed): 8b0928f84e2c329dfb892b2ce607ec8ce7380ba2acd6730ad6a4f7094c15de39
