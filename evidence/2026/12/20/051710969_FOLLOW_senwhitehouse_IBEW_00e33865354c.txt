@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 051710969_FOLLOW_senwhitehouse_IBEW_00e33865354c
+Change: FOLLOW (inferred from account IDs)
+Source: @senwhitehouse (ID 242555999) https://x.com/senwhitehouse
+Target: @IBEW (ID 18191927) https://x.com/IBEW
+X account fields (JSON extract): {"id":"18191927","name":"IBEW","username":"IBEW"}
+Observed at (UTC): 2026-12-20T05:17:10.969Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1980
+GET https://api.twitter.com/2/users/242555999/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-19T16:45:06.212Z to 2026-12-19T16:45:06.547Z, HTTP 200, SHA-256 f2e54be1a2a9b684e63f43d98b1289d90d4eba4a95af992cf059c641f8d1a137
+Page 2: 2026-12-19T16:45:06.552Z to 2026-12-19T16:45:07.004Z, HTTP 200, SHA-256 aab704cf479178119e1807a908a1b27b4ee5e5772c18095f782f212bb9911a20
+Private snapshot SHA-256 (uncompressed): f3bc36ccf63201d95ebe9370c654b3d186165980f3f5b6e6741c03290a6d5187
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1981
+GET https://api.twitter.com/2/users/242555999/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-20T05:17:10.164Z to 2026-12-20T05:17:10.590Z, HTTP 200, SHA-256 910ca42b456563ec743c2684e50ef851adaaa2de354f7241f68e1034e94c7dbe
+Page 2: 2026-12-20T05:17:10.596Z to 2026-12-20T05:17:10.969Z, HTTP 200, SHA-256 a9d7528f59e42dbd2c7015df64599c4ebe1c5221196b34e1f8ced2a53fc0b417
+Private snapshot SHA-256 (uncompressed): 60ff8696eafe8a60dd0a1c9d250756931185af6edf1b5e5a4bb05dbae5bba7be
