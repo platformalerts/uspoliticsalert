@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 100723934_FOLLOW_tulsigabbard_w_terrence_decd13f6c1ea.txt
+Original SHA-256: 69cfd5c1d30b9024a5ee4cc2178a8b09fd04725b184a6416cf0effe025689012
+Change: FOLLOW @tulsigabbard (ID 26637348) -> @w_terrence (ID 47293791)
+Original observation (UTC): 2026-12-20T10:07:23.934Z
+Verified at (UTC): 2026-12-20T10:37:34.459Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-20T10:07:33.777Z
+Profile response SHA-256: d1f2966871f0bbc250cd0eb10fb4bbd1b4a909bafa1199b9c7cded986a9792f9
+Latest visible post (UTC): 2026-12-15T16:11:03Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1221
+GET https://api.twitter.com/2/users/26637348/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-20T10:37:33.850Z to 2026-12-20T10:37:34.200Z, HTTP 200, SHA-256 f3b0a014d805fcf37641dee83b4aab47753ef523ae0a4ade9fe37a2eccc281a1
+Page 2: 2026-12-20T10:37:34.203Z to 2026-12-20T10:37:34.459Z, HTTP 200, SHA-256 cd9c6cdb105357326f576abf78486bd53aca28437c10d3a7f5bfdb83f3556ce3
+Private snapshot SHA-256 (uncompressed): 500606cbf2d51c97fe4617048d900e9620e9f269c1fdee0b564eda248390360b
