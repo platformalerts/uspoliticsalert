@@ -1,0 +1,29 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 193137160_UNFOLLOW_nickiminaj_OnikaArchivess_59fae6afed93.txt
+Original SHA-256: 1064ee0da5966df07ef031845fc0fb4f2dbcad18d07abca1f0ab0fef886dad91
+Change: UNFOLLOW @nickiminaj (ID 35787166) -> @OnikaArchivess (ID 1377978105625739271)
+Original observation (UTC): 2026-12-20T19:31:37.160Z
+Verified at (UTC): 2026-12-20T20:01:46.732Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-20T19:31:39.841Z
+Profile response SHA-256: e59bab9f5c59ef6a63f80eb061f5e4fccc05fd2a9ab72b5e6ab9738a3a806684
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 6909
+GET https://api.twitter.com/2/users/35787166/following?max_results=1000
+Pages: 7 (no further token)
+Page 1: 2026-12-20T20:01:43.847Z to 2026-12-20T20:01:44.225Z, HTTP 200, SHA-256 6615ba0c397630603bda598bd783a56d7160c83b8e700a1557f59e9c77658c1c
+Page 2: 2026-12-20T20:01:44.229Z to 2026-12-20T20:01:44.765Z, HTTP 200, SHA-256 c648a13ba47ce58daf1c23c09a2b43c61ef36c5161a361e11f421fe0c6fb8f13
+Page 3: 2026-12-20T20:01:44.772Z to 2026-12-20T20:01:45.119Z, HTTP 200, SHA-256 ae4ab07dc1fb735cd5e7af724fcf3e6cba1ed937204d769d445c2974f78c29e5
+Page 4: 2026-12-20T20:01:45.131Z to 2026-12-20T20:01:45.507Z, HTTP 200, SHA-256 100a3e4128e5b01513e4bf1c7c5806ef4b013809bca5974d120b0909679e0494
+Page 5: 2026-12-20T20:01:45.523Z to 2026-12-20T20:01:45.978Z, HTTP 200, SHA-256 566659ebea986635c3186e0fe9c49780b26a5dcac2ecabfb558ecfad12f2e7ca
+Page 6: 2026-12-20T20:01:45.980Z to 2026-12-20T20:01:46.348Z, HTTP 200, SHA-256 9644cef904229dd72c01e2400baa16858894339b6386db0f773b0221061e8c23
+Page 7: 2026-12-20T20:01:46.350Z to 2026-12-20T20:01:46.732Z, HTTP 200, SHA-256 74b99ff9e93b2d5b7d8fd11fedff9084832be21ad52cb8089aea22d309538c1b
+Private snapshot SHA-256 (uncompressed): a43538062cdb3a972b0957e8140b0b860da314aa7f9c956bc525662d93720e6d
