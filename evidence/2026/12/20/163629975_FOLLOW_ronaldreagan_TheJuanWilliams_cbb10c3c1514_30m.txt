@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 163629975_FOLLOW_ronaldreagan_TheJuanWilliams_cbb10c3c1514.txt
+Original SHA-256: 7e3c168f3bb17e018da138ceef64d88d8fdad25843a67924fa67b33a0fad2213
+Change: FOLLOW @ronaldreagan (ID 26548841) -> @TheJuanWilliams (ID 228747444)
+Original observation (UTC): 2026-12-20T16:36:29.975Z
+Verified at (UTC): 2026-12-20T17:06:43.208Z
+Elapsed seconds: 1814
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-20T16:36:34.476Z
+Profile response SHA-256: a88fd23f3589be5118d4e44739d873b13bd14b00240c5a5ae60a5de753f19ef7
+Latest visible post (UTC): 2026-12-19T21:11:41Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4669
+GET https://api.twitter.com/2/users/26548841/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-20T17:06:40.886Z to 2026-12-20T17:06:41.259Z, HTTP 200, SHA-256 e4441ed107adf873bb21443e66bb1567b1a79409c1f151f3194657bf0802081b
+Page 2: 2026-12-20T17:06:41.262Z to 2026-12-20T17:06:41.978Z, HTTP 200, SHA-256 ea8524db79b60b3583a8de5840ca2a18696ef9e9685d3d105ea862b85eacc098
+Page 3: 2026-12-20T17:06:41.984Z to 2026-12-20T17:06:42.423Z, HTTP 200, SHA-256 5a9295f8117bf6e9a89de3729651aa998c7391f8269786547c193d2268919b1f
+Page 4: 2026-12-20T17:06:42.430Z to 2026-12-20T17:06:42.872Z, HTTP 200, SHA-256 845728363a02e2c87ff39f8c2b7074c56773ba088b53ed7ed76433134ff7d96e
+Page 5: 2026-12-20T17:06:42.877Z to 2026-12-20T17:06:43.208Z, HTTP 200, SHA-256 e6b19ec9bac04dcb14593a5ba602a4a295ffa1a35f7c9a9249c85ebb4f843e07
+Private snapshot SHA-256 (uncompressed): 2cd78e742ac8056d98b0dc4d6670f67ff9ae05eb37fa8f88d5b12d438f4eacc9
