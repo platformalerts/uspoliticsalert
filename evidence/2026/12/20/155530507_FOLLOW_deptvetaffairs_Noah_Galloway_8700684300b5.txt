@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 155530507_FOLLOW_deptvetaffairs_Noah_Galloway_8700684300b5
+Change: FOLLOW (inferred from account IDs)
+Source: @deptvetaffairs (ID 78408666) https://x.com/deptvetaffairs
+Target: @Noah_Galloway (ID 22175800) https://x.com/Noah_Galloway
+X account fields (JSON extract): {"id":"22175800","name":"Noah Galloway","username":"Noah_Galloway"}
+Observed at (UTC): 2026-12-20T15:55:30.507Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 660
+GET https://api.twitter.com/2/users/78408666/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-20T13:11:04.295Z to 2026-12-20T13:11:04.605Z, HTTP 200, SHA-256 5a13433c9249e87ce2131c58afd65da1f67c84fb86918027b19a13f5a9a9929f
+Private snapshot SHA-256 (uncompressed): 59ff281ebb782b3109628f62fed6018c2e78bd8ead005bafca43be390798a15b
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 661
+GET https://api.twitter.com/2/users/78408666/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-20T15:55:28.946Z to 2026-12-20T15:55:30.507Z, HTTP 200, SHA-256 592198cba3e57006e568427e132c288ed81d064d0a5258b34dbdb9b00150b75f
+Private snapshot SHA-256 (uncompressed): ad173c9038ac8abb0238b61d612e4363b8424b2b1d006a79fb20ef7f6be080d1
