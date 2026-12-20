@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 195212743_UNFOLLOW_jacobkschneider_PissSink_c011ed431bc9.txt
+Original SHA-256: a01c321a143106f5a150ff3a3412adf6de5b49ef144297786111c5d85e76e719
+Change: UNFOLLOW @jacobkschneider (ID 18501983) -> @PissSink (ID 2162023106)
+Original observation (UTC): 2026-12-20T19:52:12.743Z
+Verified at (UTC): 2026-12-20T20:22:19.643Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-20T19:52:23.047Z
+Profile response SHA-256: dd3d1f6039812c816b10b4ef6c9388d63e951508bf9acc4393bc70433001d77e
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 4063
+GET https://api.twitter.com/2/users/18501983/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-20T20:22:17.882Z to 2026-12-20T20:22:18.201Z, HTTP 200, SHA-256 185e7ea264dee3bdeffb4f1bc7da28c9256317c04b512ebf2c3d79674a5f09f6
+Page 2: 2026-12-20T20:22:18.205Z to 2026-12-20T20:22:18.568Z, HTTP 200, SHA-256 56432afcbbf2e18383d86a96512e9dbbebe088bd3d188d98febd067fb739782b
+Page 3: 2026-12-20T20:22:18.573Z to 2026-12-20T20:22:18.974Z, HTTP 200, SHA-256 13d68eb5371d73dfdb78802be5611583e6367efc2b424b28726a797a88ac55c4
+Page 4: 2026-12-20T20:22:18.984Z to 2026-12-20T20:22:19.387Z, HTTP 200, SHA-256 6be9bf3674be23f0045cb2288d5659ad0256ccdbd0863f2e4eba0bdf9d6e71fd
+Page 5: 2026-12-20T20:22:19.393Z to 2026-12-20T20:22:19.643Z, HTTP 200, SHA-256 feb400fb72675b631b7c1b499fee527d81a0167df3f0723a2d785ab7e1bc85c3
+Private snapshot SHA-256 (uncompressed): ba6add88610654f23eff203ae5f3767a667f5e6234f2c64d3f393c6959c0c26a
