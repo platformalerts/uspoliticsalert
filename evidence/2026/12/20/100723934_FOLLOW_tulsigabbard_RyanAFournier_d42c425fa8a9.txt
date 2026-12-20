@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 100723934_FOLLOW_tulsigabbard_RyanAFournier_d42c425fa8a9
+Change: FOLLOW (inferred from account IDs)
+Source: @tulsigabbard (ID 26637348) https://x.com/tulsigabbard
+Target: @RyanAFournier (ID 166751745) https://x.com/RyanAFournier
+X account fields (JSON extract): {"id":"166751745","name":"Ryan Fournier","username":"RyanAFournier"}
+Observed at (UTC): 2026-12-20T10:07:23.934Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1219
+GET https://api.twitter.com/2/users/26637348/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-19T19:02:23.872Z to 2026-12-19T19:02:24.260Z, HTTP 200, SHA-256 0367c8d41e092ff3816b577dc5aee8af3624f026f0452aeece62790fd744ac7b
+Page 2: 2026-12-19T19:02:24.264Z to 2026-12-19T19:02:24.525Z, HTTP 200, SHA-256 b79839e66866a3553dbe8df23721bc069d968a2e9763766f8d48581654879ca0
+Private snapshot SHA-256 (uncompressed): d336e5a7191f5d630d93447c77fd43069a585ced2aa3208bbf648d09e71ecdfe
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1221
+GET https://api.twitter.com/2/users/26637348/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-20T10:07:23.251Z to 2026-12-20T10:07:23.678Z, HTTP 200, SHA-256 f3b0a014d805fcf37641dee83b4aab47753ef523ae0a4ade9fe37a2eccc281a1
+Page 2: 2026-12-20T10:07:23.683Z to 2026-12-20T10:07:23.934Z, HTTP 200, SHA-256 cd9c6cdb105357326f576abf78486bd53aca28437c10d3a7f5bfdb83f3556ce3
+Private snapshot SHA-256 (uncompressed): 3a6f284e6a7591f593389d83b698e6a39ce24698b3588e387893230ab28f240c
