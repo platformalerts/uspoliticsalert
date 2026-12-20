@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 202913393_UNFOLLOW_sarahemcbride_UtdSesko01_0f422dce8e79.txt
+Original SHA-256: 912b7ef8511eda309f7176e312b823c7b105dea6244b4faa9ff48820f0aa2d75
+Change: UNFOLLOW @sarahemcbride (ID 272191896) -> @UtdSesko01 (ID 1289658377287733249)
+Original observation (UTC): 2026-12-20T20:29:13.393Z
+Verified at (UTC): 2026-12-20T20:59:17.454Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-20T20:29:18.151Z
+Profile response SHA-256: d82bfd87b8a58703110ce58b7b60906d85cb91c7d117c3f3cbcbdc1d5b3ce604
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 3917
+GET https://api.twitter.com/2/users/272191896/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-20T20:59:15.858Z to 2026-12-20T20:59:16.234Z, HTTP 200, SHA-256 45bc8833eb235d4eef11cdb76a0d32ffd10e082aa2ff83160d28e69383038f29
+Page 2: 2026-12-20T20:59:16.239Z to 2026-12-20T20:59:16.684Z, HTTP 200, SHA-256 39950856c047bf7d3d7b41c7db361a7a546e22b05ef65523eec47e21f6a4888f
+Page 3: 2026-12-20T20:59:16.687Z to 2026-12-20T20:59:17.073Z, HTTP 200, SHA-256 62106d97dd7358747b0475188c1e54383e6ee68980e1381876da6a5776c8a611
+Page 4: 2026-12-20T20:59:17.077Z to 2026-12-20T20:59:17.454Z, HTTP 200, SHA-256 701d957a7e8424c030ed9ceb9ced327f92a7b1f52bda1269a34c5417321ac544
+Private snapshot SHA-256 (uncompressed): a899347bd1c5aca36ae17d93a6e4f39ef79851d260afbc7fd8cff69f93f17d62
