@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 155530507_FOLLOW_deptvetaffairs_Noah_Galloway_8700684300b5.txt
+Original SHA-256: f8814a3dad4b36c4b93232af831082848886e7c519c2f16548769cd4a57e2334
+Change: FOLLOW @deptvetaffairs (ID 78408666) -> @Noah_Galloway (ID 22175800)
+Original observation (UTC): 2026-12-20T15:55:30.507Z
+Verified at (UTC): 2026-12-20T16:25:35.199Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: reactivated?
+Checked at (UTC): 2026-12-20T15:55:41.069Z
+Profile response SHA-256: 7b19ae5513e252a1cbc12c87d2918ca6c5a6746c0007246f0ec787c8583bae63
+Latest visible post (UTC): 2022-12-11T16:29:18Z
+Post date derived from the most recent post ID returned by X.
+Possible reactivation only. No visible post in over 180 days does not establish reactivation.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 661
+GET https://api.twitter.com/2/users/78408666/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-20T16:25:34.853Z to 2026-12-20T16:25:35.199Z, HTTP 200, SHA-256 592198cba3e57006e568427e132c288ed81d064d0a5258b34dbdb9b00150b75f
+Private snapshot SHA-256 (uncompressed): a0ecfeff3dfbf4c7e5574321a8141b058b0b2088874d8b9d04aaaf82014de707
