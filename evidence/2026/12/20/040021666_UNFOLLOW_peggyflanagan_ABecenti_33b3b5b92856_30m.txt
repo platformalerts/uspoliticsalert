@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 040021666_UNFOLLOW_peggyflanagan_ABecenti_33b3b5b92856.txt
+Original SHA-256: aee4f4ea7209f42d2ad77daad1255770ea80168635a6caa410ec7b26de10604e
+Change: UNFOLLOW @peggyflanagan (ID 15059667) -> @ABecenti (ID 3239191982)
+Original observation (UTC): 2026-12-20T04:00:21.666Z
+Verified at (UTC): 2026-12-20T04:30:32.326Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-20T04:00:32.206Z
+Profile response SHA-256: 90b2e057530abfebc8ed43ce13a3e11777cd45f94634b15f62cb35f1cd0fd3bc
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 3991
+GET https://api.twitter.com/2/users/15059667/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-20T04:30:30.856Z to 2026-12-20T04:30:31.207Z, HTTP 200, SHA-256 3ef45d331a900393e4a6e998d7131014c01690c18f580b514e2109a0e1a51ff9
+Page 2: 2026-12-20T04:30:31.210Z to 2026-12-20T04:30:31.580Z, HTTP 200, SHA-256 5c3e87c24b7ae11b7bcc43c09aee5c6250888aebd718a2aec66675d6ab9c60f1
+Page 3: 2026-12-20T04:30:31.585Z to 2026-12-20T04:30:31.985Z, HTTP 200, SHA-256 a269e5d741fbc89a515bf5dda1f6083c83b6dbb878b8db0291684eb657bc3143
+Page 4: 2026-12-20T04:30:31.989Z to 2026-12-20T04:30:32.326Z, HTTP 200, SHA-256 57ecde250a36bcdd77b00e1c35bc9d413c8cb6c9d14dfe853b736e39487e7255
+Private snapshot SHA-256 (uncompressed): ee5a4fc1f784c15cc72bfdd0ebac40800cdc506a4c2d1f2511a60a0a826559f0
