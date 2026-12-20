@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 160812632_FOLLOW_grimezsz_HumanHarlan_418fd16e399e.txt
+Original SHA-256: aa339c9afff4a45412fe45c85ac3726de3af48ed81a92db4b4221ebb164fbb50
+Change: FOLLOW @grimezsz (ID 276540738) -> @HumanHarlan (ID 2812348892)
+Original observation (UTC): 2026-12-20T16:08:12.632Z
+Verified at (UTC): 2026-12-20T16:38:24.347Z
+Elapsed seconds: 1812
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-20T16:08:18.783Z
+Profile response SHA-256: 9051b7143f6449a560ec3678b4dbf20a52b5b5e45eae31ab14d5993e56aea482
+Latest visible post (UTC): 2026-12-20T16:05:10Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 3864
+GET https://api.twitter.com/2/users/276540738/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-20T16:38:22.880Z to 2026-12-20T16:38:23.220Z, HTTP 200, SHA-256 a5c3dd3a66f07459399dc51331fbe441c16c3cb9afe536526b19f38d995e3918
+Page 2: 2026-12-20T16:38:23.223Z to 2026-12-20T16:38:23.619Z, HTTP 200, SHA-256 47c2139060b0cfe00858dde3e0613a9d60a5808dba36a43e46e2e68e4752c957
+Page 3: 2026-12-20T16:38:23.632Z to 2026-12-20T16:38:23.998Z, HTTP 200, SHA-256 7ce0d569f79eae737612f09e6bc212a908c0840820990ca29e985bb86bc7d9b8
+Page 4: 2026-12-20T16:38:24.007Z to 2026-12-20T16:38:24.347Z, HTTP 200, SHA-256 1350623d3f8c3bed82004eaa025117b973e60b7b0b3fa8e402768ca2539f7ab0
+Private snapshot SHA-256 (uncompressed): ab9953ac8b2af2c4070f4b99a277652d41eadce97c10593b3c4b83427d04b8f8
