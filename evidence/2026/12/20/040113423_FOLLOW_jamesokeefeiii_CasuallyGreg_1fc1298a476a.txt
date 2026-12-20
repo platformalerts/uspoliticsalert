@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 040113423_FOLLOW_jamesokeefeiii_CasuallyGreg_1fc1298a476a
+Change: FOLLOW (inferred from account IDs)
+Source: @jamesokeefeiii (ID 16989178) https://x.com/jamesokeefeiii
+Target: @CasuallyGreg (ID 1344104506489856000) https://x.com/CasuallyGreg
+X account fields (JSON extract): {"id":"1344104506489856000","name":"𝐆𝐫𝐞𝐠","username":"CasuallyGreg"}
+Observed at (UTC): 2026-12-20T04:01:13.423Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2539
+GET https://api.twitter.com/2/users/16989178/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-20T01:43:15.559Z to 2026-12-20T01:43:15.960Z, HTTP 200, SHA-256 deca2a711f2a946917132dae5a0525b2d845ba29ed57d76568b8e1d13830f6e1
+Page 2: 2026-12-20T01:43:15.966Z to 2026-12-20T01:43:16.357Z, HTTP 200, SHA-256 0368fcb5d051cc8ca9630e56c525f1d533cce72a2fa1bc1cadc1d3da683255f0
+Page 3: 2026-12-20T01:43:16.360Z to 2026-12-20T01:43:16.657Z, HTTP 200, SHA-256 24c08a58f24693eedc5d41d12f9dc7e9bf738dd9c70372c79d0db7b3e00da7da
+Private snapshot SHA-256 (uncompressed): 1d3a8a8ca968daca0cf0a1134c24b2961c6029077b355c8b2789948b8d32c433
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2540
+GET https://api.twitter.com/2/users/16989178/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-20T04:01:12.153Z to 2026-12-20T04:01:12.547Z, HTTP 200, SHA-256 5569663a58fb57c44757163dbec6e349cfcbe8e543f715357c444c10332ae5de
+Page 2: 2026-12-20T04:01:12.552Z to 2026-12-20T04:01:13.087Z, HTTP 200, SHA-256 1025afa00bcd57ce90c5bed46cafeb94e5d2cccc698f269d81f7b7ef3ffd63ed
+Page 3: 2026-12-20T04:01:13.093Z to 2026-12-20T04:01:13.423Z, HTTP 200, SHA-256 17494994c7977a6f74a937143405dc473f2540198350feeb824eb2c32f1c37b5
+Private snapshot SHA-256 (uncompressed): 988f922481d4337f09cdb1ec249f0321545d7761db0e8b1bf9e1ad545f8b6922
