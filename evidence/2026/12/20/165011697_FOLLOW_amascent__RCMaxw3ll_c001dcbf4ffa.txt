@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 165011697_FOLLOW_amascent__RCMaxw3ll_c001dcbf4ffa
+Change: FOLLOW (inferred from account IDs)
+Source: @amascent_ (ID 2093121681237708800) https://x.com/amascent_
+Target: @RCMaxw3ll (ID 1081117524) https://x.com/RCMaxw3ll
+X account fields (JSON extract): {"id":"1081117524","name":"R.C. Maxwell 🇺🇸","username":"RCMaxw3ll"}
+Observed at (UTC): 2026-12-20T16:50:11.697Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 19
+GET https://api.twitter.com/2/users/2093121681237708800/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T10:00:14.716Z to 2026-12-18T10:00:14.965Z, HTTP 200, SHA-256 2c2b8abcc6d0804cdae5267173f6b26026449b0bc6e07a2306b0dee0585f8b2b
+Private snapshot SHA-256 (uncompressed): 1857e4e61646dbbc32e6205696aad285379b47b5d9b4ff857129a39b6a15f058
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 20
+GET https://api.twitter.com/2/users/2093121681237708800/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-20T16:50:11.452Z to 2026-12-20T16:50:11.697Z, HTTP 200, SHA-256 f2e8005f2ea88a51f3b850dd26afbadfdce3eff818bbbf9609f17828f7d99bb3
+Private snapshot SHA-256 (uncompressed): 34a92021ffc585d646b759157606ba073271f4b40c1974d57896f0f11b188edc
