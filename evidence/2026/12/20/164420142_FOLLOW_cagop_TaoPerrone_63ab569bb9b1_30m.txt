@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 164420142_FOLLOW_cagop_TaoPerrone_63ab569bb9b1.txt
+Original SHA-256: 18751f4e07db0a9818eb09e0d767f716bfb15bda590cac1d84232f687b637b1c
+Change: FOLLOW @cagop (ID 15966258) -> @TaoPerrone (ID 28676291)
+Original observation (UTC): 2026-12-20T16:44:20.142Z
+Verified at (UTC): 2026-12-20T17:14:22.358Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: reactivated?
+Checked at (UTC): 2026-12-20T16:44:28.627Z
+Profile response SHA-256: 6726948f1cd0d884e6681dc98c3ac05d3baafb953a1350246ef8cc8af7bb44a9
+Latest visible post (UTC): 2022-01-08T02:14:33Z
+Post date derived from the most recent post ID returned by X.
+Possible reactivation only. No visible post in over 180 days does not establish reactivation.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2699
+GET https://api.twitter.com/2/users/15966258/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-20T17:14:21.035Z to 2026-12-20T17:14:21.435Z, HTTP 200, SHA-256 a9b99ebb09e4a52c30c6f305b23940772c773fddbb69cf070401a5cfe2740c05
+Page 2: 2026-12-20T17:14:21.443Z to 2026-12-20T17:14:22.031Z, HTTP 200, SHA-256 d2acf9bf58814afb6d7f89d1e46a57e941eb4aa58bc0bc7ff2294a8216bc0b50
+Page 3: 2026-12-20T17:14:22.037Z to 2026-12-20T17:14:22.358Z, HTTP 200, SHA-256 454ad05e1171199b1f8938f291061a8cb2738f321e7e1e39254f8b4fc0ddf543
+Private snapshot SHA-256 (uncompressed): 6ea1deaaa272582bc3dba7c11874768a6e663a0abec23311bcf6c10d9a124cbb
