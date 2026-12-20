@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 160121604_FOLLOW_scaramucci_MrJimmyStewart_bf42b167ff04.txt
+Original SHA-256: 74c090c70446f457314f60eafdc54d2470e9fb45a3b58149e565a680aaa8c8a3
+Change: FOLLOW @scaramucci (ID 24578794) -> @MrJimmyStewart (ID 1022121022974296065)
+Original observation (UTC): 2026-12-20T16:01:21.604Z
+Verified at (UTC): 2026-12-20T16:31:32.897Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-20T16:01:28.028Z
+Profile response SHA-256: 8d04605bc3b8ceacfc5435fe96e5ac27a7d1470f22047151e389a0dcbf3c69f2
+Latest visible post (UTC): 2026-12-20T14:36:56Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4190
+GET https://api.twitter.com/2/users/24578794/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-20T16:31:29.848Z to 2026-12-20T16:31:31.384Z, HTTP 200, SHA-256 5bd20a58b5dad5a47fb14b25e506836ce44421e25bdc091a24b6b0069043589c
+Page 2: 2026-12-20T16:31:31.386Z to 2026-12-20T16:31:31.820Z, HTTP 200, SHA-256 57f344f63dfe215cecee0ae493b6ffd03d936a685fe38db66cf302b3f38fed5a
+Page 3: 2026-12-20T16:31:31.823Z to 2026-12-20T16:31:32.198Z, HTTP 200, SHA-256 281816016038ffd2a316c4f09f98a5171d27df7050297623714c859bb5689fa9
+Page 4: 2026-12-20T16:31:32.204Z to 2026-12-20T16:31:32.616Z, HTTP 200, SHA-256 5b1b1ece1fc30e86a07190a34ce6a96d213455b7241e425f4f2abbe4c894fb7c
+Page 5: 2026-12-20T16:31:32.618Z to 2026-12-20T16:31:32.897Z, HTTP 200, SHA-256 f298266f18329f8d5d434e71399765afccb16b6f075a827e863fd30691101b7d
+Private snapshot SHA-256 (uncompressed): d82f9c3bf8440126c2fa775b0b74b043137846f8e60c57b92636810b822d30ee
