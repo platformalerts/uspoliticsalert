@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 165011697_FOLLOW_amascent__RCMaxw3ll_c001dcbf4ffa.txt
+Original SHA-256: de7cd9811228cb19985d531bc72c47cb7c49a5494130d42d2c9b304d32844a9f
+Change: FOLLOW @amascent_ (ID 2093121681237708800) -> @RCMaxw3ll (ID 1081117524)
+Original observation (UTC): 2026-12-20T16:50:11.697Z
+Verified at (UTC): 2026-12-20T17:20:20.039Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-20T16:50:17.074Z
+Profile response SHA-256: 72691b6b7ca5be7ba6572af19b8cbe0ca462b33dad75c07eca0005abdf260445
+Latest visible post (UTC): 2026-12-20T16:45:37Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 20
+GET https://api.twitter.com/2/users/2093121681237708800/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-20T17:20:19.835Z to 2026-12-20T17:20:20.039Z, HTTP 200, SHA-256 f2e8005f2ea88a51f3b850dd26afbadfdce3eff818bbbf9609f17828f7d99bb3
+Private snapshot SHA-256 (uncompressed): b7cfbbe019f8469a44ce88c11e3c465c81f80ddbc08209ff2be5bb991eae2a8c
