@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 003757047_FOLLOW_hawleymo_alexanderbolton_6c88c9ca7608.txt
+Original SHA-256: b2443f9301988899082471364f3d710b90f9554343de53edd2b1d1c802ac432d
+Change: FOLLOW @hawleymo (ID 2352629311) -> @alexanderbolton (ID 108985543)
+Original observation (UTC): 2026-12-20T00:37:57.047Z
+Verified at (UTC): 2026-12-20T01:08:03.523Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-20T00:38:04.244Z
+Profile response SHA-256: f9011e618e67e4887d32f987c3697dfd528b758e42f1f7a0da29de381b0289a4
+Latest visible post (UTC): 2026-12-19T20:17:08Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 951
+GET https://api.twitter.com/2/users/2352629311/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-20T01:08:03.151Z to 2026-12-20T01:08:03.523Z, HTTP 200, SHA-256 62a11762b32f7d7d85a3b44482d0aa346ca214ba82d4046378a1e8be798d1246
+Private snapshot SHA-256 (uncompressed): 4b67fa5d976f9a9e01ccda78c6c58d11f9e271c085d251fdc7f0c354992fb8c7
