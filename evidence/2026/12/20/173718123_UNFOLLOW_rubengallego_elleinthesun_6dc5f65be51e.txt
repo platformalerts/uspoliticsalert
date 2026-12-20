@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 173718123_UNFOLLOW_rubengallego_elleinthesun_6dc5f65be51e
+Change: UNFOLLOW (inferred from account IDs)
+Source: @rubengallego (ID 49217025) https://x.com/rubengallego
+Target: @elleinthesun (ID 948831396) https://x.com/elleinthesun
+X account fields (JSON extract): {"id":"948831396","name":"Emily","username":"elleinthesun"}
+Observed at (UTC): 2026-12-20T17:37:18.123Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2778
+GET https://api.twitter.com/2/users/49217025/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-20T15:32:09.570Z to 2026-12-20T15:32:09.951Z, HTTP 200, SHA-256 70d4cc9cb3a760f156646b602683b5d754d359bccde8c8d5606f23919772a7c5
+Page 2: 2026-12-20T15:32:09.956Z to 2026-12-20T15:32:10.312Z, HTTP 200, SHA-256 90e40251187889ceb4cd163eab949e9d4d9adc996e64addd279718c476443d4c
+Page 3: 2026-12-20T15:32:10.321Z to 2026-12-20T15:32:10.698Z, HTTP 200, SHA-256 312e22ae3ab494c76d1213b2e72e83ac3de6d3d0507e407349748167ce92c006
+Private snapshot SHA-256 (uncompressed): d5237e34ab038a8f74c2680094d51a475ccc4d7478bc9c8fde55a6e34dede92f
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2777
+GET https://api.twitter.com/2/users/49217025/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-20T17:37:16.866Z to 2026-12-20T17:37:17.295Z, HTTP 200, SHA-256 e32b9000427419aa0b1ac89fd6c229384fafacaa06cc8ef5714db06aebaccccf
+Page 2: 2026-12-20T17:37:17.297Z to 2026-12-20T17:37:17.740Z, HTTP 200, SHA-256 00c20eb242e29d3e6b0cf256c3ecf1ff49c737247a2a13902530248eb63ddeaf
+Page 3: 2026-12-20T17:37:17.743Z to 2026-12-20T17:37:18.123Z, HTTP 200, SHA-256 7c3769f595c197464151b5e4aecbf0199be4bc0d82bcdca37f85adb3c7abad8f
+Private snapshot SHA-256 (uncompressed): ddfe5a2e4a2a0f0774c7a24e2fa8a6bbd9aaf56b772e4f39f4fc56b4c171e585
