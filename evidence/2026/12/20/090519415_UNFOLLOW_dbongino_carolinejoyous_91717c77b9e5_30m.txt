@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 090519415_UNFOLLOW_dbongino_carolinejoyous_91717c77b9e5.txt
+Original SHA-256: 86cc213ad28841c4a5c8620843a0692013b2ddf2346c1817c1b69fc40fccd091
+Change: UNFOLLOW @dbongino (ID 232901331) -> @carolinejoyous (ID 1644586778781679617)
+Original observation (UTC): 2026-12-20T09:05:19.415Z
+Verified at (UTC): 2026-12-20T09:35:22.096Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-20T09:05:21.045Z
+Profile response SHA-256: 71672beb75b79c1ccab0b469aeb007433356be5198c5c53736854d9c7acd1c4e
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2752
+GET https://api.twitter.com/2/users/232901331/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-20T09:35:20.849Z to 2026-12-20T09:35:21.322Z, HTTP 200, SHA-256 a260284ace3ec0fdeae1042e592277c94c67ad78547e7075498149ddfea8784b
+Page 2: 2026-12-20T09:35:21.325Z to 2026-12-20T09:35:21.749Z, HTTP 200, SHA-256 10590f7dfed6a757f6cf6b1ce9f4d701c66728ed5b1d38217af3f738047bcd0a
+Page 3: 2026-12-20T09:35:21.753Z to 2026-12-20T09:35:22.096Z, HTTP 200, SHA-256 088dbc9dae543884b173b2b83e6d97e0b742334b8e57071508f4f393b3e37f02
+Private snapshot SHA-256 (uncompressed): 99496170f658fc2f9116bf19fc6924a461c38faf950e832acc5ee5ef4025c1f1
