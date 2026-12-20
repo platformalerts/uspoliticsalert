@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 071824442_UNFOLLOW_abdulelsayed_ABecenti_102f4c356e63.txt
+Original SHA-256: e0d7541ddae6edf615624a539eb67cf83a6a9908a50172c249030dedc47f1eb3
+Change: UNFOLLOW @abdulelsayed (ID 35516339) -> @ABecenti (ID 3239191982)
+Original observation (UTC): 2026-12-20T07:18:24.442Z
+Verified at (UTC): 2026-12-20T07:48:33.513Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-20T07:18:30.049Z
+Profile response SHA-256: 90b2e057530abfebc8ed43ce13a3e11777cd45f94634b15f62cb35f1cd0fd3bc
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 5901
+GET https://api.twitter.com/2/users/35516339/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2026-12-20T07:48:31.140Z to 2026-12-20T07:48:31.541Z, HTTP 200, SHA-256 5e096df81e2d3566d6e298888c47f25546bef2b34dd6bd92fe6dc7c373a02a48
+Page 2: 2026-12-20T07:48:31.545Z to 2026-12-20T07:48:31.955Z, HTTP 200, SHA-256 48d4e3a0b388f4f0f6621a9a981801717bc9304770d80b29d2367da32f65869e
+Page 3: 2026-12-20T07:48:31.957Z to 2026-12-20T07:48:32.303Z, HTTP 200, SHA-256 3f8ab0eedc955798173095767d23c5c5ea13506b7217602852ec6a32534d2846
+Page 4: 2026-12-20T07:48:32.308Z to 2026-12-20T07:48:32.655Z, HTTP 200, SHA-256 5d7b562c53a736aea36e0a2e135774a328b6d42e0d170fdd15c2ba26c453abb1
+Page 5: 2026-12-20T07:48:32.660Z to 2026-12-20T07:48:33.069Z, HTTP 200, SHA-256 4906a7d8e55f50be713247e349c8141f7b75b1f51973571ba117ea9e5c78be17
+Page 6: 2026-12-20T07:48:33.074Z to 2026-12-20T07:48:33.513Z, HTTP 200, SHA-256 e2254641645f2a309cf70066127e6820a099289555ebcaa86af19f7ef8a35dbe
+Private snapshot SHA-256 (uncompressed): c83ebb1aad46131aeeab12338964d6e6485368b7a2f00c3ad54e3580959db5b9
