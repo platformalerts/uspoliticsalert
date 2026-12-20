@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 202205805_FOLLOW_annieandrewsmd_innodim_703e905de83f.txt
+Original SHA-256: e3ee8e3ead0b93b0614774bd3c593472983314868332db3af122dec32428a8cc
+Change: FOLLOW @annieandrewsmd (ID 3698187494) -> @innodim (ID 56092688)
+Original observation (UTC): 2026-12-20T20:22:05.805Z
+Verified at (UTC): 2026-12-20T20:52:17.310Z
+Elapsed seconds: 1812
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: reactivated?
+Checked at (UTC): 2026-12-20T20:22:07.042Z
+Profile response SHA-256: ee9c79c021330256a6c8b4d9b11e131965e838e67c3fa4d9738a9f9ce0512b1d
+Latest visible post (UTC): 2025-04-19T22:08:59Z
+Post date derived from the most recent post ID returned by X.
+Possible reactivation only. No visible post in over 180 days does not establish reactivation.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2375
+GET https://api.twitter.com/2/users/3698187494/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-20T20:52:15.880Z to 2026-12-20T20:52:16.432Z, HTTP 200, SHA-256 82e1e0850fa5a30e0a50350b6b755a9939242ba7c34a05880c134e2a163c01cd
+Page 2: 2026-12-20T20:52:16.437Z to 2026-12-20T20:52:17.001Z, HTTP 200, SHA-256 616859bd5ce4c7d6efd474003ab83bf3762a53de65c7d73725da6651e9ef7b97
+Page 3: 2026-12-20T20:52:17.009Z to 2026-12-20T20:52:17.310Z, HTTP 200, SHA-256 c7286183da6985bf8fa29bad4e1007c35261bb32fd539e8d2a771b6bb1034eaf
+Private snapshot SHA-256 (uncompressed): 2fb84fce049c0f0b867cd28347b45dc158d64724e1abe8c0ae20152b350fb9b5
