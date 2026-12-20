@@ -1,0 +1,30 @@
+Platform Alerts | X following list observation
+Evidence ID: 010754857_FOLLOW_rokhanna_Hymamoore_900e4e0e8e6d
+Change: FOLLOW (inferred from account IDs)
+Source: @rokhanna (ID 771152516) https://x.com/rokhanna
+Target: @Hymamoore (ID 73740217) https://x.com/Hymamoore
+X account fields (JSON extract): {"id":"73740217","name":"Hyma Moore","username":"Hymamoore"}
+Observed at (UTC): 2026-12-20T01:07:54.857Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 3209
+GET https://api.twitter.com/2/users/771152516/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-18T19:45:04.330Z to 2026-12-18T19:45:04.708Z, HTTP 200, SHA-256 514312d76c413f391310076b33c7363af20378613e285fb31b62ecb86c230c5b
+Page 2: 2026-12-18T19:45:04.712Z to 2026-12-18T19:45:05.162Z, HTTP 200, SHA-256 8c710f7720319e8bebb2bcc73372df9965c02fe3d818a152f92f7b3be2d77832
+Page 3: 2026-12-18T19:45:05.165Z to 2026-12-18T19:45:05.518Z, HTTP 200, SHA-256 b9b471b70e1e4d4a4520e7dcff14101f007c68823fabbdcf12a32d98e39eebb1
+Page 4: 2026-12-18T19:45:05.523Z to 2026-12-18T19:45:05.814Z, HTTP 200, SHA-256 141c848f44ddd502eb2fbb2db21cf51d9940ce80d14ce81aead0289d6fe6ef39
+Private snapshot SHA-256 (uncompressed): a47682a1c68ce274645ac66684de83299f17d03d1d5fff1f95eed8fdc43dea5c
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 3214
+GET https://api.twitter.com/2/users/771152516/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-20T01:07:53.221Z to 2026-12-20T01:07:53.628Z, HTTP 200, SHA-256 afc251a0d920326b15079a9ad52231dd50df035a13528df990644dc4d9c3c7ab
+Page 2: 2026-12-20T01:07:53.631Z to 2026-12-20T01:07:54.103Z, HTTP 200, SHA-256 48a2b18a5120dfda54c92972d7867bea234a175fa1515ebc87843fc27c6d6b9c
+Page 3: 2026-12-20T01:07:54.109Z to 2026-12-20T01:07:54.594Z, HTTP 200, SHA-256 2fe221ee7438b40085d0bead098c63f7a016365154969f464caf9c9941b898a8
+Page 4: 2026-12-20T01:07:54.599Z to 2026-12-20T01:07:54.857Z, HTTP 200, SHA-256 f04aefad6ea7632867ac0b349e70cdc1270b2477dd13fcff63da48fe6aba93b1
+Private snapshot SHA-256 (uncompressed): 7cf6198c7e7ea4e1e4cbb954f399d8d14a76af9bd8954a98a3b85136a4d39fec
