@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 020513071_FOLLOW_floridagop_JonMartinEsq_7df77469d875
+Change: FOLLOW (inferred from account IDs)
+Source: @floridagop (ID 15444711) https://x.com/floridagop
+Target: @JonMartinEsq (ID 25106685) https://x.com/JonMartinEsq
+X account fields (JSON extract): {"id":"25106685","name":"Jonathan Martin","username":"JonMartinEsq"}
+Observed at (UTC): 2026-12-20T02:05:13.071Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2513
+GET https://api.twitter.com/2/users/15444711/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-19T10:10:48.791Z to 2026-12-19T10:10:49.162Z, HTTP 200, SHA-256 d42a750aee828ef1971c9876182154c479ad55afd9d4b36e6c1b7cf1b82ae3d8
+Page 2: 2026-12-19T10:10:49.165Z to 2026-12-19T10:10:49.499Z, HTTP 200, SHA-256 48010b41054c5823567f76ec2974cafa695b41d63da9940df5370d8b56c7fea0
+Page 3: 2026-12-19T10:10:49.503Z to 2026-12-19T10:10:49.816Z, HTTP 200, SHA-256 9f205bf6f80ce872d2671d7aed70d38ccfa9094cdc1178912be015b0ab04b963
+Private snapshot SHA-256 (uncompressed): 6006a8efdac1c887246a267ad011ba8b1c5907b8008c52262c1929185b7f8cc7
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2514
+GET https://api.twitter.com/2/users/15444711/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-20T02:05:11.951Z to 2026-12-20T02:05:12.352Z, HTTP 200, SHA-256 a5c73da87b7f13b7e48f0669a0d7ce4b2f43b2cf4dcfff03e799975b013c5b01
+Page 2: 2026-12-20T02:05:12.356Z to 2026-12-20T02:05:12.754Z, HTTP 200, SHA-256 a9509eb53b81d99f3fd09ecca0960b021045c99b1693d72999115794e7a006bd
+Page 3: 2026-12-20T02:05:12.759Z to 2026-12-20T02:05:13.071Z, HTTP 200, SHA-256 cafdf354dcf66e32e59e154dec55670ba7701a45040ff58adf130164ab2e5107
+Private snapshot SHA-256 (uncompressed): e19ab1403ba5b91b65266e1c15bca92d6abd7885f4ea49e207522540ce9029ed
