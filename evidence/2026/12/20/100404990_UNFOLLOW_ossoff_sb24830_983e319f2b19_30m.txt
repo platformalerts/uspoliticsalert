@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 100404990_UNFOLLOW_ossoff_sb24830_983e319f2b19.txt
+Original SHA-256: 6364d2b3cc1a7634e14001fb4f0da40c6f37113c279e5f9efc43b1b8380431a3
+Change: UNFOLLOW @ossoff (ID 521747968) -> @sb24830 (ID 139120917)
+Original observation (UTC): 2026-12-20T10:04:04.990Z
+Verified at (UTC): 2026-12-20T10:34:07.972Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-20T10:04:10.031Z
+Profile response SHA-256: 134219545a48014f6fe6fb15c2b959f6c4f1a1ad3d9136687dd977575c2824fb
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1524
+GET https://api.twitter.com/2/users/521747968/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-20T10:34:06.867Z to 2026-12-20T10:34:07.266Z, HTTP 200, SHA-256 29f88d0b22e2c9f9a24ffc42e17745b79b9d546879babe6624634c8310ef3158
+Page 2: 2026-12-20T10:34:07.270Z to 2026-12-20T10:34:07.972Z, HTTP 200, SHA-256 a419a74d845549df5fd1600116aac50e76c535dd5970712a19e71b1ac011a88c
+Private snapshot SHA-256 (uncompressed): 1484eb7545aa2e674bccc58cf7d0c8a5f3512a657fe069a1862c326a74b565f5
