@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 025616896_UNFOLLOW_tpusa_EHamiltonEsq_20ae50c4674b.txt
+Original SHA-256: 369eee458790228c5ee8ce69e25d4c4c9ba5c230f66cad049126bac96a23d889
+Change: UNFOLLOW @tpusa (ID 491719838) -> @EHamiltonEsq (ID 1683907286)
+Original observation (UTC): 2026-12-20T02:56:16.896Z
+Verified at (UTC): 2026-12-20T03:26:18.777Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-20T02:56:21.259Z
+Profile response SHA-256: c124f9f714afb9cbc5fdf3f4ee7017a3686f959b81ef00cf2d4d3688b77b9164
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1872
+GET https://api.twitter.com/2/users/491719838/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-20T03:26:17.950Z to 2026-12-20T03:26:18.418Z, HTTP 200, SHA-256 94aade41623dc8c8066e4b07c98da746f971acfa2d3040f446bd6d3faa8accf9
+Page 2: 2026-12-20T03:26:18.421Z to 2026-12-20T03:26:18.777Z, HTTP 200, SHA-256 1df226bd3982ca86bb963597d12a83a934eca25cf9bfdf688fe5964267b3cbf2
+Private snapshot SHA-256 (uncompressed): d5fdab807a26a4d07f4f591b5977eae7d99baf7a8c33ad8bb4607fcbef928f15
