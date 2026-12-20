@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 051710969_FOLLOW_senwhitehouse_IBEW_00e33865354c.txt
+Original SHA-256: ec08e84cb19fc87b0693de6692ce219ce9cfdc788ede58999aff40bf0996aa43
+Change: FOLLOW @senwhitehouse (ID 242555999) -> @IBEW (ID 18191927)
+Original observation (UTC): 2026-12-20T05:17:10.969Z
+Verified at (UTC): 2026-12-20T05:47:13.718Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-20T05:17:12.059Z
+Profile response SHA-256: 240dfc7fd570378286bb9be4cbb97b312edbacf4419d8c2ccfafe5165019df1c
+Latest visible post (UTC): 2026-12-19T05:09:44Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1981
+GET https://api.twitter.com/2/users/242555999/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-20T05:47:12.855Z to 2026-12-20T05:47:13.232Z, HTTP 200, SHA-256 910ca42b456563ec743c2684e50ef851adaaa2de354f7241f68e1034e94c7dbe
+Page 2: 2026-12-20T05:47:13.233Z to 2026-12-20T05:47:13.718Z, HTTP 200, SHA-256 a9d7528f59e42dbd2c7015df64599c4ebe1c5221196b34e1f8ced2a53fc0b417
+Private snapshot SHA-256 (uncompressed): da4fe519d71fdbf119bdf6a82e4231974e276ae8b0216f28bbf68313e0341f8a
