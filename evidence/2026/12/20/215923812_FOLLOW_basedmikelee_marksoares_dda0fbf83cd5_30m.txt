@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 215923812_FOLLOW_basedmikelee_marksoares_dda0fbf83cd5.txt
+Original SHA-256: 254110161bf47e14d7b2d8aa1f238331e5c0ee7f26415668541b43ee1a665583
+Change: FOLLOW @basedmikelee (ID 1551266822460162051) -> @marksoares (ID 1243365604201041920)
+Original observation (UTC): 2026-12-20T21:59:23.812Z
+Verified at (UTC): 2026-12-20T22:29:35.937Z
+Elapsed seconds: 1812
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-20T21:59:27.077Z
+Profile response SHA-256: a0db43c6283ad7433975a033728f0934b27d145161ad37218f1bd993b897efe8
+Latest visible post (UTC): 2026-12-20T19:24:03Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4102
+GET https://api.twitter.com/2/users/1551266822460162051/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-20T22:29:33.852Z to 2026-12-20T22:29:34.393Z, HTTP 200, SHA-256 948a1fd0b5d8c5e7590337806c13e39f3099e1e283d08c31ec1500c5d1eeb76d
+Page 2: 2026-12-20T22:29:34.398Z to 2026-12-20T22:29:34.785Z, HTTP 200, SHA-256 b7adfa6df43d0a6f85ebcae5ba13f7721672409f1303a4b994944ff33839c1ef
+Page 3: 2026-12-20T22:29:34.797Z to 2026-12-20T22:29:35.222Z, HTTP 200, SHA-256 e42dda3ab3b82c003a0670ee3a5491c0fd1b7a143508d45822f4b63ddaa5a8e2
+Page 4: 2026-12-20T22:29:35.231Z to 2026-12-20T22:29:35.688Z, HTTP 200, SHA-256 2d1de8f86175a296c0d8556979ff02f896bbe12d404c06d71f562d21a2fb9d59
+Page 5: 2026-12-20T22:29:35.696Z to 2026-12-20T22:29:35.937Z, HTTP 200, SHA-256 c79ad758018fe71b00fbe5a401ff08d44005ca219e45e8ffb483cb9f55585620
+Private snapshot SHA-256 (uncompressed): e5a9b1f164656acde2a582699c6ea99ad25570d279b6c95c67889d4807d094aa
