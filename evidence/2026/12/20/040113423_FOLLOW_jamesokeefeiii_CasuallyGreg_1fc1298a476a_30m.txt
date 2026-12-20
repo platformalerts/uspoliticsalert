@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 040113423_FOLLOW_jamesokeefeiii_CasuallyGreg_1fc1298a476a.txt
+Original SHA-256: c4fb7e74faba88368369e9adbee3bdf8591c1f3473c443b5e009b2fb8fbaf9a8
+Change: FOLLOW @jamesokeefeiii (ID 16989178) -> @CasuallyGreg (ID 1344104506489856000)
+Original observation (UTC): 2026-12-20T04:01:13.423Z
+Verified at (UTC): 2026-12-20T04:31:15.904Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-20T04:01:17.128Z
+Profile response SHA-256: d98171b2cb96246382d27de4c0c19804cf34f92d34b74836c24e72a55ae8f234
+Latest visible post (UTC): 2026-12-19T23:57:57Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2540
+GET https://api.twitter.com/2/users/16989178/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-20T04:31:14.846Z to 2026-12-20T04:31:15.214Z, HTTP 200, SHA-256 5569663a58fb57c44757163dbec6e349cfcbe8e543f715357c444c10332ae5de
+Page 2: 2026-12-20T04:31:15.218Z to 2026-12-20T04:31:15.581Z, HTTP 200, SHA-256 1025afa00bcd57ce90c5bed46cafeb94e5d2cccc698f269d81f7b7ef3ffd63ed
+Page 3: 2026-12-20T04:31:15.587Z to 2026-12-20T04:31:15.904Z, HTTP 200, SHA-256 17494994c7977a6f74a937143405dc473f2540198350feeb824eb2c32f1c37b5
+Private snapshot SHA-256 (uncompressed): b23e1d021e4ad4dd5204f9472f8bf04e9638ef0c123ca7215ff7326c775515c0
