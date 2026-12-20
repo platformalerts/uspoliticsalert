@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 003757047_UNFOLLOW_hawleymo_poms_eco_ee0f7cfe177a
+Change: UNFOLLOW (inferred from account IDs)
+Source: @hawleymo (ID 2352629311) https://x.com/hawleymo
+Target: @poms_eco (ID 116963247) https://x.com/poms_eco
+X account fields (JSON extract): {"id":"116963247","name":"Poms Ecosystem","username":"poms_eco"}
+Observed at (UTC): 2026-12-20T00:37:57.047Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 950
+GET https://api.twitter.com/2/users/2352629311/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T19:44:23.648Z to 2026-12-18T19:44:24.026Z, HTTP 200, SHA-256 bdecf46b153a8eb6d4938a5b502240cd1f8627118977e1ce89b1ba2b52d3404b
+Private snapshot SHA-256 (uncompressed): 07c277967c4b129d61a57274011bd4aaade52222e353fa758648fd649eaa5bce
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 951
+GET https://api.twitter.com/2/users/2352629311/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-20T00:37:56.692Z to 2026-12-20T00:37:57.047Z, HTTP 200, SHA-256 62a11762b32f7d7d85a3b44482d0aa346ca214ba82d4046378a1e8be798d1246
+Private snapshot SHA-256 (uncompressed): 5fc51710a791211c03765ab4dca7d443dce727961579ee3bfdc14228848e1b3d
