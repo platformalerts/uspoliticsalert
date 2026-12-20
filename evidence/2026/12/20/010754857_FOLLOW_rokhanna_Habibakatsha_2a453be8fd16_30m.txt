@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 010754857_FOLLOW_rokhanna_Habibakatsha_2a453be8fd16.txt
+Original SHA-256: 6f68c5ef06c05cdf15307cc18b3ddb75390d90b2a7c7ed090c2a4fc4fd81ec1b
+Change: FOLLOW @rokhanna (ID 771152516) -> @Habibakatsha (ID 96231039)
+Original observation (UTC): 2026-12-20T01:07:54.857Z
+Verified at (UTC): 2026-12-20T01:38:07.334Z
+Elapsed seconds: 1813
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-20T01:08:04.823Z
+Profile response SHA-256: e48ff5071945bedfe1d5e946bc806a0a2d3b50248da713fceba62cc8635f5bef
+Latest visible post (UTC): 2026-11-13T22:38:41Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 3214
+GET https://api.twitter.com/2/users/771152516/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-20T01:38:05.842Z to 2026-12-20T01:38:06.192Z, HTTP 200, SHA-256 cad8adf3ab5b8ab58c29bc67756e6f1b8d6dc3b4d4d336bbf93da1b9158626ef
+Page 2: 2026-12-20T01:38:06.196Z to 2026-12-20T01:38:06.595Z, HTTP 200, SHA-256 48a2b18a5120dfda54c92972d7867bea234a175fa1515ebc87843fc27c6d6b9c
+Page 3: 2026-12-20T01:38:06.601Z to 2026-12-20T01:38:07.030Z, HTTP 200, SHA-256 2fe221ee7438b40085d0bead098c63f7a016365154969f464caf9c9941b898a8
+Page 4: 2026-12-20T01:38:07.036Z to 2026-12-20T01:38:07.334Z, HTTP 200, SHA-256 f04aefad6ea7632867ac0b349e70cdc1270b2477dd13fcff63da48fe6aba93b1
+Private snapshot SHA-256 (uncompressed): 58959979ad2c6fccc867e60c9fcd8e77a160a747af9b07431fbfcad9f174e7e8
