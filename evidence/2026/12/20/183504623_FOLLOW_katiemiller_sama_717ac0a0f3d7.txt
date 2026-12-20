@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 183504623_FOLLOW_katiemiller_sama_717ac0a0f3d7
+Change: FOLLOW (inferred from account IDs)
+Source: @katiemiller (ID 240504013) https://x.com/katiemiller
+Target: @sama (ID 1605) https://x.com/sama
+X account fields (JSON extract): {"id":"1605","name":"Sam Altman","username":"sama"}
+Observed at (UTC): 2026-12-20T18:35:04.623Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 922
+GET https://api.twitter.com/2/users/240504013/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-19T13:08:04.209Z to 2026-12-19T13:08:04.639Z, HTTP 200, SHA-256 b95f91ee4363de10db65ae74e54f7613e07be40993994315a68de832a3429e60
+Private snapshot SHA-256 (uncompressed): 0f67d14c7b9c0096527348ba4d0e898c17eb8277c54ff53af0889803f1f0dd4a
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 924
+GET https://api.twitter.com/2/users/240504013/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-20T18:35:04.281Z to 2026-12-20T18:35:04.623Z, HTTP 200, SHA-256 07a512abd727d121413beedec83df2736ca944ede41881a1b4bdf9617270bce6
+Private snapshot SHA-256 (uncompressed): 32de20abf9b20abc8f339b09edb158e79862b1be049b732e57a93c117c60f3e7
