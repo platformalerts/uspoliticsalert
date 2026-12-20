@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 023753197_FOLLOW_fbidirectorkash_MELANIATRUMP_966db5ede9a3
+Change: FOLLOW (inferred from account IDs)
+Source: @fbidirectorkash (ID 1892594777075417088) https://x.com/fbidirectorkash
+Target: @MELANIATRUMP (ID 108471631) https://x.com/MELANIATRUMP
+X account fields (JSON extract): {"id":"108471631","name":"MELANIA TRUMP","username":"MELANIATRUMP"}
+Observed at (UTC): 2026-12-20T02:37:53.197Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 324
+GET https://api.twitter.com/2/users/1892594777075417088/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-19T09:07:55.153Z to 2026-12-19T09:07:55.425Z, HTTP 200, SHA-256 0fd102895fc03c0b1bd162fb19cf448fa3d09898368e781395795ea2d1c7326a
+Private snapshot SHA-256 (uncompressed): b0db1e25f9c2ebd87d5ac4d07232abba43326724bbe6cef4606fae9cc3a15c7b
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 325
+GET https://api.twitter.com/2/users/1892594777075417088/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-20T02:37:52.896Z to 2026-12-20T02:37:53.197Z, HTTP 200, SHA-256 0f40f4408c69d29dd30a4aea79d703a14dbce3a3f8f6b8afd4b971d57a027718
+Private snapshot SHA-256 (uncompressed): 3066d5ea067ad9a7fc92e6188a759f41721dd51a62fc87be530a74a2b0893771
