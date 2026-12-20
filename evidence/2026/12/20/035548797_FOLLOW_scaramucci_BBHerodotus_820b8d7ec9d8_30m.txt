@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 035548797_FOLLOW_scaramucci_BBHerodotus_820b8d7ec9d8.txt
+Original SHA-256: ac2cb343236395cb31dd755f15b8e7a3613bf85f6be2e4d8ad2096b382247da8
+Change: FOLLOW @scaramucci (ID 24578794) -> @BBHerodotus (ID 1846023569018368001)
+Original observation (UTC): 2026-12-20T03:55:48.797Z
+Verified at (UTC): 2026-12-20T04:25:54.794Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-20T03:55:51.032Z
+Profile response SHA-256: 45394947dedac3402e835e8642de68b3c0e92f347856d5932a75195b3db7a6e7
+Latest visible post (UTC): 2026-12-20T03:16:27Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4189
+GET https://api.twitter.com/2/users/24578794/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-20T04:25:52.848Z to 2026-12-20T04:25:53.279Z, HTTP 200, SHA-256 043d1f2669a3a4b79344da27b87922128970c3a1b3af728b619cd589cc06474f
+Page 2: 2026-12-20T04:25:53.281Z to 2026-12-20T04:25:53.670Z, HTTP 200, SHA-256 1fe9f8aeb3400fedc56964be256c3deae70f2e653f2cc89874991646603b549a
+Page 3: 2026-12-20T04:25:53.677Z to 2026-12-20T04:25:54.035Z, HTTP 200, SHA-256 56929527d50646899cb7f3e2aa554abf245485f83c42a1aff68e35658c3d8017
+Page 4: 2026-12-20T04:25:54.040Z to 2026-12-20T04:25:54.513Z, HTTP 200, SHA-256 8dd8d38bd1f98c383cfe8974fe8500b8ae23732ee157efbd74784e4f8950a7fc
+Page 5: 2026-12-20T04:25:54.518Z to 2026-12-20T04:25:54.794Z, HTTP 200, SHA-256 cc241f8a5e046e261b7545bc760451c0026c91e2168acedaacced1c5ece3d8bc
+Private snapshot SHA-256 (uncompressed): dc492714a093f2924180c5c7e4e9f327f22d28331f2da446d8d8f0c3afdf7a52
