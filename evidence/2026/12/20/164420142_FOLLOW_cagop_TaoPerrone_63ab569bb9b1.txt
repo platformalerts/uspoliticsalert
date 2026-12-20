@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 164420142_FOLLOW_cagop_TaoPerrone_63ab569bb9b1
+Change: FOLLOW (inferred from account IDs)
+Source: @cagop (ID 15966258) https://x.com/cagop
+Target: @TaoPerrone (ID 28676291) https://x.com/TaoPerrone
+X account fields (JSON extract): {"id":"28676291","name":"React","username":"TaoPerrone"}
+Observed at (UTC): 2026-12-20T16:44:20.142Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2698
+GET https://api.twitter.com/2/users/15966258/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-19T11:57:21.605Z to 2026-12-19T11:57:22.121Z, HTTP 200, SHA-256 a9b99ebb09e4a52c30c6f305b23940772c773fddbb69cf070401a5cfe2740c05
+Page 2: 2026-12-19T11:57:22.123Z to 2026-12-19T11:57:22.645Z, HTTP 200, SHA-256 d5b9e9016003259bca8e3fbf3ecdf234bf284a7efffe6136c78a38ec88e040b3
+Page 3: 2026-12-19T11:57:22.649Z to 2026-12-19T11:57:23.069Z, HTTP 200, SHA-256 0cb4e299a01f88400889336cd2ed962e5d952aeb9b66ecb664e3ed5e107b4cba
+Private snapshot SHA-256 (uncompressed): adaf38c0602644e15ed3a126f71afac588221696e774bed6a549731cfe23298e
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2699
+GET https://api.twitter.com/2/users/15966258/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-20T16:44:18.937Z to 2026-12-20T16:44:19.333Z, HTTP 200, SHA-256 a9b99ebb09e4a52c30c6f305b23940772c773fddbb69cf070401a5cfe2740c05
+Page 2: 2026-12-20T16:44:19.338Z to 2026-12-20T16:44:19.790Z, HTTP 200, SHA-256 d2acf9bf58814afb6d7f89d1e46a57e941eb4aa58bc0bc7ff2294a8216bc0b50
+Page 3: 2026-12-20T16:44:19.793Z to 2026-12-20T16:44:20.142Z, HTTP 200, SHA-256 454ad05e1171199b1f8938f291061a8cb2738f321e7e1e39254f8b4fc0ddf543
+Private snapshot SHA-256 (uncompressed): 6ac6b62311369ce736b7bab89c719a2f412a5adafefdd9ffde048d0b215c1f64
