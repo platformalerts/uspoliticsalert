@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 202205805_FOLLOW_annieandrewsmd_innodim_703e905de83f
+Change: FOLLOW (inferred from account IDs)
+Source: @annieandrewsmd (ID 3698187494) https://x.com/annieandrewsmd
+Target: @innodim (ID 56092688) https://x.com/innodim
+X account fields (JSON extract): {"id":"56092688","name":"Dr. Ijeoma Nnodim Opara, MD, FAAP, FAIM","username":"innodim"}
+Observed at (UTC): 2026-12-20T20:22:05.805Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2374
+GET https://api.twitter.com/2/users/3698187494/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-20T13:02:17.772Z to 2026-12-20T13:02:18.257Z, HTTP 200, SHA-256 82e1e0850fa5a30e0a50350b6b755a9939242ba7c34a05880c134e2a163c01cd
+Page 2: 2026-12-20T13:02:18.259Z to 2026-12-20T13:02:18.781Z, HTTP 200, SHA-256 4c5a7d8789f358ca4fee590cf7395ccb9b7d1c0183cbe5710111877efa8a7b88
+Page 3: 2026-12-20T13:02:18.788Z to 2026-12-20T13:02:19.053Z, HTTP 200, SHA-256 26079184ed9da1fe49f8a0baf979cc1708343580add7334871a345351757a36d
+Private snapshot SHA-256 (uncompressed): 2d6811ddff2da007ef33c1f51f5b32e386113116897c2103f8a8299b3317da88
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2375
+GET https://api.twitter.com/2/users/3698187494/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-20T20:22:04.609Z to 2026-12-20T20:22:05.043Z, HTTP 200, SHA-256 82e1e0850fa5a30e0a50350b6b755a9939242ba7c34a05880c134e2a163c01cd
+Page 2: 2026-12-20T20:22:05.046Z to 2026-12-20T20:22:05.469Z, HTTP 200, SHA-256 616859bd5ce4c7d6efd474003ab83bf3762a53de65c7d73725da6651e9ef7b97
+Page 3: 2026-12-20T20:22:05.476Z to 2026-12-20T20:22:05.805Z, HTTP 200, SHA-256 c7286183da6985bf8fa29bad4e1007c35261bb32fd539e8d2a771b6bb1034eaf
+Private snapshot SHA-256 (uncompressed): 9f1488a075343c57e290e75b1841ce34e449b5d838389093752e9f33330ab356
