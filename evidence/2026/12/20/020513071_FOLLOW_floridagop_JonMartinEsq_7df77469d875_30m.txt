@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 020513071_FOLLOW_floridagop_JonMartinEsq_7df77469d875.txt
+Original SHA-256: 5664523fdf5e75bed04ebf53467706e970b68498d2e090e2058aa6db1792b871
+Change: FOLLOW @floridagop (ID 15444711) -> @JonMartinEsq (ID 25106685)
+Original observation (UTC): 2026-12-20T02:05:13.071Z
+Verified at (UTC): 2026-12-20T02:35:19.873Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-20T02:05:14.058Z
+Profile response SHA-256: bf216dcf18e4ffdad07ddb5f1436ef9e52506f2d063373b825f5c79e9eba1150
+Latest visible post (UTC): 2026-12-19T00:01:41Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2514
+GET https://api.twitter.com/2/users/15444711/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-20T02:35:18.858Z to 2026-12-20T02:35:19.218Z, HTTP 200, SHA-256 a5c73da87b7f13b7e48f0669a0d7ce4b2f43b2cf4dcfff03e799975b013c5b01
+Page 2: 2026-12-20T02:35:19.220Z to 2026-12-20T02:35:19.577Z, HTTP 200, SHA-256 a9509eb53b81d99f3fd09ecca0960b021045c99b1693d72999115794e7a006bd
+Page 3: 2026-12-20T02:35:19.581Z to 2026-12-20T02:35:19.873Z, HTTP 200, SHA-256 cafdf354dcf66e32e59e154dec55670ba7701a45040ff58adf130164ab2e5107
+Private snapshot SHA-256 (uncompressed): 305fc33c869f1bba50b7d50276f27a230ad8dbc3530ff1a37b6112248d9622bf
