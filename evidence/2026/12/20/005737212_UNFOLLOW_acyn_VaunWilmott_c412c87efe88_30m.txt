@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 005737212_UNFOLLOW_acyn_VaunWilmott_c412c87efe88.txt
+Original SHA-256: 70537166b67df18e61f4b0e88776e86beabb9e3253a26dad6dd747279e971e99
+Change: UNFOLLOW @acyn (ID 16635277) -> @VaunWilmott (ID 494271814)
+Original observation (UTC): 2026-12-20T00:57:37.212Z
+Verified at (UTC): 2026-12-20T01:27:45.144Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-20T00:57:42.577Z
+Profile response SHA-256: f6db30642247268bd66509f5bcd4501648693c2ce1c2c29de46f7fc77b2b3fff
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 5479
+GET https://api.twitter.com/2/users/16635277/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2026-12-20T01:27:42.856Z to 2026-12-20T01:27:43.272Z, HTTP 200, SHA-256 3da770311820d36fba66b218914917401394bd4bc0da7280ea8bf6f0d9b07512
+Page 2: 2026-12-20T01:27:43.276Z to 2026-12-20T01:27:43.653Z, HTTP 200, SHA-256 9445b06866d3eac0a73306e22dd64fc1fe549ecc5e20d57f2aefa457f95510ec
+Page 3: 2026-12-20T01:27:43.658Z to 2026-12-20T01:27:44.109Z, HTTP 200, SHA-256 064937184ec15c1fa3fda934c4b5164f6ca5ce2daaf79580c26545fe281cc866
+Page 4: 2026-12-20T01:27:44.113Z to 2026-12-20T01:27:44.428Z, HTTP 200, SHA-256 f6b336881dadd2ac840897d0a9b80b20bb1a7040fbd5465e1ad359d32a59a8a3
+Page 5: 2026-12-20T01:27:44.432Z to 2026-12-20T01:27:44.866Z, HTTP 200, SHA-256 d5b0cc2f6a78619dd80ba42621a666495134eece943144a376d931a92044e3e9
+Page 6: 2026-12-20T01:27:44.873Z to 2026-12-20T01:27:45.144Z, HTTP 200, SHA-256 5580fac8c70fca412fa58483267130313aa112010b8f3d3610e0e0849112824d
+Private snapshot SHA-256 (uncompressed): ac9e4838e13e15f3faed4f6bd53fec9cbd9bc3ea3ac8f6b3df9fb628762e7079
