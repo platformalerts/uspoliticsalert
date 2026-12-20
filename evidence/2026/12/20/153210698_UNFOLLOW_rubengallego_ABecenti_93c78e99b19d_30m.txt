@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 153210698_UNFOLLOW_rubengallego_ABecenti_93c78e99b19d.txt
+Original SHA-256: 0ab444e9f0f6a64edb24c50af4433cfe428172afad459c9ee71d2288cc4b6b6c
+Change: UNFOLLOW @rubengallego (ID 49217025) -> @ABecenti (ID 3239191982)
+Original observation (UTC): 2026-12-20T15:32:10.698Z
+Verified at (UTC): 2026-12-20T16:02:22.500Z
+Elapsed seconds: 1812
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-20T15:32:17.061Z
+Profile response SHA-256: 90b2e057530abfebc8ed43ce13a3e11777cd45f94634b15f62cb35f1cd0fd3bc
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2778
+GET https://api.twitter.com/2/users/49217025/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-20T16:02:20.858Z to 2026-12-20T16:02:21.661Z, HTTP 200, SHA-256 70d4cc9cb3a760f156646b602683b5d754d359bccde8c8d5606f23919772a7c5
+Page 2: 2026-12-20T16:02:21.664Z to 2026-12-20T16:02:22.053Z, HTTP 200, SHA-256 90e40251187889ceb4cd163eab949e9d4d9adc996e64addd279718c476443d4c
+Page 3: 2026-12-20T16:02:22.055Z to 2026-12-20T16:02:22.500Z, HTTP 200, SHA-256 312e22ae3ab494c76d1213b2e72e83ac3de6d3d0507e407349748167ce92c006
+Private snapshot SHA-256 (uncompressed): fec78ef24e867cf37abc4ac144c73ca5188b9710ed7112637106969f0dc30535
