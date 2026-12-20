@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 003110630_UNFOLLOW_pulte_carolinejoyous_63c7ec4e0d75.txt
+Original SHA-256: 602079651861abcf0ee2699eac7e6190986efdacbb165a92bdf9f3978d755f3d
+Change: UNFOLLOW @pulte (ID 25029495) -> @carolinejoyous (ID 1644586778781679617)
+Original observation (UTC): 2026-12-20T00:31:10.630Z
+Verified at (UTC): 2026-12-20T01:01:19.587Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-20T00:31:20.245Z
+Profile response SHA-256: 71672beb75b79c1ccab0b469aeb007433356be5198c5c53736854d9c7acd1c4e
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1375
+GET https://api.twitter.com/2/users/25029495/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-20T01:01:18.862Z to 2026-12-20T01:01:19.312Z, HTTP 200, SHA-256 7f9f69fbff752b57251f456b1013a28c61d6369694036a6307c9b2dbe8cd185e
+Page 2: 2026-12-20T01:01:19.316Z to 2026-12-20T01:01:19.587Z, HTTP 200, SHA-256 3115ed90dd5bbae4a3941a7e6e60bf6d12d0786c782e1cd093a84a174f7988da
+Private snapshot SHA-256 (uncompressed): 1f3b4c87a219df0a75f9dbd8588faa9fdf3fdd46d0d16905a16860fe00c00bf7
