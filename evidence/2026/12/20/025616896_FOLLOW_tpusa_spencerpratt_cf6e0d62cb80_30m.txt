@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 025616896_FOLLOW_tpusa_spencerpratt_cf6e0d62cb80.txt
+Original SHA-256: 380cfade099be110b5280d35335882629f8a2eb242d8e4ea5cdae7ac80119d4f
+Change: FOLLOW @tpusa (ID 491719838) -> @spencerpratt (ID 23395456)
+Original observation (UTC): 2026-12-20T02:56:16.896Z
+Verified at (UTC): 2026-12-20T03:26:18.777Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-20T02:56:21.054Z
+Profile response SHA-256: 5da2dd2057c41f02c8693651a573aa110bf1b3a190d888e91254d323975bc9dc
+Latest visible post (UTC): 2026-12-20T01:11:38Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1872
+GET https://api.twitter.com/2/users/491719838/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-20T03:26:17.950Z to 2026-12-20T03:26:18.418Z, HTTP 200, SHA-256 94aade41623dc8c8066e4b07c98da746f971acfa2d3040f446bd6d3faa8accf9
+Page 2: 2026-12-20T03:26:18.421Z to 2026-12-20T03:26:18.777Z, HTTP 200, SHA-256 1df226bd3982ca86bb963597d12a83a934eca25cf9bfdf688fe5964267b3cbf2
+Private snapshot SHA-256 (uncompressed): d5fdab807a26a4d07f4f591b5977eae7d99baf7a8c33ad8bb4607fcbef928f15
