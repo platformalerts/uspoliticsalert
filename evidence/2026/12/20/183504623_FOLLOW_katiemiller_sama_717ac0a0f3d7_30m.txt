@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 183504623_FOLLOW_katiemiller_sama_717ac0a0f3d7.txt
+Original SHA-256: 9b33ca6a1a5bef23eb6e2cb78303fff3005a021b9a2a6ffdcabdfb75848b7e5e
+Change: FOLLOW @katiemiller (ID 240504013) -> @sama (ID 1605)
+Original observation (UTC): 2026-12-20T18:35:04.623Z
+Verified at (UTC): 2026-12-20T19:05:15.212Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-20T18:35:13.510Z
+Profile response SHA-256: ceb3fc2849106ff2b6c625147f45467c2f8eed5063687d486767ecc72b96505f
+Latest visible post (UTC): 2026-12-20T15:16:55Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 924
+GET https://api.twitter.com/2/users/240504013/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-20T19:05:14.846Z to 2026-12-20T19:05:15.212Z, HTTP 200, SHA-256 07a512abd727d121413beedec83df2736ca944ede41881a1b4bdf9617270bce6
+Private snapshot SHA-256 (uncompressed): 3630a6dc91f1024a1335e172dbe136dfa2b58f4efaf719b8614f948e262eb2b4
