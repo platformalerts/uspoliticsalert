@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 183504623_FOLLOW_katiemiller_TheJadeWarwick_6d1ca4321115.txt
+Original SHA-256: 711cb55c4b81a0e1b7fd8ac0ccfdd2844472057659627ca0e3a76717c72c11a4
+Change: FOLLOW @katiemiller (ID 240504013) -> @TheJadeWarwick (ID 1455658366290722816)
+Original observation (UTC): 2026-12-20T18:35:04.623Z
+Verified at (UTC): 2026-12-20T19:05:15.212Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-20T18:35:13.285Z
+Profile response SHA-256: 31dedc8e2e5baa95b5fa7493cf5f378e703514e32a902c9436ba274c5c6a7748
+Latest visible post (UTC): 2026-12-20T17:46:33Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 924
+GET https://api.twitter.com/2/users/240504013/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-20T19:05:14.846Z to 2026-12-20T19:05:15.212Z, HTTP 200, SHA-256 07a512abd727d121413beedec83df2736ca944ede41881a1b4bdf9617270bce6
+Private snapshot SHA-256 (uncompressed): 3630a6dc91f1024a1335e172dbe136dfa2b58f4efaf719b8614f948e262eb2b4
