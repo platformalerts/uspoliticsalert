@@ -1,0 +1,30 @@
+Platform Alerts | X following list observation
+Evidence ID: 180423837_FOLLOW_sarahemcbride_UtdSesko01_e70e03a4fdb3
+Change: FOLLOW (inferred from account IDs)
+Source: @sarahemcbride (ID 272191896) https://x.com/sarahemcbride
+Target: @UtdSesko01 (ID 1289658377287733249) https://x.com/UtdSesko01
+X account fields (JSON extract): {"id":"1289658377287733249","name":"Jackson🔱👹","username":"UtdSesko01"}
+Observed at (UTC): 2026-12-20T18:04:23.837Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 3917
+GET https://api.twitter.com/2/users/272191896/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-20T14:27:25.123Z to 2026-12-20T14:27:25.560Z, HTTP 200, SHA-256 73403bee9341cc4eeae0f4c5fae05bc5e1da78d6a869fef033615ad3a277a121
+Page 2: 2026-12-20T14:27:25.565Z to 2026-12-20T14:27:26.094Z, HTTP 200, SHA-256 39950856c047bf7d3d7b41c7db361a7a546e22b05ef65523eec47e21f6a4888f
+Page 3: 2026-12-20T14:27:26.097Z to 2026-12-20T14:27:26.648Z, HTTP 200, SHA-256 62106d97dd7358747b0475188c1e54383e6ee68980e1381876da6a5776c8a611
+Page 4: 2026-12-20T14:27:26.652Z to 2026-12-20T14:27:27.054Z, HTTP 200, SHA-256 701d957a7e8424c030ed9ceb9ced327f92a7b1f52bda1269a34c5417321ac544
+Private snapshot SHA-256 (uncompressed): 2d0816dcd104b187bcc67f137be1f06c3eb8c89839b0a6bef69642bfeda52166
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 3918
+GET https://api.twitter.com/2/users/272191896/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-20T18:04:22.292Z to 2026-12-20T18:04:22.729Z, HTTP 200, SHA-256 737c8e01008afc47d4204446f687daa597b8dc5eb23c9a4034c1654ecd8fd8ec
+Page 2: 2026-12-20T18:04:22.731Z to 2026-12-20T18:04:23.106Z, HTTP 200, SHA-256 7927788fa77ea3ded6a3237ee906bf6240dd7c8108e03b3b6dcb1ad892387d5e
+Page 3: 2026-12-20T18:04:23.112Z to 2026-12-20T18:04:23.442Z, HTTP 200, SHA-256 e163c418f68d810ec813671ca7c3fcadfdac6d32b53769f86f27c8aae67b9fc2
+Page 4: 2026-12-20T18:04:23.446Z to 2026-12-20T18:04:23.837Z, HTTP 200, SHA-256 f848892ac43a48b51ba1251299fc2305b054fe1cd379f695013861f319193596
+Private snapshot SHA-256 (uncompressed): b0d7f3899395d04288d5dad44b42682459d1fa3eb9895a8865108753958775f1
