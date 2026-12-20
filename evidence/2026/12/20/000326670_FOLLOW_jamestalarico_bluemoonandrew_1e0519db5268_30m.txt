@@ -1,0 +1,30 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 000326670_FOLLOW_jamestalarico_bluemoonandrew_1e0519db5268.txt
+Original SHA-256: b14d6fe9e0b4e7ec7efabfabd588d919bb73fddcd8f4b04684eea4e1557940da
+Change: FOLLOW @jamestalarico (ID 77098233) -> @bluemoonandrew (ID 236574477)
+Original observation (UTC): 2026-12-20T00:03:26.670Z
+Verified at (UTC): 2026-12-20T00:33:32.607Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-20T00:03:30.406Z
+Profile response SHA-256: 4896ecee0e45f087608fa2a35ac3b528e5219f9caaae1874dda92c41c8d069ea
+Latest visible post (UTC): 2026-12-17T13:03:43Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 6152
+GET https://api.twitter.com/2/users/77098233/following?max_results=1000
+Pages: 7 (no further token)
+Page 1: 2026-12-20T00:33:29.903Z to 2026-12-20T00:33:30.339Z, HTTP 200, SHA-256 67f6c46f59fab8bee2ecc5f73cd0c98bd6940bdae9d61070e0607f01748faf80
+Page 2: 2026-12-20T00:33:30.341Z to 2026-12-20T00:33:30.687Z, HTTP 200, SHA-256 d35938ec0d8805d8c0174f6bbebba5b0419a5d96db833b96c6ea8912bc807936
+Page 3: 2026-12-20T00:33:30.690Z to 2026-12-20T00:33:31.073Z, HTTP 200, SHA-256 d73a5ce90b8053f88814297442f495883feae9380ab89d7a0333b8494394694f
+Page 4: 2026-12-20T00:33:31.076Z to 2026-12-20T00:33:31.492Z, HTTP 200, SHA-256 2e827719cf28dd627d4b5f6365e3dacaf332f6650a863fde1100c2b45f6e2a0c
+Page 5: 2026-12-20T00:33:31.498Z to 2026-12-20T00:33:31.945Z, HTTP 200, SHA-256 32542676f31f8a4818f16326ec8c5e04c41113cafb2e46b994c8d79d58ea48ac
+Page 6: 2026-12-20T00:33:31.951Z to 2026-12-20T00:33:32.338Z, HTTP 200, SHA-256 3653c75f415a5337e50dab5c606fc0a344ada9c63515de30ac6ae01553d1cc3c
+Page 7: 2026-12-20T00:33:32.346Z to 2026-12-20T00:33:32.607Z, HTTP 200, SHA-256 003c5fa23a0663c900070a53ca714c820957dcc8baef0f93950776e065931abc
+Private snapshot SHA-256 (uncompressed): 4414996a73014d25a525cf1f7db126b6d39c285ca1f5b1c7a03c1fd80b1db0a6
