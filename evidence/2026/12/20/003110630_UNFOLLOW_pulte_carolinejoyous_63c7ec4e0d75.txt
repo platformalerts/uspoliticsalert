@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 003110630_UNFOLLOW_pulte_carolinejoyous_63c7ec4e0d75
+Change: UNFOLLOW (inferred from account IDs)
+Source: @pulte (ID 25029495) https://x.com/pulte
+Target: @carolinejoyous (ID 1644586778781679617) https://x.com/carolinejoyous
+X account fields (JSON extract): {"id":"1644586778781679617","name":"Caroline Joyous","username":"carolinejoyous"}
+Observed at (UTC): 2026-12-20T00:31:10.630Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1375
+GET https://api.twitter.com/2/users/25029495/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-19T18:52:16.104Z to 2026-12-19T18:52:16.529Z, HTTP 200, SHA-256 f560cf8af4080416d7a5667fbfd5d3a3706480638fd55642aaeaf553e28db63a
+Page 2: 2026-12-19T18:52:16.531Z to 2026-12-19T18:52:16.873Z, HTTP 200, SHA-256 3115ed90dd5bbae4a3941a7e6e60bf6d12d0786c782e1cd093a84a174f7988da
+Private snapshot SHA-256 (uncompressed): 9fae16d071bacd6eb96c01cf6c12d0df0d23abcca81441b2618beed723fd287c
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1375
+GET https://api.twitter.com/2/users/25029495/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-20T00:31:09.504Z to 2026-12-20T00:31:10.085Z, HTTP 200, SHA-256 7f9f69fbff752b57251f456b1013a28c61d6369694036a6307c9b2dbe8cd185e
+Page 2: 2026-12-20T00:31:10.090Z to 2026-12-20T00:31:10.630Z, HTTP 200, SHA-256 3115ed90dd5bbae4a3941a7e6e60bf6d12d0786c782e1cd093a84a174f7988da
+Private snapshot SHA-256 (uncompressed): eca01c7614b04a652910f2a4dc5413ace2ec23a2bf4c0ab1c2c0ccd7dee8f6fb
