@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 003110630_FOLLOW_pulte_TomAce736_ae80b4cee05d.txt
+Original SHA-256: a8284abf4f3ee265ac7ec57fd96c9e52cf94e35fb927da933918e95f46553a81
+Change: FOLLOW @pulte (ID 25029495) -> @TomAce736 (ID 2058747793049579520)
+Original observation (UTC): 2026-12-20T00:31:10.630Z
+Verified at (UTC): 2026-12-20T01:01:19.587Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-20T00:31:20.052Z
+Profile response SHA-256: 2da130663d6dbd8dbe03948b95121b84fcaa510d796ddcf5320c8e46a21fc346
+Latest visible post (UTC): 2026-12-19T23:52:16Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1375
+GET https://api.twitter.com/2/users/25029495/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-20T01:01:18.862Z to 2026-12-20T01:01:19.312Z, HTTP 200, SHA-256 7f9f69fbff752b57251f456b1013a28c61d6369694036a6307c9b2dbe8cd185e
+Page 2: 2026-12-20T01:01:19.316Z to 2026-12-20T01:01:19.587Z, HTTP 200, SHA-256 3115ed90dd5bbae4a3941a7e6e60bf6d12d0786c782e1cd093a84a174f7988da
+Private snapshot SHA-256 (uncompressed): 1f3b4c87a219df0a75f9dbd8588faa9fdf3fdd46d0d16905a16860fe00c00bf7
