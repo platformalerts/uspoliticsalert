@@ -1,0 +1,30 @@
+Platform Alerts | X following list observation
+Evidence ID: 021109424_FOLLOW_grimezsz_eladgil_4335d8e7fd03
+Change: FOLLOW (inferred from account IDs)
+Source: @grimezsz (ID 276540738) https://x.com/grimezsz
+Target: @eladgil (ID 6535212) https://x.com/eladgil
+X account fields (JSON extract): {"id":"6535212","name":"Elad Gil","username":"eladgil"}
+Observed at (UTC): 2026-12-20T02:11:09.424Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 3862
+GET https://api.twitter.com/2/users/276540738/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-19T22:56:12.881Z to 2026-12-19T22:56:13.275Z, HTTP 200, SHA-256 d336a0e6d2ee1f50f503c55171d427ef5a119db8b20aa4850963bc473d0c00a3
+Page 2: 2026-12-19T22:56:13.278Z to 2026-12-19T22:56:13.693Z, HTTP 200, SHA-256 b11631da33488a97115e417f9558c9f3abecc301ad670ae570bba13801f183cf
+Page 3: 2026-12-19T22:56:13.700Z to 2026-12-19T22:56:14.100Z, HTTP 200, SHA-256 59874eae7087e50f6c14c19249e280ed0c8cfe7063d3bc9b1aa7db6807e008cd
+Page 4: 2026-12-19T22:56:14.108Z to 2026-12-19T22:56:14.588Z, HTTP 200, SHA-256 f7a48af3902452b4c062ca8420dfbaa04fab56fbcff35accc39b1dbbbfbcf0cb
+Private snapshot SHA-256 (uncompressed): 54b6ebe2139692a624d0564eff76cf67c9303bfe98b6632de19fadfadf34a8ab
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 3863
+GET https://api.twitter.com/2/users/276540738/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-20T02:11:07.717Z to 2026-12-20T02:11:08.093Z, HTTP 200, SHA-256 1367a7c75600b571f897b557cedd2684756504af324f2bbee849c45ad1394c6b
+Page 2: 2026-12-20T02:11:08.100Z to 2026-12-20T02:11:08.532Z, HTTP 200, SHA-256 b1d0e1388ee063eb6d6954e7142ddd5b5a5b369f678cd4a66393e54d42db5b1e
+Page 3: 2026-12-20T02:11:08.544Z to 2026-12-20T02:11:09.063Z, HTTP 200, SHA-256 41ceb2cb3bf6d1bda6889bc0a95a134d829cd67e10accd6beeca500b4a097e5e
+Page 4: 2026-12-20T02:11:09.071Z to 2026-12-20T02:11:09.424Z, HTTP 200, SHA-256 b91513b65a2eed94fdcb5488a59eae38cccad1828b704dd14173ef51df5554ea
+Private snapshot SHA-256 (uncompressed): 0a481856fb550a73d975bcbd84368d4dc62489c9bbf55c50b376280f5bab716d
