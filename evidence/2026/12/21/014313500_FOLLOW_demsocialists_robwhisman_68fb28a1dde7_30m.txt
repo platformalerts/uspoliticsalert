@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 014313500_FOLLOW_demsocialists_robwhisman_68fb28a1dde7.txt
+Original SHA-256: 036e46a9afceb41903fd83f4d9264821c8545637fea417c21607c332f1e89df1
+Change: FOLLOW @demsocialists (ID 355591226) -> @robwhisman (ID 402225369)
+Original observation (UTC): 2026-12-21T01:43:13.500Z
+Verified at (UTC): 2026-12-21T02:13:23.789Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-21T01:43:23.036Z
+Profile response SHA-256: 4038e50d3f53d151d76a6763bb2dbc19ed572eef357694846f52e258d885cc2e
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4637
+GET https://api.twitter.com/2/users/355591226/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-21T02:13:21.889Z to 2026-12-21T02:13:22.311Z, HTTP 200, SHA-256 0c1cfbdfa4cc8b3957dda1417887df3257d5ca9ff81d88a3340d8519f28a8b6b
+Page 2: 2026-12-21T02:13:22.316Z to 2026-12-21T02:13:22.741Z, HTTP 200, SHA-256 5d8bd29c0a309b2498f4276f847d66290e51a93ea44cbf8b7e6fb7f064f9d5ec
+Page 3: 2026-12-21T02:13:22.747Z to 2026-12-21T02:13:23.146Z, HTTP 200, SHA-256 fae4998b23e7b82a0722729dd0f8f3f2aee4f0f3998cef46adc87d6a7de127ba
+Page 4: 2026-12-21T02:13:23.148Z to 2026-12-21T02:13:23.487Z, HTTP 200, SHA-256 2214b40e89bc97fea1014fff354309b881423278ac7f404c6e6abbbbf4d030aa
+Page 5: 2026-12-21T02:13:23.489Z to 2026-12-21T02:13:23.789Z, HTTP 200, SHA-256 035c96570d682cc23a0365d7dcd8be6b637430f67fea2a9a0fbb21067886f27d
+Private snapshot SHA-256 (uncompressed): 5fc32881689cb3425cb7ad7ef8277ac356a028d46250e977672c9e389180e2bf
