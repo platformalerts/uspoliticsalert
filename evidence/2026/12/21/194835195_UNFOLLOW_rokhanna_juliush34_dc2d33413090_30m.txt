@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 194835195_UNFOLLOW_rokhanna_juliush34_dc2d33413090.txt
+Original SHA-256: 22346f2a76920df7f3a1286aae286feb157ce7992ec7a25b01aa4a44a5a6d408
+Change: UNFOLLOW @rokhanna (ID 771152516) -> @juliush34 (ID 2565464361)
+Original observation (UTC): 2026-12-21T19:48:35.195Z
+Verified at (UTC): 2026-12-21T20:18:43.326Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: suspended
+Checked at (UTC): 2026-12-21T19:48:40.321Z
+Profile response SHA-256: 6e788f8e7d03e06ba145dd0edd0e879917a73e27a2445bd99aa5ec928c63b681
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 3213
+GET https://api.twitter.com/2/users/771152516/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-21T20:18:41.875Z to 2026-12-21T20:18:42.313Z, HTTP 200, SHA-256 e939745d73177f6b63881b7b74be797cfa445f4cc4ee3dc85cdf0cbcfc691754
+Page 2: 2026-12-21T20:18:42.315Z to 2026-12-21T20:18:42.699Z, HTTP 200, SHA-256 f5ac81a46b8451d14a3c973e6a5c9305b6276c3275778ea7aac2fc1fd890f7d7
+Page 3: 2026-12-21T20:18:42.702Z to 2026-12-21T20:18:43.075Z, HTTP 200, SHA-256 0f0da11f203d6b79ce2a3dec7c20490725b33c8b5decf41af122c608cf36f913
+Page 4: 2026-12-21T20:18:43.077Z to 2026-12-21T20:18:43.326Z, HTTP 200, SHA-256 5c5cd99d99e289bbfa2aa98b2a1533a62397dc313f56ced8428d3d551c8d3417
+Private snapshot SHA-256 (uncompressed): 654118e2ad84abd95ef84da0b2cbb2772c91490b9dbda849acd9d0a559b4c6eb
