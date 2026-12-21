@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 135620430_UNFOLLOW_nrsc_Chrisperringg_58c379497a57.txt
+Original SHA-256: 836e0c9028a5f13f3a6d67eebb3c1cdcba924101fedbf78d51cc3763d25095d6
+Change: UNFOLLOW @nrsc (ID 5693842) -> @Chrisperringg (ID 21199750)
+Original observation (UTC): 2026-12-21T13:56:20.430Z
+Verified at (UTC): 2026-12-21T14:26:22.460Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: suspended
+Checked at (UTC): 2026-12-21T13:56:25.036Z
+Profile response SHA-256: 97aba7a90abcf012e0ac4bf51286f8aaad3cecb74a9056759058df3bff7f8a8a
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2885
+GET https://api.twitter.com/2/users/5693842/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-21T14:26:20.839Z to 2026-12-21T14:26:21.317Z, HTTP 200, SHA-256 61caf90857704a0e76a994449c474a47546bed6b52b77a3526e0c451aa262826
+Page 2: 2026-12-21T14:26:21.321Z to 2026-12-21T14:26:22.045Z, HTTP 200, SHA-256 2e078c22d2e02e59e7fc1bb1aaf76e6b300bbd81796f31c6395574e3ea8c51b0
+Page 3: 2026-12-21T14:26:22.049Z to 2026-12-21T14:26:22.460Z, HTTP 200, SHA-256 fc5528abf652b7709bbc0a24e6885ec687a2e385ba7051edfe8c8f3564868554
+Private snapshot SHA-256 (uncompressed): 4a68b1c0a1b3bb2195f5f040cd8a2275977176635d466bc96dd140583523dcc6
