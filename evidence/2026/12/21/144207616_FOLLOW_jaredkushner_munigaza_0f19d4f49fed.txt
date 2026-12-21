@@ -1,0 +1,30 @@
+Platform Alerts | X following list observation
+Evidence ID: 144207616_FOLLOW_jaredkushner_munigaza_0f19d4f49fed
+Change: FOLLOW (inferred from account IDs)
+Source: @jaredkushner (ID 29547260) https://x.com/jaredkushner
+Target: @munigaza (ID 307257597) https://x.com/munigaza
+X account fields (JSON extract): {"id":"307257597","name":"بلدية غزة - Municipality of Gaza","username":"munigaza"}
+Observed at (UTC): 2026-12-21T14:42:07.616Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 3283
+GET https://api.twitter.com/2/users/29547260/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-21T05:26:09.704Z to 2026-12-21T05:26:10.095Z, HTTP 200, SHA-256 7d86b87c0d762033d09df17d46341474fbdabef5c88ab1cf72ddd2b8c4faa117
+Page 2: 2026-12-21T05:26:10.101Z to 2026-12-21T05:26:10.427Z, HTTP 200, SHA-256 1ff9b1e0fa146d60085edba517f86bee786d89f2f163edab03e30cb8da746dd7
+Page 3: 2026-12-21T05:26:10.438Z to 2026-12-21T05:26:10.789Z, HTTP 200, SHA-256 ef15cc0b24e51815cb58a523dd441c177a2acd1b2b4d2a9689dc2838f1653824
+Page 4: 2026-12-21T05:26:10.792Z to 2026-12-21T05:26:11.049Z, HTTP 200, SHA-256 f93ed66f2b0fb96c52f0303a20882a2efcedcd3a98aa2a05aa31dbb42fbc5a08
+Private snapshot SHA-256 (uncompressed): 912678fad827422d160311b175cc6799ccd9f03932f5d9a328739bf461949803
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 3285
+GET https://api.twitter.com/2/users/29547260/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-21T14:42:06.087Z to 2026-12-21T14:42:06.496Z, HTTP 200, SHA-256 f77ace427d23e0a74be590a042f352329624926fb07b98ac6646eeb0b2c72eaf
+Page 2: 2026-12-21T14:42:06.500Z to 2026-12-21T14:42:06.917Z, HTTP 200, SHA-256 e3e04d6567cf0fd00b073de3c6737c96873decd55e1a95f4e03009170fc65042
+Page 3: 2026-12-21T14:42:06.927Z to 2026-12-21T14:42:07.327Z, HTTP 200, SHA-256 f32d33573f90a60d2dd6cf5aba43625837ce09e6b4886f17efc0ba5fa75ffff5
+Page 4: 2026-12-21T14:42:07.334Z to 2026-12-21T14:42:07.616Z, HTTP 200, SHA-256 4c5ccd1437d9586175d157c2fd9aaf01f0d6136f0d7a0cf984de2ce8581d7d18
+Private snapshot SHA-256 (uncompressed): aa84b8c2d4dabe52189959365e9d6e9aafec47d20866405742ac38aae96f2ebd
