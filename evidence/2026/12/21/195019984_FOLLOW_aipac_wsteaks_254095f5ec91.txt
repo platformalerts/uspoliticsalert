@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 195019984_FOLLOW_aipac_wsteaks_254095f5ec91
+Change: FOLLOW (inferred from account IDs)
+Source: @aipac (ID 15987296) https://x.com/aipac
+Target: @wsteaks (ID 174751002) https://x.com/wsteaks
+X account fields (JSON extract): {"id":"174751002","name":"Will Steakin","username":"wsteaks"}
+Observed at (UTC): 2026-12-21T19:50:19.984Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2859
+GET https://api.twitter.com/2/users/15987296/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-20T14:29:05.351Z to 2026-12-20T14:29:05.794Z, HTTP 200, SHA-256 7e332f903ebaaad7ed8bf5b8a88d95bb138193c19fc2e9eac26f5bc05c7bb1b8
+Page 2: 2026-12-20T14:29:05.797Z to 2026-12-20T14:29:06.202Z, HTTP 200, SHA-256 4231f9efe9b70c91af30d39e7a297bb24fbf5d0eb864fa7af294c5fbc1089533
+Page 3: 2026-12-20T14:29:06.206Z to 2026-12-20T14:29:06.561Z, HTTP 200, SHA-256 6e004f3cad455e07876835596ca2ea785c0699d78a7395c586473cdd3d7b2d6f
+Private snapshot SHA-256 (uncompressed): fd906e9d93a18a42347e17a172b50d9e17a55a422580e45f3057917bb5fae5d7
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2861
+GET https://api.twitter.com/2/users/15987296/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-21T19:50:18.801Z to 2026-12-21T19:50:19.233Z, HTTP 200, SHA-256 4db73cd9a008af04861d3558d1fa1b1014f28787d96110e080a63f52a3d268d5
+Page 2: 2026-12-21T19:50:19.238Z to 2026-12-21T19:50:19.638Z, HTTP 200, SHA-256 99b3c6cbc7b7874a5b9313f5572d348c4e272b7624b196986348382c2a5788d1
+Page 3: 2026-12-21T19:50:19.642Z to 2026-12-21T19:50:19.984Z, HTTP 200, SHA-256 30d334f2f49a783433afc0126b208dac8e0fbef7b01cf15f788dcb646d6d4917
+Private snapshot SHA-256 (uncompressed): 49b430d12e4796e0e2c56bc5eb2e08b9a2b7bf04f23c4f7661714917a05a63e3
