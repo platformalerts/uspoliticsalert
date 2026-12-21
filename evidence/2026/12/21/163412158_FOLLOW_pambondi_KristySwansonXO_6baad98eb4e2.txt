@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 163412158_FOLLOW_pambondi_KristySwansonXO_6baad98eb4e2
+Change: FOLLOW (inferred from account IDs)
+Source: @pambondi (ID 93755660) https://x.com/pambondi
+Target: @KristySwansonXO (ID 45033456) https://x.com/KristySwansonXO
+X account fields (JSON extract): {"id":"45033456","name":"Kristy Swanson","username":"KristySwansonXO"}
+Observed at (UTC): 2026-12-21T16:34:12.158Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 522
+GET https://api.twitter.com/2/users/93755660/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-21T08:05:37.085Z to 2026-12-21T08:05:37.353Z, HTTP 200, SHA-256 d9326213fe096e0b54f4f9033ee0466998a39c9c854e253a7314c50951634ff1
+Private snapshot SHA-256 (uncompressed): 548c182ac6669c090b15f797907e387df3a6d8a0d250fcaf6316cee04c7cc0bc
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 523
+GET https://api.twitter.com/2/users/93755660/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-21T16:34:11.816Z to 2026-12-21T16:34:12.158Z, HTTP 200, SHA-256 0c578bf6a9da69e51ccc34f09ef2f5b2ebb2f36dbd7e4c63b8714810b497a351
+Private snapshot SHA-256 (uncompressed): 8325f262a085d309d3e3b936eccd48c064cc6451470362fcf40666c2e1f72831
