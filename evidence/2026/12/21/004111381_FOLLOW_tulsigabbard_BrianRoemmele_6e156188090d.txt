@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 004111381_FOLLOW_tulsigabbard_BrianRoemmele_6e156188090d
+Change: FOLLOW (inferred from account IDs)
+Source: @tulsigabbard (ID 26637348) https://x.com/tulsigabbard
+Target: @BrianRoemmele (ID 101584084) https://x.com/BrianRoemmele
+X account fields (JSON extract): {"id":"101584084","name":"Brian Roemmele","username":"BrianRoemmele"}
+Observed at (UTC): 2026-12-21T00:41:11.381Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1221
+GET https://api.twitter.com/2/users/26637348/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-20T14:14:17.875Z to 2026-12-20T14:14:18.288Z, HTTP 200, SHA-256 f3b0a014d805fcf37641dee83b4aab47753ef523ae0a4ade9fe37a2eccc281a1
+Page 2: 2026-12-20T14:14:18.291Z to 2026-12-20T14:14:18.542Z, HTTP 200, SHA-256 cd9c6cdb105357326f576abf78486bd53aca28437c10d3a7f5bfdb83f3556ce3
+Private snapshot SHA-256 (uncompressed): 6f3b5612d241965443af2166f141095a1e3e83c9cd2350fff8d28d89d21209c7
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1226
+GET https://api.twitter.com/2/users/26637348/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-21T00:41:10.760Z to 2026-12-21T00:41:11.129Z, HTTP 200, SHA-256 3b78fdb517060d7f6caef9e6155aeefa3f1ce5bc9c425e28c4409ea8de226c92
+Page 2: 2026-12-21T00:41:11.131Z to 2026-12-21T00:41:11.381Z, HTTP 200, SHA-256 57427c21acc63991b5be8db510d41e493706624f95ab5a6ed020b85ba3168cb9
+Private snapshot SHA-256 (uncompressed): 9b883431f04cfa0cb1f832dd6877dc5d31ac5997be81b5203f477a236b2b6ebb
