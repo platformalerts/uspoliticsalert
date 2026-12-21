@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 112108849_UNFOLLOW_jessebwatters_realDSteinberg_a3e7ee2b0dfe
+Change: UNFOLLOW (inferred from account IDs)
+Source: @jessebwatters (ID 56561449) https://x.com/jessebwatters
+Target: @realDSteinberg (ID 47474439) https://x.com/realDSteinberg
+X account fields (JSON extract): {"id":"47474439","name":"David Steinberg","username":"realDSteinberg"}
+Observed at (UTC): 2026-12-21T11:21:08.849Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1906
+GET https://api.twitter.com/2/users/56561449/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-20T18:31:06.105Z to 2026-12-20T18:31:06.466Z, HTTP 200, SHA-256 0e87fca11598f2f36cf13df5a355831e20784ed34190d3697b20b0affd605934
+Page 2: 2026-12-20T18:31:06.472Z to 2026-12-20T18:31:06.984Z, HTTP 200, SHA-256 95227cc7732ac6d77cd0425bf9d8ec4c78a31cd49932c9d6c63ac5492de1cc2f
+Private snapshot SHA-256 (uncompressed): ff08edf3bb3cbe537162e064087f05bb950cf12c451b46e322df5a2ec755ced4
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1905
+GET https://api.twitter.com/2/users/56561449/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-21T11:21:08.052Z to 2026-12-21T11:21:08.470Z, HTTP 200, SHA-256 805e6db54fdc7537e45374e99e4539ab19c3322508f627dd3a2ccd81a25dbcbf
+Page 2: 2026-12-21T11:21:08.476Z to 2026-12-21T11:21:08.849Z, HTTP 200, SHA-256 5596067fc5840c619eca9629370d57eb044221bfbf6648b48d59ade650466e36
+Private snapshot SHA-256 (uncompressed): e06228eca402717ec462907e5b889dea91f52820245537f934545b7942e03260
