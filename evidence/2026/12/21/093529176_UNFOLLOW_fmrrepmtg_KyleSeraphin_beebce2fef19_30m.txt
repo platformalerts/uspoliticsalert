@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 093529176_UNFOLLOW_fmrrepmtg_KyleSeraphin_beebce2fef19.txt
+Original SHA-256: e2ab4880d92d1819a63f6541c2449068a1bd09173a3a9b314dc55101072e427d
+Change: UNFOLLOW @fmrrepmtg (ID 1344356576786866176) -> @KyleSeraphin (ID 1572370938875854848)
+Original observation (UTC): 2026-12-21T09:35:29.176Z
+Verified at (UTC): 2026-12-21T10:05:40.489Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-21T09:35:37.071Z
+Profile response SHA-256: 46c69ef87e062b51f8ffe332e3d5cc7214cc41c88156e775a1eaf17b9988a790
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1021
+GET https://api.twitter.com/2/users/1344356576786866176/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-21T10:05:39.864Z to 2026-12-21T10:05:40.274Z, HTTP 200, SHA-256 248479ba5db4fd220ccc30fd577337642b393a4e7ec558bc5bcceeead13ceda8
+Page 2: 2026-12-21T10:05:40.278Z to 2026-12-21T10:05:40.489Z, HTTP 200, SHA-256 8e96501c5cf68535d680e6b47b73870482a8f8d2d097d882794873444a373581
+Private snapshot SHA-256 (uncompressed): f1d4619e6c72f5279eab5be8c1559414117fcf1caf688aaa9c41c192bbb8930d
