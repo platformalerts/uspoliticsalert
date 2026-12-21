@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 190706056_FOLLOW_cagop_Salenlaw_a212316f4621.txt
+Original SHA-256: 055f8499902bf00e4f728acc62611ff6f0607ea4ce713dd432025fc4f1ed04a9
+Change: FOLLOW @cagop (ID 15966258) -> @Salenlaw (ID 23126903)
+Original observation (UTC): 2026-12-21T19:07:06.056Z
+Verified at (UTC): 2026-12-21T19:37:16.931Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-21T19:07:10.330Z
+Profile response SHA-256: 5d214fcc8e8c7928d741e51feb58a04625af1f282f9aedba8f5fa7ab7026cdd5
+Latest visible post (UTC): 2026-11-26T11:12:05Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2700
+GET https://api.twitter.com/2/users/15966258/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-21T19:37:15.848Z to 2026-12-21T19:37:16.215Z, HTTP 200, SHA-256 a9b99ebb09e4a52c30c6f305b23940772c773fddbb69cf070401a5cfe2740c05
+Page 2: 2026-12-21T19:37:16.217Z to 2026-12-21T19:37:16.598Z, HTTP 200, SHA-256 d2acf9bf58814afb6d7f89d1e46a57e941eb4aa58bc0bc7ff2294a8216bc0b50
+Page 3: 2026-12-21T19:37:16.603Z to 2026-12-21T19:37:16.931Z, HTTP 200, SHA-256 4f6db69dbf16ecbed4241700dc697f2dfd6c85eb8974935437aab4cf767ca590
+Private snapshot SHA-256 (uncompressed): 1d40b980f7e3108c1fa98a666b6a156f4a700095629cf9b3dc01f6534110fb70
