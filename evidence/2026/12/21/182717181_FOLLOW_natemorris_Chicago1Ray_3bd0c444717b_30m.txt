@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 182717181_FOLLOW_natemorris_Chicago1Ray_3bd0c444717b.txt
+Original SHA-256: 86de8fa48822da390908023557d7ac70844ff028b4d56e4ffe83daaa43a26b43
+Change: FOLLOW @natemorris (ID 18659230) -> @Chicago1Ray (ID 817158775610179584)
+Original observation (UTC): 2026-12-21T18:27:17.181Z
+Verified at (UTC): 2026-12-21T18:57:25.368Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-21T18:27:24.598Z
+Profile response SHA-256: 786236929b5d819c88ea2bcb875dda228e7fde0497ce5ae1496bb93da7dd5b22
+Latest visible post (UTC): 2026-12-21T17:39:20Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1131
+GET https://api.twitter.com/2/users/18659230/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-21T18:57:24.661Z to 2026-12-21T18:57:25.124Z, HTTP 200, SHA-256 9de025dc68b2e86a9c86edb64bd2efe1f2a5e19f92574b20b4f7f7cd420e8bce
+Page 2: 2026-12-21T18:57:25.131Z to 2026-12-21T18:57:25.368Z, HTTP 200, SHA-256 ecc3dc7898ed7b70eda152c3afc39649f328d5de74eb142d84e36760585458c9
+Private snapshot SHA-256 (uncompressed): 59c7ebee8161aa46985a225b42affc3a9063737c9998946d12e5fc75fec023be
