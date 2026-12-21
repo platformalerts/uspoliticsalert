@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 163412158_FOLLOW_pambondi_KristySwansonXO_6baad98eb4e2.txt
+Original SHA-256: 8b449686f208ef54da4cc44916cff080e455c252a7c90381b30d37181da7f4cc
+Change: FOLLOW @pambondi (ID 93755660) -> @KristySwansonXO (ID 45033456)
+Original observation (UTC): 2026-12-21T16:34:12.158Z
+Verified at (UTC): 2026-12-21T17:04:14.186Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-21T16:34:20.833Z
+Profile response SHA-256: 7ed672301555f0a2ff497db1dfe24805454ee1e8a9ce686192ec5afcd441b6f9
+Latest visible post (UTC): 2026-12-21T01:05:48Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 523
+GET https://api.twitter.com/2/users/93755660/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-21T17:04:13.874Z to 2026-12-21T17:04:14.186Z, HTTP 200, SHA-256 0c578bf6a9da69e51ccc34f09ef2f5b2ebb2f36dbd7e4c63b8714810b497a351
+Private snapshot SHA-256 (uncompressed): 359ed68c77a671b0626ba31cc75c09fee14835a5cc9fe68ca8580d05ce11cc07
