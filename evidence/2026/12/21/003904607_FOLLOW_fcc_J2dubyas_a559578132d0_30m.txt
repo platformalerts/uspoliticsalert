@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 003904607_FOLLOW_fcc_J2dubyas_a559578132d0.txt
+Original SHA-256: bc2ca6dce4b291b6f20d2f477a0d32b662de9a806e05a97f7390834fd9abfd63
+Change: FOLLOW @fcc (ID 66369206) -> @J2dubyas (ID 1971253284682813440)
+Original observation (UTC): 2026-12-21T00:39:04.607Z
+Verified at (UTC): 2026-12-21T01:09:14.098Z
+Elapsed seconds: 1810
+Result: not confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-21T00:39:07.129Z
+Profile response SHA-256: 0a9942f4cc760b7684eeaed9a5b58b9fe58661742b454349e216ae310b669732
+Latest visible post (UTC): 2026-11-26T19:24:59Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 297
+GET https://api.twitter.com/2/users/66369206/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-21T01:09:13.851Z to 2026-12-21T01:09:14.098Z, HTTP 200, SHA-256 3eed9c888ba2e3de1db9dd556bb3b96b3d593ae553d6e48ceb57a92db3379a4c
+Private snapshot SHA-256 (uncompressed): cc7a64c59b292c5bd8dbcc4cc2c62270d57140d3d9333c9d8ab4ed98fd851673
