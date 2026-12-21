@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 022920236_FOLLOW_hasanthehun_macyagilliam_2c989ade129f.txt
+Original SHA-256: 8b335a141fa1d0d219e41ab294e794c57839005c944a622370d7e8407f80761a
+Change: FOLLOW @hasanthehun (ID 326756275) -> @macyagilliam (ID 1520737596061765632)
+Original observation (UTC): 2026-12-21T02:29:20.236Z
+Verified at (UTC): 2026-12-21T02:59:24.992Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-21T02:29:30.110Z
+Profile response SHA-256: 975ad6696cc4ec646f5ef81d61ce7966ac27b2205119dce4c3ab098c62d7196d
+Latest visible post (UTC): 2026-12-20T14:54:15Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2676
+GET https://api.twitter.com/2/users/326756275/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-21T02:59:23.850Z to 2026-12-21T02:59:24.249Z, HTTP 200, SHA-256 54eed7de8aeb8b72db479355fb1b9319a7f9b3d15855b08833241c1bde300e6a
+Page 2: 2026-12-21T02:59:24.252Z to 2026-12-21T02:59:24.648Z, HTTP 200, SHA-256 69444f69a705e11432cb7e3fdd1499f33f2452e3fd3ba43de531d4f8fda403e4
+Page 3: 2026-12-21T02:59:24.652Z to 2026-12-21T02:59:24.992Z, HTTP 200, SHA-256 7e1046456d5daae4a3cd1e23d78cd3a0dfdd924ee8cd76b33b09f83c298652e1
+Private snapshot SHA-256 (uncompressed): 166d52ff3c1609f6e94a85f7c0fdc18f59fb303a7c9c231baf489f44f80625ef
