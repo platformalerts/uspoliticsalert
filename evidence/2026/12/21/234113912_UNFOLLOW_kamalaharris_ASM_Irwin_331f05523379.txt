@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 234113912_UNFOLLOW_kamalaharris_ASM_Irwin_331f05523379
+Change: UNFOLLOW (inferred from account IDs)
+Source: @kamalaharris (ID 30354991) https://x.com/kamalaharris
+Target: @ASM_Irwin (ID 3016727754) https://x.com/ASM_Irwin
+X account fields (JSON extract): {"id":"3016727754","name":"ASM Jacqui Irwin","username":"ASM_Irwin"}
+Observed at (UTC): 2026-12-21T23:41:13.912Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 700
+GET https://api.twitter.com/2/users/30354991/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-21T11:08:17.363Z to 2026-12-21T11:08:17.667Z, HTTP 200, SHA-256 f29c8c6a4c25264be33b6c626e02fa16d9dc2c1f3a60daa0c2a01490a2b7f3b3
+Private snapshot SHA-256 (uncompressed): 6efbecfdf46e30e7efa6b66b5d1d40e6fca89d6701b73751bf316003cb84439e
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 699
+GET https://api.twitter.com/2/users/30354991/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-21T23:41:13.594Z to 2026-12-21T23:41:13.912Z, HTTP 200, SHA-256 f53ed29be8b37ce6ce68c068f2fb578d67d5625009e9feb294d1e8c76721ba0b
+Private snapshot SHA-256 (uncompressed): 0dd1a464606ea1c4d3903f18bab6f8f9faef0afd4297718d12ce0e9f81f8bc52
