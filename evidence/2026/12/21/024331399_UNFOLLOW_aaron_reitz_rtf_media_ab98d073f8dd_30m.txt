@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 024331399_UNFOLLOW_aaron_reitz_rtf_media_ab98d073f8dd.txt
+Original SHA-256: bbd7a620feb03ce5cc1ff895fdaaea44dd5f68371e03db2d413d5e38d2bccb4a
+Change: UNFOLLOW @aaron_reitz (ID 2697193014) -> @rtf_media (ID 1129241465878667264)
+Original observation (UTC): 2026-12-21T02:43:31.399Z
+Verified at (UTC): 2026-12-21T03:13:36.057Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-21T02:43:42.349Z
+Profile response SHA-256: c0669c8e24241344cd5785c51542d27ec4c044439d8f167c50ee15684469355e
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2991
+GET https://api.twitter.com/2/users/2697193014/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-21T03:13:34.842Z to 2026-12-21T03:13:35.249Z, HTTP 200, SHA-256 a11d26dd532b4d84e19eb2587badf6616ef706344085145385decdf3915e4a86
+Page 2: 2026-12-21T03:13:35.252Z to 2026-12-21T03:13:35.652Z, HTTP 200, SHA-256 00f6065421cac2f282b041caf90656a68d2a1bbc052f124393588fec5ac7daa9
+Page 3: 2026-12-21T03:13:35.661Z to 2026-12-21T03:13:36.057Z, HTTP 200, SHA-256 ae5e5bf5dedeabd9d083d1d940f8cbd3a00f745e8257765c51c5b69a3ca3c817
+Private snapshot SHA-256 (uncompressed): 1e3650850136486ee3b2ade49852ede4976074df5248c3d60fc667163091c882
