@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 103305269_FOLLOW_alex_witkoff_TheFinanceGuyyy_231975e549b8.txt
+Original SHA-256: a3e57f433d93839cb2976a3a6dcb6b142a577d3e78b5202080c978d06228316e
+Change: FOLLOW @alex_witkoff (ID 1813196080848265217) -> @TheFinanceGuyyy (ID 874383812)
+Original observation (UTC): 2026-12-21T10:33:05.269Z
+Verified at (UTC): 2026-12-21T11:03:07.255Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-21T10:33:07.832Z
+Profile response SHA-256: a1dac321bdfca9689cb4f6be849fd14d299e9bf377cc92de94bb18e464399c97
+Latest visible post (UTC): 2026-12-20T19:15:36Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 689
+GET https://api.twitter.com/2/users/1813196080848265217/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-21T11:03:06.856Z to 2026-12-21T11:03:07.255Z, HTTP 200, SHA-256 541dbede12127bd5afcb2230989a7b0787f681f39b14b9505ede7bc3b54e3f01
+Private snapshot SHA-256 (uncompressed): 5e2e4edb34b34f93315f53d889d0920e75b040bc27c90024cf2dbec097b7896d
