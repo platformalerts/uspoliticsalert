@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 195019984_FOLLOW_aipac_dhalperin_4f9bd9e7aa95.txt
+Original SHA-256: 70a95d97a99a03c07ed4bdd310a774fafd8aa46d8ef7075ebdb0126424ca0e2d
+Change: FOLLOW @aipac (ID 15987296) -> @dhalperin (ID 15222060)
+Original observation (UTC): 2026-12-21T19:50:19.984Z
+Verified at (UTC): 2026-12-21T20:20:23.138Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-21T19:50:29.063Z
+Profile response SHA-256: 5d084c0234c6a47f45cc00d441cd38b6cf78f439f10935fe8da0e35eda265fa1
+Latest visible post (UTC): 2026-12-21T14:07:00Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2861
+GET https://api.twitter.com/2/users/15987296/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-21T20:20:21.921Z to 2026-12-21T20:20:22.356Z, HTTP 200, SHA-256 4db73cd9a008af04861d3558d1fa1b1014f28787d96110e080a63f52a3d268d5
+Page 2: 2026-12-21T20:20:22.362Z to 2026-12-21T20:20:22.791Z, HTTP 200, SHA-256 99b3c6cbc7b7874a5b9313f5572d348c4e272b7624b196986348382c2a5788d1
+Page 3: 2026-12-21T20:20:22.795Z to 2026-12-21T20:20:23.138Z, HTTP 200, SHA-256 30d334f2f49a783433afc0126b208dac8e0fbef7b01cf15f788dcb646d6d4917
+Private snapshot SHA-256 (uncompressed): 7786aaad6593835486b418a86fec7385158863f9179145e0251ef5fa3ceede4e
