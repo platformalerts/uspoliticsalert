@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 212427032_FOLLOW_endwokeness_SpaceX_e58f2f7d6b13.txt
+Original SHA-256: 23fc18ff8156f1081b8e76f8c30faf7afae8bf97e4d1f560ca579fe88e11df76
+Change: FOLLOW @endwokeness (ID 1552795969959636992) -> @SpaceX (ID 34743251)
+Original observation (UTC): 2026-12-21T21:24:27.032Z
+Verified at (UTC): 2026-12-21T21:54:36.644Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-21T21:24:28.321Z
+Profile response SHA-256: b8d70a9ca706ddfcf3ed6cf538cada471328127fb3839a85f0fa4e2bacd2d7fd
+Latest visible post (UTC): 2026-12-21T21:24:26Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1442
+GET https://api.twitter.com/2/users/1552795969959636992/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-21T21:54:35.867Z to 2026-12-21T21:54:36.346Z, HTTP 200, SHA-256 7dcc7547a1296e663a7288cad5fbd2a39a8a33dee8c8dc78b4ca9fe77c16bf0b
+Page 2: 2026-12-21T21:54:36.350Z to 2026-12-21T21:54:36.644Z, HTTP 200, SHA-256 2f9274f551a7259be9846fa877dd21b830beb3212912578bf1d3b70b8e671705
+Private snapshot SHA-256 (uncompressed): 94833483b4e8633b143dc4a8e89c343e4f391c18bcaaac5be316f93e76b3ea50
