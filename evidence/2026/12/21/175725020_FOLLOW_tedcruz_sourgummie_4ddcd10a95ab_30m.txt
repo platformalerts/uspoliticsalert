@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 175725020_FOLLOW_tedcruz_sourgummie_4ddcd10a95ab.txt
+Original SHA-256: e344ceec5499c38d2a540a10585d5840ab25b2a519a19715b3382745cd58128a
+Change: FOLLOW @tedcruz (ID 23022687) -> @sourgummie (ID 72179450)
+Original observation (UTC): 2026-12-21T17:57:25.020Z
+Verified at (UTC): 2026-12-21T18:27:37.186Z
+Elapsed seconds: 1812
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-21T17:57:30.040Z
+Profile response SHA-256: 7e5d62aaaf294865ef628c7a09bcd79053134f9561b98bb36dc3a202c2e2d982
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 5428
+GET https://api.twitter.com/2/users/23022687/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2026-12-21T18:27:34.856Z to 2026-12-21T18:27:35.282Z, HTTP 200, SHA-256 522a40a3e52d466be79c8c85cdafee7d874bfa98814a079ec11d9a24990061ac
+Page 2: 2026-12-21T18:27:35.285Z to 2026-12-21T18:27:35.664Z, HTTP 200, SHA-256 79c4eca89e2eac600508f1ee7a6eec49932de3f68fd7fef6279cf76af5bccdb9
+Page 3: 2026-12-21T18:27:35.668Z to 2026-12-21T18:27:36.135Z, HTTP 200, SHA-256 4d3b22fe2ffb753bdcb2c495778cc0ddc8c6ce2bba8d35192b1de61d57f220eb
+Page 4: 2026-12-21T18:27:36.139Z to 2026-12-21T18:27:36.514Z, HTTP 200, SHA-256 a19d73a12f926e0d8868a84e8cc2ff82dc9401ca30f7e807f02bab29dac75032
+Page 5: 2026-12-21T18:27:36.518Z to 2026-12-21T18:27:36.858Z, HTTP 200, SHA-256 b97739db1796307ff6ccc7f8fef86a47d81037a531730f0b7761132502a56d3c
+Page 6: 2026-12-21T18:27:36.862Z to 2026-12-21T18:27:37.186Z, HTTP 200, SHA-256 2721a3c98c5226109c0cd935680fa6d2bc63d9165a2f8a5b2dbf1ea559d9ec82
+Private snapshot SHA-256 (uncompressed): b19d01b66441ee0216fa5f4c9819da10dcc3ab8abc1570f653c530401dadf2b7
