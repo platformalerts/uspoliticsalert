@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 093529176_UNFOLLOW_fmrrepmtg_KyleSeraphin_beebce2fef19
+Change: UNFOLLOW (inferred from account IDs)
+Source: @fmrrepmtg (ID 1344356576786866176) https://x.com/fmrrepmtg
+Target: @KyleSeraphin (ID 1572370938875854848) https://x.com/KyleSeraphin
+X account fields (JSON extract): {"id":"1572370938875854848","name":"Kyle Seraphin","username":"KyleSeraphin"}
+Observed at (UTC): 2026-12-21T09:35:29.176Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1022
+GET https://api.twitter.com/2/users/1344356576786866176/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-21T02:42:20.333Z to 2026-12-21T02:42:20.686Z, HTTP 200, SHA-256 41d53ff9eb41a07b305977fdb8d54eaebc1ca90028bf50d3c9b13e3c6a58f724
+Page 2: 2026-12-21T02:42:20.688Z to 2026-12-21T02:42:20.926Z, HTTP 200, SHA-256 c72cae7e93682c9e2f52ca9124be45bdacc4c2c287edd3f262864f824ebf50b4
+Private snapshot SHA-256 (uncompressed): 32fb08ce824ee7d5d596629da021c9639e188dc8257881b7457fa7993d385f45
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1021
+GET https://api.twitter.com/2/users/1344356576786866176/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-21T09:35:28.489Z to 2026-12-21T09:35:28.938Z, HTTP 200, SHA-256 248479ba5db4fd220ccc30fd577337642b393a4e7ec558bc5bcceeead13ceda8
+Page 2: 2026-12-21T09:35:28.940Z to 2026-12-21T09:35:29.176Z, HTTP 200, SHA-256 8e96501c5cf68535d680e6b47b73870482a8f8d2d097d882794873444a373581
+Private snapshot SHA-256 (uncompressed): 3c5abad727fed2adc5c741a140907679dd383668f7f28c6da0522c2e5f0fb670
