@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 140612052_FOLLOW_natemorris_Atlaslnvictus_a04c970b4df3.txt
+Original SHA-256: c2cd99548f9a1c5231c470fa04fb3471368b406ba90c45a1dec6ffd107760751
+Change: FOLLOW @natemorris (ID 18659230) -> @Atlaslnvictus (ID 1948781744448307201)
+Original observation (UTC): 2026-12-21T14:06:12.052Z
+Verified at (UTC): 2026-12-21T14:36:18.496Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-21T14:06:17.795Z
+Profile response SHA-256: 09e92cb7b601f664b7b5a43344d94e9ef54c09d5ee904d05e04f5c22bb839c4c
+Latest visible post (UTC): 2026-12-21T13:25:54Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1130
+GET https://api.twitter.com/2/users/18659230/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-21T14:36:17.857Z to 2026-12-21T14:36:18.250Z, HTTP 200, SHA-256 0685d9e808af91d485697f8e77e53a8e5cc8c77d58a688a892289242d244bc4d
+Page 2: 2026-12-21T14:36:18.252Z to 2026-12-21T14:36:18.496Z, HTTP 200, SHA-256 dbb6310a973105f306e6122b86c7cb269571532ef6d1e20838c7b01c80c0c662
+Private snapshot SHA-256 (uncompressed): ff955612f497ee85213e6082dd1472c4d78aaa3c70606d0ee97b4bc6fe9167c9
