@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 031911160_FOLLOW_jordanbpeterson_JohnBoyne_3b1a8c6eb28b
+Change: FOLLOW (inferred from account IDs)
+Source: @jordanbpeterson (ID 95092020) https://x.com/jordanbpeterson
+Target: @JohnBoyne (ID 1613121905082662912) https://x.com/JohnBoyne
+X account fields (JSON extract): {"id":"1613121905082662912","name":"John Boyne","username":"JohnBoyne"}
+Observed at (UTC): 2026-12-21T03:19:11.160Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1645
+GET https://api.twitter.com/2/users/95092020/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-20T07:25:11.137Z to 2026-12-20T07:25:11.536Z, HTTP 200, SHA-256 7e3a642976405b595c2b5c6191fae119aa1ccfa1e36295e38d260e28e45be5de
+Page 2: 2026-12-20T07:25:11.541Z to 2026-12-20T07:25:11.878Z, HTTP 200, SHA-256 4e68c96f3f6bad85be803839ea67b91079623519301067aca926d9a48bc943ca
+Private snapshot SHA-256 (uncompressed): 60e494678adc8fc08410c7c30a18bd180f9909738e256e24d294b1d862a5f2fb
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1645
+GET https://api.twitter.com/2/users/95092020/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-21T03:19:10.255Z to 2026-12-21T03:19:10.731Z, HTTP 200, SHA-256 961294ea413eac3333e16bbde118489a093c81536012cbe35878f7baa3f4f4be
+Page 2: 2026-12-21T03:19:10.736Z to 2026-12-21T03:19:11.160Z, HTTP 200, SHA-256 4e68c96f3f6bad85be803839ea67b91079623519301067aca926d9a48bc943ca
+Private snapshot SHA-256 (uncompressed): 5a15902b451a0fa4c700bc6e2bd4bcec1a1402805c2ab0a259360f5562fb7585
