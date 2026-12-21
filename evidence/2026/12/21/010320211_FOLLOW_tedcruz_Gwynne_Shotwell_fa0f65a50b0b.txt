@@ -1,0 +1,34 @@
+Platform Alerts | X following list observation
+Evidence ID: 010320211_FOLLOW_tedcruz_Gwynne_Shotwell_fa0f65a50b0b
+Change: FOLLOW (inferred from account IDs)
+Source: @tedcruz (ID 23022687) https://x.com/tedcruz
+Target: @Gwynne_Shotwell (ID 1188971165424865280) https://x.com/Gwynne_Shotwell
+X account fields (JSON extract): {"id":"1188971165424865280","name":"Gwynne Shotwell","username":"Gwynne_Shotwell"}
+Observed at (UTC): 2026-12-21T01:03:20.211Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 5427
+GET https://api.twitter.com/2/users/23022687/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2026-12-20T12:20:07.049Z to 2026-12-20T12:20:07.433Z, HTTP 200, SHA-256 f3d6f497cc1a0c754c3e6fbfedc402c3dfd76ac06d00e947e91bcfd5db5f36dd
+Page 2: 2026-12-20T12:20:07.438Z to 2026-12-20T12:20:07.874Z, HTTP 200, SHA-256 1dc054036bcd6aaaf8302c72bfd623817d3bde474ffd71a925fc61d154cb346f
+Page 3: 2026-12-20T12:20:07.877Z to 2026-12-20T12:20:08.222Z, HTTP 200, SHA-256 1c0a40c6f60fd1c7dc1e33763b9319d4c4988c62b812cc6751be848affe5991f
+Page 4: 2026-12-20T12:20:08.224Z to 2026-12-20T12:20:08.569Z, HTTP 200, SHA-256 a27d40ec158f68a7f3b10165648a420d1029ef8bec4a47d9d7f548d8565072ea
+Page 5: 2026-12-20T12:20:08.571Z to 2026-12-20T12:20:08.928Z, HTTP 200, SHA-256 3dbcadb04aeb21e1f80b2c7dc3f5fb8960f44384867536af4ee098016baa5e39
+Page 6: 2026-12-20T12:20:08.932Z to 2026-12-20T12:20:09.217Z, HTTP 200, SHA-256 a7e13b4fe967f87cebf57ac46d22ad69c0c1fa796b8a626e6ee76e1a9e275732
+Private snapshot SHA-256 (uncompressed): 52eaccbf99006750239a16862df4376ff9a4451651e12781a4184a7d9db91dba
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 5427
+GET https://api.twitter.com/2/users/23022687/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2026-12-21T01:03:17.676Z to 2026-12-21T01:03:18.126Z, HTTP 200, SHA-256 522a40a3e52d466be79c8c85cdafee7d874bfa98814a079ec11d9a24990061ac
+Page 2: 2026-12-21T01:03:18.131Z to 2026-12-21T01:03:18.613Z, HTTP 200, SHA-256 79c4eca89e2eac600508f1ee7a6eec49932de3f68fd7fef6279cf76af5bccdb9
+Page 3: 2026-12-21T01:03:18.618Z to 2026-12-21T01:03:19.002Z, HTTP 200, SHA-256 bc7ef7cc28822c67819e3cebb30bdb766c1722b733ac3e9bccb8808e66f05261
+Page 4: 2026-12-21T01:03:19.006Z to 2026-12-21T01:03:19.366Z, HTTP 200, SHA-256 a27d40ec158f68a7f3b10165648a420d1029ef8bec4a47d9d7f548d8565072ea
+Page 5: 2026-12-21T01:03:19.370Z to 2026-12-21T01:03:19.812Z, HTTP 200, SHA-256 3dbcadb04aeb21e1f80b2c7dc3f5fb8960f44384867536af4ee098016baa5e39
+Page 6: 2026-12-21T01:03:19.817Z to 2026-12-21T01:03:20.211Z, HTTP 200, SHA-256 a7e13b4fe967f87cebf57ac46d22ad69c0c1fa796b8a626e6ee76e1a9e275732
+Private snapshot SHA-256 (uncompressed): 69ce860aff3ed86e8ee7d93d6e7f40bf6ecc06054213dcf59110d5f08d4da6aa
