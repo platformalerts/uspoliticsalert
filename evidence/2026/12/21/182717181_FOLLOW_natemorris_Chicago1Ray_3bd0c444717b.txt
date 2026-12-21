@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 182717181_FOLLOW_natemorris_Chicago1Ray_3bd0c444717b
+Change: FOLLOW (inferred from account IDs)
+Source: @natemorris (ID 18659230) https://x.com/natemorris
+Target: @Chicago1Ray (ID 817158775610179584) https://x.com/Chicago1Ray
+X account fields (JSON extract): {"id":"817158775610179584","name":"@Chicago1Ray 🇺🇸","username":"Chicago1Ray"}
+Observed at (UTC): 2026-12-21T18:27:17.181Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1130
+GET https://api.twitter.com/2/users/18659230/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-21T14:06:11.378Z to 2026-12-21T14:06:11.796Z, HTTP 200, SHA-256 0685d9e808af91d485697f8e77e53a8e5cc8c77d58a688a892289242d244bc4d
+Page 2: 2026-12-21T14:06:11.798Z to 2026-12-21T14:06:12.052Z, HTTP 200, SHA-256 dbb6310a973105f306e6122b86c7cb269571532ef6d1e20838c7b01c80c0c662
+Private snapshot SHA-256 (uncompressed): 39c79ae3ed587eb1d09463aa082e76c341046f32a2b7fec1fb6f4180ce9ee62b
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1131
+GET https://api.twitter.com/2/users/18659230/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-21T18:27:16.567Z to 2026-12-21T18:27:16.923Z, HTTP 200, SHA-256 9de025dc68b2e86a9c86edb64bd2efe1f2a5e19f92574b20b4f7f7cd420e8bce
+Page 2: 2026-12-21T18:27:16.927Z to 2026-12-21T18:27:17.181Z, HTTP 200, SHA-256 ecc3dc7898ed7b70eda152c3afc39649f328d5de74eb142d84e36760585458c9
+Private snapshot SHA-256 (uncompressed): b9724edb7024941da4a33dbe32c34b4d55b9532aca9e7f0c6a53cf25296c310b
