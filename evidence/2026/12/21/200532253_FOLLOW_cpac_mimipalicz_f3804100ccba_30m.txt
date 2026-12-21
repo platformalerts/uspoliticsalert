@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 200532253_FOLLOW_cpac_mimipalicz_f3804100ccba.txt
+Original SHA-256: bf7e213ee1f1ce8841732f2a46fffcaed0f895f2405214c11029801330c77bbb
+Change: FOLLOW @cpac (ID 120295432) -> @mimipalicz (ID 897170442708029441)
+Original observation (UTC): 2026-12-21T20:05:32.253Z
+Verified at (UTC): 2026-12-21T20:35:43.789Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-21T20:05:34.257Z
+Profile response SHA-256: 772fba8ea0893c0f2084dc22c2c3323216fe947a8e6dab0dc7de4f7f3c805650
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 5000
+GET https://api.twitter.com/2/users/120295432/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-21T20:35:41.616Z to 2026-12-21T20:35:41.983Z, HTTP 200, SHA-256 effd5ba08bb7b866bafbdbe384b3a16e06bc1e9f76a1ad3b779921ddc8017068
+Page 2: 2026-12-21T20:35:41.986Z to 2026-12-21T20:35:42.529Z, HTTP 200, SHA-256 98754bbca8d7aa35a94917d7538c30ebc54b179c987ada3b2da87a6c88e4ca5a
+Page 3: 2026-12-21T20:35:42.534Z to 2026-12-21T20:35:42.976Z, HTTP 200, SHA-256 b49d1e0c2b81fe8d4fee5f87ed03113265c2620489d124cf4eca3d3c306f4c1b
+Page 4: 2026-12-21T20:35:42.980Z to 2026-12-21T20:35:43.356Z, HTTP 200, SHA-256 eaed4e58cdc3d9450754fb7bc041e181cfc41a4bac8c3e9408f836e4be25af5d
+Page 5: 2026-12-21T20:35:43.361Z to 2026-12-21T20:35:43.789Z, HTTP 200, SHA-256 4b98de19a5c8dd5d9904974176346dad1dd32e6f6f74932d064f6862328355e1
+Private snapshot SHA-256 (uncompressed): 25ec04cdabafe551eba1a8688bf062d9ab5d12597cc28f45acbe0804fbbe2b2d
