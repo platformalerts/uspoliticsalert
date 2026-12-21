@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 022920236_FOLLOW_hasanthehun_robwhisman_6e087dff699a
+Change: FOLLOW (inferred from account IDs)
+Source: @hasanthehun (ID 326756275) https://x.com/hasanthehun
+Target: @robwhisman (ID 402225369) https://x.com/robwhisman
+X account fields (JSON extract): {"id":"402225369","name":"rob","username":"robwhisman"}
+Observed at (UTC): 2026-12-21T02:29:20.236Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2674
+GET https://api.twitter.com/2/users/326756275/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-20T19:12:11.868Z to 2026-12-20T19:12:12.251Z, HTTP 200, SHA-256 f489f6b2756e44ba96ada16c7fe13f9987b33708e7d23e7393cd4bc45a51bafb
+Page 2: 2026-12-20T19:12:12.258Z to 2026-12-20T19:12:12.646Z, HTTP 200, SHA-256 f77437d36e26fef12a6e818ca496c71166da172c4405eb82df2c0734c3aa1237
+Page 3: 2026-12-20T19:12:12.652Z to 2026-12-20T19:12:13.036Z, HTTP 200, SHA-256 acf40e730db825cb1cc81185ff04b3c927cff8a030c4f415d4c51cdc961815e7
+Private snapshot SHA-256 (uncompressed): eb9e40fb82a962853aee1505d5f9605505239e8edb2d0f664ef8625c94632836
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2676
+GET https://api.twitter.com/2/users/326756275/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-21T02:29:19.137Z to 2026-12-21T02:29:19.492Z, HTTP 200, SHA-256 54eed7de8aeb8b72db479355fb1b9319a7f9b3d15855b08833241c1bde300e6a
+Page 2: 2026-12-21T02:29:19.495Z to 2026-12-21T02:29:19.897Z, HTTP 200, SHA-256 69444f69a705e11432cb7e3fdd1499f33f2452e3fd3ba43de531d4f8fda403e4
+Page 3: 2026-12-21T02:29:19.902Z to 2026-12-21T02:29:20.236Z, HTTP 200, SHA-256 7e1046456d5daae4a3cd1e23d78cd3a0dfdd924ee8cd76b33b09f83c298652e1
+Private snapshot SHA-256 (uncompressed): ac555393a00fbf32ccd8c4d3522655ca88e32fd3558014fa9b6fb229efe0a98b
