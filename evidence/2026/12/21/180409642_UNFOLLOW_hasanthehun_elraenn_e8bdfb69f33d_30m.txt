@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 180409642_UNFOLLOW_hasanthehun_elraenn_e8bdfb69f33d.txt
+Original SHA-256: 666cc83b3c0a5f3e97dec5f5ebb4a0689ba2331c9fd76ea99dba32f97221e13b
+Change: UNFOLLOW @hasanthehun (ID 326756275) -> @elraenn (ID 504190705)
+Original observation (UTC): 2026-12-21T18:04:09.642Z
+Verified at (UTC): 2026-12-21T18:34:12.004Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-21T18:04:25.413Z
+Profile response SHA-256: e50afbe93cd255e37ee6b15aea04d3a236aed9ea7b2d536085ba7a8a260903bc
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2675
+GET https://api.twitter.com/2/users/326756275/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-21T18:34:10.846Z to 2026-12-21T18:34:11.239Z, HTTP 200, SHA-256 27ac6363a7171038af67fb9ac8d44c45c9c1359e56e65fa1f35be74a5461c753
+Page 2: 2026-12-21T18:34:11.241Z to 2026-12-21T18:34:11.694Z, HTTP 200, SHA-256 4e7d4dabe747e355e29fb5068365137f794efbe9fa92f0ac918c45a2b7ecd533
+Page 3: 2026-12-21T18:34:11.698Z to 2026-12-21T18:34:12.004Z, HTTP 200, SHA-256 710948b310405f5d53e58e6d1ad2063ee2e4fbdb5654a086d6c2b6788cddda2e
+Private snapshot SHA-256 (uncompressed): 56fc88a5eef5b58c21f0c4ba64793ff1989eef2dbf8c521a63cec13591ce5152
