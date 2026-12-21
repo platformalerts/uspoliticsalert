@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 202216189_UNFOLLOW_davidhogg111_aridotcom__4f13ffe6dcfa.txt
+Original SHA-256: bab47c021f257003e5d811f934c12b1097771faa1014895c359d05646491691c
+Change: UNFOLLOW @davidhogg111 (ID 1915033663) -> @aridotcom_ (ID 179167045)
+Original observation (UTC): 2026-12-21T20:22:16.189Z
+Verified at (UTC): 2026-12-21T20:52:18.962Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-21T20:22:20.268Z
+Profile response SHA-256: 69d9d3844e0f14c9c95e6b7fcc6c9eeef14f2872d64e6b60aa2d0756cb3e8dde
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2812
+GET https://api.twitter.com/2/users/1915033663/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-21T20:52:17.867Z to 2026-12-21T20:52:18.228Z, HTTP 200, SHA-256 6b90e5cf458f7718554786fa818a76858a609492ce63f33648571d920537c744
+Page 2: 2026-12-21T20:52:18.230Z to 2026-12-21T20:52:18.577Z, HTTP 200, SHA-256 657439b5be6891e6ce0d294fe2027c365843a47bcc4a4570dd08da6154e42f69
+Page 3: 2026-12-21T20:52:18.583Z to 2026-12-21T20:52:18.962Z, HTTP 200, SHA-256 38b57412f5c34921a0a2edbec4b5dc9789db4de5600bdb86829b51d3fdd58776
+Private snapshot SHA-256 (uncompressed): 2b0de1538359446e1c6c914ba0445cebbef2756b9ac1b4ee9c2481b89dbfb02e
