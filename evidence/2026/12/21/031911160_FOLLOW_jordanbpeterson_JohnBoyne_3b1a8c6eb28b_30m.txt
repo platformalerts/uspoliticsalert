@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 031911160_FOLLOW_jordanbpeterson_JohnBoyne_3b1a8c6eb28b.txt
+Original SHA-256: 1619fc16af0474b0ce2fefd11e93ad4a4618952c482b3ff63907daf05c0913cb
+Change: FOLLOW @jordanbpeterson (ID 95092020) -> @JohnBoyne (ID 1613121905082662912)
+Original observation (UTC): 2026-12-21T03:19:11.160Z
+Verified at (UTC): 2026-12-21T03:49:15.770Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-21T03:19:20.403Z
+Profile response SHA-256: 3bc8e8a54d70a70ab9365c5c1ec8d25a6de3fc2f215cda19335ffc597687b09b
+Latest visible post (UTC): 2026-12-02T09:22:42Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1645
+GET https://api.twitter.com/2/users/95092020/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-21T03:49:14.851Z to 2026-12-21T03:49:15.372Z, HTTP 200, SHA-256 961294ea413eac3333e16bbde118489a093c81536012cbe35878f7baa3f4f4be
+Page 2: 2026-12-21T03:49:15.375Z to 2026-12-21T03:49:15.770Z, HTTP 200, SHA-256 4e68c96f3f6bad85be803839ea67b91079623519301067aca926d9a48bc943ca
+Private snapshot SHA-256 (uncompressed): e16e1640d245d34cd4abd0864305ef5a61f68c5aa2e348a80812ef3359a1732a
