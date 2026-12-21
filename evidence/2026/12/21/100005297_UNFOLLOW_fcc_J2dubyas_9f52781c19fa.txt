@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 100005297_UNFOLLOW_fcc_J2dubyas_9f52781c19fa
+Change: UNFOLLOW (inferred from account IDs)
+Source: @fcc (ID 66369206) https://x.com/fcc
+Target: @J2dubyas (ID 1971253284682813440) https://x.com/J2dubyas
+X account fields (JSON extract): {"id":"1971253284682813440","name":"Jon Williams","username":"J2dubyas"}
+Observed at (UTC): 2026-12-21T10:00:05.297Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 298
+GET https://api.twitter.com/2/users/66369206/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-21T00:39:04.318Z to 2026-12-21T00:39:04.607Z, HTTP 200, SHA-256 eb9551eed7b67e93be4d2fef9f575a862f72cc9183b18d62b2473605e8b605df
+Private snapshot SHA-256 (uncompressed): db743c39a2dbdd0a38c00accefbb12a5fb857944f8b0e01847472aae6a8ee3d5
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 297
+GET https://api.twitter.com/2/users/66369206/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-21T10:00:04.983Z to 2026-12-21T10:00:05.297Z, HTTP 200, SHA-256 3eed9c888ba2e3de1db9dd556bb3b96b3d593ae553d6e48ceb57a92db3379a4c
+Private snapshot SHA-256 (uncompressed): d6688e415bb099f5ddc7f30823b9e0d971fb0d0b34df5720a8907e25a40427f0
