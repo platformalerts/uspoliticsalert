@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 061919339_UNFOLLOW_meghanmccain_ProfEmilyOster_83c2ba915900
+Change: UNFOLLOW (inferred from account IDs)
+Source: @meghanmccain (ID 23176276) https://x.com/meghanmccain
+Target: @ProfEmilyOster (ID 997040168) https://x.com/ProfEmilyOster
+X account fields (JSON extract): {"id":"997040168","name":"Emily Oster","username":"ProfEmilyOster"}
+Observed at (UTC): 2026-12-21T06:19:19.339Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 738
+GET https://api.twitter.com/2/users/23176276/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-20T21:15:17.415Z to 2026-12-20T21:15:17.709Z, HTTP 200, SHA-256 f69210a8c670bd78ec18c38ab22c47619a1508fe72bdd6d35e019517e74944e5
+Private snapshot SHA-256 (uncompressed): f8f0ff8999e6aac6e1e80685199a9a4049d8cc3eb3f81bd019b1534d248a5f78
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 734
+GET https://api.twitter.com/2/users/23176276/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-21T06:19:19.010Z to 2026-12-21T06:19:19.339Z, HTTP 200, SHA-256 ee8b0f519eb8f6112c7fe345bbdcec87b1b2a34c86a60f6c096f6e8ad039f5b5
+Private snapshot SHA-256 (uncompressed): 69e6743b9b81397f33095c46713f33b9f9f21e6bfac905c5ad999266fce01ed9
