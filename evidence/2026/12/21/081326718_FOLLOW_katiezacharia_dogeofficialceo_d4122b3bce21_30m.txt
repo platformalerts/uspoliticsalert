@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 081326718_FOLLOW_katiezacharia_dogeofficialceo_d4122b3bce21.txt
+Original SHA-256: 60408327cd97514beea2a4b64088422e1fd7fedfb8601fcc5b5d2952b13c4a61
+Change: FOLLOW @katiezacharia (ID 1589725007189458947) -> @dogeofficialceo (ID 1355945100216573952)
+Original observation (UTC): 2026-12-21T08:13:26.718Z
+Verified at (UTC): 2026-12-21T08:43:34.421Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-21T08:13:27.478Z
+Profile response SHA-256: 8d899afa1be13942089b336fb6064052164ecdb96868b6355c53e0339a603a0f
+Latest visible post (UTC): 2026-12-21T07:59:25Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2635
+GET https://api.twitter.com/2/users/1589725007189458947/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-21T08:43:33.251Z to 2026-12-21T08:43:33.629Z, HTTP 200, SHA-256 7da6254ab21d4280e3c92ca0a4639782790e6db47054c0c01459a22160fa4ec1
+Page 2: 2026-12-21T08:43:33.631Z to 2026-12-21T08:43:34.041Z, HTTP 200, SHA-256 f976f06acb360504279b69b1942e6258d69c35d240a0eb3d41fb03f78d9c4758
+Page 3: 2026-12-21T08:43:34.045Z to 2026-12-21T08:43:34.421Z, HTTP 200, SHA-256 b5af5ca324eda74686df372b8a673462125dc65ba9b99a340dde7bc5dd835107
+Private snapshot SHA-256 (uncompressed): 6324162f1ad18af276aeb51fa86e2a5b57ac208080e025aa2d426094f730d0f9
