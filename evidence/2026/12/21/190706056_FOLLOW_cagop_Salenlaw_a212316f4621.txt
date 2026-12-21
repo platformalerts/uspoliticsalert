@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 190706056_FOLLOW_cagop_Salenlaw_a212316f4621
+Change: FOLLOW (inferred from account IDs)
+Source: @cagop (ID 15966258) https://x.com/cagop
+Target: @Salenlaw (ID 23126903) https://x.com/Salenlaw
+X account fields (JSON extract): {"id":"23126903","name":"ABE SALEN","username":"Salenlaw"}
+Observed at (UTC): 2026-12-21T19:07:06.056Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2699
+GET https://api.twitter.com/2/users/15966258/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-20T22:49:09.374Z to 2026-12-20T22:49:09.803Z, HTTP 200, SHA-256 a9b99ebb09e4a52c30c6f305b23940772c773fddbb69cf070401a5cfe2740c05
+Page 2: 2026-12-20T22:49:09.808Z to 2026-12-20T22:49:10.351Z, HTTP 200, SHA-256 d2acf9bf58814afb6d7f89d1e46a57e941eb4aa58bc0bc7ff2294a8216bc0b50
+Page 3: 2026-12-20T22:49:10.354Z to 2026-12-20T22:49:10.826Z, HTTP 200, SHA-256 454ad05e1171199b1f8938f291061a8cb2738f321e7e1e39254f8b4fc0ddf543
+Private snapshot SHA-256 (uncompressed): 7f6735fb01bfdc6e6463fcf5c3326176f3cd856186164c85fb404f1e76e12b51
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2700
+GET https://api.twitter.com/2/users/15966258/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-21T19:07:04.721Z to 2026-12-21T19:07:05.237Z, HTTP 200, SHA-256 a9b99ebb09e4a52c30c6f305b23940772c773fddbb69cf070401a5cfe2740c05
+Page 2: 2026-12-21T19:07:05.241Z to 2026-12-21T19:07:05.668Z, HTTP 200, SHA-256 d2acf9bf58814afb6d7f89d1e46a57e941eb4aa58bc0bc7ff2294a8216bc0b50
+Page 3: 2026-12-21T19:07:05.672Z to 2026-12-21T19:07:06.056Z, HTTP 200, SHA-256 4f6db69dbf16ecbed4241700dc697f2dfd6c85eb8974935437aab4cf767ca590
+Private snapshot SHA-256 (uncompressed): 3dd45e21d75599cca11057df23ec685ea7cbca5b27277ba70176bfef5409554e
