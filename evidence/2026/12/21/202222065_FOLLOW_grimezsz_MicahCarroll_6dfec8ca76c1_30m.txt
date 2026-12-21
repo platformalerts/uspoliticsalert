@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 202222065_FOLLOW_grimezsz_MicahCarroll_6dfec8ca76c1.txt
+Original SHA-256: 32be1e783fd682c03d97657d7fb039c8c6047a9bc770b3511bbca0c2fb263b3a
+Change: FOLLOW @grimezsz (ID 276540738) -> @MicahCarroll (ID 356711942)
+Original observation (UTC): 2026-12-21T20:22:22.065Z
+Verified at (UTC): 2026-12-21T20:52:31.274Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-21T20:22:37.199Z
+Profile response SHA-256: ed78fc09e487e801410db725bce67cda19bbf971c9c55c84217619dd6c6d2773
+Latest visible post (UTC): 2026-12-20T23:24:39Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 3868
+GET https://api.twitter.com/2/users/276540738/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-21T20:52:29.604Z to 2026-12-21T20:52:29.935Z, HTTP 200, SHA-256 3384676c7fb54bddcb8670d8d005eae94a7d24979ffaf592e84fb0334f1ada49
+Page 2: 2026-12-21T20:52:29.939Z to 2026-12-21T20:52:30.476Z, HTTP 200, SHA-256 d8e773a4bf31ce10ab520fa9bc2bfb2b613015e6708ee3d32b21cf38ccf55467
+Page 3: 2026-12-21T20:52:30.491Z to 2026-12-21T20:52:30.848Z, HTTP 200, SHA-256 c59fa021a96d5b6ec1b6254f4f192b64d1d852a4d62cc137f61f50dc57c19e46
+Page 4: 2026-12-21T20:52:30.854Z to 2026-12-21T20:52:31.274Z, HTTP 200, SHA-256 0eb2f01c8bb7a9aa245fe474dfb45078cc6eedadb5559c2b79ae1b03c3630c0e
+Private snapshot SHA-256 (uncompressed): 44167e0fa207ffcca4d66ae0286f668cdded3e1976f8be72a80880d13a238071
