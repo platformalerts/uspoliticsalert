@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 071517010_FOLLOW_ourrevolution_anthonydeangelo_563e8584a226.txt
+Original SHA-256: 0bc3040ebd7896e24010d7c69d52005a6ea14ae5b9a14d1060f1a4a6d22784fe
+Change: FOLLOW @ourrevolution (ID 753623149929869312) -> @anthonydeangelo (ID 22954198)
+Original observation (UTC): 2026-12-21T07:15:17.010Z
+Verified at (UTC): 2026-12-21T07:45:22.844Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-21T07:15:26.524Z
+Profile response SHA-256: dfff921ee175722de52e4aea4715e4f03be2f031188546146fc3288dc62bf6c5
+Latest visible post (UTC): 2026-12-20T18:31:43Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2764
+GET https://api.twitter.com/2/users/753623149929869312/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-21T07:45:21.853Z to 2026-12-21T07:45:22.181Z, HTTP 200, SHA-256 5bd312e117508e614ee20ce7ead4c62456f7f7447f8c670f09a37f85d2b35dd6
+Page 2: 2026-12-21T07:45:22.184Z to 2026-12-21T07:45:22.537Z, HTTP 200, SHA-256 9e68888e4292300e445c4a209c9d617b96aeadaab1d565b3f5f60eb2710e29ff
+Page 3: 2026-12-21T07:45:22.541Z to 2026-12-21T07:45:22.844Z, HTTP 200, SHA-256 9f328531e02533300474a84ca18db62bbd81e8042f4151b6055992ed80e48bbc
+Private snapshot SHA-256 (uncompressed): b6d9d91c32f8c86b906cb45f05fa1d37ccf2d5377019910cc2234e6ed9d824ce
