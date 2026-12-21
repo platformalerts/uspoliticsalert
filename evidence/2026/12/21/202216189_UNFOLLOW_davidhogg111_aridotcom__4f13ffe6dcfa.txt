@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 202216189_UNFOLLOW_davidhogg111_aridotcom__4f13ffe6dcfa
+Change: UNFOLLOW (inferred from account IDs)
+Source: @davidhogg111 (ID 1915033663) https://x.com/davidhogg111
+Target: @aridotcom_ (ID 179167045) https://x.com/aridotcom_
+X account fields (JSON extract): {"id":"179167045","name":"ari.","username":"aridotcom_"}
+Observed at (UTC): 2026-12-21T20:22:16.189Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2814
+GET https://api.twitter.com/2/users/1915033663/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-21T05:10:09.643Z to 2026-12-21T05:10:10.075Z, HTTP 200, SHA-256 d0b1560e21735d320f1e727a28d0b6419f65ed859f92af6d146b342014f5e668
+Page 2: 2026-12-21T05:10:10.080Z to 2026-12-21T05:10:10.513Z, HTTP 200, SHA-256 8d4ff56b263df4f571ca3b91616c2f770d714d701133c71004f8c55a90ebb3a8
+Page 3: 2026-12-21T05:10:10.519Z to 2026-12-21T05:10:10.847Z, HTTP 200, SHA-256 af6ea73ba45b9394956d85b13731228ad088d19bf09254a3368bbe96548809a1
+Private snapshot SHA-256 (uncompressed): ae84fe56c214581368a3d4ac6863595858a5223868a9604eff21db094dc0d215
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2812
+GET https://api.twitter.com/2/users/1915033663/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-21T20:22:14.949Z to 2026-12-21T20:22:15.349Z, HTTP 200, SHA-256 6b90e5cf458f7718554786fa818a76858a609492ce63f33648571d920537c744
+Page 2: 2026-12-21T20:22:15.350Z to 2026-12-21T20:22:15.739Z, HTTP 200, SHA-256 657439b5be6891e6ce0d294fe2027c365843a47bcc4a4570dd08da6154e42f69
+Page 3: 2026-12-21T20:22:15.746Z to 2026-12-21T20:22:16.189Z, HTTP 200, SHA-256 38b57412f5c34921a0a2edbec4b5dc9789db4de5600bdb86829b51d3fdd58776
+Private snapshot SHA-256 (uncompressed): 8785625bc90dbd9ec698a5b434c7482df4d46e95e3678980dbd3a165e9559f88
