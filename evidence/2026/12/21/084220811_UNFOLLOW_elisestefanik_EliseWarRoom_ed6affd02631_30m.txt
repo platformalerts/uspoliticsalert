@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 084220811_UNFOLLOW_elisestefanik_EliseWarRoom_ed6affd02631.txt
+Original SHA-256: 1bc08095ab38f26705cd31b2c458a87b19f1cbf7171ca3edf3015c920f23b96b
+Change: UNFOLLOW @elisestefanik (ID 109579534) -> @EliseWarRoom (ID 1284609610578616320)
+Original observation (UTC): 2026-12-21T08:42:20.811Z
+Verified at (UTC): 2026-12-21T09:12:26.566Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-21T08:42:29.165Z
+Profile response SHA-256: c9042a88c4e196e0d4149e243818a82182ab4edec75fe4bf723648ddefe1507f
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1551
+GET https://api.twitter.com/2/users/109579534/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-21T09:12:25.879Z to 2026-12-21T09:12:26.247Z, HTTP 200, SHA-256 ad8708c6a257d5439fb9fe85f07dde737e033156b2d601073ee0abcea271689c
+Page 2: 2026-12-21T09:12:26.250Z to 2026-12-21T09:12:26.566Z, HTTP 200, SHA-256 0d23df623335d8d91a30ad0361b38a209d85838c063924301cf54a88863b6bfc
+Private snapshot SHA-256 (uncompressed): 262a2ab19be4bf668095d54cb6607d3a51d1f13d53864fbe7a9473468fd39a3c
