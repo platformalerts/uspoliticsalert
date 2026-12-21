@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 071517010_FOLLOW_ourrevolution_Zohreen_2ac3671bf4fa
+Change: FOLLOW (inferred from account IDs)
+Source: @ourrevolution (ID 753623149929869312) https://x.com/ourrevolution
+Target: @Zohreen (ID 20104539) https://x.com/Zohreen
+X account fields (JSON extract): {"id":"20104539","name":"Zohreen Shah","username":"Zohreen"}
+Observed at (UTC): 2026-12-21T07:15:17.010Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2762
+GET https://api.twitter.com/2/users/753623149929869312/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-20T15:35:15.061Z to 2026-12-20T15:35:15.490Z, HTTP 200, SHA-256 f7e691cd4cb4d49823723a66f09976549398d60800f7bf4c5c476371a2ba2868
+Page 2: 2026-12-20T15:35:15.495Z to 2026-12-20T15:35:15.934Z, HTTP 200, SHA-256 cb290ca47f79d70d64e9d6c03b253f58d6bcb37dbd24cdafd6cd67e6f47ed901
+Page 3: 2026-12-20T15:35:15.940Z to 2026-12-20T15:35:16.279Z, HTTP 200, SHA-256 aadafbe61c03f8da8886170bcb8538a861d8a985955bdbca8cc8886fde6a479a
+Private snapshot SHA-256 (uncompressed): 30554e259ac8f82eedb06dc085057da61a682d3276ede9aed2ebf8c409c38038
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2764
+GET https://api.twitter.com/2/users/753623149929869312/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-21T07:15:15.875Z to 2026-12-21T07:15:16.274Z, HTTP 200, SHA-256 5bd312e117508e614ee20ce7ead4c62456f7f7447f8c670f09a37f85d2b35dd6
+Page 2: 2026-12-21T07:15:16.278Z to 2026-12-21T07:15:16.650Z, HTTP 200, SHA-256 9e68888e4292300e445c4a209c9d617b96aeadaab1d565b3f5f60eb2710e29ff
+Page 3: 2026-12-21T07:15:16.652Z to 2026-12-21T07:15:17.010Z, HTTP 200, SHA-256 9f328531e02533300474a84ca18db62bbd81e8042f4151b6055992ed80e48bbc
+Private snapshot SHA-256 (uncompressed): 1961f86a484942185b3e37d3ef05f8ec5fc972c23ea8f461e82bc6dfecdaba57
