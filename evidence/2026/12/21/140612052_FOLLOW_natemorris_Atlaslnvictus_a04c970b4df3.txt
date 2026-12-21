@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 140612052_FOLLOW_natemorris_Atlaslnvictus_a04c970b4df3
+Change: FOLLOW (inferred from account IDs)
+Source: @natemorris (ID 18659230) https://x.com/natemorris
+Target: @Atlaslnvictus (ID 1948781744448307201) https://x.com/Atlaslnvictus
+X account fields (JSON extract): {"id":"1948781744448307201","name":"𝙰𝚝𝚕𝚊𝚜","username":"Atlaslnvictus"}
+Observed at (UTC): 2026-12-21T14:06:12.052Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1128
+GET https://api.twitter.com/2/users/18659230/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-20T20:23:09.402Z to 2026-12-20T20:23:09.810Z, HTTP 200, SHA-256 73d4894ffbafe096560b1c62d11750ac6fa42d036e1b49dadbea47735a5290a3
+Page 2: 2026-12-20T20:23:09.814Z to 2026-12-20T20:23:10.061Z, HTTP 200, SHA-256 0216962e123f00eb097b4b58a357d38beef89396763f7b91abc7853b96ba943f
+Private snapshot SHA-256 (uncompressed): acbdbed2c099bede9b67b81421b1fd5c47f96ea7a9f309288966d61ac9e91c35
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1130
+GET https://api.twitter.com/2/users/18659230/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-21T14:06:11.378Z to 2026-12-21T14:06:11.796Z, HTTP 200, SHA-256 0685d9e808af91d485697f8e77e53a8e5cc8c77d58a688a892289242d244bc4d
+Page 2: 2026-12-21T14:06:11.798Z to 2026-12-21T14:06:12.052Z, HTTP 200, SHA-256 dbb6310a973105f306e6122b86c7cb269571532ef6d1e20838c7b01c80c0c662
+Private snapshot SHA-256 (uncompressed): 39c79ae3ed587eb1d09463aa082e76c341046f32a2b7fec1fb6f4180ce9ee62b
