@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 100005297_UNFOLLOW_fcc_J2dubyas_9f52781c19fa.txt
+Original SHA-256: d9c5323a28e724484c5fcbffd747e47e9a9c7591860d0c2efe0451f61f09c361
+Change: UNFOLLOW @fcc (ID 66369206) -> @J2dubyas (ID 1971253284682813440)
+Original observation (UTC): 2026-12-21T10:00:05.297Z
+Verified at (UTC): 2026-12-21T10:30:10.185Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-21T10:00:10.861Z
+Profile response SHA-256: 9bb668cdc4ec260341d8fe75af3133dd64284c0ce1bfdbf8081759541a84aaf9
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 297
+GET https://api.twitter.com/2/users/66369206/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-21T10:30:09.923Z to 2026-12-21T10:30:10.185Z, HTTP 200, SHA-256 3eed9c888ba2e3de1db9dd556bb3b96b3d593ae553d6e48ceb57a92db3379a4c
+Private snapshot SHA-256 (uncompressed): 3821f407c9c8a57c2c51453bc456229125c33069d36c5917f52dc7a0b265e710
