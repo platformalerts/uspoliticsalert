@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 210410049_FOLLOW_zachwitkoff_DrSaulR_14aa1fabf590.txt
+Original SHA-256: dde8a86a8981c6dbdf971d877cabf9d0c9b16a018972fe968814502772d292fb
+Change: FOLLOW @zachwitkoff (ID 1521842620410089472) -> @DrSaulR (ID 1926359281277837312)
+Original observation (UTC): 2026-12-21T21:04:10.049Z
+Verified at (UTC): 2026-12-21T21:34:15.379Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-21T21:04:12.094Z
+Profile response SHA-256: 13120ac6cb6889259d6032466545fd9f6499776cb23ebb984520388c21215b8a
+Latest visible post (UTC): 2026-12-21T20:32:18Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 477
+GET https://api.twitter.com/2/users/1521842620410089472/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-21T21:34:15.103Z to 2026-12-21T21:34:15.379Z, HTTP 200, SHA-256 b69b13037a33cce4655258fa388074a59850d8be655296da4c2b7518a02f7c7a
+Private snapshot SHA-256 (uncompressed): 55b81823f23ca7fb706933c99dfab2646eb7f278ce664a638fad31b91dd24ebf
