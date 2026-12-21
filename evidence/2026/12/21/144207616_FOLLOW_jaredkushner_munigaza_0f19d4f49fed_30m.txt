@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 144207616_FOLLOW_jaredkushner_munigaza_0f19d4f49fed.txt
+Original SHA-256: 4cbacbfdf409c9a8f24469f9810deee4f5ae8875de4f7d16c4f11ab9c1ebdb70
+Change: FOLLOW @jaredkushner (ID 29547260) -> @munigaza (ID 307257597)
+Original observation (UTC): 2026-12-21T14:42:07.616Z
+Verified at (UTC): 2026-12-21T15:12:15.768Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-21T14:42:16.576Z
+Profile response SHA-256: e4688803f8c846a735069fae7f0e9822a06aabfcb45d9407ae30d958897fc46b
+Latest visible post (UTC): 2026-12-21T09:30:56Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 3285
+GET https://api.twitter.com/2/users/29547260/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-21T15:12:13.850Z to 2026-12-21T15:12:14.293Z, HTTP 200, SHA-256 833d65dd612f0688f5455672bab516e6c85b51ad1bbfc9dd4ef17a32a78254f2
+Page 2: 2026-12-21T15:12:14.297Z to 2026-12-21T15:12:14.966Z, HTTP 200, SHA-256 e3e04d6567cf0fd00b073de3c6737c96873decd55e1a95f4e03009170fc65042
+Page 3: 2026-12-21T15:12:14.971Z to 2026-12-21T15:12:15.506Z, HTTP 200, SHA-256 f32d33573f90a60d2dd6cf5aba43625837ce09e6b4886f17efc0ba5fa75ffff5
+Page 4: 2026-12-21T15:12:15.509Z to 2026-12-21T15:12:15.768Z, HTTP 200, SHA-256 4c5ccd1437d9586175d157c2fd9aaf01f0d6136f0d7a0cf984de2ce8581d7d18
+Private snapshot SHA-256 (uncompressed): 9306319d59b6856a18ff6a509fab401f3e15b4c66e9ae93e58db32e26a8afbfb
