@@ -1,0 +1,22 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 061919339_UNFOLLOW_meghanmccain_wesyang_a0a50700b82c.txt
+Original SHA-256: 2657798d02be32490a5443d06e3b30f7e505bec9bb283073886f8e5295fe9bf8
+Change: UNFOLLOW @meghanmccain (ID 23176276) -> @wesyang (ID 10904832)
+Original observation (UTC): 2026-12-21T06:19:19.339Z
+Verified at (UTC): 2026-12-21T06:49:28.340Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-21T06:19:28.420Z
+Profile response SHA-256: 6813831e60a240605d32abeb4ecf425f9345bb35339239fc113bb36d28e1123a
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 734
+GET https://api.twitter.com/2/users/23176276/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-21T06:49:28.022Z to 2026-12-21T06:49:28.340Z, HTTP 200, SHA-256 ee8b0f519eb8f6112c7fe345bbdcec87b1b2a34c86a60f6c096f6e8ad039f5b5
+Private snapshot SHA-256 (uncompressed): 0c788299b6c366dc62830f5cfbcd2d3cec20d3ed1409577180ef31d1117520ae
