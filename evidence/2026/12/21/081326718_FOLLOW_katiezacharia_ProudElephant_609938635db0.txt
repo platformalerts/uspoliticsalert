@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 081326718_FOLLOW_katiezacharia_ProudElephant_609938635db0
+Change: FOLLOW (inferred from account IDs)
+Source: @katiezacharia (ID 1589725007189458947) https://x.com/katiezacharia
+Target: @ProudElephant (ID 810055220) https://x.com/ProudElephant
+X account fields (JSON extract): {"id":"810055220","name":"Proud Elephant 🇺🇸🦅","username":"ProudElephant"}
+Observed at (UTC): 2026-12-21T08:13:26.718Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2633
+GET https://api.twitter.com/2/users/1589725007189458947/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-20T02:30:26.903Z to 2026-12-20T02:30:27.266Z, HTTP 200, SHA-256 8705729201102598ffabdd5ecb5ef6f0cf1c9a1ff6e8cddb114ab1292e527956
+Page 2: 2026-12-20T02:30:27.270Z to 2026-12-20T02:30:27.605Z, HTTP 200, SHA-256 9a105fae7dc3a5d6f5f64525d6ae3809f9f126b518e27e235976307d6d9cf011
+Page 3: 2026-12-20T02:30:27.613Z to 2026-12-20T02:30:27.938Z, HTTP 200, SHA-256 cc9591de3fe80faf3bdc4b0651c15a4c4e9947ec7e7beb58b7ed97ad81a70e56
+Private snapshot SHA-256 (uncompressed): 393e41c96afcc52d524c4866438ab7a4cb5bfd0959e9b81877a5fae4e62c039d
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2635
+GET https://api.twitter.com/2/users/1589725007189458947/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-21T08:13:25.631Z to 2026-12-21T08:13:25.970Z, HTTP 200, SHA-256 7da6254ab21d4280e3c92ca0a4639782790e6db47054c0c01459a22160fa4ec1
+Page 2: 2026-12-21T08:13:25.972Z to 2026-12-21T08:13:26.370Z, HTTP 200, SHA-256 f976f06acb360504279b69b1942e6258d69c35d240a0eb3d41fb03f78d9c4758
+Page 3: 2026-12-21T08:13:26.380Z to 2026-12-21T08:13:26.718Z, HTTP 200, SHA-256 b5af5ca324eda74686df372b8a673462125dc65ba9b99a340dde7bc5dd835107
+Private snapshot SHA-256 (uncompressed): 0f19b97c4c2389e3a51fd8a2be5d13fdba81f2f2d37869012922f4a25fde1f26
