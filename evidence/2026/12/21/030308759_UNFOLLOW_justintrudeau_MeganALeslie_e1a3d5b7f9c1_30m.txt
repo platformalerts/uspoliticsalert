@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 030308759_UNFOLLOW_justintrudeau_MeganALeslie_e1a3d5b7f9c1.txt
+Original SHA-256: d8baf6fa24987028a3de8701b63502cc7e9d09fc590ea64793e4a81d084684b7
+Change: UNFOLLOW @justintrudeau (ID 14260960) -> @MeganALeslie (ID 46710447)
+Original observation (UTC): 2026-12-21T03:03:08.759Z
+Verified at (UTC): 2026-12-21T03:33:12.193Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-21T03:03:15.281Z
+Profile response SHA-256: e2d90140570aed50de850ecfdf20cb8eb964beb8f97484cb9f05c4d6bf3abd45
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 870
+GET https://api.twitter.com/2/users/14260960/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-21T03:33:11.852Z to 2026-12-21T03:33:12.193Z, HTTP 200, SHA-256 942d30559f357a2d02a460216ac86b2a7d93bba0beead4edf412b1b90a882f37
+Private snapshot SHA-256 (uncompressed): 0c6f93a3458f5330d81d645d89f89900e5f60de07702125cf05345fe78999296
