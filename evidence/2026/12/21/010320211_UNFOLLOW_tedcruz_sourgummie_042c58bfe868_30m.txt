@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 010320211_UNFOLLOW_tedcruz_sourgummie_042c58bfe868.txt
+Original SHA-256: 3e8e288ac3136b2d4b6f9346bd9bbfa6f3f20c6046a1b3323828cc6cb8ef3ff7
+Change: UNFOLLOW @tedcruz (ID 23022687) -> @sourgummie (ID 72179450)
+Original observation (UTC): 2026-12-21T01:03:20.211Z
+Verified at (UTC): 2026-12-21T01:33:33.097Z
+Elapsed seconds: 1813
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-21T01:03:25.809Z
+Profile response SHA-256: 2e84b3ed71de84d3512f06480901968c89369a488e5c33b7b141fb266a85dab0
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 5427
+GET https://api.twitter.com/2/users/23022687/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2026-12-21T01:33:30.854Z to 2026-12-21T01:33:31.214Z, HTTP 200, SHA-256 522a40a3e52d466be79c8c85cdafee7d874bfa98814a079ec11d9a24990061ac
+Page 2: 2026-12-21T01:33:31.217Z to 2026-12-21T01:33:31.553Z, HTTP 200, SHA-256 79c4eca89e2eac600508f1ee7a6eec49932de3f68fd7fef6279cf76af5bccdb9
+Page 3: 2026-12-21T01:33:31.558Z to 2026-12-21T01:33:32.014Z, HTTP 200, SHA-256 bc7ef7cc28822c67819e3cebb30bdb766c1722b733ac3e9bccb8808e66f05261
+Page 4: 2026-12-21T01:33:32.018Z to 2026-12-21T01:33:32.425Z, HTTP 200, SHA-256 a27d40ec158f68a7f3b10165648a420d1029ef8bec4a47d9d7f548d8565072ea
+Page 5: 2026-12-21T01:33:32.429Z to 2026-12-21T01:33:32.779Z, HTTP 200, SHA-256 3dbcadb04aeb21e1f80b2c7dc3f5fb8960f44384867536af4ee098016baa5e39
+Page 6: 2026-12-21T01:33:32.783Z to 2026-12-21T01:33:33.097Z, HTTP 200, SHA-256 a7e13b4fe967f87cebf57ac46d22ad69c0c1fa796b8a626e6ee76e1a9e275732
+Private snapshot SHA-256 (uncompressed): fe088b27561662bd3918520db5f7e42408a759b7484efd90e49654a45ec78ab2
