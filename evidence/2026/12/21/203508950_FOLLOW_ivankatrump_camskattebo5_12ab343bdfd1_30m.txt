@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 203508950_FOLLOW_ivankatrump_camskattebo5_12ab343bdfd1.txt
+Original SHA-256: b58530ab071c2e9c7c8331e7e852a20381feb836cc277d73c72cb06affb1cf6a
+Change: FOLLOW @ivankatrump (ID 52544275) -> @camskattebo5 (ID 909611688634093568)
+Original observation (UTC): 2026-12-21T20:35:08.950Z
+Verified at (UTC): 2026-12-21T21:05:15.777Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-21T20:35:18.415Z
+Profile response SHA-256: a02a33d267e353be0d3ad6879c28fd147d01fa4c336784b42828f63bf34d3e19
+Latest visible post (UTC): 2026-12-10T02:21:11Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1833
+GET https://api.twitter.com/2/users/52544275/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-21T21:05:15.054Z to 2026-12-21T21:05:15.438Z, HTTP 200, SHA-256 a0711ecf38523d2fa56fab6270e7002a67ae41e2c3e3259e455729f934b42ad7
+Page 2: 2026-12-21T21:05:15.441Z to 2026-12-21T21:05:15.777Z, HTTP 200, SHA-256 cb5cead40a2781a34412f1d4aa554a6922105ce082ff921334de99be171159e0
+Private snapshot SHA-256 (uncompressed): 9998f1df1fc33a319f6ffefdd25dba87b615462f042f3436d109d11354e94d1c
