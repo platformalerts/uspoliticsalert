@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 074308344_FOLLOW_grimezsz_kaicathyc_e9c13fa62f18.txt
+Original SHA-256: b2d999ea35c5874fea4000885cd5dbc9751a326ef5b8981341d7aa78ed9f8e0e
+Change: FOLLOW @grimezsz (ID 276540738) -> @kaicathyc (ID 1181779988)
+Original observation (UTC): 2026-12-21T07:43:08.344Z
+Verified at (UTC): 2026-12-21T08:13:16.396Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-21T07:43:10.838Z
+Profile response SHA-256: 0b26d442fc5f009a2d6ea2d3ac1cecd78c11dee8a679eafa7f52d0a9af71eaa2
+Latest visible post (UTC): 2026-12-21T01:13:15Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 3866
+GET https://api.twitter.com/2/users/276540738/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-21T08:13:14.856Z to 2026-12-21T08:13:15.197Z, HTTP 200, SHA-256 15b31b062500156a1b2a5cc5ac78d31bda8af41cce0c1598aac25eabac3bfe8e
+Page 2: 2026-12-21T08:13:15.200Z to 2026-12-21T08:13:15.605Z, HTTP 200, SHA-256 2f8f57f8fb2d5f34a474dcbc710eb6dc2f21a6fdac864c680e9717f06ac76c5e
+Page 3: 2026-12-21T08:13:15.614Z to 2026-12-21T08:13:16.014Z, HTTP 200, SHA-256 1f5fe77b5de1691c98ce8aacd6c481caf6ba8be20569bdb23a7cd35d90dde9c8
+Page 4: 2026-12-21T08:13:16.022Z to 2026-12-21T08:13:16.396Z, HTTP 200, SHA-256 63ac0e10826ec3538a9441a22d6c8983813c9beb855344b45acd3c20b1aa2ba1
+Private snapshot SHA-256 (uncompressed): c5e73cdbfb01b41c147b737d31021bbfcd1dac18d2a894c2bfe2065e419e3e38
