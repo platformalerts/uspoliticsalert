@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 014909574_FOLLOW_grimezsz_IamdonCelia_3569465ebd75.txt
+Original SHA-256: e4ad0cb063d733a6a71bee740f4f7f4f5859148ddb61474dcbcdc0eadb8d4140
+Change: FOLLOW @grimezsz (ID 276540738) -> @IamdonCelia (ID 2180668764)
+Original observation (UTC): 2026-12-21T01:49:09.574Z
+Verified at (UTC): 2026-12-21T02:19:11.445Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-21T01:49:19.065Z
+Profile response SHA-256: a03e1ebcdbc5fb7a1bfeeb6c9be929b6776ae64878cc9ed6ace1a57bf10eae8c
+Latest visible post (UTC): 2026-08-31T13:59:00Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 3865
+GET https://api.twitter.com/2/users/276540738/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-21T02:19:09.930Z to 2026-12-21T02:19:10.293Z, HTTP 200, SHA-256 361861dd1e24dbcb43e12838efbe99bc98a1d4492e4fecb2030f1505271bc4c2
+Page 2: 2026-12-21T02:19:10.296Z to 2026-12-21T02:19:10.664Z, HTTP 200, SHA-256 21bc9d4f542e3ba601cdaa57570e76e74e9eae55c7e0c9e60cabd5c008459d36
+Page 3: 2026-12-21T02:19:10.669Z to 2026-12-21T02:19:11.090Z, HTTP 200, SHA-256 dec012cf0b97c2d1adce29a4c5d206dbe5dba4601dd4441c83023e119609356f
+Page 4: 2026-12-21T02:19:11.094Z to 2026-12-21T02:19:11.445Z, HTTP 200, SHA-256 2b78343b9de028b7e3a49f0819ca6135ba57c0f0e3c13d35f9e263371fd91282
+Private snapshot SHA-256 (uncompressed): 1d72400303e9a772c47df7e587072f2c78855c333e9d9f3ad810bc9b933aa199
