@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 112108849_UNFOLLOW_jessebwatters_realDSteinberg_a3e7ee2b0dfe.txt
+Original SHA-256: 5b2322ae0b625ea215805e74c61371dd7a7de0deddef167b69adea57d650ffc0
+Change: UNFOLLOW @jessebwatters (ID 56561449) -> @realDSteinberg (ID 47474439)
+Original observation (UTC): 2026-12-21T11:21:08.849Z
+Verified at (UTC): 2026-12-21T11:51:19.770Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-21T11:21:13.048Z
+Profile response SHA-256: e7e7145bfdbd93664801cf1682ea709608cdaa2dddb23c1cb0a89261ded5bce2
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1905
+GET https://api.twitter.com/2/users/56561449/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-21T11:51:18.858Z to 2026-12-21T11:51:19.299Z, HTTP 200, SHA-256 805e6db54fdc7537e45374e99e4539ab19c3322508f627dd3a2ccd81a25dbcbf
+Page 2: 2026-12-21T11:51:19.302Z to 2026-12-21T11:51:19.770Z, HTTP 200, SHA-256 5596067fc5840c619eca9629370d57eb044221bfbf6648b48d59ade650466e36
+Private snapshot SHA-256 (uncompressed): 36a7ef52ccb421a3987f047bb80f26698f71401ff77b4aff7b67afbf07093c76
