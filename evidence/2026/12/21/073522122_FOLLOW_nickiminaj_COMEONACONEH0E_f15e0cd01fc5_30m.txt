@@ -1,0 +1,30 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 073522122_FOLLOW_nickiminaj_COMEONACONEH0E_f15e0cd01fc5.txt
+Original SHA-256: d7d4b9a9adef8cb1fec1b3db2e7f1c0bfb2feb54fc683defc567a734fcef0013
+Change: FOLLOW @nickiminaj (ID 35787166) -> @COMEONACONEH0E (ID 1570617643215765504)
+Original observation (UTC): 2026-12-21T07:35:22.122Z
+Verified at (UTC): 2026-12-21T08:05:26.997Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-21T07:35:24.048Z
+Profile response SHA-256: e3d4ef8b83bfaf257a9fb98f045f65f432dc800d18d2741b2e47373b10f4c46b
+Latest visible post (UTC): 2026-12-21T05:34:52Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 6912
+GET https://api.twitter.com/2/users/35787166/following?max_results=1000
+Pages: 7 (no further token)
+Page 1: 2026-12-21T08:05:24.336Z to 2026-12-21T08:05:24.742Z, HTTP 200, SHA-256 61bd4dd8109e3e793faf7621dce6e2fdf288503421ddb27971376acd3735637e
+Page 2: 2026-12-21T08:05:24.747Z to 2026-12-21T08:05:25.100Z, HTTP 200, SHA-256 cc076b7a5ece8a6544d8fcb95827dc878a3a40a11fac3d7ffd529a20fe1bf6f6
+Page 3: 2026-12-21T08:05:25.106Z to 2026-12-21T08:05:25.588Z, HTTP 200, SHA-256 64c4eff822c6b8628a8683e77af1cf4fa8b60dbaf5cf171e70459a139e431342
+Page 4: 2026-12-21T08:05:25.596Z to 2026-12-21T08:05:25.935Z, HTTP 200, SHA-256 345f483afdfb37961a91d71681a501f8c053ff89bb01a855de3d4590a5c297fd
+Page 5: 2026-12-21T08:05:25.943Z to 2026-12-21T08:05:26.316Z, HTTP 200, SHA-256 588d68ed8e3e79444a821e3ac056b2779fda03b4013794108fff405b635c06c0
+Page 6: 2026-12-21T08:05:26.319Z to 2026-12-21T08:05:26.661Z, HTTP 200, SHA-256 ba6258afddd7cbe8584b20d216085504c1c4d6dc21880eaf3013db35d03ddb66
+Page 7: 2026-12-21T08:05:26.665Z to 2026-12-21T08:05:26.997Z, HTTP 200, SHA-256 a0992ce3e09bb95ae6a042b9c9878026e9ff65d142ecb4f17cbecc21ef589847
+Private snapshot SHA-256 (uncompressed): b020f88525d786107b84ca2c0f94310dd1b83836a128ae7c70add3ef3a43cb10
