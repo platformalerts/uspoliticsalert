@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 004111381_FOLLOW_tulsigabbard_foxnewspolitics_bd51963a4bfc.txt
+Original SHA-256: c72c00323440a7e659b680470caf8718e93a9c47e5e7690a6bd1a3a2f9a48286
+Change: FOLLOW @tulsigabbard (ID 26637348) -> @foxnewspolitics (ID 16032925)
+Original observation (UTC): 2026-12-21T00:41:11.381Z
+Verified at (UTC): 2026-12-21T01:11:12.522Z
+Elapsed seconds: 1801
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-21T00:41:17.658Z
+Profile response SHA-256: 3d4282e7bf7f40d62f13977844b4c6ce99209b86ca7ae07b4aa7c8abaadbd339
+Latest visible post (UTC): 2026-12-20T23:33:41Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1226
+GET https://api.twitter.com/2/users/26637348/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-21T01:11:11.851Z to 2026-12-21T01:11:12.283Z, HTTP 200, SHA-256 3b78fdb517060d7f6caef9e6155aeefa3f1ce5bc9c425e28c4409ea8de226c92
+Page 2: 2026-12-21T01:11:12.287Z to 2026-12-21T01:11:12.522Z, HTTP 200, SHA-256 57427c21acc63991b5be8db510d41e493706624f95ab5a6ed020b85ba3168cb9
+Private snapshot SHA-256 (uncompressed): f921649f875cb54f8416ba254d6fa933aaad11ef1383c01420b3b139198fb18b
