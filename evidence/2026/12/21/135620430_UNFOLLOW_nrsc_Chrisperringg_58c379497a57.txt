@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 135620430_UNFOLLOW_nrsc_Chrisperringg_58c379497a57
+Change: UNFOLLOW (inferred from account IDs)
+Source: @nrsc (ID 5693842) https://x.com/nrsc
+Target: @Chrisperringg (ID 21199750) https://x.com/Chrisperringg
+X account fields (JSON extract): {"id":"21199750","name":"Tage Private","username":"Chrisperringg"}
+Observed at (UTC): 2026-12-21T13:56:20.430Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2886
+GET https://api.twitter.com/2/users/5693842/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-20T19:03:25.973Z to 2026-12-20T19:03:26.510Z, HTTP 200, SHA-256 61caf90857704a0e76a994449c474a47546bed6b52b77a3526e0c451aa262826
+Page 2: 2026-12-20T19:03:26.514Z to 2026-12-20T19:03:26.865Z, HTTP 200, SHA-256 94fd1e2df152f3d9dc55ebba960699a01babd81ec69665c504c9c04d97697bf7
+Page 3: 2026-12-20T19:03:26.872Z to 2026-12-20T19:03:27.299Z, HTTP 200, SHA-256 ab525020aecb68086d7e09ed16feb31de321470753883869605e63a2a8701337
+Private snapshot SHA-256 (uncompressed): 2011a9cdba04db13bc76e8267030316d4c8e39b260f1bff71ed25ee42bf4be3c
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2885
+GET https://api.twitter.com/2/users/5693842/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-21T13:56:19.038Z to 2026-12-21T13:56:19.538Z, HTTP 200, SHA-256 61caf90857704a0e76a994449c474a47546bed6b52b77a3526e0c451aa262826
+Page 2: 2026-12-21T13:56:19.539Z to 2026-12-21T13:56:19.912Z, HTTP 200, SHA-256 2e078c22d2e02e59e7fc1bb1aaf76e6b300bbd81796f31c6395574e3ea8c51b0
+Page 3: 2026-12-21T13:56:19.916Z to 2026-12-21T13:56:20.430Z, HTTP 200, SHA-256 fc5528abf652b7709bbc0a24e6885ec687a2e385ba7051edfe8c8f3564868554
+Private snapshot SHA-256 (uncompressed): 288b3d6bb0908a0a88ed90446095bcd98fd9c1c10a25c17dfb1bb8feb00c43c5
