@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 024331399_FOLLOW_aaron_reitz_texashannahbeth_f91be6b49594.txt
+Original SHA-256: 0aa5b01bcda78c1f783dc4b4d2b54ccc4d4fcd2875063b7f9f4bd6f189c4e86f
+Change: FOLLOW @aaron_reitz (ID 2697193014) -> @texashannahbeth (ID 1303097383908147201)
+Original observation (UTC): 2026-12-21T02:43:31.399Z
+Verified at (UTC): 2026-12-21T03:13:36.057Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-21T02:43:41.959Z
+Profile response SHA-256: e958e96799f117e5f2203cf3970c2aee7b49fec2e600796eb3ef4b939c3f0d3e
+Latest visible post (UTC): 2026-12-21T01:45:23Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2991
+GET https://api.twitter.com/2/users/2697193014/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-21T03:13:34.842Z to 2026-12-21T03:13:35.249Z, HTTP 200, SHA-256 a11d26dd532b4d84e19eb2587badf6616ef706344085145385decdf3915e4a86
+Page 2: 2026-12-21T03:13:35.252Z to 2026-12-21T03:13:35.652Z, HTTP 200, SHA-256 00f6065421cac2f282b041caf90656a68d2a1bbc052f124393588fec5ac7daa9
+Page 3: 2026-12-21T03:13:35.661Z to 2026-12-21T03:13:36.057Z, HTTP 200, SHA-256 ae5e5bf5dedeabd9d083d1d940f8cbd3a00f745e8257765c51c5b69a3ca3c817
+Private snapshot SHA-256 (uncompressed): 1e3650850136486ee3b2ade49852ede4976074df5248c3d60fc667163091c882
