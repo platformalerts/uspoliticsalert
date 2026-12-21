@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 140612052_FOLLOW_natemorris_TheMafiaPoint_47d7ecceeeb5.txt
+Original SHA-256: 159a4c00c8bfe218ab4ca7fa8e9dafb00d620ace4713137408336f48a1b325e5
+Change: FOLLOW @natemorris (ID 18659230) -> @TheMafiaPoint (ID 1776937024580157441)
+Original observation (UTC): 2026-12-21T14:06:12.052Z
+Verified at (UTC): 2026-12-21T14:36:18.496Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-21T14:06:18.009Z
+Profile response SHA-256: 6e62ee84c480f91096cf6e4240adf1e1cce7fff3dba32d44e8e9d3a69ec936a6
+Latest visible post (UTC): 2026-12-21T13:46:00Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1130
+GET https://api.twitter.com/2/users/18659230/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-21T14:36:17.857Z to 2026-12-21T14:36:18.250Z, HTTP 200, SHA-256 0685d9e808af91d485697f8e77e53a8e5cc8c77d58a688a892289242d244bc4d
+Page 2: 2026-12-21T14:36:18.252Z to 2026-12-21T14:36:18.496Z, HTTP 200, SHA-256 dbb6310a973105f306e6122b86c7cb269571532ef6d1e20838c7b01c80c0c662
+Private snapshot SHA-256 (uncompressed): ff955612f497ee85213e6082dd1472c4d78aaa3c70606d0ee97b4bc6fe9167c9
