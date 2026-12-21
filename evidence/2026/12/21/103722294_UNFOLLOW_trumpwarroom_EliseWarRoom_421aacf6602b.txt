@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 103722294_UNFOLLOW_trumpwarroom_EliseWarRoom_421aacf6602b
+Change: UNFOLLOW (inferred from account IDs)
+Source: @trumpwarroom (ID 1108472017144201216) https://x.com/trumpwarroom
+Target: @EliseWarRoom (ID 1284609610578616320) https://x.com/EliseWarRoom
+X account fields (JSON extract): {"id":"1284609610578616320","name":"Elise War Room","username":"EliseWarRoom"}
+Observed at (UTC): 2026-12-21T10:37:22.294Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 335
+GET https://api.twitter.com/2/users/1108472017144201216/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-20T11:29:06.113Z to 2026-12-20T11:29:06.403Z, HTTP 200, SHA-256 80c0eb1f1ede60b670e3776fad372aafb5f65da439cdc3b3822a2593a4fd8877
+Private snapshot SHA-256 (uncompressed): 10d63917e059efaf8b939070998852588b93a3a12185283e419c0a054c8e7971
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 334
+GET https://api.twitter.com/2/users/1108472017144201216/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-21T10:37:22.032Z to 2026-12-21T10:37:22.294Z, HTTP 200, SHA-256 52d63685d1caec62de8c192157161d2ab233757ab0d028c9339657f217388be3
+Private snapshot SHA-256 (uncompressed): d232e7f434a59c4a1678370e9b4f287b7c50c6159f6c3726a650765add32cef1
