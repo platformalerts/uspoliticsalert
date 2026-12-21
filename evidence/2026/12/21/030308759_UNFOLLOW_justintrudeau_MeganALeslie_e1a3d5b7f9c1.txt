@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 030308759_UNFOLLOW_justintrudeau_MeganALeslie_e1a3d5b7f9c1
+Change: UNFOLLOW (inferred from account IDs)
+Source: @justintrudeau (ID 14260960) https://x.com/justintrudeau
+Target: @MeganALeslie (ID 46710447) https://x.com/MeganALeslie
+X account fields (JSON extract): {"id":"46710447","name":"Megan Leslie","username":"MeganALeslie"}
+Observed at (UTC): 2026-12-21T03:03:08.759Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 871
+GET https://api.twitter.com/2/users/14260960/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-20T15:41:17.183Z to 2026-12-20T15:41:17.805Z, HTTP 200, SHA-256 9f447d2f5232f4a60c665ce64ffed6c5e73d22a7f5ea713c9baeeddaa6ac2618
+Private snapshot SHA-256 (uncompressed): 85ecb03f688596233e523777fb978cd9dd0662ad43d2d659121f76b3e760ce9a
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 870
+GET https://api.twitter.com/2/users/14260960/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-21T03:03:08.411Z to 2026-12-21T03:03:08.759Z, HTTP 200, SHA-256 942d30559f357a2d02a460216ac86b2a7d93bba0beead4edf412b1b90a882f37
+Private snapshot SHA-256 (uncompressed): 97b61e241d2e9f2a4d758de4b2c30985fa12ecac147f98045cd593cb63eade44
