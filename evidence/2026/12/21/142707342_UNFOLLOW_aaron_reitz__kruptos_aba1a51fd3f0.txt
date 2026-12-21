@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 142707342_UNFOLLOW_aaron_reitz__kruptos_aba1a51fd3f0
+Change: UNFOLLOW (inferred from account IDs)
+Source: @aaron_reitz (ID 2697193014) https://x.com/aaron_reitz
+Target: @_kruptos (ID 1630374860722413568) https://x.com/_kruptos
+X account fields (JSON extract): {"id":"1630374860722413568","name":"κρῠπτός","username":"_kruptos"}
+Observed at (UTC): 2026-12-21T14:27:07.342Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2991
+GET https://api.twitter.com/2/users/2697193014/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-21T06:59:12.083Z to 2026-12-21T06:59:12.522Z, HTTP 200, SHA-256 a11d26dd532b4d84e19eb2587badf6616ef706344085145385decdf3915e4a86
+Page 2: 2026-12-21T06:59:12.528Z to 2026-12-21T06:59:12.910Z, HTTP 200, SHA-256 00f6065421cac2f282b041caf90656a68d2a1bbc052f124393588fec5ac7daa9
+Page 3: 2026-12-21T06:59:12.920Z to 2026-12-21T06:59:13.285Z, HTTP 200, SHA-256 ae5e5bf5dedeabd9d083d1d940f8cbd3a00f745e8257765c51c5b69a3ca3c817
+Private snapshot SHA-256 (uncompressed): e5f9581a8acf9ea77a841ba960dc7b703779c729355fa546ae0298b4b1d05109
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2990
+GET https://api.twitter.com/2/users/2697193014/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-21T14:27:06.051Z to 2026-12-21T14:27:06.505Z, HTTP 200, SHA-256 e3d9c0b352f4cf1aa788323868572e41c1d273b5cd5c628d5bb22b7a734d7260
+Page 2: 2026-12-21T14:27:06.511Z to 2026-12-21T14:27:06.892Z, HTTP 200, SHA-256 e5ed4c4237651f58812e96da5106ee568695b1c21e6499bb46c553a01d14fd00
+Page 3: 2026-12-21T14:27:06.896Z to 2026-12-21T14:27:07.342Z, HTTP 200, SHA-256 aa98664d66f8246b611a3c0ba7013d202e53de0e2888077fac17ea8a744f74ac
+Private snapshot SHA-256 (uncompressed): 84c35351799d09616409acb94d673eb7fff593267b5bbe434bdf97f774d1a3ae
