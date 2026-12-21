@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 084220811_UNFOLLOW_elisestefanik_EliseWarRoom_ed6affd02631
+Change: UNFOLLOW (inferred from account IDs)
+Source: @elisestefanik (ID 109579534) https://x.com/elisestefanik
+Target: @EliseWarRoom (ID 1284609610578616320) https://x.com/EliseWarRoom
+X account fields (JSON extract): {"id":"1284609610578616320","name":"Elise War Room","username":"EliseWarRoom"}
+Observed at (UTC): 2026-12-21T08:42:20.811Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1552
+GET https://api.twitter.com/2/users/109579534/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-20T10:33:15.450Z to 2026-12-20T10:33:15.854Z, HTTP 200, SHA-256 b2796c5713c6988c35f41bac4359c9c18c7b1a06f36f43e13e9de9a108311361
+Page 2: 2026-12-20T10:33:15.856Z to 2026-12-20T10:33:16.176Z, HTTP 200, SHA-256 5d5cb7ba8efbcceea79b1650f4ebd46d848f896d3e1d06eea32c3f25f671fbc7
+Private snapshot SHA-256 (uncompressed): e82fd8973b5238fc6fb47882d501a94ad123bdf5a3093a501eaed42d6fe63ac0
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1551
+GET https://api.twitter.com/2/users/109579534/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-21T08:42:20.137Z to 2026-12-21T08:42:20.538Z, HTTP 200, SHA-256 ad8708c6a257d5439fb9fe85f07dde737e033156b2d601073ee0abcea271689c
+Page 2: 2026-12-21T08:42:20.542Z to 2026-12-21T08:42:20.811Z, HTTP 200, SHA-256 0d23df623335d8d91a30ad0361b38a209d85838c063924301cf54a88863b6bfc
+Private snapshot SHA-256 (uncompressed): cdd92e98aee70e6ebcbadabbed1ce199120baeb98bf2c2803acf1db53947b681
