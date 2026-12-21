@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 212427032_FOLLOW_endwokeness_SpaceX_e58f2f7d6b13
+Change: FOLLOW (inferred from account IDs)
+Source: @endwokeness (ID 1552795969959636992) https://x.com/endwokeness
+Target: @SpaceX (ID 34743251) https://x.com/SpaceX
+X account fields (JSON extract): {"id":"34743251","name":"SpaceX","username":"SpaceX"}
+Observed at (UTC): 2026-12-21T21:24:27.032Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1439
+GET https://api.twitter.com/2/users/1552795969959636992/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-20T15:08:10.677Z to 2026-12-20T15:08:11.070Z, HTTP 200, SHA-256 300db3a0d2e9d3c7d7cbe30a9f22a1e6aa44228fdcd37a0301f89b85f573d4ee
+Page 2: 2026-12-20T15:08:11.076Z to 2026-12-20T15:08:11.388Z, HTTP 200, SHA-256 4c40064f91ab117dbe69a3b0a1f3a4287541265e5c3a122db40f084872f93665
+Private snapshot SHA-256 (uncompressed): 280933acbb1cea0e4f282540cf113d957086b4926f2eb07aaa71b28c6c10bf10
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1442
+GET https://api.twitter.com/2/users/1552795969959636992/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-21T21:24:26.314Z to 2026-12-21T21:24:26.661Z, HTTP 200, SHA-256 7dcc7547a1296e663a7288cad5fbd2a39a8a33dee8c8dc78b4ca9fe77c16bf0b
+Page 2: 2026-12-21T21:24:26.666Z to 2026-12-21T21:24:27.032Z, HTTP 200, SHA-256 2f9274f551a7259be9846fa877dd21b830beb3212912578bf1d3b70b8e671705
+Private snapshot SHA-256 (uncompressed): eb228da1128be5a29e538ac1a16c5cb21205926e8677d644815141d3d270cbc1
