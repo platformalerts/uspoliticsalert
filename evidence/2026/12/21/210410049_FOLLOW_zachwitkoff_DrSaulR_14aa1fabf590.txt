@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 210410049_FOLLOW_zachwitkoff_DrSaulR_14aa1fabf590
+Change: FOLLOW (inferred from account IDs)
+Source: @zachwitkoff (ID 1521842620410089472) https://x.com/zachwitkoff
+Target: @DrSaulR (ID 1926359281277837312) https://x.com/DrSaulR
+X account fields (JSON extract): {"id":"1926359281277837312","name":"Saul Ramirez","username":"DrSaulR"}
+Observed at (UTC): 2026-12-21T21:04:10.049Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 476
+GET https://api.twitter.com/2/users/1521842620410089472/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-21T10:31:15.815Z to 2026-12-21T10:31:16.103Z, HTTP 200, SHA-256 92d097e34309e39f5b73b6924ac905de8a40d96c35f574743c54ccc19572da1d
+Private snapshot SHA-256 (uncompressed): f01c54dc35259c1691fa979dfccb7dfb537c5c6d2c611b9594b740abdb288a09
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 477
+GET https://api.twitter.com/2/users/1521842620410089472/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-21T21:04:09.780Z to 2026-12-21T21:04:10.049Z, HTTP 200, SHA-256 b69b13037a33cce4655258fa388074a59850d8be655296da4c2b7518a02f7c7a
+Private snapshot SHA-256 (uncompressed): fbd703837d8bfd3a6169f6ea502863942e6c4868293c6d5ba1433cf80aa31827
