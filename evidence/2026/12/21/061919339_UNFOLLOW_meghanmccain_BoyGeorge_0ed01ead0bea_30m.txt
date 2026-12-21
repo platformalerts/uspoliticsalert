@@ -1,0 +1,22 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 061919339_UNFOLLOW_meghanmccain_BoyGeorge_0ed01ead0bea.txt
+Original SHA-256: ab306625d83dcc8a7d03c6d6de2fddc7a1ffe27e60c72b27a211150541d926b7
+Change: UNFOLLOW @meghanmccain (ID 23176276) -> @BoyGeorge (ID 149103331)
+Original observation (UTC): 2026-12-21T06:19:19.339Z
+Verified at (UTC): 2026-12-21T06:49:28.340Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-21T06:19:27.435Z
+Profile response SHA-256: 5de952548fda2faa0ab7081accd18b08a083f51be297e90749b36a46c07d17c9
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 734
+GET https://api.twitter.com/2/users/23176276/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-21T06:49:28.022Z to 2026-12-21T06:49:28.340Z, HTTP 200, SHA-256 ee8b0f519eb8f6112c7fe345bbdcec87b1b2a34c86a60f6c096f6e8ad039f5b5
+Private snapshot SHA-256 (uncompressed): 0c788299b6c366dc62830f5cfbcd2d3cec20d3ed1409577180ef31d1117520ae
