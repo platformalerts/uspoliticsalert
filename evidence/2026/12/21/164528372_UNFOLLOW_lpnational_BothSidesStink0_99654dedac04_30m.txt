@@ -1,0 +1,29 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 164528372_UNFOLLOW_lpnational_BothSidesStink0_99654dedac04.txt
+Original SHA-256: bfc9492007965e90acec678d8e0a9f71277c4486711f5c2411c5cbabc4ebb656
+Change: UNFOLLOW @lpnational (ID 31464977) -> @BothSidesStink0 (ID 1313593724904054786)
+Original observation (UTC): 2026-12-21T16:45:28.372Z
+Verified at (UTC): 2026-12-21T17:15:38.739Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-21T16:45:32.120Z
+Profile response SHA-256: c679ac299cfe55c193a033140340c6c751e2a7bf4bab6c6de3d4e8b005d1cf24
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 6677
+GET https://api.twitter.com/2/users/31464977/following?max_results=1000
+Pages: 7 (no further token)
+Page 1: 2026-12-21T17:15:35.856Z to 2026-12-21T17:15:36.189Z, HTTP 200, SHA-256 69c1ce6ab6780936096ef9d01c86ff1e57b939bc05084dd3a38b6c26260670b4
+Page 2: 2026-12-21T17:15:36.196Z to 2026-12-21T17:15:36.617Z, HTTP 200, SHA-256 debf126bb5fd6234348c3c776ae36008dce0b029fadc7494f31752525aa404cb
+Page 3: 2026-12-21T17:15:36.626Z to 2026-12-21T17:15:37.075Z, HTTP 200, SHA-256 10854d762e3740f65e01407939fb25c723f0367bfbd19106d71dcf007dc6fd73
+Page 4: 2026-12-21T17:15:37.081Z to 2026-12-21T17:15:37.542Z, HTTP 200, SHA-256 fed5e0858501b679c93536b539c2b0c7cd3b14a3f36c4ce810f49cb26db9c96e
+Page 5: 2026-12-21T17:15:37.557Z to 2026-12-21T17:15:37.933Z, HTTP 200, SHA-256 e39c1c45511e8664991afdab34814e9b73877741d90027bc8e7bfae54939bcfc
+Page 6: 2026-12-21T17:15:37.941Z to 2026-12-21T17:15:38.404Z, HTTP 200, SHA-256 3a21d471fe8eab88aa98ccf17289665a0a6e8df0a8299348c615d422a7e02fe7
+Page 7: 2026-12-21T17:15:38.409Z to 2026-12-21T17:15:38.739Z, HTTP 200, SHA-256 ec4da6d1c5ccc413438c09a61322e655d3ae44c94a229b12f0bd85b051e32a88
+Private snapshot SHA-256 (uncompressed): 323f4e557df41eab2754eb304005dc949cb10172bed6e5b9f26cd8921e5f45f6
