@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 103722294_UNFOLLOW_trumpwarroom_EliseWarRoom_421aacf6602b.txt
+Original SHA-256: df48d4a25ad3dbc634e2321620082d9ce546e91158473e2d6db420a5bfceb135
+Change: UNFOLLOW @trumpwarroom (ID 1108472017144201216) -> @EliseWarRoom (ID 1284609610578616320)
+Original observation (UTC): 2026-12-21T10:37:22.294Z
+Verified at (UTC): 2026-12-21T11:07:24.127Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-21T10:37:30.822Z
+Profile response SHA-256: c9042a88c4e196e0d4149e243818a82182ab4edec75fe4bf723648ddefe1507f
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 334
+GET https://api.twitter.com/2/users/1108472017144201216/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-21T11:07:23.843Z to 2026-12-21T11:07:24.127Z, HTTP 200, SHA-256 52d63685d1caec62de8c192157161d2ab233757ab0d028c9339657f217388be3
+Private snapshot SHA-256 (uncompressed): c70127fe37152d8de59ce372d0be517d697a47a20d2907b5d90ba9fdb0172c71
