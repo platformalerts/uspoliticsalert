@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 212427032_FOLLOW_endwokeness_AsianDawn4_07ab7c271937.txt
+Original SHA-256: 9fe128a418b12fa917c904082c886b3ff84bed29d86ab0bf91b1d998d0ed1cb0
+Change: FOLLOW @endwokeness (ID 1552795969959636992) -> @AsianDawn4 (ID 1236913072180084737)
+Original observation (UTC): 2026-12-21T21:24:27.032Z
+Verified at (UTC): 2026-12-21T21:54:36.644Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-21T21:24:28.055Z
+Profile response SHA-256: 22a4d5e96a22a995df947c992ce93972f264483f236b4d6ea105a833af3ca42c
+Latest visible post (UTC): 2026-12-21T19:51:20Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1442
+GET https://api.twitter.com/2/users/1552795969959636992/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-21T21:54:35.867Z to 2026-12-21T21:54:36.346Z, HTTP 200, SHA-256 7dcc7547a1296e663a7288cad5fbd2a39a8a33dee8c8dc78b4ca9fe77c16bf0b
+Page 2: 2026-12-21T21:54:36.350Z to 2026-12-21T21:54:36.644Z, HTTP 200, SHA-256 2f9274f551a7259be9846fa877dd21b830beb3212912578bf1d3b70b8e671705
+Private snapshot SHA-256 (uncompressed): 94833483b4e8633b143dc4a8e89c343e4f391c18bcaaac5be316f93e76b3ea50
