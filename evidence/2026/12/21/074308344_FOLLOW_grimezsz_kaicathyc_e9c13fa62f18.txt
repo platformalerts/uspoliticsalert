@@ -1,0 +1,30 @@
+Platform Alerts | X following list observation
+Evidence ID: 074308344_FOLLOW_grimezsz_kaicathyc_e9c13fa62f18
+Change: FOLLOW (inferred from account IDs)
+Source: @grimezsz (ID 276540738) https://x.com/grimezsz
+Target: @kaicathyc (ID 1181779988) https://x.com/kaicathyc
+X account fields (JSON extract): {"id":"1181779988","name":"Kai","username":"kaicathyc"}
+Observed at (UTC): 2026-12-21T07:43:08.344Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 3865
+GET https://api.twitter.com/2/users/276540738/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-21T04:29:21.103Z to 2026-12-21T04:29:21.540Z, HTTP 200, SHA-256 361861dd1e24dbcb43e12838efbe99bc98a1d4492e4fecb2030f1505271bc4c2
+Page 2: 2026-12-21T04:29:21.543Z to 2026-12-21T04:29:21.968Z, HTTP 200, SHA-256 21bc9d4f542e3ba601cdaa57570e76e74e9eae55c7e0c9e60cabd5c008459d36
+Page 3: 2026-12-21T04:29:21.980Z to 2026-12-21T04:29:22.378Z, HTTP 200, SHA-256 dec012cf0b97c2d1adce29a4c5d206dbe5dba4601dd4441c83023e119609356f
+Page 4: 2026-12-21T04:29:22.387Z to 2026-12-21T04:29:22.720Z, HTTP 200, SHA-256 2b78343b9de028b7e3a49f0819ca6135ba57c0f0e3c13d35f9e263371fd91282
+Private snapshot SHA-256 (uncompressed): cef18611f5ff34a227d7ceba387c408b27d2d41362ffed3ac5ab8a91a931ed64
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 3866
+GET https://api.twitter.com/2/users/276540738/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-21T07:43:06.754Z to 2026-12-21T07:43:07.151Z, HTTP 200, SHA-256 15b31b062500156a1b2a5cc5ac78d31bda8af41cce0c1598aac25eabac3bfe8e
+Page 2: 2026-12-21T07:43:07.155Z to 2026-12-21T07:43:07.569Z, HTTP 200, SHA-256 2f8f57f8fb2d5f34a474dcbc710eb6dc2f21a6fdac864c680e9717f06ac76c5e
+Page 3: 2026-12-21T07:43:07.574Z to 2026-12-21T07:43:07.972Z, HTTP 200, SHA-256 1f5fe77b5de1691c98ce8aacd6c481caf6ba8be20569bdb23a7cd35d90dde9c8
+Page 4: 2026-12-21T07:43:07.975Z to 2026-12-21T07:43:08.344Z, HTTP 200, SHA-256 63ac0e10826ec3538a9441a22d6c8983813c9beb855344b45acd3c20b1aa2ba1
+Private snapshot SHA-256 (uncompressed): 96925ccf48d3092e97d3e57eed38c6f5f9b23e6ade4f55bf014dbc2d29ed456d
