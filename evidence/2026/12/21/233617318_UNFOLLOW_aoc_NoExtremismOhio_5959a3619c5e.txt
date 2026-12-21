@@ -1,0 +1,32 @@
+Platform Alerts | X following list observation
+Evidence ID: 233617318_UNFOLLOW_aoc_NoExtremismOhio_5959a3619c5e
+Change: UNFOLLOW (inferred from account IDs)
+Source: @aoc (ID 138203134) https://x.com/aoc
+Target: @NoExtremismOhio (ID 1750628829209481216) https://x.com/NoExtremismOhio
+X account fields (JSON extract): {"id":"1750628829209481216","name":"Ohioans Against Extremism","username":"NoExtremismOhio"}
+Observed at (UTC): 2026-12-21T23:36:17.318Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 4374
+GET https://api.twitter.com/2/users/138203134/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-21T18:19:26.858Z to 2026-12-21T18:19:27.294Z, HTTP 200, SHA-256 3f15df894514b2cb68e91b3e2022b0f34488021687652cb03bd79722bc1c9bb3
+Page 2: 2026-12-21T18:19:27.297Z to 2026-12-21T18:19:27.650Z, HTTP 200, SHA-256 4833d8f3d21d1839b35a1ccc705ddd3343fed6cb45d3353baca81fe551440f6e
+Page 3: 2026-12-21T18:19:27.653Z to 2026-12-21T18:19:28.005Z, HTTP 200, SHA-256 8c29195ec8c629093f9e235595872cbde7db836c20784dc5eb2b4a665dd3889e
+Page 4: 2026-12-21T18:19:28.010Z to 2026-12-21T18:19:28.506Z, HTTP 200, SHA-256 a32cc01dfd882f8cb2d85699a637b4f8e637e13d7c85aeb3d43cdd302b6efbc2
+Page 5: 2026-12-21T18:19:28.512Z to 2026-12-21T18:19:28.799Z, HTTP 200, SHA-256 80d32c39f57eefff0cb8ab1902ec0028b268a6796eba3264c1aa19162b94e2f7
+Private snapshot SHA-256 (uncompressed): 8ec7391a21b6498874977ebf7d7b79f57925b0b79b0f6ce9061b73a4709cd55c
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 4373
+GET https://api.twitter.com/2/users/138203134/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-21T23:36:15.533Z to 2026-12-21T23:36:15.940Z, HTTP 200, SHA-256 fe6d350efb05a65670989c6abef48d8ef9905ab1d1889ed03479df7d09ed1974
+Page 2: 2026-12-21T23:36:15.942Z to 2026-12-21T23:36:16.290Z, HTTP 200, SHA-256 cb415dd171ad45f4ac7264ac6170efa1e5bdcd166e263559daeb0c8cdc6508b4
+Page 3: 2026-12-21T23:36:16.294Z to 2026-12-21T23:36:16.632Z, HTTP 200, SHA-256 58198da9f4070caae5af5798a09712f574d4c64dad1ecfc6afda51ea1fc0cdac
+Page 4: 2026-12-21T23:36:16.635Z to 2026-12-21T23:36:17.005Z, HTTP 200, SHA-256 32e05694cb21f9319f4fd237d6a96cc7ff348c57eae17d8450005bb8b2c7f7a5
+Page 5: 2026-12-21T23:36:17.007Z to 2026-12-21T23:36:17.318Z, HTTP 200, SHA-256 9cfdd145ceecaa173b45df0e5ef12eff24517f7da1293ae1b55ff0d56da40c94
+Private snapshot SHA-256 (uncompressed): e5927d6515c259381d10e3e9550e42732c36c1d5a81030db3b83b2f9ed4616ff
