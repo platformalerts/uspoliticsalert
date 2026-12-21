@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 103305269_FOLLOW_alex_witkoff_TheFinanceGuyyy_231975e549b8
+Change: FOLLOW (inferred from account IDs)
+Source: @alex_witkoff (ID 1813196080848265217) https://x.com/alex_witkoff
+Target: @TheFinanceGuyyy (ID 874383812) https://x.com/TheFinanceGuyyy
+X account fields (JSON extract): {"id":"874383812","name":"The Finance Guy","username":"TheFinanceGuyyy"}
+Observed at (UTC): 2026-12-21T10:33:05.269Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 688
+GET https://api.twitter.com/2/users/1813196080848265217/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-20T10:51:05.420Z to 2026-12-20T10:51:05.791Z, HTTP 200, SHA-256 b8678d2474e3a15147540f49e3528a7b66c1cb90cc80880aac8b7c6315c02674
+Private snapshot SHA-256 (uncompressed): 7e6f3f6df9148fd1928bcba5cfd9967041dafb794d3225d45603ffec3f9c870c
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 689
+GET https://api.twitter.com/2/users/1813196080848265217/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-21T10:33:04.933Z to 2026-12-21T10:33:05.269Z, HTTP 200, SHA-256 541dbede12127bd5afcb2230989a7b0787f681f39b14b9505ede7bc3b54e3f01
+Private snapshot SHA-256 (uncompressed): b02a866ad8461be52befd2115ff325f40ef8df73b7a95a66c3465df6cbb0c344
