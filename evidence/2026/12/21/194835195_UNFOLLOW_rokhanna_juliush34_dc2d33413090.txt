@@ -1,0 +1,30 @@
+Platform Alerts | X following list observation
+Evidence ID: 194835195_UNFOLLOW_rokhanna_juliush34_dc2d33413090
+Change: UNFOLLOW (inferred from account IDs)
+Source: @rokhanna (ID 771152516) https://x.com/rokhanna
+Target: @juliush34 (ID 2565464361) https://x.com/juliush34
+X account fields (JSON extract): {"id":"2565464361","name":"Julius Hernandez","username":"juliush34"}
+Observed at (UTC): 2026-12-21T19:48:35.195Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 3214
+GET https://api.twitter.com/2/users/771152516/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-21T10:30:44.352Z to 2026-12-21T10:30:44.688Z, HTTP 200, SHA-256 73f2c8c5378c53b82caf3a023b5b94cb7284bc02bc636df6f224be777c7e4c75
+Page 2: 2026-12-21T10:30:44.693Z to 2026-12-21T10:30:45.174Z, HTTP 200, SHA-256 48a2b18a5120dfda54c92972d7867bea234a175fa1515ebc87843fc27c6d6b9c
+Page 3: 2026-12-21T10:30:45.177Z to 2026-12-21T10:30:45.657Z, HTTP 200, SHA-256 2fe221ee7438b40085d0bead098c63f7a016365154969f464caf9c9941b898a8
+Page 4: 2026-12-21T10:30:45.661Z to 2026-12-21T10:30:45.898Z, HTTP 200, SHA-256 f04aefad6ea7632867ac0b349e70cdc1270b2477dd13fcff63da48fe6aba93b1
+Private snapshot SHA-256 (uncompressed): 79fe91a1b908eae8741c548dfdba1101e02f354edfef66d778f26042aaa649f9
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 3213
+GET https://api.twitter.com/2/users/771152516/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-21T19:48:33.674Z to 2026-12-21T19:48:34.124Z, HTTP 200, SHA-256 e939745d73177f6b63881b7b74be797cfa445f4cc4ee3dc85cdf0cbcfc691754
+Page 2: 2026-12-21T19:48:34.127Z to 2026-12-21T19:48:34.463Z, HTTP 200, SHA-256 f5ac81a46b8451d14a3c973e6a5c9305b6276c3275778ea7aac2fc1fd890f7d7
+Page 3: 2026-12-21T19:48:34.468Z to 2026-12-21T19:48:34.954Z, HTTP 200, SHA-256 0f0da11f203d6b79ce2a3dec7c20490725b33c8b5decf41af122c608cf36f913
+Page 4: 2026-12-21T19:48:34.956Z to 2026-12-21T19:48:35.195Z, HTTP 200, SHA-256 5c5cd99d99e289bbfa2aa98b2a1533a62397dc313f56ced8428d3d551c8d3417
+Private snapshot SHA-256 (uncompressed): d0cebb821bfda9d54b5346ccef02dd30d409f30eee4f641d633df87d6d8835b4
