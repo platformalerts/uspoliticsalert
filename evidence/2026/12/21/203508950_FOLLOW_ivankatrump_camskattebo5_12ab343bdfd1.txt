@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 203508950_FOLLOW_ivankatrump_camskattebo5_12ab343bdfd1
+Change: FOLLOW (inferred from account IDs)
+Source: @ivankatrump (ID 52544275) https://x.com/ivankatrump
+Target: @camskattebo5 (ID 909611688634093568) https://x.com/camskattebo5
+X account fields (JSON extract): {"id":"909611688634093568","name":"cameron skattebo","username":"camskattebo5"}
+Observed at (UTC): 2026-12-21T20:35:08.950Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1831
+GET https://api.twitter.com/2/users/52544275/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-20T17:23:18.894Z to 2026-12-20T17:23:19.362Z, HTTP 200, SHA-256 2310c8d39e7a39b294b98ea9e69157a0c3f116891ec6162742d516ee0a3a8324
+Page 2: 2026-12-20T17:23:19.366Z to 2026-12-20T17:23:19.803Z, HTTP 200, SHA-256 afab68312eb52eead66e83a29f8622e0ccf047cf954fdff9f62a12905efe1b16
+Private snapshot SHA-256 (uncompressed): e23a986d90ef713438e70f74ca358a3689ed6860a2a29055a1d3f1926130c05f
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1833
+GET https://api.twitter.com/2/users/52544275/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-21T20:35:08.165Z to 2026-12-21T20:35:08.551Z, HTTP 200, SHA-256 a0711ecf38523d2fa56fab6270e7002a67ae41e2c3e3259e455729f934b42ad7
+Page 2: 2026-12-21T20:35:08.554Z to 2026-12-21T20:35:08.950Z, HTTP 200, SHA-256 cb5cead40a2781a34412f1d4aa554a6922105ce082ff921334de99be171159e0
+Private snapshot SHA-256 (uncompressed): 40025ca4c404c4d36872b3a33cc5ec228c54c3c371d9fdd8064c9c0eb3a519d5
