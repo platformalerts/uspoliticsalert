@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 005816915_UNFOLLOW_jamesokeefeiii_rtf_media_0d17d858b1c2
+Change: UNFOLLOW (inferred from account IDs)
+Source: @jamesokeefeiii (ID 16989178) https://x.com/jamesokeefeiii
+Target: @rtf_media (ID 1129241465878667264) https://x.com/rtf_media
+X account fields (JSON extract): {"id":"1129241465878667264","name":"ℜ𝔢𝔰𝔱𝔬𝔯𝔦𝔫𝔤 𝔱𝔥𝔢 𝔉𝔞𝔦𝔱𝔥","username":"rtf_media"}
+Observed at (UTC): 2026-12-21T00:58:16.915Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2540
+GET https://api.twitter.com/2/users/16989178/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-20T08:36:31.625Z to 2026-12-20T08:36:32.119Z, HTTP 200, SHA-256 5569663a58fb57c44757163dbec6e349cfcbe8e543f715357c444c10332ae5de
+Page 2: 2026-12-20T08:36:32.122Z to 2026-12-20T08:36:32.497Z, HTTP 200, SHA-256 1025afa00bcd57ce90c5bed46cafeb94e5d2cccc698f269d81f7b7ef3ffd63ed
+Page 3: 2026-12-20T08:36:32.501Z to 2026-12-20T08:36:32.786Z, HTTP 200, SHA-256 17494994c7977a6f74a937143405dc473f2540198350feeb824eb2c32f1c37b5
+Private snapshot SHA-256 (uncompressed): 720bb9b3fd275978a51708d833252399b907f3e02992ebc9f18db92bf319d847
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2539
+GET https://api.twitter.com/2/users/16989178/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-21T00:58:15.900Z to 2026-12-21T00:58:16.255Z, HTTP 200, SHA-256 5569663a58fb57c44757163dbec6e349cfcbe8e543f715357c444c10332ae5de
+Page 2: 2026-12-21T00:58:16.258Z to 2026-12-21T00:58:16.620Z, HTTP 200, SHA-256 45abcb8af26d74c9b61f809125d57bc5623e7ac74b858f93fd1cffc7a073a901
+Page 3: 2026-12-21T00:58:16.624Z to 2026-12-21T00:58:16.915Z, HTTP 200, SHA-256 24c08a58f24693eedc5d41d12f9dc7e9bf738dd9c70372c79d0db7b3e00da7da
+Private snapshot SHA-256 (uncompressed): 7570a8024c9d23739295e07f843222de92395ea6bcca4ac437926596acf74fc4
