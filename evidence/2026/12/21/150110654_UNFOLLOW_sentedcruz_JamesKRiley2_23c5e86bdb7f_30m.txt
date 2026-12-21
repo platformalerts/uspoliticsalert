@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 150110654_UNFOLLOW_sentedcruz_JamesKRiley2_23c5e86bdb7f.txt
+Original SHA-256: cf6c31687c0c551fcead7c7eac7a92dbf30b5b789a2becf1cfa42e30b9df67af
+Change: UNFOLLOW @sentedcruz (ID 1074480192) -> @JamesKRiley2 (ID 120092564)
+Original observation (UTC): 2026-12-21T15:01:10.654Z
+Verified at (UTC): 2026-12-21T15:31:13.748Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-21T15:01:17.068Z
+Profile response SHA-256: a0380e5fce0738da07ef1bceaa5b600c1eb952e90057e8d03739fb6f72134e29
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 5268
+GET https://api.twitter.com/2/users/1074480192/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2026-12-21T15:31:11.192Z to 2026-12-21T15:31:11.589Z, HTTP 200, SHA-256 3246411f159d8e1e7407adfb52c61b2869b7783c053c1b03f0755c4ad278d3d2
+Page 2: 2026-12-21T15:31:11.592Z to 2026-12-21T15:31:12.076Z, HTTP 200, SHA-256 71f50c297d0c83f615333c61f04d9414f8f9c91510b64512ad12ab9dd211e813
+Page 3: 2026-12-21T15:31:12.079Z to 2026-12-21T15:31:12.454Z, HTTP 200, SHA-256 4b235b8986dcb921e25dbd606efb2b6da0a8cb50e177c540ae0f5ccd8885342d
+Page 4: 2026-12-21T15:31:12.456Z to 2026-12-21T15:31:12.834Z, HTTP 200, SHA-256 34ae1f0eb8ed3117880cca00acbf92adb8f7bb90b21e879b4903438fee2021dc
+Page 5: 2026-12-21T15:31:12.837Z to 2026-12-21T15:31:13.225Z, HTTP 200, SHA-256 3d2f8700e737faa27bd265df4960bd36c10cd08ab169e8a1fbd9422b4758b1fd
+Page 6: 2026-12-21T15:31:13.227Z to 2026-12-21T15:31:13.748Z, HTTP 200, SHA-256 eb51d45ce471aac7192ec171cde3e6292f244e1c53053dc75ed3f5d2fac404a8
+Private snapshot SHA-256 (uncompressed): 146c0c630b1919d30ff4b1721b621ef9a99d18df1a9141a463f46e467f075ded
