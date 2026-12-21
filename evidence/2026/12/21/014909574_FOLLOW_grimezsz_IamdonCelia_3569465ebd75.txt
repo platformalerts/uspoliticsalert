@@ -1,0 +1,30 @@
+Platform Alerts | X following list observation
+Evidence ID: 014909574_FOLLOW_grimezsz_IamdonCelia_3569465ebd75
+Change: FOLLOW (inferred from account IDs)
+Source: @grimezsz (ID 276540738) https://x.com/grimezsz
+Target: @IamdonCelia (ID 2180668764) https://x.com/IamdonCelia
+X account fields (JSON extract): {"id":"2180668764","name":"Celi Arias","username":"IamdonCelia"}
+Observed at (UTC): 2026-12-21T01:49:09.574Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 3864
+GET https://api.twitter.com/2/users/276540738/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-20T16:08:11.092Z to 2026-12-20T16:08:11.497Z, HTTP 200, SHA-256 a5c3dd3a66f07459399dc51331fbe441c16c3cb9afe536526b19f38d995e3918
+Page 2: 2026-12-20T16:08:11.504Z to 2026-12-20T16:08:11.856Z, HTTP 200, SHA-256 47c2139060b0cfe00858dde3e0613a9d60a5808dba36a43e46e2e68e4752c957
+Page 3: 2026-12-20T16:08:11.871Z to 2026-12-20T16:08:12.234Z, HTTP 200, SHA-256 7ce0d569f79eae737612f09e6bc212a908c0840820990ca29e985bb86bc7d9b8
+Page 4: 2026-12-20T16:08:12.247Z to 2026-12-20T16:08:12.632Z, HTTP 200, SHA-256 1350623d3f8c3bed82004eaa025117b973e60b7b0b3fa8e402768ca2539f7ab0
+Private snapshot SHA-256 (uncompressed): 5cc1956be88a779d687766224bba601a47614eed9f0502711e401d7aa83cad3a
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 3865
+GET https://api.twitter.com/2/users/276540738/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-21T01:49:07.768Z to 2026-12-21T01:49:08.328Z, HTTP 200, SHA-256 361861dd1e24dbcb43e12838efbe99bc98a1d4492e4fecb2030f1505271bc4c2
+Page 2: 2026-12-21T01:49:08.337Z to 2026-12-21T01:49:08.678Z, HTTP 200, SHA-256 21bc9d4f542e3ba601cdaa57570e76e74e9eae55c7e0c9e60cabd5c008459d36
+Page 3: 2026-12-21T01:49:08.689Z to 2026-12-21T01:49:09.223Z, HTTP 200, SHA-256 dec012cf0b97c2d1adce29a4c5d206dbe5dba4601dd4441c83023e119609356f
+Page 4: 2026-12-21T01:49:09.231Z to 2026-12-21T01:49:09.574Z, HTTP 200, SHA-256 2b78343b9de028b7e3a49f0819ca6135ba57c0f0e3c13d35f9e263371fd91282
+Private snapshot SHA-256 (uncompressed): b4f2004a276c3993949170a5059b506f7882114eb59d09305d7761f74b55f892
