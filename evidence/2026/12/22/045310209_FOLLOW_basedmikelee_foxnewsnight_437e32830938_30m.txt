@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 045310209_FOLLOW_basedmikelee_foxnewsnight_437e32830938.txt
+Original SHA-256: 23f1604d821cb7e42f42bc7c0091e97e8a30ecf316949e93beea05e2b2554f44
+Change: FOLLOW @basedmikelee (ID 1551266822460162051) -> @foxnewsnight (ID 919952370678812674)
+Original observation (UTC): 2026-12-22T04:53:10.209Z
+Verified at (UTC): 2026-12-22T05:23:13.933Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-22T04:53:13.543Z
+Profile response SHA-256: 7085f0095f438b6cf3ef7d9caca223daa51a58ead56ae4e7517a564f6d024de5
+Latest visible post (UTC): 2026-12-22T00:24:42Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4102
+GET https://api.twitter.com/2/users/1551266822460162051/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-22T05:23:11.955Z to 2026-12-22T05:23:12.332Z, HTTP 200, SHA-256 a56fd0e6b055ccf7d758b02bded79be876df3175ed1bc4b8da9655a3657f57d1
+Page 2: 2026-12-22T05:23:12.335Z to 2026-12-22T05:23:12.867Z, HTTP 200, SHA-256 b7adfa6df43d0a6f85ebcae5ba13f7721672409f1303a4b994944ff33839c1ef
+Page 3: 2026-12-22T05:23:12.882Z to 2026-12-22T05:23:13.319Z, HTTP 200, SHA-256 e42dda3ab3b82c003a0670ee3a5491c0fd1b7a143508d45822f4b63ddaa5a8e2
+Page 4: 2026-12-22T05:23:13.322Z to 2026-12-22T05:23:13.679Z, HTTP 200, SHA-256 7fe1dfe45dec67a8b403919f267a5e133b7297ff21ca160f764cb130be31440a
+Page 5: 2026-12-22T05:23:13.689Z to 2026-12-22T05:23:13.933Z, HTTP 200, SHA-256 c79ad758018fe71b00fbe5a401ff08d44005ca219e45e8ffb483cb9f55585620
+Private snapshot SHA-256 (uncompressed): 0fdeb3c8c2355c7c74fc87e10c40864cacbbc665d98307db64a84ba63fea5ea4
