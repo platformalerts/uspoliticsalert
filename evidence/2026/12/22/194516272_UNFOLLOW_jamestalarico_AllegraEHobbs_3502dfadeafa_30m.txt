@@ -1,0 +1,29 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 194516272_UNFOLLOW_jamestalarico_AllegraEHobbs_3502dfadeafa.txt
+Original SHA-256: 2d96458f9b5dc860db1b40b901dff421379ef539bb4c2a05d8577d6c953a3cc8
+Change: UNFOLLOW @jamestalarico (ID 77098233) -> @AllegraEHobbs (ID 711928331940274176)
+Original observation (UTC): 2026-12-22T19:45:16.272Z
+Verified at (UTC): 2026-12-22T20:15:26.565Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-22T19:45:18.735Z
+Profile response SHA-256: 0b841f8b3fd1ba65842cd0b560a6f0576487658f32e13b3be584e7bcc23353c0
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 6153
+GET https://api.twitter.com/2/users/77098233/following?max_results=1000
+Pages: 7 (no further token)
+Page 1: 2026-12-22T20:15:23.867Z to 2026-12-22T20:15:24.298Z, HTTP 200, SHA-256 275168200b1d1db93dc6b7c2992fbf73c62a00ede741d3ccb266813ce7085d84
+Page 2: 2026-12-22T20:15:24.300Z to 2026-12-22T20:15:24.759Z, HTTP 200, SHA-256 d35938ec0d8805d8c0174f6bbebba5b0419a5d96db833b96c6ea8912bc807936
+Page 3: 2026-12-22T20:15:24.766Z to 2026-12-22T20:15:25.128Z, HTTP 200, SHA-256 c83f6bbad3d11e3059eb7521ab2a1ee42a86023c917ed2fe290560d83bdf97a2
+Page 4: 2026-12-22T20:15:25.132Z to 2026-12-22T20:15:25.474Z, HTTP 200, SHA-256 d079aaa3325aecceec01ce596bef7ad296b9c9365e0c82df5d35f13fb93a1a8d
+Page 5: 2026-12-22T20:15:25.481Z to 2026-12-22T20:15:25.903Z, HTTP 200, SHA-256 216d8ff53d13bb44abc224203956ebe14e942a5694adc914bdb719c2697c95ba
+Page 6: 2026-12-22T20:15:25.909Z to 2026-12-22T20:15:26.305Z, HTTP 200, SHA-256 ecc6e0c268eaa3cebf8d763c40666449e42e6105b2029bc3f13943026dbd265b
+Page 7: 2026-12-22T20:15:26.309Z to 2026-12-22T20:15:26.565Z, HTTP 200, SHA-256 53c40f45ad2deadc57bdb1f5beb920760c8f903645b6f9bc73e3ebe0dc4a6828
+Private snapshot SHA-256 (uncompressed): cbd96099f135b64ad4f3c3fbbf6099a42a1312dd25864be6f71f67e534cd13f3
