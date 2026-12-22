@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 034011672_FOLLOW_katiemiller_kate_tice_98eab6d5ebc5
+Change: FOLLOW (inferred from account IDs)
+Source: @katiemiller (ID 240504013) https://x.com/katiemiller
+Target: @kate_tice (ID 16656145) https://x.com/kate_tice
+X account fields (JSON extract): {"id":"16656145","name":"kate_tice","username":"kate_tice"}
+Observed at (UTC): 2026-12-22T03:40:11.672Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 924
+GET https://api.twitter.com/2/users/240504013/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-21T20:45:05.821Z to 2026-12-21T20:45:06.191Z, HTTP 200, SHA-256 07a512abd727d121413beedec83df2736ca944ede41881a1b4bdf9617270bce6
+Private snapshot SHA-256 (uncompressed): 155dcd9256d8200d41248a5587b1df2136f53142050ebdc4753f4a1eb7b685c9
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 926
+GET https://api.twitter.com/2/users/240504013/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-22T03:40:11.298Z to 2026-12-22T03:40:11.672Z, HTTP 200, SHA-256 a8a9b79a3967a9950717499e8cd7eea6a131b1348eb8f40e5877bc6385c6d0af
+Private snapshot SHA-256 (uncompressed): 77944238bf44d6806512c3244b66dbc0f869812a65886aef7afe3521e9b8cb61
