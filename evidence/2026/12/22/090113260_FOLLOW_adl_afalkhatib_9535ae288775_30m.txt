@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 090113260_FOLLOW_adl_afalkhatib_9535ae288775.txt
+Original SHA-256: 61ff1b794fb1c06c7c15769854bee71fedee15280e24fe3d8ace163d9c59b226
+Change: FOLLOW @adl (ID 19670226) -> @afalkhatib (ID 1243791066035150851)
+Original observation (UTC): 2026-12-22T09:01:13.260Z
+Verified at (UTC): 2026-12-22T09:31:21.353Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-22T09:01:18.312Z
+Profile response SHA-256: 42910df51eed9aeb2b1b15602acb67dff4330a7113df5c4a25a0ff1726bff013
+Latest visible post (UTC): 2026-12-21T20:02:01Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 3821
+GET https://api.twitter.com/2/users/19670226/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-22T09:31:19.844Z to 2026-12-22T09:31:20.182Z, HTTP 200, SHA-256 ac38807d8986b5fd5354769386c1fe1d4f0a9476e08bbbe68300f6a4623e2cc9
+Page 2: 2026-12-22T09:31:20.185Z to 2026-12-22T09:31:20.615Z, HTTP 200, SHA-256 e1034426d4969b532ec42bb6e15485dc29cc8d1a7defeff4ddbf87b2d08ed97a
+Page 3: 2026-12-22T09:31:20.620Z to 2026-12-22T09:31:21.018Z, HTTP 200, SHA-256 73ebb9dfa2045d149be136800924522dce983f04012ac26843d2c15adc79db29
+Page 4: 2026-12-22T09:31:21.022Z to 2026-12-22T09:31:21.353Z, HTTP 200, SHA-256 97baf10207907d94ada3101ad889d3398dcaacfdfa426feea1bedb358a95562d
+Private snapshot SHA-256 (uncompressed): c3ea687cba25d04db35ae5977286669a715dbe56cda4885a3995df8823b23f40
