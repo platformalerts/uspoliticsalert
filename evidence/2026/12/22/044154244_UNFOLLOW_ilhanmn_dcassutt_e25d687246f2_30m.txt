@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 044154244_UNFOLLOW_ilhanmn_dcassutt_e25d687246f2.txt
+Original SHA-256: a1a2f1f586939861c5705e9ff6bf894e932dc7d70dfc3bb5ca917b8b71bbd871
+Change: UNFOLLOW @ilhanmn (ID 783792992) -> @dcassutt (ID 47694887)
+Original observation (UTC): 2026-12-22T04:41:54.244Z
+Verified at (UTC): 2026-12-22T05:11:59.145Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-22T04:41:56.027Z
+Profile response SHA-256: 7f15889223ce6d608d6a0a87241e45142ab25fc8153f766577217f9d8a2c07db
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1592
+GET https://api.twitter.com/2/users/783792992/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-22T05:11:58.476Z to 2026-12-22T05:11:58.824Z, HTTP 200, SHA-256 6d1d9368a94c2bfff2d80ddcaf60ab74e31d34a06961315e9e9758dad571217c
+Page 2: 2026-12-22T05:11:58.830Z to 2026-12-22T05:11:59.145Z, HTTP 200, SHA-256 acda08b1d466041a5f1a5af71d91103d127e6468045ff9794fd42f010c58a4a7
+Private snapshot SHA-256 (uncompressed): 49225924e4f676d17bc904f2ed910be0998a422ab058489a232e6f4e5f2b2ae7
