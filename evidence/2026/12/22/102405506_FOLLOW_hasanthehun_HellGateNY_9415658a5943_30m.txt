@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 102405506_FOLLOW_hasanthehun_HellGateNY_9415658a5943.txt
+Original SHA-256: 0c0917f1cbbeb74e95f0447f92b15f73863595d24db8f9085bdfe4ad9e4736f5
+Change: FOLLOW @hasanthehun (ID 326756275) -> @HellGateNY (ID 1488222784543236097)
+Original observation (UTC): 2026-12-22T10:24:05.506Z
+Verified at (UTC): 2026-12-22T10:54:10.287Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-22T10:24:09.628Z
+Profile response SHA-256: 494a56c50ddb81663bca7364fc18456a873f3a39286f90031970a747a50e0125
+Latest visible post (UTC): 2026-12-22T02:03:40Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2676
+GET https://api.twitter.com/2/users/326756275/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-22T10:54:08.958Z to 2026-12-22T10:54:09.301Z, HTTP 200, SHA-256 d2de9113758d4bc0cca56087e747895eaf12cb40fa2a42f50f2eb32d57632e08
+Page 2: 2026-12-22T10:54:09.303Z to 2026-12-22T10:54:09.787Z, HTTP 200, SHA-256 69444f69a705e11432cb7e3fdd1499f33f2452e3fd3ba43de531d4f8fda403e4
+Page 3: 2026-12-22T10:54:09.790Z to 2026-12-22T10:54:10.287Z, HTTP 200, SHA-256 7e1046456d5daae4a3cd1e23d78cd3a0dfdd924ee8cd76b33b09f83c298652e1
+Private snapshot SHA-256 (uncompressed): 22e17b154bd964663e6492be6be5a11637fbe383de3d1176caea82d5d6b9b55e
