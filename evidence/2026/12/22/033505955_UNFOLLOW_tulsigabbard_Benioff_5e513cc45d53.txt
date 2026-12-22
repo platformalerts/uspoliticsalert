@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 033505955_UNFOLLOW_tulsigabbard_Benioff_5e513cc45d53
+Change: UNFOLLOW (inferred from account IDs)
+Source: @tulsigabbard (ID 26637348) https://x.com/tulsigabbard
+Target: @Benioff (ID 22330739) https://x.com/Benioff
+X account fields (JSON extract): {"id":"22330739","name":"Marc Benioff","username":"Benioff"}
+Observed at (UTC): 2026-12-22T03:35:05.955Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1226
+GET https://api.twitter.com/2/users/26637348/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-21T23:31:31.674Z to 2026-12-21T23:31:32.014Z, HTTP 200, SHA-256 3b78fdb517060d7f6caef9e6155aeefa3f1ce5bc9c425e28c4409ea8de226c92
+Page 2: 2026-12-21T23:31:32.019Z to 2026-12-21T23:31:32.287Z, HTTP 200, SHA-256 57427c21acc63991b5be8db510d41e493706624f95ab5a6ed020b85ba3168cb9
+Private snapshot SHA-256 (uncompressed): 8013be38899788994b85e2ae9cba59844459496e4912618516238af6544c2151
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1225
+GET https://api.twitter.com/2/users/26637348/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-22T03:35:05.216Z to 2026-12-22T03:35:05.704Z, HTTP 200, SHA-256 cd3a31e09952ae3f41ac95bc506406bc5e2c05cad495e249d236759dcc68135b
+Page 2: 2026-12-22T03:35:05.710Z to 2026-12-22T03:35:05.955Z, HTTP 200, SHA-256 562466a11f98de047ac379e8e4e91e1098af16ffb256715826d92c2177788bca
+Private snapshot SHA-256 (uncompressed): 00d890965809048adfc49e44e40a72452ae070b1c89349f8d3af70b9e5dd5aca
