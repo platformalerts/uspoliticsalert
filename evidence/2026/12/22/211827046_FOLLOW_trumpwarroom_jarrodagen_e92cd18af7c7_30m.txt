@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 211827046_FOLLOW_trumpwarroom_jarrodagen_e92cd18af7c7.txt
+Original SHA-256: 0a5d500033d4114b5fcb73817d6ff3f41d26f3c1670303ea2027a62c46d539c1
+Change: FOLLOW @trumpwarroom (ID 1108472017144201216) -> @jarrodagen (ID 16364678)
+Original observation (UTC): 2026-12-22T21:18:27.046Z
+Verified at (UTC): 2026-12-22T21:48:31.142Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-22T21:18:30.281Z
+Profile response SHA-256: 3f284979a5a2af3b448732f664174fb8c055b8f080506df66c9c6e5c5d90a64d
+Latest visible post (UTC): 2026-12-22T21:09:54Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 335
+GET https://api.twitter.com/2/users/1108472017144201216/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-22T21:48:30.845Z to 2026-12-22T21:48:31.142Z, HTTP 200, SHA-256 34c77f03d5f06a198b620458ef38fd93e53548cd1d4f286886ca8039026e722b
+Private snapshot SHA-256 (uncompressed): 44dce6321cea92e9810ce7cc9322b3f93b55d0cde931785f4e902287e9d1c0cf
