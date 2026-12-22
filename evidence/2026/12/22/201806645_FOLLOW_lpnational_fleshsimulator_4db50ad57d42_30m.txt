@@ -1,0 +1,30 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 201806645_FOLLOW_lpnational_fleshsimulator_4db50ad57d42.txt
+Original SHA-256: 15471f570a204734d049c5b0bfd2a4b65f09a1ec581987587e0b1498719b1f93
+Change: FOLLOW @lpnational (ID 31464977) -> @fleshsimulator (ID 1437324518515789825)
+Original observation (UTC): 2026-12-22T20:18:06.645Z
+Verified at (UTC): 2026-12-22T20:48:17.917Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-22T20:18:18.078Z
+Profile response SHA-256: 264cdf6335fb8c5ba256646debc55e3ba8fd11bcc55ecc63757659064612b825
+Latest visible post (UTC): 2026-12-22T20:14:53Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 6676
+GET https://api.twitter.com/2/users/31464977/following?max_results=1000
+Pages: 7 (no further token)
+Page 1: 2026-12-22T20:48:14.851Z to 2026-12-22T20:48:15.180Z, HTTP 200, SHA-256 69c1ce6ab6780936096ef9d01c86ff1e57b939bc05084dd3a38b6c26260670b4
+Page 2: 2026-12-22T20:48:15.183Z to 2026-12-22T20:48:15.685Z, HTTP 200, SHA-256 7334abd35388d1d7e38a9fd6fedb7248375a1134dae41d9dc17bea0af17e1895
+Page 3: 2026-12-22T20:48:15.690Z to 2026-12-22T20:48:16.047Z, HTTP 200, SHA-256 281d897d8cf634cd9085fb107b4731ebbe6c222a527c3c47269d7a0a5ab253c7
+Page 4: 2026-12-22T20:48:16.053Z to 2026-12-22T20:48:16.699Z, HTTP 200, SHA-256 ec1f33946bac34c9d5054f2aff567a511cca4770ab64b344c443487220fdfaf0
+Page 5: 2026-12-22T20:48:16.709Z to 2026-12-22T20:48:17.228Z, HTTP 200, SHA-256 a4b0021b7ac2920a66c9371427f0198c414faea81d1bb4f7fe8e807e9a0950e8
+Page 6: 2026-12-22T20:48:17.237Z to 2026-12-22T20:48:17.601Z, HTTP 200, SHA-256 e895755d19651614cee754ebdc6879ee363558fe26a7d3cd8fb86a94658e46fc
+Page 7: 2026-12-22T20:48:17.606Z to 2026-12-22T20:48:17.917Z, HTTP 200, SHA-256 64a9fe5ef7f1d9e260a0a2f5445c157883ed68a5ebb789bb7d1d18818bad1abd
+Private snapshot SHA-256 (uncompressed): 8295262ef9ac6c61c14781bbd5a3added984586e0b5088abece378153b567cda
