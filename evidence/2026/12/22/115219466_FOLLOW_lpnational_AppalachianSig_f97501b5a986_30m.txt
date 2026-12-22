@@ -1,0 +1,30 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 115219466_FOLLOW_lpnational_AppalachianSig_f97501b5a986.txt
+Original SHA-256: 1ea8c00724534977ef6f4735f5cafd5102f20dcdb9f9430bcbf57aabe27288c5
+Change: FOLLOW @lpnational (ID 31464977) -> @AppalachianSig (ID 2036204010756251648)
+Original observation (UTC): 2026-12-22T11:52:19.466Z
+Verified at (UTC): 2026-12-22T12:22:32.087Z
+Elapsed seconds: 1813
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-22T11:52:21.057Z
+Profile response SHA-256: bc47d123c17d6307ea02fa24da528023fa5d3df8bd1a402f334baa30686bd9db
+Latest visible post (UTC): 2026-12-22T10:10:56Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 6676
+GET https://api.twitter.com/2/users/31464977/following?max_results=1000
+Pages: 7 (no further token)
+Page 1: 2026-12-22T12:22:29.018Z to 2026-12-22T12:22:29.458Z, HTTP 200, SHA-256 69c1ce6ab6780936096ef9d01c86ff1e57b939bc05084dd3a38b6c26260670b4
+Page 2: 2026-12-22T12:22:29.462Z to 2026-12-22T12:22:29.890Z, HTTP 200, SHA-256 7334abd35388d1d7e38a9fd6fedb7248375a1134dae41d9dc17bea0af17e1895
+Page 3: 2026-12-22T12:22:29.900Z to 2026-12-22T12:22:30.301Z, HTTP 200, SHA-256 281d897d8cf634cd9085fb107b4731ebbe6c222a527c3c47269d7a0a5ab253c7
+Page 4: 2026-12-22T12:22:30.310Z to 2026-12-22T12:22:30.704Z, HTTP 200, SHA-256 75792717d32cb52dd9e70952e3c31bf4337b1d893a64e34b6cdadd3dba26cbb6
+Page 5: 2026-12-22T12:22:30.715Z to 2026-12-22T12:22:31.123Z, HTTP 200, SHA-256 a4b0021b7ac2920a66c9371427f0198c414faea81d1bb4f7fe8e807e9a0950e8
+Page 6: 2026-12-22T12:22:31.127Z to 2026-12-22T12:22:31.695Z, HTTP 200, SHA-256 e895755d19651614cee754ebdc6879ee363558fe26a7d3cd8fb86a94658e46fc
+Page 7: 2026-12-22T12:22:31.710Z to 2026-12-22T12:22:32.087Z, HTTP 200, SHA-256 64a9fe5ef7f1d9e260a0a2f5445c157883ed68a5ebb789bb7d1d18818bad1abd
+Private snapshot SHA-256 (uncompressed): 17bcefae745429cbe802d33a30ac94d2800b29c4590eb7854beeadb5ffe86878
