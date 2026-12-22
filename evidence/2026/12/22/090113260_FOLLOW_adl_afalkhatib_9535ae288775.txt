@@ -1,0 +1,30 @@
+Platform Alerts | X following list observation
+Evidence ID: 090113260_FOLLOW_adl_afalkhatib_9535ae288775
+Change: FOLLOW (inferred from account IDs)
+Source: @adl (ID 19670226) https://x.com/adl
+Target: @afalkhatib (ID 1243791066035150851) https://x.com/afalkhatib
+X account fields (JSON extract): {"id":"1243791066035150851","name":"Ahmed Fouad Alkhatib","username":"afalkhatib"}
+Observed at (UTC): 2026-12-22T09:01:13.260Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 3820
+GET https://api.twitter.com/2/users/19670226/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-21T09:51:10.615Z to 2026-12-21T09:51:11.037Z, HTTP 200, SHA-256 f70cd620e1ea7abdc058912528b70e353e1cb8aca99c98ecb8691418dda05598
+Page 2: 2026-12-21T09:51:11.039Z to 2026-12-21T09:51:11.530Z, HTTP 200, SHA-256 cfb312eeabdaf420e9db08d3b74ca655253085a46ce0cea436c48dd773b39a09
+Page 3: 2026-12-21T09:51:11.539Z to 2026-12-21T09:51:11.973Z, HTTP 200, SHA-256 b6e07f12e2c87c0b9fa9f203a716e48185212d637d1ba3042dbfaf138d873a86
+Page 4: 2026-12-21T09:51:11.976Z to 2026-12-21T09:51:12.296Z, HTTP 200, SHA-256 507200cef0ee0e2dc8492f3563f1d68ceb229b3ff3033720f54967589719f03d
+Private snapshot SHA-256 (uncompressed): 5953e5836aaf79fb972c39432b780f984c0053d2923a3451d9cb420707f82b19
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 3821
+GET https://api.twitter.com/2/users/19670226/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-22T09:01:11.556Z to 2026-12-22T09:01:12.039Z, HTTP 200, SHA-256 ac38807d8986b5fd5354769386c1fe1d4f0a9476e08bbbe68300f6a4623e2cc9
+Page 2: 2026-12-22T09:01:12.045Z to 2026-12-22T09:01:12.540Z, HTTP 200, SHA-256 e1034426d4969b532ec42bb6e15485dc29cc8d1a7defeff4ddbf87b2d08ed97a
+Page 3: 2026-12-22T09:01:12.544Z to 2026-12-22T09:01:12.897Z, HTTP 200, SHA-256 73ebb9dfa2045d149be136800924522dce983f04012ac26843d2c15adc79db29
+Page 4: 2026-12-22T09:01:12.901Z to 2026-12-22T09:01:13.260Z, HTTP 200, SHA-256 97baf10207907d94ada3101ad889d3398dcaacfdfa426feea1bedb358a95562d
+Private snapshot SHA-256 (uncompressed): 382c4b0b740426b2d204b6298171f213be1315aaa16be2a6fa32e21f2eafe1c8
