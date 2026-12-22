@@ -1,0 +1,29 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 181831407_UNFOLLOW_lpnational_JGov2025_9c33b15bec0e.txt
+Original SHA-256: bcedb3fb1af7f1c53080e896c1dff055698cbd2cfe1315e703cdc846adaf2c5f
+Change: UNFOLLOW @lpnational (ID 31464977) -> @JGov2025 (ID 1550908251964858370)
+Original observation (UTC): 2026-12-22T18:18:31.407Z
+Verified at (UTC): 2026-12-22T18:48:44.420Z
+Elapsed seconds: 1813
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-22T18:18:32.497Z
+Profile response SHA-256: 819c74aae41ad2fcf25e60bcecce7ebd8a1f5b4e6b0cad7ae7dd45f80139bfa0
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 6675
+GET https://api.twitter.com/2/users/31464977/following?max_results=1000
+Pages: 7 (no further token)
+Page 1: 2026-12-22T18:48:40.865Z to 2026-12-22T18:48:41.365Z, HTTP 200, SHA-256 69c1ce6ab6780936096ef9d01c86ff1e57b939bc05084dd3a38b6c26260670b4
+Page 2: 2026-12-22T18:48:41.367Z to 2026-12-22T18:48:42.390Z, HTTP 200, SHA-256 7334abd35388d1d7e38a9fd6fedb7248375a1134dae41d9dc17bea0af17e1895
+Page 3: 2026-12-22T18:48:42.400Z to 2026-12-22T18:48:42.784Z, HTTP 200, SHA-256 281d897d8cf634cd9085fb107b4731ebbe6c222a527c3c47269d7a0a5ab253c7
+Page 4: 2026-12-22T18:48:42.792Z to 2026-12-22T18:48:43.198Z, HTTP 200, SHA-256 ec1f33946bac34c9d5054f2aff567a511cca4770ab64b344c443487220fdfaf0
+Page 5: 2026-12-22T18:48:43.209Z to 2026-12-22T18:48:43.596Z, HTTP 200, SHA-256 f3930e27fffa3b9124eeccd3dac5503a3774d3611f3abbc9e4974ce9c31ec1f5
+Page 6: 2026-12-22T18:48:43.604Z to 2026-12-22T18:48:43.986Z, HTTP 200, SHA-256 9a5dc2fff34680950bc51c36c71a8d1154371e1b2baf695bbade8e50750328ca
+Page 7: 2026-12-22T18:48:43.991Z to 2026-12-22T18:48:44.420Z, HTTP 200, SHA-256 fc6b7c25447251c219879de0883af1017ce3bd784b2f9366ef41231f7ccebd9d
+Private snapshot SHA-256 (uncompressed): 4916a8c8828368c33a6515846bf8d0f188a43aa9480da9e9a0aaf3063d4ef244
