@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 233617318_UNFOLLOW_aoc_NoExtremismOhio_5959a3619c5e.txt
+Original SHA-256: 684bade690b66f5a5e72945859068dcf35a62e33e65496fadc1ed2a398bed08f
+Change: UNFOLLOW @aoc (ID 138203134) -> @NoExtremismOhio (ID 1750628829209481216)
+Original observation (UTC): 2026-12-21T23:36:17.318Z
+Verified at (UTC): 2026-12-22T00:06:21.886Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-21T23:36:21.214Z
+Profile response SHA-256: 821a88f7053f73410e697b1dbd12df6adbb88c05eeeb3e52d22c6a49ca344e65
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 4373
+GET https://api.twitter.com/2/users/138203134/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-22T00:06:19.857Z to 2026-12-22T00:06:20.343Z, HTTP 200, SHA-256 0799af6066e94dbf8c7d738926ab12451e26a299331efd9e556bc5eb5942328b
+Page 2: 2026-12-22T00:06:20.345Z to 2026-12-22T00:06:20.676Z, HTTP 200, SHA-256 cb415dd171ad45f4ac7264ac6170efa1e5bdcd166e263559daeb0c8cdc6508b4
+Page 3: 2026-12-22T00:06:20.678Z to 2026-12-22T00:06:21.135Z, HTTP 200, SHA-256 58198da9f4070caae5af5798a09712f574d4c64dad1ecfc6afda51ea1fc0cdac
+Page 4: 2026-12-22T00:06:21.143Z to 2026-12-22T00:06:21.580Z, HTTP 200, SHA-256 32e05694cb21f9319f4fd237d6a96cc7ff348c57eae17d8450005bb8b2c7f7a5
+Page 5: 2026-12-22T00:06:21.585Z to 2026-12-22T00:06:21.886Z, HTTP 200, SHA-256 9cfdd145ceecaa173b45df0e5ef12eff24517f7da1293ae1b55ff0d56da40c94
+Private snapshot SHA-256 (uncompressed): 4023d34051b397f8b5dffac675290a7add96721db3b282db203938ae83148c32
