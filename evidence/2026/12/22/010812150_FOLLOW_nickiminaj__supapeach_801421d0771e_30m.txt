@@ -1,0 +1,30 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 010812150_FOLLOW_nickiminaj__supapeach_801421d0771e.txt
+Original SHA-256: 47edf3c41584762dadad266a2a4e1d588edcde9bced13685157d2b015b981ba7
+Change: FOLLOW @nickiminaj (ID 35787166) -> @_supapeach (ID 585840923)
+Original observation (UTC): 2026-12-22T01:08:12.150Z
+Verified at (UTC): 2026-12-22T01:38:25.627Z
+Elapsed seconds: 1813
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-22T01:08:20.450Z
+Profile response SHA-256: 2f960483b6ab3eedd1e5c509013764f7cfd59954ba2b8d1a625ae3c334db22df
+Latest visible post (UTC): 2026-12-21T09:13:18Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 6913
+GET https://api.twitter.com/2/users/35787166/following?max_results=1000
+Pages: 7 (no further token)
+Page 1: 2026-12-22T01:38:22.854Z to 2026-12-22T01:38:23.259Z, HTTP 200, SHA-256 cc0ed721569bc2c18e78902e5cbc4714c167aeaf2e9c2e0691c6c9e030d40b6d
+Page 2: 2026-12-22T01:38:23.265Z to 2026-12-22T01:38:23.675Z, HTTP 200, SHA-256 16acb497e7bad2cdcf1fcc03336f913cd0789275d9498cdb6ec1de578182d04c
+Page 3: 2026-12-22T01:38:23.681Z to 2026-12-22T01:38:24.081Z, HTTP 200, SHA-256 dbc73588d7882a71bc2ec4534e155a34739eb9a0730686e17f58432644d8e2b3
+Page 4: 2026-12-22T01:38:24.092Z to 2026-12-22T01:38:24.540Z, HTTP 200, SHA-256 2c1ff1a0e6e3741b16747772418d806ee6d905b933025b76f7ac05979567e2c5
+Page 5: 2026-12-22T01:38:24.554Z to 2026-12-22T01:38:24.882Z, HTTP 200, SHA-256 73561ec4cf593b6acf3309719d7f52e630e76287b62b38778399bfb17e9a1a82
+Page 6: 2026-12-22T01:38:24.888Z to 2026-12-22T01:38:25.197Z, HTTP 200, SHA-256 29ac658bb464a2542cd7994fad1f80e8e7a47fe27c01bf72ed0f2a37c8546bf9
+Page 7: 2026-12-22T01:38:25.201Z to 2026-12-22T01:38:25.627Z, HTTP 200, SHA-256 dbfc24b2ff8e2b37e7731e889ecaa7a916db3eb0d6e6ed20c7ba923d8d6a8fcc
+Private snapshot SHA-256 (uncompressed): 689260041528114f929d5c05a352040353934284f5bdb6f64338ccfb3039a206
