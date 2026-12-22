@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 203714837_FOLLOW_margomartin47_jarrodagen_5065cbb043ea.txt
+Original SHA-256: cfb13b8213a9ae0124da54de772d73fb87ba9c517f58371804300a67f47b4c5c
+Change: FOLLOW @margomartin47 (ID 1881524001412943872) -> @jarrodagen (ID 16364678)
+Original observation (UTC): 2026-12-22T20:37:14.837Z
+Verified at (UTC): 2026-12-22T21:07:15.272Z
+Elapsed seconds: 1801
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-22T20:37:21.112Z
+Profile response SHA-256: f9b6a75fccff624e39590f8f977e07a556998bb68d28a52bc39b648b4a272387
+Latest visible post (UTC): 2026-12-22T20:07:37Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 147
+GET https://api.twitter.com/2/users/1881524001412943872/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-22T21:07:15.018Z to 2026-12-22T21:07:15.272Z, HTTP 200, SHA-256 c1c23973c2dbc58c22925bdbc0ea68bfca3869345f6a1fca991e0f079e352dac
+Private snapshot SHA-256 (uncompressed): cf30ce4bb1adb3a7455bc877403ebeb9ea428d3c0eb0a7e2b5fd3b5bf3d028a1
