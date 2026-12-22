@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 164213924_FOLLOW_katiezacharia_ClementDelangue_96639e4ae5e0.txt
+Original SHA-256: 3c0b997841ca4df7bf2db123fafa8eb8e0ea046c217ea9085d74674c1b4d15b8
+Change: FOLLOW @katiezacharia (ID 1589725007189458947) -> @ClementDelangue (ID 186420551)
+Original observation (UTC): 2026-12-22T16:42:13.924Z
+Verified at (UTC): 2026-12-22T17:12:16.952Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-22T16:42:16.041Z
+Profile response SHA-256: 102131de4a158f976373fc33101402ccf0f935d62d802b2d69ba96acaf77fdb8
+Latest visible post (UTC): 2026-12-22T16:34:25Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2639
+GET https://api.twitter.com/2/users/1589725007189458947/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-22T17:12:15.843Z to 2026-12-22T17:12:16.220Z, HTTP 200, SHA-256 fd8b4298640b03f45dc33cd953afc3ca8ae2968541ac3c9d4c1a38b1019431cf
+Page 2: 2026-12-22T17:12:16.222Z to 2026-12-22T17:12:16.604Z, HTTP 200, SHA-256 ee2ce7063bab3b00a26960e2eb5f4a9197992b69b488be0a71f480a7dc2bec46
+Page 3: 2026-12-22T17:12:16.612Z to 2026-12-22T17:12:16.952Z, HTTP 200, SHA-256 189be6551330efc3f7acbb7cc70e626f9c043ff7191ff25788ec64cd680a5027
+Private snapshot SHA-256 (uncompressed): 6a4db1610da8ff6c86a11e8e7a39647e87f7ec72d51871b96bdc359a31b9e452
