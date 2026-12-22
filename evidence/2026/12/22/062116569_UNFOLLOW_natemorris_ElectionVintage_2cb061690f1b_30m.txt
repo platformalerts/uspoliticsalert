@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 062116569_UNFOLLOW_natemorris_ElectionVintage_2cb061690f1b.txt
+Original SHA-256: 4ddc6941c1904957318abe0d40e2a1ae0e00974a2e4ad54a40948c1467bea1a1
+Change: UNFOLLOW @natemorris (ID 18659230) -> @ElectionVintage (ID 1382567430455705600)
+Original observation (UTC): 2026-12-22T06:21:16.569Z
+Verified at (UTC): 2026-12-22T06:51:22.453Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-22T06:21:24.639Z
+Profile response SHA-256: 90a9c46173bd37be7c521f8cc33bd87f0337948ecccbcd16864ad22faf995780
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1131
+GET https://api.twitter.com/2/users/18659230/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-22T06:51:21.853Z to 2026-12-22T06:51:22.187Z, HTTP 200, SHA-256 0a2c5cd716cfa71d1ff384606dcdcc768ab6ccf36dc59d5910d1651779d5fc2b
+Page 2: 2026-12-22T06:51:22.192Z to 2026-12-22T06:51:22.453Z, HTTP 200, SHA-256 ecc3dc7898ed7b70eda152c3afc39649f328d5de74eb142d84e36760585458c9
+Private snapshot SHA-256 (uncompressed): 06ddb68ec0f4e4d0d2887eff66f0a32b53f3e50b58497fa619ff207f12ec1f8b
