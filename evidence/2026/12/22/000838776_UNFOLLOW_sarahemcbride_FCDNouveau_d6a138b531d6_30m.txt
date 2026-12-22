@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 000838776_UNFOLLOW_sarahemcbride_FCDNouveau_d6a138b531d6.txt
+Original SHA-256: 58788fdd9144da60e59fc11c830fbc903a14eb010ea5a657387ec9aca3abc514
+Change: UNFOLLOW @sarahemcbride (ID 272191896) -> @FCDNouveau (ID 1799529151725973504)
+Original observation (UTC): 2026-12-22T00:08:38.776Z
+Verified at (UTC): 2026-12-22T00:38:49.554Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-22T00:08:44.649Z
+Profile response SHA-256: 6279cb8e3372d830494f9d13ed64127168777d0def500fa1834f1f266c904088
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 3916
+GET https://api.twitter.com/2/users/272191896/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-22T00:38:47.844Z to 2026-12-22T00:38:48.432Z, HTTP 200, SHA-256 341ece3c032c308b3b696818a656b80d8966b46686ba513b6434711968233da0
+Page 2: 2026-12-22T00:38:48.435Z to 2026-12-22T00:38:48.791Z, HTTP 200, SHA-256 2f1198e9e618f4a9c1b861f7c8c65f559c5e62cbcca23ccd307170fc436cb0bb
+Page 3: 2026-12-22T00:38:48.793Z to 2026-12-22T00:38:49.204Z, HTTP 200, SHA-256 a3a3be91a12311ba11648446c9e6aca84c820f4f77b14c99bf66d54ab8069c30
+Page 4: 2026-12-22T00:38:49.206Z to 2026-12-22T00:38:49.554Z, HTTP 200, SHA-256 ea6c0fdbf2112a1b8dc1e52afa8be902ad8138b9377aa77a9b295e8282e22a81
+Private snapshot SHA-256 (uncompressed): d6670cc075717730892b2682c9fd8b660a3d6d38054eeefa59377bdd1bbd955e
