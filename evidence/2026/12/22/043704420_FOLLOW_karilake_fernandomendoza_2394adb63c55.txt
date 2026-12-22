@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 043704420_FOLLOW_karilake_fernandomendoza_2394adb63c55
+Change: FOLLOW (inferred from account IDs)
+Source: @karilake (ID 1082197856) https://x.com/karilake
+Target: @fernandomendoza (ID 1034577146507755520) https://x.com/fernandomendoza
+X account fields (JSON extract): {"id":"1034577146507755520","name":"Fernando Mendoza","username":"fernandomendoza"}
+Observed at (UTC): 2026-12-22T04:37:04.420Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1071
+GET https://api.twitter.com/2/users/1082197856/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-22T02:39:15.986Z to 2026-12-22T02:39:16.458Z, HTTP 200, SHA-256 6b448ea0e63a366005f01748ef4146ed1663ac646a9e24c900ef608f29a7a688
+Page 2: 2026-12-22T02:39:16.463Z to 2026-12-22T02:39:16.705Z, HTTP 200, SHA-256 373eb63012854d9175b66689b5afb35757f81051b6cf4545e4d515236c76a224
+Private snapshot SHA-256 (uncompressed): 3dd0917d3ec5b42e1fde76db1b9cb6db70cb57e6ae87c1850b9024c6dbc7eff0
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1072
+GET https://api.twitter.com/2/users/1082197856/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-22T04:37:03.782Z to 2026-12-22T04:37:04.194Z, HTTP 200, SHA-256 213604ad13accf9ad9011fb73e592fbe5736501613d75b7dec8d856021a66af0
+Page 2: 2026-12-22T04:37:04.197Z to 2026-12-22T04:37:04.420Z, HTTP 200, SHA-256 dcc94dcc028c03183c4d86f79a51ad1b271b1bb66482412aee75fff71dfcb0e1
+Private snapshot SHA-256 (uncompressed): 2f2c190eca243d9b79fdc3443b7bef3f9cc9780b5786181b6a2888a7c625fd24
