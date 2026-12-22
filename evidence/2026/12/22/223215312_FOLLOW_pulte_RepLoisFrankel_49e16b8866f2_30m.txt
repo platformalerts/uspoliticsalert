@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 223215312_FOLLOW_pulte_RepLoisFrankel_49e16b8866f2.txt
+Original SHA-256: 3ad6eaeef1a85952ddcf7398b3c72b292f0dbb49b8c6e431bdd35e45e035cf9f
+Change: FOLLOW @pulte (ID 25029495) -> @RepLoisFrankel (ID 1077121945)
+Original observation (UTC): 2026-12-22T22:32:15.312Z
+Verified at (UTC): 2026-12-22T23:02:20.556Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-22T22:32:25.674Z
+Profile response SHA-256: aca4a5379fda9416fbe082e4a9c64ae841eb357e6db724aa329a196771874a9d
+Latest visible post (UTC): 2026-12-22T14:54:37Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1379
+GET https://api.twitter.com/2/users/25029495/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-22T23:02:19.857Z to 2026-12-22T23:02:20.272Z, HTTP 200, SHA-256 61380671cff6dc60dfc33b454fe3de49787ed6fec44c682703301329cf77ee91
+Page 2: 2026-12-22T23:02:20.275Z to 2026-12-22T23:02:20.556Z, HTTP 200, SHA-256 d65a78d2bef807c074ec195e0e6d2dd0d6504b6e2a51400775b4a00690e254df
+Private snapshot SHA-256 (uncompressed): 6ab7ccb49b3f08c797ac38262880612ab4d9a2016cf4afe55304e605c5e074ce
