@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 194821991_FOLLOW_petebuttigieg_RajGoyle_1bc210cadbab.txt
+Original SHA-256: ad5139e086ec05402f8ca657913df38f64a0a7ea0bef7522cbf163a5291c603d
+Change: FOLLOW @petebuttigieg (ID 226222147) -> @RajGoyle (ID 43965915)
+Original observation (UTC): 2026-12-22T19:48:21.991Z
+Verified at (UTC): 2026-12-22T20:18:30.277Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-22T19:48:32.621Z
+Profile response SHA-256: d10bca26c490c1bcb31bcdf5842d4e3394c8609a71589967fd294d44bf351e2b
+Latest visible post (UTC): 2026-11-04T12:18:29Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2656
+GET https://api.twitter.com/2/users/226222147/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-22T20:18:28.880Z to 2026-12-22T20:18:29.431Z, HTTP 200, SHA-256 4f146e1b3c54db4c2158c8aa3c9fc3ca762019471dffec6b4bcf353466ba1732
+Page 2: 2026-12-22T20:18:29.434Z to 2026-12-22T20:18:29.919Z, HTTP 200, SHA-256 882c7bcf0495c4b6a4ab2e29658e6c5d8aa2232164f8a258157525ac1dbfa361
+Page 3: 2026-12-22T20:18:29.923Z to 2026-12-22T20:18:30.277Z, HTTP 200, SHA-256 5d1f69b950107ce428f664c5c278232b2accb2cdb1c3c5d2e1d5317471676c19
+Private snapshot SHA-256 (uncompressed): 0e4ca6fa046bcfdc6c474f5978759df90dc331008b392c2682a8f463d70b6a59
