@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 224011649_UNFOLLOW_iowademocrats_smolderingwicks_fe33847a6079
+Change: UNFOLLOW (inferred from account IDs)
+Source: @iowademocrats (ID 21156659) https://x.com/iowademocrats
+Target: @smolderingwicks (ID 19796418) https://x.com/smolderingwicks
+X account fields (JSON extract): {"id":"19796418","name":"SW","username":"smolderingwicks"}
+Observed at (UTC): 2026-12-22T22:40:11.649Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2105
+GET https://api.twitter.com/2/users/21156659/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-22T17:23:07.038Z to 2026-12-22T17:23:07.591Z, HTTP 200, SHA-256 e220d0a1913ddc32ce85517c515aeb6e91bac8cdd23e78a7bd8aa9270a22d4db
+Page 2: 2026-12-22T17:23:07.594Z to 2026-12-22T17:23:07.998Z, HTTP 200, SHA-256 c1e920d98ee24f9d90e020171c922016b56e521cf8e7c743b04d9d7814a77877
+Page 3: 2026-12-22T17:23:08.003Z to 2026-12-22T17:23:08.264Z, HTTP 200, SHA-256 16fc32fc5235845b18d8bdf757aae981fb81acac80d2df1aa68e829d7a508167
+Private snapshot SHA-256 (uncompressed): bd7a313e81c67067b55ef592a8648523a36b9e20d8295ef4a0151b4e34c8f5d9
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2104
+GET https://api.twitter.com/2/users/21156659/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-22T22:40:10.665Z to 2026-12-22T22:40:11.028Z, HTTP 200, SHA-256 e220d0a1913ddc32ce85517c515aeb6e91bac8cdd23e78a7bd8aa9270a22d4db
+Page 2: 2026-12-22T22:40:11.030Z to 2026-12-22T22:40:11.395Z, HTTP 200, SHA-256 c51c7a64ffc0b7de5a46d6fbd991645f5dc7812345716b152f8983764f0fa2a6
+Page 3: 2026-12-22T22:40:11.398Z to 2026-12-22T22:40:11.649Z, HTTP 200, SHA-256 0c3eee52999ab6b65c625bed395f4e2528791681976f16d9202eabf2d0402046
+Private snapshot SHA-256 (uncompressed): a59492a41f64a316b4890bb7f66637d730529a388cbfca98be5681e8d934674a
