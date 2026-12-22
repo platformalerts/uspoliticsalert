@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 205223208_FOLLOW_jacobkschneider_jarrodagen_fc2fd6cc3f5b.txt
+Original SHA-256: e713ec1d6bd6e53a8c2e07e52ca9c4b1e6f6b725a9fd4c177977bc844f0f8b99
+Change: FOLLOW @jacobkschneider (ID 18501983) -> @jarrodagen (ID 16364678)
+Original observation (UTC): 2026-12-22T20:52:23.208Z
+Verified at (UTC): 2026-12-22T21:22:31.847Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-22T20:52:27.089Z
+Profile response SHA-256: f9b6a75fccff624e39590f8f977e07a556998bb68d28a52bc39b648b4a272387
+Latest visible post (UTC): 2026-12-22T20:07:37Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4064
+GET https://api.twitter.com/2/users/18501983/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-22T21:22:29.890Z to 2026-12-22T21:22:30.308Z, HTTP 200, SHA-256 fba3511264e7e61227f556b4cdb65c9adc0ff7dcb26c43d96f05347d3cddb1bf
+Page 2: 2026-12-22T21:22:30.310Z to 2026-12-22T21:22:30.775Z, HTTP 200, SHA-256 5a8a5015aa7845f2f17fa440960336215a76d39f217ca51e5bcf5561fc79155a
+Page 3: 2026-12-22T21:22:30.782Z to 2026-12-22T21:22:31.203Z, HTTP 200, SHA-256 3fa4cc6fe821dae275dee465e3ea194144f4d9a64eb70464cd962094c23d8458
+Page 4: 2026-12-22T21:22:31.208Z to 2026-12-22T21:22:31.606Z, HTTP 200, SHA-256 106d29d290f4dabd189a9aaf3be14e6a3a16658a35dc28dc213572535e949434
+Page 5: 2026-12-22T21:22:31.610Z to 2026-12-22T21:22:31.847Z, HTTP 200, SHA-256 62d86cb31718c0ef6a9950c5fbab5084acffc6d2b84d7d08ed8cd5f541caeabd
+Private snapshot SHA-256 (uncompressed): 113d00484c238c05eddabf9fb2e7c2f81aad5c48f84017d524765bd6b5cc81d9
