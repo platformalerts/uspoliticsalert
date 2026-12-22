@@ -1,0 +1,22 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 020901761_UNFOLLOW_chrislandauusa_tallouria_f0fff0dec212.txt
+Original SHA-256: 61256b4903b3ff25d5eda3f680cee35551c7e5436015265cec1ec1bf6ce7ca5c
+Change: UNFOLLOW @chrislandauusa (ID 816061098231296000) -> @tallouria (ID 1428340942730416145)
+Original observation (UTC): 2026-12-22T02:09:01.761Z
+Verified at (UTC): 2026-12-22T02:39:11.167Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-22T02:09:05.924Z
+Profile response SHA-256: 072748f2de08116eb83675fafd98aa883bf5d024a54e8f3ed61179fd281d21d5
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 588
+GET https://api.twitter.com/2/users/816061098231296000/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-22T02:39:10.839Z to 2026-12-22T02:39:11.167Z, HTTP 200, SHA-256 fc27b4f977f499447e4d791c147071013baca95fcfd5f47d35a05f6912f4d54e
+Private snapshot SHA-256 (uncompressed): 2c9bc2005a047d4c4bd052b1636c406f92aa4788ca081c3b7906e9b42e3aaaa0
