@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 012609318_UNFOLLOW_maxwellfrostfl_aridotcom__f57e133df2aa.txt
+Original SHA-256: 2cbc2631fb8b50f1c2326f8b5df0acf4cd85edb8d4c059489c826065f0dfc7f9
+Change: UNFOLLOW @maxwellfrostfl (ID 67309671) -> @aridotcom_ (ID 179167045)
+Original observation (UTC): 2026-12-22T01:26:09.318Z
+Verified at (UTC): 2026-12-22T01:56:11.020Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-22T01:26:17.022Z
+Profile response SHA-256: 69d9d3844e0f14c9c95e6b7fcc6c9eeef14f2872d64e6b60aa2d0756cb3e8dde
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2980
+GET https://api.twitter.com/2/users/67309671/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-22T01:56:09.762Z to 2026-12-22T01:56:10.156Z, HTTP 200, SHA-256 aa213705a4a6caafab9e6de0c853e281f3f1446d9ea6d849273395814750e0c5
+Page 2: 2026-12-22T01:56:10.160Z to 2026-12-22T01:56:10.586Z, HTTP 200, SHA-256 2132738c78fb07dfeefcd9d4dd80bae50c5f0e4b42d1dfdd309d1634573d646a
+Page 3: 2026-12-22T01:56:10.589Z to 2026-12-22T01:56:11.020Z, HTTP 200, SHA-256 6ba986f7d15de174b46991a6da83b5a6b31d3b115c4748cd13207a07aa735d83
+Private snapshot SHA-256 (uncompressed): 99f1c02ebc12e4ea5a9a0fe86b64f21f7d0ec817f0969b86805cc255c0e8d148
