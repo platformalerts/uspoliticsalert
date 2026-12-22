@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 161505615_FOLLOW_fcc_RepBice_fc73b24d3751.txt
+Original SHA-256: bd60f33bc7867b7b57c29817e0b84187043396747e16cc0cd6e29d382b3d373e
+Change: FOLLOW @fcc (ID 66369206) -> @RepBice (ID 1344260196227555334)
+Original observation (UTC): 2026-12-22T16:15:05.615Z
+Verified at (UTC): 2026-12-22T16:45:11.231Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-22T16:15:12.991Z
+Profile response SHA-256: db94cd1c80da549e2bb8b0bba7d58d3fc875ed11fcfdc753b63a6cd392751d43
+Latest visible post (UTC): 2026-12-21T20:40:45Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 300
+GET https://api.twitter.com/2/users/66369206/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-22T16:45:10.951Z to 2026-12-22T16:45:11.231Z, HTTP 200, SHA-256 769080b001975cee2a15cd428709660505c9efe385d16c020a4df6d64b2675a3
+Private snapshot SHA-256 (uncompressed): 1da7f2cb8b86434dedd9c9664c3125f59297dbab41bf722c2e979f9938f6eb19
