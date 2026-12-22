@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 204121199_FOLLOW_nrsc_mike_marinella_de66ee9582df
+Change: FOLLOW (inferred from account IDs)
+Source: @nrsc (ID 5693842) https://x.com/nrsc
+Target: @mike_marinella (ID 2161006174) https://x.com/mike_marinella
+X account fields (JSON extract): {"id":"2161006174","name":"Mike Marinella","username":"mike_marinella"}
+Observed at (UTC): 2026-12-22T20:41:21.199Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2885
+GET https://api.twitter.com/2/users/5693842/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-22T15:13:12.031Z to 2026-12-22T15:13:12.513Z, HTTP 200, SHA-256 61caf90857704a0e76a994449c474a47546bed6b52b77a3526e0c451aa262826
+Page 2: 2026-12-22T15:13:12.516Z to 2026-12-22T15:13:12.899Z, HTTP 200, SHA-256 2e078c22d2e02e59e7fc1bb1aaf76e6b300bbd81796f31c6395574e3ea8c51b0
+Page 3: 2026-12-22T15:13:12.901Z to 2026-12-22T15:13:13.397Z, HTTP 200, SHA-256 fc5528abf652b7709bbc0a24e6885ec687a2e385ba7051edfe8c8f3564868554
+Private snapshot SHA-256 (uncompressed): 5000abd2db282462234b9686013a673c37febfec6bae2833c007906784328eab
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2886
+GET https://api.twitter.com/2/users/5693842/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-22T20:41:19.956Z to 2026-12-22T20:41:20.289Z, HTTP 200, SHA-256 e8e64b9a57b8dd6879c8f9f83000a8457710e1aff633e2888a5aa194cbd9d198
+Page 2: 2026-12-22T20:41:20.293Z to 2026-12-22T20:41:20.708Z, HTTP 200, SHA-256 7e29a94f0f92ff0649a811f5003d6df4ebd7aee3dbe13f8e4fb739e681ff5d17
+Page 3: 2026-12-22T20:41:20.712Z to 2026-12-22T20:41:21.199Z, HTTP 200, SHA-256 ab525020aecb68086d7e09ed16feb31de321470753883869605e63a2a8701337
+Private snapshot SHA-256 (uncompressed): 0165dcb6c12a3c91b168f62f0a0f37d3a9601972eea7cf75368552092cb099d6
