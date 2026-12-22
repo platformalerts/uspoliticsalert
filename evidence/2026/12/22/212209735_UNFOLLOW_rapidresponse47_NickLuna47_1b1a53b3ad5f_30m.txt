@@ -1,0 +1,22 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 212209735_UNFOLLOW_rapidresponse47_NickLuna47_1b1a53b3ad5f.txt
+Original SHA-256: 20dece682e04f6093139383df811e8564b88fb2b0bfea33de6f479a70ac7ad76
+Change: UNFOLLOW @rapidresponse47 (ID 1881451105454002176) -> @NickLuna47 (ID 2110420933248679936)
+Original observation (UTC): 2026-12-22T21:22:09.735Z
+Verified at (UTC): 2026-12-22T21:52:20.118Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-22T21:22:18.774Z
+Profile response SHA-256: a6c3d8553654a78d73946ed4a9ccd77291d47285fe825353e69abe41b54fea9b
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 69
+GET https://api.twitter.com/2/users/1881451105454002176/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-22T21:52:19.856Z to 2026-12-22T21:52:20.118Z, HTTP 200, SHA-256 68e30d337a9659e02e8517ea7836acafb904a1338fa7f8a7af9e8b669519dfaf
+Private snapshot SHA-256 (uncompressed): b098657dfc79a56aef38ef55d049906d8907e5c25891e65075bb215cc1e9f99f
