@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 065344646_FOLLOW__ciadirector_Pontifex_0b54e56d6023.txt
+Original SHA-256: 819d4d6f01f5e98fb1f17c4fee32dd35f92286ce710b53dd2efe9d201388e972
+Change: FOLLOW @_ciadirector (ID 2847221717) -> @Pontifex (ID 1922567634907791360)
+Original observation (UTC): 2026-12-22T06:53:44.646Z
+Verified at (UTC): 2026-12-22T07:23:51.287Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-22T06:53:54.486Z
+Profile response SHA-256: 63347a09531faa9ceb34dc0ebace7eb4224f9ddaa4a405fa92176f761fe09c46
+Latest visible post (UTC): 2026-12-21T12:30:00Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 935
+GET https://api.twitter.com/2/users/2847221717/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-22T07:23:50.852Z to 2026-12-22T07:23:51.287Z, HTTP 200, SHA-256 1353170b51681f1dea9d0a3da9373bcfc75df87e698a2bdd20e9efa4fa2efaa2
+Private snapshot SHA-256 (uncompressed): a41230d99605a54b8a945076cf3301899fc61166d69ff90ba444b00c87b482ee
