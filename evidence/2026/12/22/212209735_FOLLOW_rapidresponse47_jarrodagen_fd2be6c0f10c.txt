@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 212209735_FOLLOW_rapidresponse47_jarrodagen_fd2be6c0f10c
+Change: FOLLOW (inferred from account IDs)
+Source: @rapidresponse47 (ID 1881451105454002176) https://x.com/rapidresponse47
+Target: @jarrodagen (ID 16364678) https://x.com/jarrodagen
+X account fields (JSON extract): {"id":"16364678","name":"jarrodagen","username":"jarrodagen"}
+Observed at (UTC): 2026-12-22T21:22:09.735Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 71
+GET https://api.twitter.com/2/users/1881451105454002176/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-22T14:28:19.617Z to 2026-12-22T14:28:19.842Z, HTTP 200, SHA-256 368baae3f43cdf09e38212b572a96cd69e5e0e2d62ebd1c36463a4518e0e0638
+Private snapshot SHA-256 (uncompressed): 94bb342e68466b582e70e4d43b19bd1b574de7081986b41d7a4bd1f3feb13278
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 69
+GET https://api.twitter.com/2/users/1881451105454002176/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-22T21:22:09.503Z to 2026-12-22T21:22:09.735Z, HTTP 200, SHA-256 68e30d337a9659e02e8517ea7836acafb904a1338fa7f8a7af9e8b669519dfaf
+Private snapshot SHA-256 (uncompressed): 62b24a273155ebc08209f9286eb843a7680d1c2182189aa2c4250416ff70e177
