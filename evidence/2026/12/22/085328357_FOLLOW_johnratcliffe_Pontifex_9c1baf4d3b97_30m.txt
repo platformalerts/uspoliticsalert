@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 085328357_FOLLOW_johnratcliffe_Pontifex_9c1baf4d3b97.txt
+Original SHA-256: 88bd768de78fe4b74c8dfa2882e22cd4a8a980c3347fadac04ea8a27da34c802
+Change: FOLLOW @johnratcliffe (ID 2847221717) -> @Pontifex (ID 1922567634907791360)
+Original observation (UTC): 2026-12-22T08:53:28.357Z
+Verified at (UTC): 2026-12-22T09:23:29.328Z
+Elapsed seconds: 1801
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-22T08:53:39.066Z
+Profile response SHA-256: 63347a09531faa9ceb34dc0ebace7eb4224f9ddaa4a405fa92176f761fe09c46
+Latest visible post (UTC): 2026-12-21T12:30:00Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 935
+GET https://api.twitter.com/2/users/2847221717/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-22T09:23:28.961Z to 2026-12-22T09:23:29.328Z, HTTP 200, SHA-256 1353170b51681f1dea9d0a3da9373bcfc75df87e698a2bdd20e9efa4fa2efaa2
+Private snapshot SHA-256 (uncompressed): 428d07dafd97da764b323c5a24cae13aeb0c5ac63bfa7782c8ac65a50e0fdcc5
