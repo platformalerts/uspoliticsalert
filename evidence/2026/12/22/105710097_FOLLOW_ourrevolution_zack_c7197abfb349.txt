@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 105710097_FOLLOW_ourrevolution_zack_c7197abfb349
+Change: FOLLOW (inferred from account IDs)
+Source: @ourrevolution (ID 753623149929869312) https://x.com/ourrevolution
+Target: @zack (ID 7694) https://x.com/zack
+X account fields (JSON extract): {"id":"7694","name":"Zack Rosen","username":"zack"}
+Observed at (UTC): 2026-12-22T10:57:10.097Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2764
+GET https://api.twitter.com/2/users/753623149929869312/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-22T01:30:08.414Z to 2026-12-22T01:30:08.922Z, HTTP 200, SHA-256 895ab770e11d0504e0e45aebc612c1086234e3e72062e5d8a20109d20ba1da1c
+Page 2: 2026-12-22T01:30:08.927Z to 2026-12-22T01:30:09.499Z, HTTP 200, SHA-256 9e68888e4292300e445c4a209c9d617b96aeadaab1d565b3f5f60eb2710e29ff
+Page 3: 2026-12-22T01:30:09.504Z to 2026-12-22T01:30:09.827Z, HTTP 200, SHA-256 9f328531e02533300474a84ca18db62bbd81e8042f4151b6055992ed80e48bbc
+Private snapshot SHA-256 (uncompressed): 03123459fefdd0096a795175e14064069aa64d6b3f0be3585c1ac87b25a3491e
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2765
+GET https://api.twitter.com/2/users/753623149929869312/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-22T10:57:08.793Z to 2026-12-22T10:57:09.307Z, HTTP 200, SHA-256 7f4c53c25cb7499bd216792f602f66b7c3e52bccb188f9c574b8c9f392115336
+Page 2: 2026-12-22T10:57:09.310Z to 2026-12-22T10:57:09.759Z, HTTP 200, SHA-256 4a8fc9433bb9bcfd580f1d095601dc3be21dded897c674ef70d0864c192530f1
+Page 3: 2026-12-22T10:57:09.766Z to 2026-12-22T10:57:10.097Z, HTTP 200, SHA-256 fd454487beef4e73764cdb68d98593ce20c814774074bbce7394fefdee5be27f
+Private snapshot SHA-256 (uncompressed): 4830d44bd8bf3c1c882e4f59432b62f3713bbc1a9fd88e081efeb1739066be2f
