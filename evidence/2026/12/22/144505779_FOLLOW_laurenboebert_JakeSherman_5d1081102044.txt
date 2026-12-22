@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 144505779_FOLLOW_laurenboebert_JakeSherman_5d1081102044
+Change: FOLLOW (inferred from account IDs)
+Source: @laurenboebert (ID 1201670995435646976) https://x.com/laurenboebert
+Target: @JakeSherman (ID 21252618) https://x.com/JakeSherman
+X account fields (JSON extract): {"id":"21252618","name":"Jake Sherman","username":"JakeSherman"}
+Observed at (UTC): 2026-12-22T14:45:05.779Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2040
+GET https://api.twitter.com/2/users/1201670995435646976/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-21T16:50:06.552Z to 2026-12-21T16:50:07.061Z, HTTP 200, SHA-256 2bdb15380705c90ab4918f91dc0af31f946c2393b27eb0cc866931d068aae3e7
+Page 2: 2026-12-21T16:50:07.066Z to 2026-12-21T16:50:07.505Z, HTTP 200, SHA-256 db0d187f9ff298f4855e388a46f9cb8f477f3d26341b7e6cff2793129b08631c
+Page 3: 2026-12-21T16:50:07.511Z to 2026-12-21T16:50:07.753Z, HTTP 200, SHA-256 97885ed3f332d887769368a8238cd692b69d3f6198bdeaef5fe82c83270554d1
+Private snapshot SHA-256 (uncompressed): 358015dff18af6112f401d79fbbcb625c5da3dd633b1ffc4bc04f4907f5717c4
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2041
+GET https://api.twitter.com/2/users/1201670995435646976/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-22T14:45:04.659Z to 2026-12-22T14:45:05.107Z, HTTP 200, SHA-256 fd667ebda78cff428f8c9edf772dc80a4598e26921eca6207d609162756d4b28
+Page 2: 2026-12-22T14:45:05.111Z to 2026-12-22T14:45:05.490Z, HTTP 200, SHA-256 78c288c367bd9d7fca8d74aeaef0db88af2a4a264d756a21b69c2f5b9c5d14e2
+Page 3: 2026-12-22T14:45:05.493Z to 2026-12-22T14:45:05.779Z, HTTP 200, SHA-256 5c146ba8388b5fdd7ec8b67207d56cff75a0916e03221ea2a1809ac44cc6ed6c
+Private snapshot SHA-256 (uncompressed): 5efd04e84a4f22961b3bd0d42b4d4594a46e7652b87768ffa7142475481c8d64
