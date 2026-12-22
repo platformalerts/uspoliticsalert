@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 034011672_FOLLOW_katiemiller_kate_tice_98eab6d5ebc5.txt
+Original SHA-256: 3ecd59c541691be34bd5ada35d38a43eba2628119f1d905201509e79981c0916
+Change: FOLLOW @katiemiller (ID 240504013) -> @kate_tice (ID 16656145)
+Original observation (UTC): 2026-12-22T03:40:11.672Z
+Verified at (UTC): 2026-12-22T04:10:16.094Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-22T03:40:22.402Z
+Profile response SHA-256: 41968d3efebcf0919a17810c99b143e3eb24315c784d155bd4cea6fbf63652ae
+Latest visible post (UTC): 2026-12-21T23:58:40Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 926
+GET https://api.twitter.com/2/users/240504013/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-22T04:10:15.653Z to 2026-12-22T04:10:16.094Z, HTTP 200, SHA-256 a8a9b79a3967a9950717499e8cd7eea6a131b1348eb8f40e5877bc6385c6d0af
+Private snapshot SHA-256 (uncompressed): 8dd8ece2626ad05e5ead10f2785dd6c3752fc5c0fb5a44299ea2e795f23260e7
