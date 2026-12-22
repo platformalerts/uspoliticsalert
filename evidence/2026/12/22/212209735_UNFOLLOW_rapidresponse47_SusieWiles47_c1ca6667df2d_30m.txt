@@ -1,0 +1,22 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 212209735_UNFOLLOW_rapidresponse47_SusieWiles47_c1ca6667df2d.txt
+Original SHA-256: b14c2a9585f4fc5e9ac6d4540f61251b0929c23f4c3684f95e070c26204577ca
+Change: UNFOLLOW @rapidresponse47 (ID 1881451105454002176) -> @SusieWiles47 (ID 2041184913311797248)
+Original observation (UTC): 2026-12-22T21:22:09.735Z
+Verified at (UTC): 2026-12-22T21:52:20.118Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-22T21:22:19.052Z
+Profile response SHA-256: 04502bc6d08bf78fb69c908b42276f8090e6459e969f152eeb84d25d80a6e7b4
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 69
+GET https://api.twitter.com/2/users/1881451105454002176/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-22T21:52:19.856Z to 2026-12-22T21:52:20.118Z, HTTP 200, SHA-256 68e30d337a9659e02e8517ea7836acafb904a1338fa7f8a7af9e8b669519dfaf
+Private snapshot SHA-256 (uncompressed): b098657dfc79a56aef38ef55d049906d8907e5c25891e65075bb215cc1e9f99f
