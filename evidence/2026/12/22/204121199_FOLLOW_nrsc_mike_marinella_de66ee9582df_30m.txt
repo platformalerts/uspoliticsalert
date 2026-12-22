@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 204121199_FOLLOW_nrsc_mike_marinella_de66ee9582df.txt
+Original SHA-256: cec46de1e7f7b853b5fef30c2ec9b80cfff1fcf0a0f7773882adcae24cd059e5
+Change: FOLLOW @nrsc (ID 5693842) -> @mike_marinella (ID 2161006174)
+Original observation (UTC): 2026-12-22T20:41:21.199Z
+Verified at (UTC): 2026-12-22T21:11:25.860Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-22T20:41:31.241Z
+Profile response SHA-256: 58eab3e0fbddf4191a57446714f38531ee4119d34918c88d20d67cfe0918d78c
+Latest visible post (UTC): 2026-12-22T17:48:59Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2886
+GET https://api.twitter.com/2/users/5693842/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-22T21:11:24.649Z to 2026-12-22T21:11:25.026Z, HTTP 200, SHA-256 e8e64b9a57b8dd6879c8f9f83000a8457710e1aff633e2888a5aa194cbd9d198
+Page 2: 2026-12-22T21:11:25.028Z to 2026-12-22T21:11:25.537Z, HTTP 200, SHA-256 7e29a94f0f92ff0649a811f5003d6df4ebd7aee3dbe13f8e4fb739e681ff5d17
+Page 3: 2026-12-22T21:11:25.541Z to 2026-12-22T21:11:25.860Z, HTTP 200, SHA-256 ab525020aecb68086d7e09ed16feb31de321470753883869605e63a2a8701337
+Private snapshot SHA-256 (uncompressed): ec1f027bd12729fb9630f09c1ef49ab9798b528b6a88d497dd769380f97aca33
