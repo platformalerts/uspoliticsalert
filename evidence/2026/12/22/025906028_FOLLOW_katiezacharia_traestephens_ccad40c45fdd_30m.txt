@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 025906028_FOLLOW_katiezacharia_traestephens_ccad40c45fdd.txt
+Original SHA-256: 64d3653402751a929e2ae81cf82eb8ea759502c6f4095177041e3cc859ba3368
+Change: FOLLOW @katiezacharia (ID 1589725007189458947) -> @traestephens (ID 131307382)
+Original observation (UTC): 2026-12-22T02:59:06.028Z
+Verified at (UTC): 2026-12-22T03:29:17.000Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-22T02:59:08.277Z
+Profile response SHA-256: c4fd963d6ed0fdcd1a7b2711ca57f3613aa88b5b566c015279922104929f92a9
+Latest visible post (UTC): 2026-12-21T23:56:55Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2637
+GET https://api.twitter.com/2/users/1589725007189458947/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-22T03:29:15.854Z to 2026-12-22T03:29:16.252Z, HTTP 200, SHA-256 ea6e7c982d04a7cbe1e758a53195ae225843d9f956267c3b76201c7f10df5f93
+Page 2: 2026-12-22T03:29:16.255Z to 2026-12-22T03:29:16.646Z, HTTP 200, SHA-256 8f2a4face1373b35ec18b1e6a66c127a555c56974a9987a6fc5b3ed0e5be956d
+Page 3: 2026-12-22T03:29:16.655Z to 2026-12-22T03:29:17.000Z, HTTP 200, SHA-256 bee452ba7475477aa5a4a561ac606229f179fa3549b1045ed38fdff1c060bb81
+Private snapshot SHA-256 (uncompressed): 3b8d8be3725f6587e497fac9e49a44351282304d6dd682d70e0228d69b9d1672
