@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 234113912_UNFOLLOW_kamalaharris_ASM_Irwin_331f05523379.txt
+Original SHA-256: d26ef2935f22f06b52114f717b3a70d401b0eba99e45d08207c072369e1dc0c0
+Change: UNFOLLOW @kamalaharris (ID 30354991) -> @ASM_Irwin (ID 3016727754)
+Original observation (UTC): 2026-12-21T23:41:13.912Z
+Verified at (UTC): 2026-12-22T00:11:16.278Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-21T23:41:16.190Z
+Profile response SHA-256: 8bfda9bee478ca7927e47e2580e0d6c07d6429f0bb899c26916def0f138df23c
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 699
+GET https://api.twitter.com/2/users/30354991/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-22T00:11:15.965Z to 2026-12-22T00:11:16.278Z, HTTP 200, SHA-256 f53ed29be8b37ce6ce68c068f2fb578d67d5625009e9feb294d1e8c76721ba0b
+Private snapshot SHA-256 (uncompressed): af43cecb5227c0a2751d1e82ad5b740f0c2bb11e86b5473380e41c6c9dafe847
