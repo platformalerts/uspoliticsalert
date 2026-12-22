@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 102911612_FOLLOW_actblue_RajGoyle_64150e2ffe79.txt
+Original SHA-256: 89c9813cbddc51bbceb6671ad77621bdc568cf5da7c92b34a504ae61b7b117a5
+Change: FOLLOW @actblue (ID 8223542) -> @RajGoyle (ID 43965915)
+Original observation (UTC): 2026-12-22T10:29:11.612Z
+Verified at (UTC): 2026-12-22T10:59:14.717Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-22T10:29:23.079Z
+Profile response SHA-256: d10bca26c490c1bcb31bcdf5842d4e3394c8609a71589967fd294d44bf351e2b
+Latest visible post (UTC): 2026-11-04T12:18:29Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1511
+GET https://api.twitter.com/2/users/8223542/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-22T10:59:13.853Z to 2026-12-22T10:59:14.399Z, HTTP 200, SHA-256 4ef9b64cd3d42fbc847c1e0da223f49e2df8e7afbc9ef93a5360be83914698dc
+Page 2: 2026-12-22T10:59:14.402Z to 2026-12-22T10:59:14.717Z, HTTP 200, SHA-256 8b0a393b50f94d592c3f2f9d2faed19972b65d08be52c2a468f6c55668935872
+Private snapshot SHA-256 (uncompressed): 2a9929bb29f4e946b3ef0ed0d5fa5b5a68f3c68fde650d9ceb1a40d2aeed1092
