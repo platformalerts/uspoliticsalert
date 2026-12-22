@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 224011649_UNFOLLOW_iowademocrats_smolderingwicks_fe33847a6079.txt
+Original SHA-256: 730aa0f7abb029737e79430e4c9c9edec31f4ee61bfce82ae4678dfb10366128
+Change: UNFOLLOW @iowademocrats (ID 21156659) -> @smolderingwicks (ID 19796418)
+Original observation (UTC): 2026-12-22T22:40:11.649Z
+Verified at (UTC): 2026-12-22T23:10:21.887Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-22T22:40:14.008Z
+Profile response SHA-256: f563850ea0f5a6bd348879f1d86cc5c6db8bae72651897c78b5e6c43e6ee54fc
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2104
+GET https://api.twitter.com/2/users/21156659/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-22T23:10:20.858Z to 2026-12-22T23:10:21.219Z, HTTP 200, SHA-256 e220d0a1913ddc32ce85517c515aeb6e91bac8cdd23e78a7bd8aa9270a22d4db
+Page 2: 2026-12-22T23:10:21.221Z to 2026-12-22T23:10:21.634Z, HTTP 200, SHA-256 c51c7a64ffc0b7de5a46d6fbd991645f5dc7812345716b152f8983764f0fa2a6
+Page 3: 2026-12-22T23:10:21.636Z to 2026-12-22T23:10:21.887Z, HTTP 200, SHA-256 0c3eee52999ab6b65c625bed395f4e2528791681976f16d9202eabf2d0402046
+Private snapshot SHA-256 (uncompressed): 27c1cb6d9e9fcb132d0a5d34ddfa2258bca96e4ae9997b36461fa2287e368138
