@@ -1,0 +1,30 @@
+Platform Alerts | X following list observation
+Evidence ID: 051149523_UNFOLLOW_peggyflanagan_dcassutt_cdcd4d280c62
+Change: UNFOLLOW (inferred from account IDs)
+Source: @peggyflanagan (ID 15059667) https://x.com/peggyflanagan
+Target: @dcassutt (ID 47694887) https://x.com/dcassutt
+X account fields (JSON extract): {"id":"47694887","name":"Donna Cassutt","username":"dcassutt"}
+Observed at (UTC): 2026-12-22T05:11:49.523Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 3991
+GET https://api.twitter.com/2/users/15059667/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-21T17:45:09.884Z to 2026-12-21T17:45:10.331Z, HTTP 200, SHA-256 54702fba761698e6380de21fd401de4c16eef609356e7b7ac284516eb79c1c34
+Page 2: 2026-12-21T17:45:10.334Z to 2026-12-21T17:45:10.725Z, HTTP 200, SHA-256 5c3e87c24b7ae11b7bcc43c09aee5c6250888aebd718a2aec66675d6ab9c60f1
+Page 3: 2026-12-21T17:45:10.731Z to 2026-12-21T17:45:11.282Z, HTTP 200, SHA-256 a269e5d741fbc89a515bf5dda1f6083c83b6dbb878b8db0291684eb657bc3143
+Page 4: 2026-12-21T17:45:11.285Z to 2026-12-21T17:45:11.665Z, HTTP 200, SHA-256 57ecde250a36bcdd77b00e1c35bc9d413c8cb6c9d14dfe853b736e39487e7255
+Private snapshot SHA-256 (uncompressed): ffd4e7c62f31b18b8648bc30f12aa64ec4c342c6b979d872399c5f6087e2b5df
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 3990
+GET https://api.twitter.com/2/users/15059667/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-22T05:11:47.854Z to 2026-12-22T05:11:48.389Z, HTTP 200, SHA-256 54702fba761698e6380de21fd401de4c16eef609356e7b7ac284516eb79c1c34
+Page 2: 2026-12-22T05:11:48.394Z to 2026-12-22T05:11:48.787Z, HTTP 200, SHA-256 5c3e87c24b7ae11b7bcc43c09aee5c6250888aebd718a2aec66675d6ab9c60f1
+Page 3: 2026-12-22T05:11:48.788Z to 2026-12-22T05:11:49.158Z, HTTP 200, SHA-256 a269e5d741fbc89a515bf5dda1f6083c83b6dbb878b8db0291684eb657bc3143
+Page 4: 2026-12-22T05:11:49.162Z to 2026-12-22T05:11:49.523Z, HTTP 200, SHA-256 09bb4b80fdf91c36947b821013b06d1110c0ce149e43ae5f0c84102fc38673d4
+Private snapshot SHA-256 (uncompressed): eadd7d29f2dcc39d585bf7355e0bd2226d2c1e0bb1312db10e80ccda39a7548c
