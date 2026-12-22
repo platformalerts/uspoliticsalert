@@ -1,0 +1,29 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 004814027_UNFOLLOW_lpnational_Cheri_Angel1_1a52cbdcce2f.txt
+Original SHA-256: d8c9973f7bbebc7fbd942f7896739a55ddbca678f503fd54507861be503422f8
+Change: UNFOLLOW @lpnational (ID 31464977) -> @Cheri_Angel1 (ID 1633632560570941443)
+Original observation (UTC): 2026-12-22T00:48:14.027Z
+Verified at (UTC): 2026-12-22T01:18:17.231Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-22T00:48:22.391Z
+Profile response SHA-256: 7350e1e84b8bd481751240197fd3bf43fdc99cd7621d1508ca0a3ec847c9891f
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 6676
+GET https://api.twitter.com/2/users/31464977/following?max_results=1000
+Pages: 7 (no further token)
+Page 1: 2026-12-22T01:18:14.488Z to 2026-12-22T01:18:14.825Z, HTTP 200, SHA-256 69c1ce6ab6780936096ef9d01c86ff1e57b939bc05084dd3a38b6c26260670b4
+Page 2: 2026-12-22T01:18:14.829Z to 2026-12-22T01:18:15.179Z, HTTP 200, SHA-256 4bfd47f58bfc161e2d2c63d941045be19099a421dd6c51b8d3986a1d4d4696f3
+Page 3: 2026-12-22T01:18:15.183Z to 2026-12-22T01:18:15.583Z, HTTP 200, SHA-256 281d897d8cf634cd9085fb107b4731ebbe6c222a527c3c47269d7a0a5ab253c7
+Page 4: 2026-12-22T01:18:15.586Z to 2026-12-22T01:18:16.063Z, HTTP 200, SHA-256 ecd4757de8e5d34219b18bd619340d220d5bf2582a06649d3513f13ebe3971b0
+Page 5: 2026-12-22T01:18:16.066Z to 2026-12-22T01:18:16.401Z, HTTP 200, SHA-256 a4b0021b7ac2920a66c9371427f0198c414faea81d1bb4f7fe8e807e9a0950e8
+Page 6: 2026-12-22T01:18:16.406Z to 2026-12-22T01:18:16.810Z, HTTP 200, SHA-256 e895755d19651614cee754ebdc6879ee363558fe26a7d3cd8fb86a94658e46fc
+Page 7: 2026-12-22T01:18:16.815Z to 2026-12-22T01:18:17.231Z, HTTP 200, SHA-256 64a9fe5ef7f1d9e260a0a2f5445c157883ed68a5ebb789bb7d1d18818bad1abd
+Private snapshot SHA-256 (uncompressed): d808cc1a047aa010b4fb7e05bf643cd61bf5b349cda4f19f525d560983283dee
