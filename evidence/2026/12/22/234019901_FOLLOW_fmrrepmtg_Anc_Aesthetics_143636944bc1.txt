@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 234019901_FOLLOW_fmrrepmtg_Anc_Aesthetics_143636944bc1
+Change: FOLLOW (inferred from account IDs)
+Source: @fmrrepmtg (ID 1344356576786866176) https://x.com/fmrrepmtg
+Target: @Anc_Aesthetics (ID 1498032293671325699) https://x.com/Anc_Aesthetics
+X account fields (JSON extract): {"id":"1498032293671325699","name":"Aesthetica","username":"Anc_Aesthetics"}
+Observed at (UTC): 2026-12-22T23:40:19.901Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1021
+GET https://api.twitter.com/2/users/1344356576786866176/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-21T17:36:23.532Z to 2026-12-21T17:36:24.001Z, HTTP 200, SHA-256 248479ba5db4fd220ccc30fd577337642b393a4e7ec558bc5bcceeead13ceda8
+Page 2: 2026-12-21T17:36:24.007Z to 2026-12-21T17:36:24.237Z, HTTP 200, SHA-256 8e96501c5cf68535d680e6b47b73870482a8f8d2d097d882794873444a373581
+Private snapshot SHA-256 (uncompressed): 9e0ef45ac709fb27c8bc6c3762967610e2e7f77c9ade80b837f95309141cc476
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1022
+GET https://api.twitter.com/2/users/1344356576786866176/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-22T23:40:19.260Z to 2026-12-22T23:40:19.624Z, HTTP 200, SHA-256 f290cd24c2788deaf1a4fedba2445701bf9ca9f1ff3c6b0eb921a7bf3d6060be
+Page 2: 2026-12-22T23:40:19.626Z to 2026-12-22T23:40:19.901Z, HTTP 200, SHA-256 c72cae7e93682c9e2f52ca9124be45bdacc4c2c287edd3f262864f824ebf50b4
+Private snapshot SHA-256 (uncompressed): bf7b6babbdb4545f6100373c51b3d5e827486fad85fa5f7081b84db3edbfed55
