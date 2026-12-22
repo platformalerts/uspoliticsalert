@@ -1,0 +1,22 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 212209735_UNFOLLOW_rapidresponse47_JamesBlair47_ef07e9d38419.txt
+Original SHA-256: ea58593cd4dfa9a13a368d5862ae34c0893315a346d403ac2d1ef5303eb2d813
+Change: UNFOLLOW @rapidresponse47 (ID 1881451105454002176) -> @JamesBlair47 (ID 1881455270347546624)
+Original observation (UTC): 2026-12-22T21:22:09.735Z
+Verified at (UTC): 2026-12-22T21:52:20.118Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-22T21:22:18.552Z
+Profile response SHA-256: c97802b3f38e8258230e442691da4076f28d84b460e884a9a1e18d326c09838c
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 69
+GET https://api.twitter.com/2/users/1881451105454002176/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-22T21:52:19.856Z to 2026-12-22T21:52:20.118Z, HTTP 200, SHA-256 68e30d337a9659e02e8517ea7836acafb904a1338fa7f8a7af9e8b669519dfaf
+Private snapshot SHA-256 (uncompressed): b098657dfc79a56aef38ef55d049906d8907e5c25891e65075bb215cc1e9f99f
