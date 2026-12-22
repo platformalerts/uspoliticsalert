@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 215712674_FOLLOW_mariabartiromo_Mike1012_6d20bad535e0
+Change: FOLLOW (inferred from account IDs)
+Source: @mariabartiromo (ID 208155240) https://x.com/mariabartiromo
+Target: @Mike1012 (ID 28899412) https://x.com/Mike1012
+X account fields (JSON extract): {"id":"28899412","name":"Mike P.","username":"Mike1012"}
+Observed at (UTC): 2026-12-22T21:57:12.674Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2284
+GET https://api.twitter.com/2/users/208155240/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-22T12:23:09.327Z to 2026-12-22T12:23:09.709Z, HTTP 200, SHA-256 53a9f1a00eb9f66c9100bc70a867b4df82d8139ede3331e93994ad7931892e98
+Page 2: 2026-12-22T12:23:09.712Z to 2026-12-22T12:23:10.112Z, HTTP 200, SHA-256 56bd5ae2586beffe0aa1b3e65bb95f6fd8a97884f02f9414d0f9e76ee38cf625
+Page 3: 2026-12-22T12:23:10.117Z to 2026-12-22T12:23:10.363Z, HTTP 200, SHA-256 b93c0c738b24005668c6bf9a52c9332e850719cc0cffd244645dcb0120469bb1
+Private snapshot SHA-256 (uncompressed): 679d36954f1773e8d16dcb0e30394f52d41378f10dacb00fd62313d09722e067
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2285
+GET https://api.twitter.com/2/users/208155240/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-22T21:57:11.583Z to 2026-12-22T21:57:11.954Z, HTTP 200, SHA-256 be7320a56d037d675f037c76fc899b3ca4305d48f0223137afe61f56ebed15f8
+Page 2: 2026-12-22T21:57:11.956Z to 2026-12-22T21:57:12.386Z, HTTP 200, SHA-256 56bd5ae2586beffe0aa1b3e65bb95f6fd8a97884f02f9414d0f9e76ee38cf625
+Page 3: 2026-12-22T21:57:12.389Z to 2026-12-22T21:57:12.674Z, HTTP 200, SHA-256 059a4d7f21dd056715d46c217b6ac7ff445aa7ab124e78c3d484bff983d7401f
+Private snapshot SHA-256 (uncompressed): 4792f5429050dc7a02c7718e0e8ffad5486e9df95df884f2b55c7003d579ed1a
