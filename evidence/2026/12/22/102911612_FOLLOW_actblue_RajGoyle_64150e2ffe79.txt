@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 102911612_FOLLOW_actblue_RajGoyle_64150e2ffe79
+Change: FOLLOW (inferred from account IDs)
+Source: @actblue (ID 8223542) https://x.com/actblue
+Target: @RajGoyle (ID 43965915) https://x.com/RajGoyle
+X account fields (JSON extract): {"id":"43965915","name":"Raj Goyle","username":"RajGoyle"}
+Observed at (UTC): 2026-12-22T10:29:11.612Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1510
+GET https://api.twitter.com/2/users/8223542/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-22T07:18:05.805Z to 2026-12-22T07:18:06.757Z, HTTP 200, SHA-256 4ef9b64cd3d42fbc847c1e0da223f49e2df8e7afbc9ef93a5360be83914698dc
+Page 2: 2026-12-22T07:18:06.761Z to 2026-12-22T07:18:07.024Z, HTTP 200, SHA-256 fb4d079282a46aa401bece5a40dc87a20e8a08c8d056f5a8ab3f08226b1d3523
+Private snapshot SHA-256 (uncompressed): d15e041f68d59fb5dbef8f3fd44b14333ebaf8d5cf79c937e6737517843674ce
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1511
+GET https://api.twitter.com/2/users/8223542/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-22T10:29:10.885Z to 2026-12-22T10:29:11.308Z, HTTP 200, SHA-256 4ef9b64cd3d42fbc847c1e0da223f49e2df8e7afbc9ef93a5360be83914698dc
+Page 2: 2026-12-22T10:29:11.311Z to 2026-12-22T10:29:11.612Z, HTTP 200, SHA-256 8b0a393b50f94d592c3f2f9d2faed19972b65d08be52c2a468f6c55668935872
+Private snapshot SHA-256 (uncompressed): 106fdce0dbac1c9b2058129890085c470abb849db78493edee33915d41a788b0
