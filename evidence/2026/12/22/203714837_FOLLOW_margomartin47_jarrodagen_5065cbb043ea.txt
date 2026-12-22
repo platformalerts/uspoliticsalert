@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 203714837_FOLLOW_margomartin47_jarrodagen_5065cbb043ea
+Change: FOLLOW (inferred from account IDs)
+Source: @margomartin47 (ID 1881524001412943872) https://x.com/margomartin47
+Target: @jarrodagen (ID 16364678) https://x.com/jarrodagen
+X account fields (JSON extract): {"id":"16364678","name":"jarrodagen","username":"jarrodagen"}
+Observed at (UTC): 2026-12-22T20:37:14.837Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 146
+GET https://api.twitter.com/2/users/1881524001412943872/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-22T19:44:07.666Z to 2026-12-22T19:44:07.987Z, HTTP 200, SHA-256 224adf7ecacde8bb93510f4658b61788091670f5cad748648576f70a39638248
+Private snapshot SHA-256 (uncompressed): 3caf7f3b22a540e351f188e6c874141640178bd4aac3c42490a0af4715a56907
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 147
+GET https://api.twitter.com/2/users/1881524001412943872/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-22T20:37:14.580Z to 2026-12-22T20:37:14.837Z, HTTP 200, SHA-256 c1c23973c2dbc58c22925bdbc0ea68bfca3869345f6a1fca991e0f079e352dac
+Private snapshot SHA-256 (uncompressed): c7e8beef4dd69bca23772dbb6d6c1203dbd859593fc1bdd4367b2b6fe9bbf22f
