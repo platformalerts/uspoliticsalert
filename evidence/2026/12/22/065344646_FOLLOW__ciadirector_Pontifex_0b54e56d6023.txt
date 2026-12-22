@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 065344646_FOLLOW__ciadirector_Pontifex_0b54e56d6023
+Change: FOLLOW (inferred from account IDs)
+Source: @_ciadirector (ID 2847221717) https://x.com/_ciadirector
+Target: @Pontifex (ID 1922567634907791360) https://x.com/Pontifex
+X account fields (JSON extract): {"id":"1922567634907791360","name":"Pope Leo XIV","username":"Pontifex"}
+Observed at (UTC): 2026-12-22T06:53:44.646Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 934
+GET https://api.twitter.com/2/users/2847221717/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-21T18:33:05.576Z to 2026-12-21T18:33:06.198Z, HTTP 200, SHA-256 847e4e21489f20728390867d2a589f7be042d1cd752c89f7def9b864d4c81dcd
+Private snapshot SHA-256 (uncompressed): 195efe4ed606650a65a81ed9dfbc8268c8976b3736d5a516effee4b0220d4086
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 935
+GET https://api.twitter.com/2/users/2847221717/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-22T06:53:44.151Z to 2026-12-22T06:53:44.646Z, HTTP 200, SHA-256 1353170b51681f1dea9d0a3da9373bcfc75df87e698a2bdd20e9efa4fa2efaa2
+Private snapshot SHA-256 (uncompressed): 36df80cef69f635c7d205ff35af474c2d40c03055b05b2ba9ba114827f69b9eb
