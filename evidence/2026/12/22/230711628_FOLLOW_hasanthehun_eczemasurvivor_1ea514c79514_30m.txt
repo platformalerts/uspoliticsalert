@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 230711628_FOLLOW_hasanthehun_eczemasurvivor_1ea514c79514.txt
+Original SHA-256: 1c3335ccfac35b9171307736dd88d008222628e84ca9daef22e505072d29f2aa
+Change: FOLLOW @hasanthehun (ID 326756275) -> @eczemasurvivor (ID 1959547075)
+Original observation (UTC): 2026-12-22T23:07:11.628Z
+Verified at (UTC): 2026-12-22T23:37:17.192Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-22T23:07:16.098Z
+Profile response SHA-256: 68b8588d89a753ad458d44c2b232b21ae83d7596aa20d6bcc59c84eb9399028a
+Latest visible post (UTC): 2026-12-22T22:32:50Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2677
+GET https://api.twitter.com/2/users/326756275/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-22T23:37:15.858Z to 2026-12-22T23:37:16.272Z, HTTP 200, SHA-256 9da22c443c5f00db6680a9370b5c019cc7c1766537f08bc4d231f2633bac0394
+Page 2: 2026-12-22T23:37:16.275Z to 2026-12-22T23:37:16.833Z, HTTP 200, SHA-256 838df35cec257f271afafe7086e543910cb0934a6efe594f42cefa3aacb1371d
+Page 3: 2026-12-22T23:37:16.842Z to 2026-12-22T23:37:17.192Z, HTTP 200, SHA-256 27c2b9ef0569f356c4dee7cd1ed2c8012d7fa6d041f874870cac6951f343f8a1
+Private snapshot SHA-256 (uncompressed): 94b75396f105afa91aad0a680574a31af598dee5d3bcfbf2645188a2c12f91c2
