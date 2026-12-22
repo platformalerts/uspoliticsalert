@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 060113324_FOLLOW_meghanmccain_MRBartlettNH_c157b40710b1.txt
+Original SHA-256: 708f46e1d2499d27d8124c324af79504f600effda1193fc755525d67c655ba95
+Change: FOLLOW @meghanmccain (ID 23176276) -> @MRBartlettNH (ID 146190419)
+Original observation (UTC): 2026-12-22T06:01:13.324Z
+Verified at (UTC): 2026-12-22T06:31:17.147Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-22T06:01:23.229Z
+Profile response SHA-256: 887f5a794376c6d1fce402af1e927c146ef9d7a0a2bf130197d714079c10ad65
+Latest visible post (UTC): 2026-12-22T00:10:34Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 735
+GET https://api.twitter.com/2/users/23176276/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-22T06:31:16.843Z to 2026-12-22T06:31:17.147Z, HTTP 200, SHA-256 60955e5cc2060c96b999472b63430d3ca031cdd96988b1c0e546d8c80ee2c385
+Private snapshot SHA-256 (uncompressed): 81947fa73e12991a4677483eba1b623a1164bc7c1801b0410bf1064bfc8653cf
