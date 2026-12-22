@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 144505779_FOLLOW_laurenboebert_JakeSherman_5d1081102044.txt
+Original SHA-256: 9a5dd04b75dd1adf04c291b3c5660160cb15ba578bc35dc90690433740c8c55c
+Change: FOLLOW @laurenboebert (ID 1201670995435646976) -> @JakeSherman (ID 21252618)
+Original observation (UTC): 2026-12-22T14:45:05.779Z
+Verified at (UTC): 2026-12-22T15:15:16.169Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-22T14:45:15.088Z
+Profile response SHA-256: 515e61ac8f1ac05a41ca57d5400c6344885006ccd7858744b1b8b7be81b1fc00
+Latest visible post (UTC): 2026-12-22T02:47:38Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2041
+GET https://api.twitter.com/2/users/1201670995435646976/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-22T15:15:14.961Z to 2026-12-22T15:15:15.496Z, HTTP 200, SHA-256 fd667ebda78cff428f8c9edf772dc80a4598e26921eca6207d609162756d4b28
+Page 2: 2026-12-22T15:15:15.498Z to 2026-12-22T15:15:15.917Z, HTTP 200, SHA-256 78c288c367bd9d7fca8d74aeaef0db88af2a4a264d756a21b69c2f5b9c5d14e2
+Page 3: 2026-12-22T15:15:15.921Z to 2026-12-22T15:15:16.169Z, HTTP 200, SHA-256 5c146ba8388b5fdd7ec8b67207d56cff75a0916e03221ea2a1809ac44cc6ed6c
+Private snapshot SHA-256 (uncompressed): d08d1d790a0dcb75727fe02a955e365ed9acc03898bf0c43267b316c73a038b2
