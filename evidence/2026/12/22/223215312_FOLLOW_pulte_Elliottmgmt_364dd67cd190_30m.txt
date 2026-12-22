@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 223215312_FOLLOW_pulte_Elliottmgmt_364dd67cd190.txt
+Original SHA-256: 9fa1b9b37b03822bb10e06f2ed4527ca0f96b2ef9c004ff985e5f1e6d276a868
+Change: FOLLOW @pulte (ID 25029495) -> @Elliottmgmt (ID 1131645857458270215)
+Original observation (UTC): 2026-12-22T22:32:15.312Z
+Verified at (UTC): 2026-12-22T23:02:20.556Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-22T22:32:25.281Z
+Profile response SHA-256: 1e1f7637998f99cf6e2f3e6faff14d748fba7915c7efcea55954cac428977912
+Latest visible post (UTC): 2026-12-22T16:23:26Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1379
+GET https://api.twitter.com/2/users/25029495/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-22T23:02:19.857Z to 2026-12-22T23:02:20.272Z, HTTP 200, SHA-256 61380671cff6dc60dfc33b454fe3de49787ed6fec44c682703301329cf77ee91
+Page 2: 2026-12-22T23:02:20.275Z to 2026-12-22T23:02:20.556Z, HTTP 200, SHA-256 d65a78d2bef807c074ec195e0e6d2dd0d6504b6e2a51400775b4a00690e254df
+Private snapshot SHA-256 (uncompressed): 6ab7ccb49b3f08c797ac38262880612ab4d9a2016cf4afe55304e605c5e074ce
