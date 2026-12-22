@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 223215312_FOLLOW_pulte_jarrodagen_a4f8c1f3de36.txt
+Original SHA-256: bdfd8856565173a665dbeeacd4fb19fa537303a4b84151fb540cef5e16db6ed3
+Change: FOLLOW @pulte (ID 25029495) -> @jarrodagen (ID 16364678)
+Original observation (UTC): 2026-12-22T22:32:15.312Z
+Verified at (UTC): 2026-12-22T23:02:20.556Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-22T22:32:25.901Z
+Profile response SHA-256: 60a932065e2cb85cf9878b90967700c399ea10b34691974cf0fef5773b0c1fbe
+Latest visible post (UTC): 2026-12-22T22:03:58Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1379
+GET https://api.twitter.com/2/users/25029495/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-22T23:02:19.857Z to 2026-12-22T23:02:20.272Z, HTTP 200, SHA-256 61380671cff6dc60dfc33b454fe3de49787ed6fec44c682703301329cf77ee91
+Page 2: 2026-12-22T23:02:20.275Z to 2026-12-22T23:02:20.556Z, HTTP 200, SHA-256 d65a78d2bef807c074ec195e0e6d2dd0d6504b6e2a51400775b4a00690e254df
+Private snapshot SHA-256 (uncompressed): 6ab7ccb49b3f08c797ac38262880612ab4d9a2016cf4afe55304e605c5e074ce
