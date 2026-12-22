@@ -1,0 +1,30 @@
+Platform Alerts | X following list observation
+Evidence ID: 211526962_FOLLOW_grimezsz_jacksondahl_959cc096cb8a
+Change: FOLLOW (inferred from account IDs)
+Source: @grimezsz (ID 276540738) https://x.com/grimezsz
+Target: @jacksondahl (ID 15746580) https://x.com/jacksondahl
+X account fields (JSON extract): {"id":"15746580","name":"Jackson Dahl","username":"jacksondahl"}
+Observed at (UTC): 2026-12-22T21:15:26.962Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 3868
+GET https://api.twitter.com/2/users/276540738/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-21T20:22:20.420Z to 2026-12-21T20:22:20.821Z, HTTP 200, SHA-256 3384676c7fb54bddcb8670d8d005eae94a7d24979ffaf592e84fb0334f1ada49
+Page 2: 2026-12-21T20:22:20.824Z to 2026-12-21T20:22:21.284Z, HTTP 200, SHA-256 d8e773a4bf31ce10ab520fa9bc2bfb2b613015e6708ee3d32b21cf38ccf55467
+Page 3: 2026-12-21T20:22:21.296Z to 2026-12-21T20:22:21.715Z, HTTP 200, SHA-256 c59fa021a96d5b6ec1b6254f4f192b64d1d852a4d62cc137f61f50dc57c19e46
+Page 4: 2026-12-21T20:22:21.724Z to 2026-12-21T20:22:22.065Z, HTTP 200, SHA-256 0eb2f01c8bb7a9aa245fe474dfb45078cc6eedadb5559c2b79ae1b03c3630c0e
+Private snapshot SHA-256 (uncompressed): 543d43b61e7a2bc6c94bbe3356c7d68135652d9015eb21578bccdb9e29e681f6
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 3872
+GET https://api.twitter.com/2/users/276540738/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-22T21:15:25.284Z to 2026-12-22T21:15:25.673Z, HTTP 200, SHA-256 59bdb6aedbde2ca58b968bf0d685c1a292c872020c6478ff1aac6dc154358ec7
+Page 2: 2026-12-22T21:15:25.676Z to 2026-12-22T21:15:26.093Z, HTTP 200, SHA-256 4961d776b91a599c2511cb1ec64b1727a8cb86fe5ffaf9b145cece61230cc140
+Page 3: 2026-12-22T21:15:26.102Z to 2026-12-22T21:15:26.525Z, HTTP 200, SHA-256 52cd98e62d5bb94bdb2bceca9259fbf16f9c9e0edc69aa5ad6cb47ed75dd9aa3
+Page 4: 2026-12-22T21:15:26.532Z to 2026-12-22T21:15:26.962Z, HTTP 200, SHA-256 17f9eff90a1c5145486195ed9d177cf552a4aee505c95488fc015dafe7a94a82
+Private snapshot SHA-256 (uncompressed): 2aefe1855e3bedcc26ab8704e09999b642a6359afbfa27d4b2c3e953eda98fc9
