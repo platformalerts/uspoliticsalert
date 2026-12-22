@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 102405506_FOLLOW_hasanthehun_HellGateNY_9415658a5943
+Change: FOLLOW (inferred from account IDs)
+Source: @hasanthehun (ID 326756275) https://x.com/hasanthehun
+Target: @HellGateNY (ID 1488222784543236097) https://x.com/HellGateNY
+X account fields (JSON extract): {"id":"1488222784543236097","name":"Hell Gate *subscribe today!*","username":"HellGateNY"}
+Observed at (UTC): 2026-12-22T10:24:05.506Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2675
+GET https://api.twitter.com/2/users/326756275/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-21T18:04:08.461Z to 2026-12-21T18:04:08.910Z, HTTP 200, SHA-256 27ac6363a7171038af67fb9ac8d44c45c9c1359e56e65fa1f35be74a5461c753
+Page 2: 2026-12-21T18:04:08.913Z to 2026-12-21T18:04:09.285Z, HTTP 200, SHA-256 4e7d4dabe747e355e29fb5068365137f794efbe9fa92f0ac918c45a2b7ecd533
+Page 3: 2026-12-21T18:04:09.288Z to 2026-12-21T18:04:09.642Z, HTTP 200, SHA-256 710948b310405f5d53e58e6d1ad2063ee2e4fbdb5654a086d6c2b6788cddda2e
+Private snapshot SHA-256 (uncompressed): 51607f35a97b8016fe482c9f66a37d655cded448b8087055469a836a565ae3f2
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2676
+GET https://api.twitter.com/2/users/326756275/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-22T10:24:04.343Z to 2026-12-22T10:24:04.703Z, HTTP 200, SHA-256 d2de9113758d4bc0cca56087e747895eaf12cb40fa2a42f50f2eb32d57632e08
+Page 2: 2026-12-22T10:24:04.706Z to 2026-12-22T10:24:05.071Z, HTTP 200, SHA-256 69444f69a705e11432cb7e3fdd1499f33f2452e3fd3ba43de531d4f8fda403e4
+Page 3: 2026-12-22T10:24:05.081Z to 2026-12-22T10:24:05.506Z, HTTP 200, SHA-256 7e1046456d5daae4a3cd1e23d78cd3a0dfdd924ee8cd76b33b09f83c298652e1
+Private snapshot SHA-256 (uncompressed): 47b0d978c4c13f5eb8f9c2bdce4907d8db4ae9c11ff5dc8e0b7f99c598be7b1c
