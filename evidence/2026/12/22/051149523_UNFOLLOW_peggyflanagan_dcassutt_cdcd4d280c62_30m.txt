@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 051149523_UNFOLLOW_peggyflanagan_dcassutt_cdcd4d280c62.txt
+Original SHA-256: 7d02b86e7e970285ede59599716a8e7d32ba20334935fab28d9d0e1320350cc8
+Change: UNFOLLOW @peggyflanagan (ID 15059667) -> @dcassutt (ID 47694887)
+Original observation (UTC): 2026-12-22T05:11:49.523Z
+Verified at (UTC): 2026-12-22T05:41:57.555Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-22T05:12:00.603Z
+Profile response SHA-256: 7f15889223ce6d608d6a0a87241e45142ab25fc8153f766577217f9d8a2c07db
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 3990
+GET https://api.twitter.com/2/users/15059667/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-22T05:41:56.062Z to 2026-12-22T05:41:56.407Z, HTTP 200, SHA-256 54702fba761698e6380de21fd401de4c16eef609356e7b7ac284516eb79c1c34
+Page 2: 2026-12-22T05:41:56.410Z to 2026-12-22T05:41:56.829Z, HTTP 200, SHA-256 5c3e87c24b7ae11b7bcc43c09aee5c6250888aebd718a2aec66675d6ab9c60f1
+Page 3: 2026-12-22T05:41:56.834Z to 2026-12-22T05:41:57.166Z, HTTP 200, SHA-256 a269e5d741fbc89a515bf5dda1f6083c83b6dbb878b8db0291684eb657bc3143
+Page 4: 2026-12-22T05:41:57.170Z to 2026-12-22T05:41:57.555Z, HTTP 200, SHA-256 09bb4b80fdf91c36947b821013b06d1110c0ce149e43ae5f0c84102fc38673d4
+Private snapshot SHA-256 (uncompressed): f5dc37c454702af4c91f77f1212bbc82152369cfc65210155bb2ce8692a7b330
