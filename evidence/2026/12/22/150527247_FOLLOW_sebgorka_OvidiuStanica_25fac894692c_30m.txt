@@ -1,0 +1,31 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 150527247_FOLLOW_sebgorka_OvidiuStanica_25fac894692c.txt
+Original SHA-256: a3f751494cb6c104ec125afd5c7b0d92fd9d1014d9c8ebde527072dbede7730b
+Change: FOLLOW @sebgorka (ID 2417586104) -> @OvidiuStanica (ID 1230453574116749315)
+Original observation (UTC): 2026-12-22T15:05:27.247Z
+Verified at (UTC): 2026-12-22T15:35:36.326Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-22T15:05:36.868Z
+Profile response SHA-256: c58f1db762d17668aab8cbda70b455500c5038244cb473fb47df77bc60468225
+Latest visible post (UTC): 2026-12-22T12:14:59Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 7544
+GET https://api.twitter.com/2/users/2417586104/following?max_results=1000
+Pages: 8 (no further token)
+Page 1: 2026-12-22T15:35:32.949Z to 2026-12-22T15:35:33.325Z, HTTP 200, SHA-256 bf99c3e37190d53f20ea5f52f6e007ec2ef64f0c14898da32c6b33bf03a8d683
+Page 2: 2026-12-22T15:35:33.328Z to 2026-12-22T15:35:33.850Z, HTTP 200, SHA-256 fa5b0da73359a946d0dc52c63ccd14cc30e5eb2c144858356474f8211e0ca72d
+Page 3: 2026-12-22T15:35:33.861Z to 2026-12-22T15:35:34.314Z, HTTP 200, SHA-256 f8f2b8d2bd0166c872823d3fe596438dcf1ed5ecbe60e9f462a0b1b59ed21121
+Page 4: 2026-12-22T15:35:34.321Z to 2026-12-22T15:35:34.706Z, HTTP 200, SHA-256 3ba3d5483bf07340f24e5a9e57f5c9411076ada7ec874b58bf14e0aaecf43e80
+Page 5: 2026-12-22T15:35:34.713Z to 2026-12-22T15:35:35.210Z, HTTP 200, SHA-256 734dd1117a7d7fa2bdc33f925c424840188656e4ddbd0f994252499019a5c12a
+Page 6: 2026-12-22T15:35:35.216Z to 2026-12-22T15:35:35.605Z, HTTP 200, SHA-256 22605c8c80601168b897ad228a55b7ed3122403d4d45e9b0afb4ba3ff1ff9687
+Page 7: 2026-12-22T15:35:35.608Z to 2026-12-22T15:35:36.022Z, HTTP 200, SHA-256 cc0a5e540940b16c624bd9272612979e5ca1e4cfe7603cd559058511c3b64253
+Page 8: 2026-12-22T15:35:36.026Z to 2026-12-22T15:35:36.326Z, HTTP 200, SHA-256 6e6975b4c52c5621e6f985ce1cfc8850aebf129acea1135b14390dddaafcaa2a
+Private snapshot SHA-256 (uncompressed): 588aa2d7fa482603d721815241add96bafb50f17b97ae6948e6ed788c409f0ac
