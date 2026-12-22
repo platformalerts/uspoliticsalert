@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 061209196_FOLLOW_speakerjohnson_kylewilsontharp_88af9e195022
+Change: FOLLOW (inferred from account IDs)
+Source: @speakerjohnson (ID 827279765287559171) https://x.com/speakerjohnson
+Target: @kylewilsontharp (ID 2846892880) https://x.com/kylewilsontharp
+X account fields (JSON extract): {"id":"2846892880","name":"Kyle Tharp","username":"kylewilsontharp"}
+Observed at (UTC): 2026-12-22T06:12:09.196Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 750
+GET https://api.twitter.com/2/users/827279765287559171/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-21T11:40:10.326Z to 2026-12-21T11:40:10.669Z, HTTP 200, SHA-256 aa4be9fa77cf74be8916efd35c2025666d31d21dc34305d17893842b1e8d351f
+Private snapshot SHA-256 (uncompressed): fb0efae92c11ff510c6905339615b29d475fcad14e4905cbf99fb26926b6e0ef
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 751
+GET https://api.twitter.com/2/users/827279765287559171/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-22T06:12:08.722Z to 2026-12-22T06:12:09.196Z, HTTP 200, SHA-256 def10fb6ce249030896fdd5e04c93f552fb18c6a49924eea3e12466d9234b772
+Private snapshot SHA-256 (uncompressed): 95ec04e285a7f9a6ee8f66ba48816408f016baee3251d8effabdcfb04040379a
