@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 221922915_FOLLOW_maxwellfrostfl_Morrison4MN_e8d3b85e4b77.txt
+Original SHA-256: a944a3aa80a4de65edbc88bb07bff8bcff6f963db0d5ff45a76a18797f0fe914
+Change: FOLLOW @maxwellfrostfl (ID 67309671) -> @Morrison4MN (ID 988135719951626240)
+Original observation (UTC): 2026-12-22T22:19:22.915Z
+Verified at (UTC): 2026-12-22T22:49:30.026Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-22T22:19:30.081Z
+Profile response SHA-256: 5e9113ec259ff56fa76073f79fc50fd003daaa5d7951c2f6b908b89ca62ecbb6
+Latest visible post (UTC): 2026-12-22T20:44:59Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2981
+GET https://api.twitter.com/2/users/67309671/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-22T22:49:28.840Z to 2026-12-22T22:49:29.202Z, HTTP 200, SHA-256 922b47c5561385eabc08e109c14273d08c647649452766839b8bb794dcca755c
+Page 2: 2026-12-22T22:49:29.204Z to 2026-12-22T22:49:29.551Z, HTTP 200, SHA-256 f5eff8e3e294aa94d1fcfa8118ec81ab62517b6b2c0b84f2a15dd81699195144
+Page 3: 2026-12-22T22:49:29.554Z to 2026-12-22T22:49:30.026Z, HTTP 200, SHA-256 cee9b71c673476d2d888a183c9217990520cc7e9defac572a03b7b973be61a09
+Private snapshot SHA-256 (uncompressed): 56daaec9aa288255851a65f146ad5683644a4ecb74f45e2bd5603cb36b7035cb
