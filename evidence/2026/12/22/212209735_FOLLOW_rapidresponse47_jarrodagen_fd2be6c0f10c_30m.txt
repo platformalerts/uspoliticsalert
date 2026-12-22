@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 212209735_FOLLOW_rapidresponse47_jarrodagen_fd2be6c0f10c.txt
+Original SHA-256: 8d420d351b167b7c33ea56f59c2c7ec62bc3a901aa1b8eb9bc6241a2405f92ee
+Change: FOLLOW @rapidresponse47 (ID 1881451105454002176) -> @jarrodagen (ID 16364678)
+Original observation (UTC): 2026-12-22T21:22:09.735Z
+Verified at (UTC): 2026-12-22T21:52:20.118Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-22T21:22:18.346Z
+Profile response SHA-256: f88a44c7f97422daca08e614bfe82fe01c5b5c2df83d1e9468b8f16572341266
+Latest visible post (UTC): 2026-12-22T21:22:16Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 69
+GET https://api.twitter.com/2/users/1881451105454002176/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-22T21:52:19.856Z to 2026-12-22T21:52:20.118Z, HTTP 200, SHA-256 68e30d337a9659e02e8517ea7836acafb904a1338fa7f8a7af9e8b669519dfaf
+Private snapshot SHA-256 (uncompressed): b098657dfc79a56aef38ef55d049906d8907e5c25891e65075bb215cc1e9f99f
