@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 164213924_FOLLOW_katiezacharia_ClementDelangue_96639e4ae5e0
+Change: FOLLOW (inferred from account IDs)
+Source: @katiezacharia (ID 1589725007189458947) https://x.com/katiezacharia
+Target: @ClementDelangue (ID 186420551) https://x.com/ClementDelangue
+X account fields (JSON extract): {"id":"186420551","name":"clem 🤗","username":"ClementDelangue"}
+Observed at (UTC): 2026-12-22T16:42:13.924Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2637
+GET https://api.twitter.com/2/users/1589725007189458947/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-22T02:59:04.924Z to 2026-12-22T02:59:05.339Z, HTTP 200, SHA-256 ea6e7c982d04a7cbe1e758a53195ae225843d9f956267c3b76201c7f10df5f93
+Page 2: 2026-12-22T02:59:05.345Z to 2026-12-22T02:59:05.715Z, HTTP 200, SHA-256 8f2a4face1373b35ec18b1e6a66c127a555c56974a9987a6fc5b3ed0e5be956d
+Page 3: 2026-12-22T02:59:05.728Z to 2026-12-22T02:59:06.028Z, HTTP 200, SHA-256 bee452ba7475477aa5a4a561ac606229f179fa3549b1045ed38fdff1c060bb81
+Private snapshot SHA-256 (uncompressed): 7dc0d5bf4fe9ccc146a4381e553f81c1fbf538f6cc95aeb0d520b9f659e84c74
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2639
+GET https://api.twitter.com/2/users/1589725007189458947/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-22T16:42:12.656Z to 2026-12-22T16:42:13.120Z, HTTP 200, SHA-256 316ef33604e4e619ba7a7e3b87039720022ded042def2c244c77cffe41a5e790
+Page 2: 2026-12-22T16:42:13.124Z to 2026-12-22T16:42:13.574Z, HTTP 200, SHA-256 ee2ce7063bab3b00a26960e2eb5f4a9197992b69b488be0a71f480a7dc2bec46
+Page 3: 2026-12-22T16:42:13.580Z to 2026-12-22T16:42:13.924Z, HTTP 200, SHA-256 189be6551330efc3f7acbb7cc70e626f9c043ff7191ff25788ec64cd680a5027
+Private snapshot SHA-256 (uncompressed): a35bee8e1f535a397c9afcf75fb01eb8bbc5b9c0a3847c72a760d8ccc7b44619
