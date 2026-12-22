@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 052423375_FOLLOW_melaniatrump_SpaceX_7ff43290b9a1
+Change: FOLLOW (inferred from account IDs)
+Source: @melaniatrump (ID 108471631) https://x.com/melaniatrump
+Target: @SpaceX (ID 34743251) https://x.com/SpaceX
+X account fields (JSON extract): {"id":"34743251","name":"SpaceX","username":"SpaceX"}
+Observed at (UTC): 2026-12-22T05:24:23.375Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 71
+GET https://api.twitter.com/2/users/108471631/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-21T20:00:14.117Z to 2026-12-21T20:00:14.353Z, HTTP 200, SHA-256 727ed523938e557146b066204c79b699ba05f7587ecc22661c4c6c8e6958b832
+Private snapshot SHA-256 (uncompressed): 11439381a452324acbf78dc23d6f58fb03841bbdeec35c15cfbf7ae636321a85
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 72
+GET https://api.twitter.com/2/users/108471631/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-22T05:24:23.145Z to 2026-12-22T05:24:23.375Z, HTTP 200, SHA-256 c340539c9bdc308e0d402da9cfdb517fe400354609c671b7ab5907dbc0f2f3f4
+Private snapshot SHA-256 (uncompressed): 289e7cc3a3d54c51682d63c7db68dc073e6547eaa6f94ff4813e2b7f39c368c0
