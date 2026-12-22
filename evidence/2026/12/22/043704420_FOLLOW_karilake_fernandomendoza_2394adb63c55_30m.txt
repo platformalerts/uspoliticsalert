@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 043704420_FOLLOW_karilake_fernandomendoza_2394adb63c55.txt
+Original SHA-256: 6a0cc00494c193b62fec96c5d039b7d641e87cac6b9af6732465e014f0deecd0
+Change: FOLLOW @karilake (ID 1082197856) -> @fernandomendoza (ID 1034577146507755520)
+Original observation (UTC): 2026-12-22T04:37:04.420Z
+Verified at (UTC): 2026-12-22T05:07:15.435Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: reactivated?
+Checked at (UTC): 2026-12-22T04:37:11.071Z
+Profile response SHA-256: e1f1fc3fc8de3511a3fcf05dc8a5fa86364a0cf558c3c1619df7680546ad9b20
+Latest visible post (UTC): 2026-04-24T01:08:47Z
+Post date derived from the most recent post ID returned by X.
+Possible reactivation only. No visible post in over 180 days does not establish reactivation.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1072
+GET https://api.twitter.com/2/users/1082197856/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-22T05:07:14.841Z to 2026-12-22T05:07:15.199Z, HTTP 200, SHA-256 213604ad13accf9ad9011fb73e592fbe5736501613d75b7dec8d856021a66af0
+Page 2: 2026-12-22T05:07:15.202Z to 2026-12-22T05:07:15.435Z, HTTP 200, SHA-256 dcc94dcc028c03183c4d86f79a51ad1b271b1bb66482412aee75fff71dfcb0e1
+Private snapshot SHA-256 (uncompressed): 47e4e6557d1469c59db2056ea3160562facd1ece41ec090fac0a212c7a8c92ab
