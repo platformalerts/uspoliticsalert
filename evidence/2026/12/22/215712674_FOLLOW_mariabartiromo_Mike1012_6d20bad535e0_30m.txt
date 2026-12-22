@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 215712674_FOLLOW_mariabartiromo_Mike1012_6d20bad535e0.txt
+Original SHA-256: 27e2e1e0af1fb0ac38b4792d18086e7fbe7453293078e7abf7e269a77e1f6ff9
+Change: FOLLOW @mariabartiromo (ID 208155240) -> @Mike1012 (ID 28899412)
+Original observation (UTC): 2026-12-22T21:57:12.674Z
+Verified at (UTC): 2026-12-22T22:27:20.979Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-22T21:57:21.658Z
+Profile response SHA-256: 4f782b93104756333acb94c2d37d76e0afd5b2caf545af258864e90b49514dc5
+Latest visible post (UTC): 2026-12-06T11:55:50Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2285
+GET https://api.twitter.com/2/users/208155240/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-22T22:27:19.857Z to 2026-12-22T22:27:20.234Z, HTTP 200, SHA-256 be7320a56d037d675f037c76fc899b3ca4305d48f0223137afe61f56ebed15f8
+Page 2: 2026-12-22T22:27:20.238Z to 2026-12-22T22:27:20.631Z, HTTP 200, SHA-256 56bd5ae2586beffe0aa1b3e65bb95f6fd8a97884f02f9414d0f9e76ee38cf625
+Page 3: 2026-12-22T22:27:20.634Z to 2026-12-22T22:27:20.979Z, HTTP 200, SHA-256 059a4d7f21dd056715d46c217b6ac7ff445aa7ab124e78c3d484bff983d7401f
+Private snapshot SHA-256 (uncompressed): cb962f3a0fc8dc607bdd7608bc9d04000ec15e79fa1488fb0bf1175ab6e19ef0
