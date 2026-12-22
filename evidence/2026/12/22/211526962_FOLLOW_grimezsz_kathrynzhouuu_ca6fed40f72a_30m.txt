@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 211526962_FOLLOW_grimezsz_kathrynzhouuu_ca6fed40f72a.txt
+Original SHA-256: e89a3e8f694bb129d85fb43f1459c4744300020926e79ff7a78ab988c34e360d
+Change: FOLLOW @grimezsz (ID 276540738) -> @kathrynzhouuu (ID 1324128879741644801)
+Original observation (UTC): 2026-12-22T21:15:26.962Z
+Verified at (UTC): 2026-12-22T21:45:30.484Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-22T21:15:38.301Z
+Profile response SHA-256: f222602b2431359d261aba8198fe53d78e7a060f2664db15c42e73a8787081dc
+Latest visible post (UTC): 2026-12-22T17:29:28Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 3873
+GET https://api.twitter.com/2/users/276540738/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-22T21:45:28.857Z to 2026-12-22T21:45:29.219Z, HTTP 200, SHA-256 ec32c60b00f64988d79e00ae566e8a2e6376f16a62f404106a2b40ffb38268f2
+Page 2: 2026-12-22T21:45:29.222Z to 2026-12-22T21:45:29.586Z, HTTP 200, SHA-256 e2dc1961734cc14e8874d567fe36ceb21c6b3899721a15f6ee718586ecd8a185
+Page 3: 2026-12-22T21:45:29.596Z to 2026-12-22T21:45:30.070Z, HTTP 200, SHA-256 28b04199924efb8058ba02e04f50f15510c4a1c767208fe7c62df53c7bd266c7
+Page 4: 2026-12-22T21:45:30.077Z to 2026-12-22T21:45:30.484Z, HTTP 200, SHA-256 386035d085f7b15d567c8bfd0e03b49b9b81f7a6c83412a29f10357a21b95287
+Private snapshot SHA-256 (uncompressed): 21f6120bbcb3e97b015f79973b8389fdb98ebaa09c1c6eaa12ab35e7665f6050
