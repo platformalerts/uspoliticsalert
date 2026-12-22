@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 052423375_FOLLOW_melaniatrump_SpaceX_7ff43290b9a1.txt
+Original SHA-256: 6f9d81bc76c80ed6e4bbeb9d32deb13127d6c6e450e1a9d8d90a7a38e7ceaa27
+Change: FOLLOW @melaniatrump (ID 108471631) -> @SpaceX (ID 34743251)
+Original observation (UTC): 2026-12-22T05:24:23.375Z
+Verified at (UTC): 2026-12-22T05:54:34.097Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-22T05:24:28.553Z
+Profile response SHA-256: 40dbe320f007b38ec2fc022111fa0b2c87f40c48b86e5177024c3a1db3224838
+Latest visible post (UTC): 2026-12-22T04:28:33Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 72
+GET https://api.twitter.com/2/users/108471631/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-22T05:54:33.856Z to 2026-12-22T05:54:34.097Z, HTTP 200, SHA-256 c340539c9bdc308e0d402da9cfdb517fe400354609c671b7ab5907dbc0f2f3f4
+Private snapshot SHA-256 (uncompressed): a642dabc821d9142abfc82b72eef223579e2e32804510515e5e99b39515e56b1
