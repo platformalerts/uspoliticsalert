@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 004526406_UNFOLLOW_basedmikelee_SarahAllick_06da1865d460.txt
+Original SHA-256: b6a6584b24610f7896c9375c74444b481174568c2126bb892ef0f952652e2a71
+Change: UNFOLLOW @basedmikelee (ID 1551266822460162051) -> @SarahAllick (ID 1602730646333521921)
+Original observation (UTC): 2026-12-22T00:45:26.406Z
+Verified at (UTC): 2026-12-22T01:15:32.633Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-22T00:45:29.635Z
+Profile response SHA-256: a9a33953902fb57abebc5f87ffb1720780c0b765a005f054a8f80f83b6286744
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 4101
+GET https://api.twitter.com/2/users/1551266822460162051/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-22T01:15:30.844Z to 2026-12-22T01:15:31.232Z, HTTP 200, SHA-256 fee2a52f1412bd8d291c40bf5df6bc726f6c7b4e80c92678ae1ca033cea28339
+Page 2: 2026-12-22T01:15:31.239Z to 2026-12-22T01:15:31.629Z, HTTP 200, SHA-256 f1fc44b289c90368c564a26e77d4a9022b6757cd906ce4221add13a0d186f8e6
+Page 3: 2026-12-22T01:15:31.640Z to 2026-12-22T01:15:32.007Z, HTTP 200, SHA-256 1bbfb58e28339cd3271339b54121db55d2c377097c7c14d61463284f2c7b274e
+Page 4: 2026-12-22T01:15:32.016Z to 2026-12-22T01:15:32.383Z, HTTP 200, SHA-256 19cf4557e8b5dc1c6057f30ed6482f2c3990b9093574326d200bbe17e122ab04
+Page 5: 2026-12-22T01:15:32.389Z to 2026-12-22T01:15:32.633Z, HTTP 200, SHA-256 97bb0e358a52f56d410f5cd7ed2fcb5c2985aa3b16e13fd068abf89b59c543da
+Private snapshot SHA-256 (uncompressed): 6db313913f3ad257714cd0ffba17bed347cee8be22a7eeffe2cd3d6095a3d400
