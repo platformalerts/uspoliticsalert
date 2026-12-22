@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 062116569_FOLLOW_natemorris_ClubOfRiches_b802fef6e0b7.txt
+Original SHA-256: ad6c29c3df5e53566deb8933c4a8854617056b951f63b85079b2a31cce787c3c
+Change: FOLLOW @natemorris (ID 18659230) -> @ClubOfRiches (ID 921936341444657154)
+Original observation (UTC): 2026-12-22T06:21:16.569Z
+Verified at (UTC): 2026-12-22T06:51:22.453Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-22T06:21:24.299Z
+Profile response SHA-256: d4b5ad634cceae190911a110d11e75c3d60029bdf920ecb68cf093448fb7ca8a
+Latest visible post (UTC): 2026-12-22T05:22:20Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1131
+GET https://api.twitter.com/2/users/18659230/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-22T06:51:21.853Z to 2026-12-22T06:51:22.187Z, HTTP 200, SHA-256 0a2c5cd716cfa71d1ff384606dcdcc768ab6ccf36dc59d5910d1651779d5fc2b
+Page 2: 2026-12-22T06:51:22.192Z to 2026-12-22T06:51:22.453Z, HTTP 200, SHA-256 ecc3dc7898ed7b70eda152c3afc39649f328d5de74eb142d84e36760585458c9
+Private snapshot SHA-256 (uncompressed): 06ddb68ec0f4e4d0d2887eff66f0a32b53f3e50b58497fa619ff207f12ec1f8b
