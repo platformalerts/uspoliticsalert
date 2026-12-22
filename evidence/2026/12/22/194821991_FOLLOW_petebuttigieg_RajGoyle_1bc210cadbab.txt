@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 194821991_FOLLOW_petebuttigieg_RajGoyle_1bc210cadbab
+Change: FOLLOW (inferred from account IDs)
+Source: @petebuttigieg (ID 226222147) https://x.com/petebuttigieg
+Target: @RajGoyle (ID 43965915) https://x.com/RajGoyle
+X account fields (JSON extract): {"id":"43965915","name":"Raj Goyle","username":"RajGoyle"}
+Observed at (UTC): 2026-12-22T19:48:21.991Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2655
+GET https://api.twitter.com/2/users/226222147/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-22T04:58:09.602Z to 2026-12-22T04:58:09.970Z, HTTP 200, SHA-256 4f146e1b3c54db4c2158c8aa3c9fc3ca762019471dffec6b4bcf353466ba1732
+Page 2: 2026-12-22T04:58:09.973Z to 2026-12-22T04:58:10.346Z, HTTP 200, SHA-256 882c7bcf0495c4b6a4ab2e29658e6c5d8aa2232164f8a258157525ac1dbfa361
+Page 3: 2026-12-22T04:58:10.348Z to 2026-12-22T04:58:10.651Z, HTTP 200, SHA-256 45915c342ab353c4ad4638d99b8e7ae1c2d1134f6b477673fe859fbd59e90a51
+Private snapshot SHA-256 (uncompressed): 636b55db2f81eee658aa71e6e80396440f0465e31480fd3ae2dbdf1d60c754e5
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2656
+GET https://api.twitter.com/2/users/226222147/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-22T19:48:20.945Z to 2026-12-22T19:48:21.296Z, HTTP 200, SHA-256 4f146e1b3c54db4c2158c8aa3c9fc3ca762019471dffec6b4bcf353466ba1732
+Page 2: 2026-12-22T19:48:21.298Z to 2026-12-22T19:48:21.672Z, HTTP 200, SHA-256 882c7bcf0495c4b6a4ab2e29658e6c5d8aa2232164f8a258157525ac1dbfa361
+Page 3: 2026-12-22T19:48:21.674Z to 2026-12-22T19:48:21.991Z, HTTP 200, SHA-256 5d1f69b950107ce428f664c5c278232b2accb2cdb1c3c5d2e1d5317471676c19
+Private snapshot SHA-256 (uncompressed): c2e2f76979b8ce0cc65459609bf040ba79c660331a3ed50b5ef871aa47597a88
