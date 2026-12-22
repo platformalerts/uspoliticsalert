@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 161505615_FOLLOW_fcc_FLSERT_231e6d9cc628.txt
+Original SHA-256: 11deb1049d916c2b016106a1307026dc97611b14a50ef319aff929fa1aae51fe
+Change: FOLLOW @fcc (ID 66369206) -> @FLSERT (ID 71245831)
+Original observation (UTC): 2026-12-22T16:15:05.615Z
+Verified at (UTC): 2026-12-22T16:45:11.231Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-22T16:15:12.798Z
+Profile response SHA-256: fd5391e55fc38a83dc912a5a28a4f77b34b71a8d078b67c10bf71767d02f22a8
+Latest visible post (UTC): 2026-12-22T15:31:44Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 300
+GET https://api.twitter.com/2/users/66369206/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-22T16:45:10.951Z to 2026-12-22T16:45:11.231Z, HTTP 200, SHA-256 769080b001975cee2a15cd428709660505c9efe385d16c020a4df6d64b2675a3
+Private snapshot SHA-256 (uncompressed): 1da7f2cb8b86434dedd9c9664c3125f59297dbab41bf722c2e979f9938f6eb19
