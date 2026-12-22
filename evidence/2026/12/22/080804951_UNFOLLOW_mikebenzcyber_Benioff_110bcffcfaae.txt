@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 080804951_UNFOLLOW_mikebenzcyber_Benioff_110bcffcfaae
+Change: UNFOLLOW (inferred from account IDs)
+Source: @mikebenzcyber (ID 1599510806680535042) https://x.com/mikebenzcyber
+Target: @Benioff (ID 22330739) https://x.com/Benioff
+X account fields (JSON extract): {"id":"22330739","name":"Marc Benioff","username":"Benioff"}
+Observed at (UTC): 2026-12-22T08:08:04.951Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 832
+GET https://api.twitter.com/2/users/1599510806680535042/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-21T18:14:19.616Z to 2026-12-21T18:14:20.039Z, HTTP 200, SHA-256 85a1225a7c4028375a50d502dbbf0094ae87af8523b2edc1ae7687abe18daafe
+Private snapshot SHA-256 (uncompressed): 126f7fd2e3bcd1a31421883c3c5f52cea634ee562c9ab39da23195f105bacfd9
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 831
+GET https://api.twitter.com/2/users/1599510806680535042/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-22T08:08:04.558Z to 2026-12-22T08:08:04.951Z, HTTP 200, SHA-256 aa4ad0513be2079d6aec455a16d8e81c41cd7e74db38c1b3a397819f778632ee
+Private snapshot SHA-256 (uncompressed): 7104cb3e5c332fac762ce2853894c746bb113df6fc10f133c854440d300f38e6
