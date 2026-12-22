@@ -1,0 +1,22 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 080804951_UNFOLLOW_mikebenzcyber_Benioff_110bcffcfaae.txt
+Original SHA-256: 11cbd55959528d9b0fd7308a05e2409fbd019057b877858de8b148dd2a51c832
+Change: UNFOLLOW @mikebenzcyber (ID 1599510806680535042) -> @Benioff (ID 22330739)
+Original observation (UTC): 2026-12-22T08:08:04.951Z
+Verified at (UTC): 2026-12-22T08:38:10.252Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-22T08:08:15.516Z
+Profile response SHA-256: a5fa121c12b18e1f6ed22de0d709a5a39d0e658cf905ca05751119e6ffaa6620
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 831
+GET https://api.twitter.com/2/users/1599510806680535042/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-22T08:38:09.870Z to 2026-12-22T08:38:10.252Z, HTTP 200, SHA-256 aa4ad0513be2079d6aec455a16d8e81c41cd7e74db38c1b3a397819f778632ee
+Private snapshot SHA-256 (uncompressed): 08966181deeb18ee7b50a7027b2cd9e071b1ce465163670ecca74e03ccb4ff4b
