@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 111727621_FOLLOW_sarahhuckabee_abbierucker_ae65d5e3ab5b.txt
+Original SHA-256: 808577366c613d11a788ff36c5e3531fe54c0d2778444e943225f0e2e08616d9
+Change: FOLLOW @sarahhuckabee (ID 5509762) -> @abbierucker (ID 26944857)
+Original observation (UTC): 2026-12-22T11:17:27.621Z
+Verified at (UTC): 2026-12-22T11:47:29.413Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: reactivated?
+Checked at (UTC): 2026-12-22T11:17:33.939Z
+Profile response SHA-256: 7df68b169fef185c95a0a894ad367baaad5554a1df365374ec2c4f37a36c6e37
+Latest visible post (UTC): 2021-12-31T16:08:18Z
+Post date derived from the most recent post ID returned by X.
+Possible reactivation only. No visible post in over 180 days does not establish reactivation.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 3337
+GET https://api.twitter.com/2/users/5509762/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-22T11:47:27.857Z to 2026-12-22T11:47:28.329Z, HTTP 200, SHA-256 24eccfd658264b2bc6688af79ffa8fd07d2c3f326b666b96bc296899792e1fad
+Page 2: 2026-12-22T11:47:28.332Z to 2026-12-22T11:47:28.725Z, HTTP 200, SHA-256 7b9332dcc775f1bdfdc96636c8bce052a810cb5eca12e6954fd3308e18a22a9b
+Page 3: 2026-12-22T11:47:28.728Z to 2026-12-22T11:47:29.139Z, HTTP 200, SHA-256 d8111680f03d103b1b6b7b07e971f8b3702b0b177643255ae4cbe08fb4b57e9e
+Page 4: 2026-12-22T11:47:29.142Z to 2026-12-22T11:47:29.413Z, HTTP 200, SHA-256 84a2b6921441192dd11f4be5ee24df439f2d02dddc9636e7df04c721f6bcfe1f
+Private snapshot SHA-256 (uncompressed): 932d5fb1bc0ea97de7d4f58ea947d262f524a7ad7d63398176c9983f7e99ad3c
