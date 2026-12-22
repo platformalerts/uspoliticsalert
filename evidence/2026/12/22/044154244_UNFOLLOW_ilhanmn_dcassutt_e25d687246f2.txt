@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 044154244_UNFOLLOW_ilhanmn_dcassutt_e25d687246f2
+Change: UNFOLLOW (inferred from account IDs)
+Source: @ilhanmn (ID 783792992) https://x.com/ilhanmn
+Target: @dcassutt (ID 47694887) https://x.com/dcassutt
+X account fields (JSON extract): {"id":"47694887","name":"Donna Cassutt","username":"dcassutt"}
+Observed at (UTC): 2026-12-22T04:41:54.244Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1593
+GET https://api.twitter.com/2/users/783792992/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-21T21:30:11.413Z to 2026-12-21T21:30:11.885Z, HTTP 200, SHA-256 6f3b606bf14be82580230c6799b02119f28d7325848c6f0e603534a9cf70644d
+Page 2: 2026-12-21T21:30:11.894Z to 2026-12-21T21:30:12.192Z, HTTP 200, SHA-256 48815728b8a586c2c711a296f36b72d1a3a08a7e5d7995ecdd4280ea4e56e45a
+Private snapshot SHA-256 (uncompressed): a30ee2d01eda486653506af6bce0f7c13b3e0fd36b0dfbfd82cec789397314da
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1592
+GET https://api.twitter.com/2/users/783792992/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-22T04:41:53.249Z to 2026-12-22T04:41:53.916Z, HTTP 200, SHA-256 6d1d9368a94c2bfff2d80ddcaf60ab74e31d34a06961315e9e9758dad571217c
+Page 2: 2026-12-22T04:41:53.920Z to 2026-12-22T04:41:54.244Z, HTTP 200, SHA-256 acda08b1d466041a5f1a5af71d91103d127e6468045ff9794fd42f010c58a4a7
+Private snapshot SHA-256 (uncompressed): eef9a2a5e3715e07ebd12cb7ce66bc8640a409aca143eb28432e34f7e1164045
