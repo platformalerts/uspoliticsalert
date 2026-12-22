@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 161505615_FOLLOW_fcc_RepBice_fc73b24d3751
+Change: FOLLOW (inferred from account IDs)
+Source: @fcc (ID 66369206) https://x.com/fcc
+Target: @RepBice (ID 1344260196227555334) https://x.com/RepBice
+X account fields (JSON extract): {"id":"1344260196227555334","name":"Rep. Stephanie Bice","username":"RepBice"}
+Observed at (UTC): 2026-12-22T16:15:05.615Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 297
+GET https://api.twitter.com/2/users/66369206/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-21T13:08:10.345Z to 2026-12-21T13:08:10.619Z, HTTP 200, SHA-256 3eed9c888ba2e3de1db9dd556bb3b96b3d593ae553d6e48ceb57a92db3379a4c
+Private snapshot SHA-256 (uncompressed): d9180a519d18999200cfdacaf418f6399a92a23f8ce0bcde5723cd59bf5ae779
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 300
+GET https://api.twitter.com/2/users/66369206/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-22T16:15:05.191Z to 2026-12-22T16:15:05.615Z, HTTP 200, SHA-256 769080b001975cee2a15cd428709660505c9efe385d16c020a4df6d64b2675a3
+Private snapshot SHA-256 (uncompressed): c164bd2b02edc79c019c380ee434b26e88466190230e10687abb36f9aafd3086
