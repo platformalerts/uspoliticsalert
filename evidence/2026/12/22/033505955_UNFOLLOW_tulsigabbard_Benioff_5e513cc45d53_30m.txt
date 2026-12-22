@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 033505955_UNFOLLOW_tulsigabbard_Benioff_5e513cc45d53.txt
+Original SHA-256: 4bcdc1fbe30178de9cf565f916173ab59a52a625aad91f64f2c6246cadae01ed
+Change: UNFOLLOW @tulsigabbard (ID 26637348) -> @Benioff (ID 22330739)
+Original observation (UTC): 2026-12-22T03:35:05.955Z
+Verified at (UTC): 2026-12-22T04:05:11.498Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-22T03:35:07.919Z
+Profile response SHA-256: a5fa121c12b18e1f6ed22de0d709a5a39d0e658cf905ca05751119e6ffaa6620
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1225
+GET https://api.twitter.com/2/users/26637348/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-22T04:05:10.901Z to 2026-12-22T04:05:11.232Z, HTTP 200, SHA-256 cd3a31e09952ae3f41ac95bc506406bc5e2c05cad495e249d236759dcc68135b
+Page 2: 2026-12-22T04:05:11.235Z to 2026-12-22T04:05:11.498Z, HTTP 200, SHA-256 562466a11f98de047ac379e8e4e91e1098af16ffb256715826d92c2177788bca
+Private snapshot SHA-256 (uncompressed): 3545b77289c4fc811d06d8e939d2fe87ad1fd6be5afc827ac9ac97b2d1e44480
