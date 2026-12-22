@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 105710097_FOLLOW_ourrevolution_zack_c7197abfb349.txt
+Original SHA-256: 8aeb51dddd501fd1fb46ab1bce1fc6ef2751d0b39e57d94ed48d11f88a5e0f41
+Change: FOLLOW @ourrevolution (ID 753623149929869312) -> @zack (ID 7694)
+Original observation (UTC): 2026-12-22T10:57:10.097Z
+Verified at (UTC): 2026-12-22T11:27:21.223Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-22T10:57:13.662Z
+Profile response SHA-256: e3467b94675bc3b1b5f2461172df7eea9445e7b610dfe8d94476fe0309eb361c
+Latest visible post (UTC): 2026-12-22T06:53:12Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2765
+GET https://api.twitter.com/2/users/753623149929869312/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-22T11:27:19.985Z to 2026-12-22T11:27:20.335Z, HTTP 200, SHA-256 7f4c53c25cb7499bd216792f602f66b7c3e52bccb188f9c574b8c9f392115336
+Page 2: 2026-12-22T11:27:20.344Z to 2026-12-22T11:27:20.783Z, HTTP 200, SHA-256 4a8fc9433bb9bcfd580f1d095601dc3be21dded897c674ef70d0864c192530f1
+Page 3: 2026-12-22T11:27:20.789Z to 2026-12-22T11:27:21.223Z, HTTP 200, SHA-256 fd454487beef4e73764cdb68d98593ce20c814774074bbce7394fefdee5be27f
+Private snapshot SHA-256 (uncompressed): 3fa7af60cf3338749d1d9edb8d8a907b580d9de078e8cc5bec5dc7169a4089c9
