@@ -1,0 +1,32 @@
+Platform Alerts | X following list observation
+Evidence ID: 045310209_FOLLOW_basedmikelee_foxnewsnight_437e32830938
+Change: FOLLOW (inferred from account IDs)
+Source: @basedmikelee (ID 1551266822460162051) https://x.com/basedmikelee
+Target: @foxnewsnight (ID 919952370678812674) https://x.com/foxnewsnight
+X account fields (JSON extract): {"id":"919952370678812674","name":"Fox News @ Night","username":"foxnewsnight"}
+Observed at (UTC): 2026-12-22T04:53:10.209Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 4101
+GET https://api.twitter.com/2/users/1551266822460162051/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-22T00:45:24.584Z to 2026-12-22T00:45:24.957Z, HTTP 200, SHA-256 fee2a52f1412bd8d291c40bf5df6bc726f6c7b4e80c92678ae1ca033cea28339
+Page 2: 2026-12-22T00:45:24.961Z to 2026-12-22T00:45:25.376Z, HTTP 200, SHA-256 f1fc44b289c90368c564a26e77d4a9022b6757cd906ce4221add13a0d186f8e6
+Page 3: 2026-12-22T00:45:25.381Z to 2026-12-22T00:45:25.724Z, HTTP 200, SHA-256 1bbfb58e28339cd3271339b54121db55d2c377097c7c14d61463284f2c7b274e
+Page 4: 2026-12-22T00:45:25.736Z to 2026-12-22T00:45:26.163Z, HTTP 200, SHA-256 19cf4557e8b5dc1c6057f30ed6482f2c3990b9093574326d200bbe17e122ab04
+Page 5: 2026-12-22T00:45:26.170Z to 2026-12-22T00:45:26.406Z, HTTP 200, SHA-256 97bb0e358a52f56d410f5cd7ed2fcb5c2985aa3b16e13fd068abf89b59c543da
+Private snapshot SHA-256 (uncompressed): eb90ac11f98cfa68b0cc3efde38f80bfe38ddb7cc17426fd60e7f32cdf83b857
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 4102
+GET https://api.twitter.com/2/users/1551266822460162051/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-22T04:53:08.200Z to 2026-12-22T04:53:08.705Z, HTTP 200, SHA-256 a56fd0e6b055ccf7d758b02bded79be876df3175ed1bc4b8da9655a3657f57d1
+Page 2: 2026-12-22T04:53:08.709Z to 2026-12-22T04:53:09.163Z, HTTP 200, SHA-256 b7adfa6df43d0a6f85ebcae5ba13f7721672409f1303a4b994944ff33839c1ef
+Page 3: 2026-12-22T04:53:09.174Z to 2026-12-22T04:53:09.543Z, HTTP 200, SHA-256 e42dda3ab3b82c003a0670ee3a5491c0fd1b7a143508d45822f4b63ddaa5a8e2
+Page 4: 2026-12-22T04:53:09.552Z to 2026-12-22T04:53:09.954Z, HTTP 200, SHA-256 7fe1dfe45dec67a8b403919f267a5e133b7297ff21ca160f764cb130be31440a
+Page 5: 2026-12-22T04:53:09.964Z to 2026-12-22T04:53:10.209Z, HTTP 200, SHA-256 c79ad758018fe71b00fbe5a401ff08d44005ca219e45e8ffb483cb9f55585620
+Private snapshot SHA-256 (uncompressed): 95f98f35effb4834669bab1cc5a762affe75504f70dcb456d101da67325d8c39
