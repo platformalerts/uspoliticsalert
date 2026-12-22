@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 061209196_FOLLOW_speakerjohnson_kylewilsontharp_88af9e195022.txt
+Original SHA-256: 901837b93320b93c3b0af308e83c26a4e798007712d710fbefe63faf91823c0f
+Change: FOLLOW @speakerjohnson (ID 827279765287559171) -> @kylewilsontharp (ID 2846892880)
+Original observation (UTC): 2026-12-22T06:12:09.196Z
+Verified at (UTC): 2026-12-22T06:42:16.185Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-22T06:12:15.317Z
+Profile response SHA-256: 3dbffa51c876f3d9b1e5e3cb3336204bbf26297ddc433afe120a3d0df3351c51
+Latest visible post (UTC): 2026-12-22T01:55:40Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 751
+GET https://api.twitter.com/2/users/827279765287559171/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-22T06:42:15.863Z to 2026-12-22T06:42:16.185Z, HTTP 200, SHA-256 def10fb6ce249030896fdd5e04c93f552fb18c6a49924eea3e12466d9234b772
+Private snapshot SHA-256 (uncompressed): ca96d4f0aeab6b29d4c04e166e4d5aef1862ec004c1155c5880f9809b0c4490f
