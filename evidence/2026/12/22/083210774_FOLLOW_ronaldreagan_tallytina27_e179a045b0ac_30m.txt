@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 083210774_FOLLOW_ronaldreagan_tallytina27_e179a045b0ac.txt
+Original SHA-256: 056fe2601e99150a5af4aa59068046641b3dd877b988c4c8b57b8b9a2107a3d7
+Change: FOLLOW @ronaldreagan (ID 26548841) -> @tallytina27 (ID 1518752048627470339)
+Original observation (UTC): 2026-12-22T08:32:10.774Z
+Verified at (UTC): 2026-12-22T09:02:14.705Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-22T08:32:14.522Z
+Profile response SHA-256: ab5140f0693149f7348db391507ceccc650742631eaf45ef78fd48be8e9f4db2
+Latest visible post (UTC): 2026-12-22T05:48:51Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4669
+GET https://api.twitter.com/2/users/26548841/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-22T09:02:12.841Z to 2026-12-22T09:02:13.185Z, HTTP 200, SHA-256 eca8056f6b2104ca3f9b3e9b106810cf440aef8a75626f06ac254b88488e8cf9
+Page 2: 2026-12-22T09:02:13.189Z to 2026-12-22T09:02:13.573Z, HTTP 200, SHA-256 56cdd7576b0b60c9ea6c4fbeea18d53d5f5f875a0cfe0fb665fa2953106d1cbc
+Page 3: 2026-12-22T09:02:13.578Z to 2026-12-22T09:02:13.962Z, HTTP 200, SHA-256 c705dccd2feaf1bfbabe661e5048e5090904a2809902a336e22f32b8dcc5e147
+Page 4: 2026-12-22T09:02:13.970Z to 2026-12-22T09:02:14.370Z, HTTP 200, SHA-256 845728363a02e2c87ff39f8c2b7074c56773ba088b53ed7ed76433134ff7d96e
+Page 5: 2026-12-22T09:02:14.374Z to 2026-12-22T09:02:14.705Z, HTTP 200, SHA-256 e6b19ec9bac04dcb14593a5ba602a4a295ffa1a35f7c9a9249c85ebb4f843e07
+Private snapshot SHA-256 (uncompressed): 22dac73850f4ddff57af79e82d96b60c3034f29ada16871274ef031c760360e5
