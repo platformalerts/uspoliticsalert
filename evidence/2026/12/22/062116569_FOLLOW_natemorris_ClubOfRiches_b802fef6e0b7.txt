@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 062116569_FOLLOW_natemorris_ClubOfRiches_b802fef6e0b7
+Change: FOLLOW (inferred from account IDs)
+Source: @natemorris (ID 18659230) https://x.com/natemorris
+Target: @ClubOfRiches (ID 921936341444657154) https://x.com/ClubOfRiches
+X account fields (JSON extract): {"id":"921936341444657154","name":"Club Of Riches","username":"ClubOfRiches"}
+Observed at (UTC): 2026-12-22T06:21:16.569Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1131
+GET https://api.twitter.com/2/users/18659230/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-21T18:27:16.567Z to 2026-12-21T18:27:16.923Z, HTTP 200, SHA-256 9de025dc68b2e86a9c86edb64bd2efe1f2a5e19f92574b20b4f7f7cd420e8bce
+Page 2: 2026-12-21T18:27:16.927Z to 2026-12-21T18:27:17.181Z, HTTP 200, SHA-256 ecc3dc7898ed7b70eda152c3afc39649f328d5de74eb142d84e36760585458c9
+Private snapshot SHA-256 (uncompressed): b9724edb7024941da4a33dbe32c34b4d55b9532aca9e7f0c6a53cf25296c310b
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1131
+GET https://api.twitter.com/2/users/18659230/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-22T06:21:15.973Z to 2026-12-22T06:21:16.335Z, HTTP 200, SHA-256 0a2c5cd716cfa71d1ff384606dcdcc768ab6ccf36dc59d5910d1651779d5fc2b
+Page 2: 2026-12-22T06:21:16.341Z to 2026-12-22T06:21:16.569Z, HTTP 200, SHA-256 ecc3dc7898ed7b70eda152c3afc39649f328d5de74eb142d84e36760585458c9
+Private snapshot SHA-256 (uncompressed): cd80c11cbc678ccc2852c828c26ec16022f864c2458a316a1225afc90c09c55c
