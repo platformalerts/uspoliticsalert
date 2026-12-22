@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 022512534_UNFOLLOW_acyn_ScarfaceFB_33c9b718fcc2.txt
+Original SHA-256: 6050b4c59af2b76a65c0e3866e30a052ca60be3f7a0b7157956a5c6fb6cf45c1
+Change: UNFOLLOW @acyn (ID 16635277) -> @ScarfaceFB (ID 264130441)
+Original observation (UTC): 2026-12-22T02:25:12.534Z
+Verified at (UTC): 2026-12-22T02:55:19.156Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-22T02:25:20.693Z
+Profile response SHA-256: 2b06e3d936ff2347cd6ab7b56c7a350b30b4400abf1b2489b11a09b901ca3268
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 5478
+GET https://api.twitter.com/2/users/16635277/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2026-12-22T02:55:16.853Z to 2026-12-22T02:55:17.325Z, HTTP 200, SHA-256 6a86ee2d0aff030449b37a1a1e220751d6f89ed85ebf6a6acfba957a843e90af
+Page 2: 2026-12-22T02:55:17.329Z to 2026-12-22T02:55:17.694Z, HTTP 200, SHA-256 bc25d4e217c9f14c82953a34915cdfd5c754aef89c28f75ad960008cc9ae25a3
+Page 3: 2026-12-22T02:55:17.700Z to 2026-12-22T02:55:18.070Z, HTTP 200, SHA-256 064937184ec15c1fa3fda934c4b5164f6ca5ce2daaf79580c26545fe281cc866
+Page 4: 2026-12-22T02:55:18.075Z to 2026-12-22T02:55:18.448Z, HTTP 200, SHA-256 b081561711c72920a9059c58179067ca170db18986dff45e5b6b8158d4625f55
+Page 5: 2026-12-22T02:55:18.451Z to 2026-12-22T02:55:18.834Z, HTTP 200, SHA-256 d5b0cc2f6a78619dd80ba42621a666495134eece943144a376d931a92044e3e9
+Page 6: 2026-12-22T02:55:18.841Z to 2026-12-22T02:55:19.156Z, HTTP 200, SHA-256 e211597e5ae5d3d6d89e758306ada134f49696d97750ddbd4dad80592e21998f
+Private snapshot SHA-256 (uncompressed): a6123aea9a66e24ba0235f977da85008705c9b7be840284bee65cf9eefc7cfce
