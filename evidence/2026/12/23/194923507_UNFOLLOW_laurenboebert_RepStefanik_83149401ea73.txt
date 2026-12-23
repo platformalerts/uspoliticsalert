@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 194923507_UNFOLLOW_laurenboebert_RepStefanik_83149401ea73
+Change: UNFOLLOW (inferred from account IDs)
+Source: @laurenboebert (ID 1201670995435646976) https://x.com/laurenboebert
+Target: @RepStefanik (ID 2962813893) https://x.com/RepStefanik
+X account fields (JSON extract): {"id":"2962813893","name":"Rep. Elise Stefanik","username":"RepStefanik"}
+Observed at (UTC): 2026-12-23T19:49:23.507Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2041
+GET https://api.twitter.com/2/users/1201670995435646976/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-23T09:38:18.718Z to 2026-12-23T09:38:19.082Z, HTTP 200, SHA-256 fd667ebda78cff428f8c9edf772dc80a4598e26921eca6207d609162756d4b28
+Page 2: 2026-12-23T09:38:19.087Z to 2026-12-23T09:38:19.535Z, HTTP 200, SHA-256 78c288c367bd9d7fca8d74aeaef0db88af2a4a264d756a21b69c2f5b9c5d14e2
+Page 3: 2026-12-23T09:38:19.543Z to 2026-12-23T09:38:19.808Z, HTTP 200, SHA-256 5c146ba8388b5fdd7ec8b67207d56cff75a0916e03221ea2a1809ac44cc6ed6c
+Private snapshot SHA-256 (uncompressed): b0f8658c39d66e6aaf78ed977c93b9791e15e02c9554835397addf048cc4b0ff
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2040
+GET https://api.twitter.com/2/users/1201670995435646976/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-23T19:49:22.399Z to 2026-12-23T19:49:22.745Z, HTTP 200, SHA-256 fd667ebda78cff428f8c9edf772dc80a4598e26921eca6207d609162756d4b28
+Page 2: 2026-12-23T19:49:22.750Z to 2026-12-23T19:49:23.277Z, HTTP 200, SHA-256 0a02af257ffa366565ccdfb44e16baec015c4c4971555a41675de301591614f5
+Page 3: 2026-12-23T19:49:23.280Z to 2026-12-23T19:49:23.507Z, HTTP 200, SHA-256 97885ed3f332d887769368a8238cd692b69d3f6198bdeaef5fe82c83270554d1
+Private snapshot SHA-256 (uncompressed): 955df5cf269526e6c4e6ece72ed5a6a67a31feac5df90018d86ed6ad472d8fc6
