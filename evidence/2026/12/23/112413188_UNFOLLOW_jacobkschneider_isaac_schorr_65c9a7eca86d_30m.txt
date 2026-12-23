@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 112413188_UNFOLLOW_jacobkschneider_isaac_schorr_65c9a7eca86d.txt
+Original SHA-256: 52263299312a586f3a22cfeba99d0c8320e86ab78a0587ecc9e6bb350603e9f0
+Change: UNFOLLOW @jacobkschneider (ID 18501983) -> @isaac_schorr (ID 701804092524511232)
+Original observation (UTC): 2026-12-23T11:24:13.188Z
+Verified at (UTC): 2026-12-23T11:54:17.802Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-23T11:24:18.727Z
+Profile response SHA-256: b46fc94e283ac391bb3dfe52fb990edf4813642de4c7254ac51dba517030e57d
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 4064
+GET https://api.twitter.com/2/users/18501983/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-23T11:54:15.862Z to 2026-12-23T11:54:16.329Z, HTTP 200, SHA-256 2ab88245fe445483ec785dc17ea663fc258d1cb797bbc4afb1aa9df2bfdcff4a
+Page 2: 2026-12-23T11:54:16.334Z to 2026-12-23T11:54:16.733Z, HTTP 200, SHA-256 3e8694a7270ed25751ea64cf47637104e3a0ce6a1da6c65fbc9d502b56e5a916
+Page 3: 2026-12-23T11:54:16.736Z to 2026-12-23T11:54:17.183Z, HTTP 200, SHA-256 3fa4cc6fe821dae275dee465e3ea194144f4d9a64eb70464cd962094c23d8458
+Page 4: 2026-12-23T11:54:17.186Z to 2026-12-23T11:54:17.547Z, HTTP 200, SHA-256 106d29d290f4dabd189a9aaf3be14e6a3a16658a35dc28dc213572535e949434
+Page 5: 2026-12-23T11:54:17.552Z to 2026-12-23T11:54:17.802Z, HTTP 200, SHA-256 62d86cb31718c0ef6a9950c5fbab5084acffc6d2b84d7d08ed8cd5f541caeabd
+Private snapshot SHA-256 (uncompressed): 533aa669006bbd918207ec84fa3790813ed4400f49386f09cb96e8e032f97a8b
