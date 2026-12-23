@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 203727231_FOLLOW_karolineleavitt_SamFarringtonNH_0a1f98a6e79a.txt
+Original SHA-256: 5fd99745276a65d861990b7d79befae3fcb999b95cad8134f0cb8a6325b40493
+Change: FOLLOW @karolineleavitt (ID 844732519966801921) -> @SamFarringtonNH (ID 1723515519788081152)
+Original observation (UTC): 2026-12-23T20:37:27.231Z
+Verified at (UTC): 2026-12-23T21:07:35.269Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-23T20:37:33.025Z
+Profile response SHA-256: f3f197dba859c29258ddd47df8c415645eef544bf03ef84c78a8f6aa92610fa5
+Latest visible post (UTC): 2026-12-23T03:55:17Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 3018
+GET https://api.twitter.com/2/users/844732519966801921/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-23T21:07:33.860Z to 2026-12-23T21:07:34.270Z, HTTP 200, SHA-256 faaef6d4893166bfc366e3784339945e0dd229fa50a379a6be7fa1f8dabbf92b
+Page 2: 2026-12-23T21:07:34.273Z to 2026-12-23T21:07:34.643Z, HTTP 200, SHA-256 7c4764e862e4891cd171525769e4f5bdc05dc7e437b3b8bc87525f53356b2f83
+Page 3: 2026-12-23T21:07:34.653Z to 2026-12-23T21:07:35.056Z, HTTP 200, SHA-256 ac9626f09b78ee41d13aba27139655d88f453ed0bc59990d9bf85b3849987920
+Page 4: 2026-12-23T21:07:35.064Z to 2026-12-23T21:07:35.269Z, HTTP 200, SHA-256 d65f83994fdd95b408ce54de6989903e31b9235fbadbd06bcbf59173b6755f82
+Private snapshot SHA-256 (uncompressed): 2645b77341909e536ceba4eb40b34b635bb83d5e1895eb8f3c7c93640ea8642c
