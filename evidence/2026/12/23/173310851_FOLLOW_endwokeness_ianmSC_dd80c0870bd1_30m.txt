@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 173310851_FOLLOW_endwokeness_ianmSC_dd80c0870bd1.txt
+Original SHA-256: 9cdf69aff1e857081f688f416ccb734a7db78f670c6c6ecf3549466d0dcf50e0
+Change: FOLLOW @endwokeness (ID 1552795969959636992) -> @ianmSC (ID 16813044)
+Original observation (UTC): 2026-12-23T17:33:10.851Z
+Verified at (UTC): 2026-12-23T18:03:22.383Z
+Elapsed seconds: 1812
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-23T17:33:13.044Z
+Profile response SHA-256: 6f5c83ee6350594632bb3d6b9d540058b7588cac574d2bdd055fb4b3249ef741
+Latest visible post (UTC): 2026-12-23T17:00:46Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1445
+GET https://api.twitter.com/2/users/1552795969959636992/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-23T18:03:21.716Z to 2026-12-23T18:03:22.076Z, HTTP 200, SHA-256 af6169e526d98e6d541be81240ded5436e81e518c45308da9a78eb1c735f0651
+Page 2: 2026-12-23T18:03:22.079Z to 2026-12-23T18:03:22.383Z, HTTP 200, SHA-256 facfc9b843427494c5c3d013aa8e21644db36b75ec4578ead8251c8d1adfcb62
+Private snapshot SHA-256 (uncompressed): ef280459c1345edacb4c9bf89c9b4afd82d70c2d3f018ab34797c946a3cd14b5
