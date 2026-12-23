@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 173310851_FOLLOW_endwokeness_ianmSC_dd80c0870bd1
+Change: FOLLOW (inferred from account IDs)
+Source: @endwokeness (ID 1552795969959636992) https://x.com/endwokeness
+Target: @ianmSC (ID 16813044) https://x.com/ianmSC
+X account fields (JSON extract): {"id":"16813044","name":"Ian Miller","username":"ianmSC"}
+Observed at (UTC): 2026-12-23T17:33:10.851Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1443
+GET https://api.twitter.com/2/users/1552795969959636992/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-23T03:42:08.656Z to 2026-12-23T03:42:09.118Z, HTTP 200, SHA-256 fe410d10a7f30ee615d11d1db1709b9f4d692518f65788d2e7440ba0ebfde8b8
+Page 2: 2026-12-23T03:42:09.124Z to 2026-12-23T03:42:09.417Z, HTTP 200, SHA-256 e826a04439bcc1a7ffe390bcb66538d002343eb0f438eaf370bc189990ba4e74
+Private snapshot SHA-256 (uncompressed): 51bc841dfcbb322da34bb62bbdae02bd1d402eb9b4756c30ad657f857ffaf4b4
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1444
+GET https://api.twitter.com/2/users/1552795969959636992/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-23T17:33:10.140Z to 2026-12-23T17:33:10.546Z, HTTP 200, SHA-256 002c5b6852889977e2aa4264ba254dbafb8ae28ead63a80871a76341847c278c
+Page 2: 2026-12-23T17:33:10.553Z to 2026-12-23T17:33:10.851Z, HTTP 200, SHA-256 e4232c3c18488933667612847451f93a744546cc550599fc2aad173f72a5e878
+Private snapshot SHA-256 (uncompressed): ff0575d4370bc73dd3a537c585cee8425521220b493c612a6237e7c31e3678b8
