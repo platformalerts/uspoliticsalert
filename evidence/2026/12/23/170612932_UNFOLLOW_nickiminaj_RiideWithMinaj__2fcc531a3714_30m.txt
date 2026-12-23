@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 170612932_UNFOLLOW_nickiminaj_RiideWithMinaj__2fcc531a3714.txt
+Original SHA-256: 1cb8759b03a97c5c8f7b27532c7878d050f624c39326cd2d7e2fbd8f78ba2281
+Change: UNFOLLOW @nickiminaj (ID 35787166) -> @RiideWithMinaj_ (ID 243871833)
+Original observation (UTC): 2026-12-23T17:06:12.932Z
+Verified at (UTC): 2026-12-23T17:36:20.670Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: suspended
+Checked at (UTC): 2026-12-23T17:06:16.450Z
+Profile response SHA-256: 6e389eff08da63150c32e2d318c043d0d3ce288d6d0444c507d0f50e0bcb0a15
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 6912
+GET https://api.twitter.com/2/users/35787166/following?max_results=1000
+Pages: 7 (no further token)
+Page 1: 2026-12-23T17:36:17.865Z to 2026-12-23T17:36:18.419Z, HTTP 200, SHA-256 5e5763cf2dcdf03dfe6b414846fdbda11bfe05a27c6f560d07f384941afa9239
+Page 2: 2026-12-23T17:36:18.421Z to 2026-12-23T17:36:18.754Z, HTTP 200, SHA-256 a42a281d8f9f680f73b2040cce8c943224f6548387c880e983a8795a49da2930
+Page 3: 2026-12-23T17:36:18.759Z to 2026-12-23T17:36:19.159Z, HTTP 200, SHA-256 49f18d669d1d72f91a7f145ee7fc4b44cf8dc187f0b7a8e9caadb246465a7e8e
+Page 4: 2026-12-23T17:36:19.168Z to 2026-12-23T17:36:19.524Z, HTTP 200, SHA-256 6a1f2b21f12304a6277d7bd9da868307afd3478a8e3a75cabf81e3389d1c560b
+Page 5: 2026-12-23T17:36:19.531Z to 2026-12-23T17:36:19.929Z, HTTP 200, SHA-256 e7063f87db346d75f180ba0a8aaf1041628799239d7cad0101d1fdaa482c9654
+Page 6: 2026-12-23T17:36:19.931Z to 2026-12-23T17:36:20.292Z, HTTP 200, SHA-256 658adae1b028b7bb4f43e349ee2ef8c3628da39d2f6dc3efa9c287bc7b39216b
+Page 7: 2026-12-23T17:36:20.296Z to 2026-12-23T17:36:20.670Z, HTTP 200, SHA-256 a0992ce3e09bb95ae6a042b9c9878026e9ff65d142ecb4f17cbecc21ef589847
+Private snapshot SHA-256 (uncompressed): cdb2997ab69d9c0043a323f5aa4db7625b11a1ab0fa602167382023dff36d04e
