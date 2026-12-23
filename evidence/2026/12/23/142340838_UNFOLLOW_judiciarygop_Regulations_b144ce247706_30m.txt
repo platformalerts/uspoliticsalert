@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 142340838_UNFOLLOW_judiciarygop_Regulations_b144ce247706.txt
+Original SHA-256: 93ff94f2818ca24f975c7759d9a425e446f3360ddb1f12736c24a256e504ef57
+Change: UNFOLLOW @judiciarygop (ID 1131917492) -> @Regulations (ID 2411561366)
+Original observation (UTC): 2026-12-23T14:23:40.838Z
+Verified at (UTC): 2026-12-23T14:53:49.317Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-23T14:23:41.357Z
+Profile response SHA-256: d3f51bf16c0ef4aaaee83814efe40d57d15d2b0cddfc2fef7a836da23f9e6371
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 821
+GET https://api.twitter.com/2/users/1131917492/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-23T14:53:48.867Z to 2026-12-23T14:53:49.317Z, HTTP 200, SHA-256 ab8bd33f403d4d6874b676f67e24d6241650d9df53ec4af106e0217deb092416
+Private snapshot SHA-256 (uncompressed): c6fd363c8199f91307f2604c502060dc1da8099616eb3fa36fdc8257f1e59ce4
