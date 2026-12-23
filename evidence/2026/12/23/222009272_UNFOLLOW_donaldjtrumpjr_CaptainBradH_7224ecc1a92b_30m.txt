@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 222009272_UNFOLLOW_donaldjtrumpjr_CaptainBradH_7224ecc1a92b.txt
+Original SHA-256: 5731d67e15df0fdc59a0ff23d624109a7b1db3842019468393789bef10e8c374
+Change: UNFOLLOW @donaldjtrumpjr (ID 39344374) -> @CaptainBradH (ID unknown)
+Original observation (UTC): 2026-12-23T22:20:09.272Z
+Verified at (UTC): 2026-12-23T22:50:10.890Z
+Elapsed seconds: 1801
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+Provisional comparison by username only. A rename may change the result.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-23T22:20:11.163Z
+Profile response SHA-256: 6b22bfd7577928e7ed034d483f44dc5a5c23a384edf541b422dd0cb0fa7282b0
+X profile lookup: resource-not-found. Permanent deletion is not established.
+Only the previous username was available. A handle change is possible.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2353
+GET https://api.twitter.com/2/users/39344374/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-23T22:50:09.840Z to 2026-12-23T22:50:10.223Z, HTTP 200, SHA-256 6ecfbba0885690e69b6444c4e0c9108e69e2500854f922ec1ac18905759e43cf
+Page 2: 2026-12-23T22:50:10.226Z to 2026-12-23T22:50:10.596Z, HTTP 200, SHA-256 9e9a37b1fff52b916b7ef16342e5eeea877ebd50a88c7038c1b61c5fa92877a6
+Page 3: 2026-12-23T22:50:10.602Z to 2026-12-23T22:50:10.890Z, HTTP 200, SHA-256 50d4ed19a822f3e5296d3a26d8608e81c7810aed911aad2cb3e8086b9948aa3f
+Private snapshot SHA-256 (uncompressed): 108900a2911c38aa6fc51d75e03c83d5e4ac470cfee572503289a0923d85a697
