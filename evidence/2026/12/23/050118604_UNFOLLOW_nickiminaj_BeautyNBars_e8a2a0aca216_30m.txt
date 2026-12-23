@@ -1,0 +1,29 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 050118604_UNFOLLOW_nickiminaj_BeautyNBars_e8a2a0aca216.txt
+Original SHA-256: f4c70a115111bc6105fafcf62521794d4206de35c54f2f9b409c2cdc4ea6abac
+Change: UNFOLLOW @nickiminaj (ID 35787166) -> @BeautyNBars (ID 1465868900504154121)
+Original observation (UTC): 2026-12-23T05:01:18.604Z
+Verified at (UTC): 2026-12-23T05:31:28.379Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-23T05:01:22.900Z
+Profile response SHA-256: 18e2a5d2ec65eda70a2e918bafc1a5b4e589a2e10afe507845fdd1e88f8c17c7
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 6913
+GET https://api.twitter.com/2/users/35787166/following?max_results=1000
+Pages: 7 (no further token)
+Page 1: 2026-12-23T05:31:25.466Z to 2026-12-23T05:31:25.949Z, HTTP 200, SHA-256 b9341b46f336079baecd6013779a35d8b6bc05615103b29a984d23d9b1c2a02e
+Page 2: 2026-12-23T05:31:25.952Z to 2026-12-23T05:31:26.331Z, HTTP 200, SHA-256 b1c5f428ceebe5f9bbd12b5c716ac761efcea773b96bc0ba072c2fe9a9866f00
+Page 3: 2026-12-23T05:31:26.339Z to 2026-12-23T05:31:26.797Z, HTTP 200, SHA-256 68fbc6ddcfb0fc34151da60151745b10b735bc1197f59cbec53ecdb71e84e56c
+Page 4: 2026-12-23T05:31:26.802Z to 2026-12-23T05:31:27.148Z, HTTP 200, SHA-256 2c1ff1a0e6e3741b16747772418d806ee6d905b933025b76f7ac05979567e2c5
+Page 5: 2026-12-23T05:31:27.162Z to 2026-12-23T05:31:27.517Z, HTTP 200, SHA-256 82ffa10cefb9632c9eff6970c0128b40ec39928ebc0f4d2ad6f281d7a62b44bf
+Page 6: 2026-12-23T05:31:27.523Z to 2026-12-23T05:31:27.945Z, HTTP 200, SHA-256 13f886aed7d43662f0b34025a259aa6a2bc6c401713824c8198ff8f31af442f6
+Page 7: 2026-12-23T05:31:27.949Z to 2026-12-23T05:31:28.379Z, HTTP 200, SHA-256 dbfc24b2ff8e2b37e7731e889ecaa7a916db3eb0d6e6ed20c7ba923d8d6a8fcc
+Private snapshot SHA-256 (uncompressed): ddc0b788a3de36c5f9cc6746b2466a5696939a8b39fe353fd5c313ea72a5039f
