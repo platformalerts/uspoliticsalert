@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 070108227_UNFOLLOW_senwhitehouse_steveahlquist_d6c0ca6079e9.txt
+Original SHA-256: 8de95830cec8d34eb7ae90fa555fbc42d7041ec601cd831b5c08617505d1add2
+Change: UNFOLLOW @senwhitehouse (ID 242555999) -> @steveahlquist (ID 18883155)
+Original observation (UTC): 2026-12-23T07:01:08.227Z
+Verified at (UTC): 2026-12-23T07:31:14.648Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-23T07:01:18.706Z
+Profile response SHA-256: 33778b212aabb4c98b56682f856c54a7720addd23f30a10be931f5be6c9d1579
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1980
+GET https://api.twitter.com/2/users/242555999/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-23T07:31:13.858Z to 2026-12-23T07:31:14.227Z, HTTP 200, SHA-256 0af58cbc975975240d147079e7da4a299e5659bb491a174a4e164c787cb04b56
+Page 2: 2026-12-23T07:31:14.229Z to 2026-12-23T07:31:14.648Z, HTTP 200, SHA-256 aab704cf479178119e1807a908a1b27b4ee5e5772c18095f782f212bb9911a20
+Private snapshot SHA-256 (uncompressed): cd06addb9cb4d374e7717f51aa1db1b3a97723fa1c5eee63285df4990f8c4505
