@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 070820579_UNFOLLOW_senatedems_alliekosela_dbe9fb854467
+Change: UNFOLLOW (inferred from account IDs)
+Source: @senatedems (ID 73238146) https://x.com/senatedems
+Target: @alliekosela (ID 32591964) https://x.com/alliekosela
+X account fields (JSON extract): {"id":"32591964","name":"Allie Kosela","username":"alliekosela"}
+Observed at (UTC): 2026-12-23T07:08:20.579Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1987
+GET https://api.twitter.com/2/users/73238146/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-22T01:34:06.295Z to 2026-12-22T01:34:06.719Z, HTTP 200, SHA-256 d17135c8a063ca9d4be4c36102002d3259efa54667d51202e7d76c4fa7003d35
+Page 2: 2026-12-22T01:34:06.723Z to 2026-12-22T01:34:07.117Z, HTTP 200, SHA-256 5ecc978da4b3cb409ae832b059e4e1903fa052298d20e3168d4c946682f74122
+Private snapshot SHA-256 (uncompressed): 0230c2c021585706787e9eb528ad0e40914c71b3409dbf98921ce697acbd3d42
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1985
+GET https://api.twitter.com/2/users/73238146/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-23T07:08:19.663Z to 2026-12-23T07:08:20.078Z, HTTP 200, SHA-256 d17135c8a063ca9d4be4c36102002d3259efa54667d51202e7d76c4fa7003d35
+Page 2: 2026-12-23T07:08:20.080Z to 2026-12-23T07:08:20.579Z, HTTP 200, SHA-256 0bb7218816cf8b392e276dc274f4542581bc4238ae0619c4b9bd2693f52e82ae
+Private snapshot SHA-256 (uncompressed): dd2a94eef7cd1140f7c60ecd7c865e5b262d08966c75dfe9084e7a0cfcf6b8c3
