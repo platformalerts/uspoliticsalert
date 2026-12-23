@@ -1,0 +1,30 @@
+Platform Alerts | X following list observation
+Evidence ID: 221117120_UNFOLLOW_adl_RepStefanik_c770b709e404
+Change: UNFOLLOW (inferred from account IDs)
+Source: @adl (ID 19670226) https://x.com/adl
+Target: @RepStefanik (ID 2962813893) https://x.com/RepStefanik
+X account fields (JSON extract): {"id":"2962813893","name":"Rep. Elise Stefanik","username":"RepStefanik"}
+Observed at (UTC): 2026-12-23T22:11:17.120Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 3821
+GET https://api.twitter.com/2/users/19670226/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-23T17:40:12.410Z to 2026-12-23T17:40:12.854Z, HTTP 200, SHA-256 ac38807d8986b5fd5354769386c1fe1d4f0a9476e08bbbe68300f6a4623e2cc9
+Page 2: 2026-12-23T17:40:12.857Z to 2026-12-23T17:40:13.258Z, HTTP 200, SHA-256 e1034426d4969b532ec42bb6e15485dc29cc8d1a7defeff4ddbf87b2d08ed97a
+Page 3: 2026-12-23T17:40:13.262Z to 2026-12-23T17:40:13.618Z, HTTP 200, SHA-256 73ebb9dfa2045d149be136800924522dce983f04012ac26843d2c15adc79db29
+Page 4: 2026-12-23T17:40:13.620Z to 2026-12-23T17:40:13.973Z, HTTP 200, SHA-256 97baf10207907d94ada3101ad889d3398dcaacfdfa426feea1bedb358a95562d
+Private snapshot SHA-256 (uncompressed): 1f776168546f80bd85e9530555dfce263b9bbccd3e02e645ae50c764d9b45b28
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 3820
+GET https://api.twitter.com/2/users/19670226/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-23T22:11:15.493Z to 2026-12-23T22:11:15.867Z, HTTP 200, SHA-256 525961d6302e4ce21771dce3552443eca4575992b257ca737019ef9b92f534e5
+Page 2: 2026-12-23T22:11:15.871Z to 2026-12-23T22:11:16.222Z, HTTP 200, SHA-256 cfb312eeabdaf420e9db08d3b74ca655253085a46ce0cea436c48dd773b39a09
+Page 3: 2026-12-23T22:11:16.226Z to 2026-12-23T22:11:16.682Z, HTTP 200, SHA-256 b6e07f12e2c87c0b9fa9f203a716e48185212d637d1ba3042dbfaf138d873a86
+Page 4: 2026-12-23T22:11:16.690Z to 2026-12-23T22:11:17.120Z, HTTP 200, SHA-256 49f1a6f63b84656fdeff7915280a346e8f2ac289aae93a1a3cbe91bee6b1abe6
+Private snapshot SHA-256 (uncompressed): 5f693682296a88c99c249dac01311d3c414670ef7432a6e22ee75322d905abbe
