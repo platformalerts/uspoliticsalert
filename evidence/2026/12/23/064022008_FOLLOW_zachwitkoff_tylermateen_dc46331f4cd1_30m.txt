@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 064022008_FOLLOW_zachwitkoff_tylermateen_dc46331f4cd1.txt
+Original SHA-256: 41dc51a0756eb5923f9675d1615c4dfd21caddc29a558416740974f02c74aea5
+Change: FOLLOW @zachwitkoff (ID 1521842620410089472) -> @tylermateen (ID 1120219944)
+Original observation (UTC): 2026-12-23T06:40:22.008Z
+Verified at (UTC): 2026-12-23T07:10:25.170Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-23T06:40:34.794Z
+Profile response SHA-256: 8f0da3a36d68c2d0a8ec57509a069ca2adc51dff416f28c4300b11170cb00f40
+Latest visible post (UTC): 2026-12-21T20:06:54Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 478
+GET https://api.twitter.com/2/users/1521842620410089472/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-23T07:10:24.849Z to 2026-12-23T07:10:25.170Z, HTTP 200, SHA-256 8b17d0dcc1fe40d5d78b5fc3405897b844fe5bfe5ca1f9613903275f3ed52309
+Private snapshot SHA-256 (uncompressed): 4641415ece2d8b059209c15e89e2f430fd1d934bdb81c6353f727d6e666de5b2
