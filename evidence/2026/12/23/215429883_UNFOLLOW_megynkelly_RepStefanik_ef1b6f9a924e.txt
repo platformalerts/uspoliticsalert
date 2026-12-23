@@ -1,0 +1,32 @@
+Platform Alerts | X following list observation
+Evidence ID: 215429883_UNFOLLOW_megynkelly_RepStefanik_ef1b6f9a924e
+Change: UNFOLLOW (inferred from account IDs)
+Source: @megynkelly (ID 110445334) https://x.com/megynkelly
+Target: @RepStefanik (ID 2962813893) https://x.com/RepStefanik
+X account fields (JSON extract): {"id":"2962813893","name":"Rep. Elise Stefanik","username":"RepStefanik"}
+Observed at (UTC): 2026-12-23T21:54:29.883Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 4317
+GET https://api.twitter.com/2/users/110445334/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-23T12:55:05.011Z to 2026-12-23T12:55:05.607Z, HTTP 200, SHA-256 ab7e3329e21e581ed51cf10777483d89591a79de8ddb42f8351144604a2a1053
+Page 2: 2026-12-23T12:55:05.609Z to 2026-12-23T12:55:06.072Z, HTTP 200, SHA-256 95286af8948c1903274e1176e07375273db97ea0b48e422762c685636bed5171
+Page 3: 2026-12-23T12:55:06.076Z to 2026-12-23T12:55:06.489Z, HTTP 200, SHA-256 67d9cbfb028fa147c95472bc3ca53b225beb6ef2c6109378eaccdb868e1e4a06
+Page 4: 2026-12-23T12:55:06.493Z to 2026-12-23T12:55:06.872Z, HTTP 200, SHA-256 c2d0c3158553fe195c646999f26fa3022a465d2226f85834aedc07e511c2a7dc
+Page 5: 2026-12-23T12:55:06.876Z to 2026-12-23T12:55:07.128Z, HTTP 200, SHA-256 71a37161520f68864496ea0890b5d230d81347f9fbf63bdce05104b62416bc93
+Private snapshot SHA-256 (uncompressed): ee8deaf52b78fb3c1f782febc85b72fcf5d7bc04ef6c8442b0d6eaf7237e7a46
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 4316
+GET https://api.twitter.com/2/users/110445334/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-23T21:54:28.032Z to 2026-12-23T21:54:28.410Z, HTTP 200, SHA-256 2ec1ec4cee5ccb11e847610d21482369cbe972717fb135c71c50be8effd03327
+Page 2: 2026-12-23T21:54:28.415Z to 2026-12-23T21:54:28.785Z, HTTP 200, SHA-256 4264ae95f8f942ed562e069300e092dc32ccd19fc832e99d70481a20e1e176f8
+Page 3: 2026-12-23T21:54:28.794Z to 2026-12-23T21:54:29.137Z, HTTP 200, SHA-256 42d8de1ce30757aeacdcd9184eef098626fc32a29afef040cef15d9cac9057f7
+Page 4: 2026-12-23T21:54:29.138Z to 2026-12-23T21:54:29.562Z, HTTP 200, SHA-256 60388272f06c4833242ab9776d74897d99eaf8fd0cf82bc95525a9019f4bb5d9
+Page 5: 2026-12-23T21:54:29.569Z to 2026-12-23T21:54:29.883Z, HTTP 200, SHA-256 a84cc2475bd8b58b98dc5cfb9ff57528111c567fcf19a2d029fd1ff7a9bb346d
+Private snapshot SHA-256 (uncompressed): 78da551994cb56a6ba9ffd089afbff52477e75b753c90ceba0b7c41cbbe5040b
