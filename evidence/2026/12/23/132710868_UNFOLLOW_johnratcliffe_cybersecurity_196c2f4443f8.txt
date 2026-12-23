@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 132710868_UNFOLLOW_johnratcliffe_cybersecurity_196c2f4443f8
+Change: UNFOLLOW (inferred from account IDs)
+Source: @johnratcliffe (ID 2847221717) https://x.com/johnratcliffe
+Target: @cybersecurity (ID 3174046251) https://x.com/cybersecurity
+X account fields (JSON extract): {"id":"3174046251","name":"@cybersecurity","username":"cybersecurity"}
+Observed at (UTC): 2026-12-23T13:27:10.868Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 935
+GET https://api.twitter.com/2/users/2847221717/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-22T09:33:21.427Z to 2026-12-22T09:33:21.835Z, HTTP 200, SHA-256 1353170b51681f1dea9d0a3da9373bcfc75df87e698a2bdd20e9efa4fa2efaa2
+Private snapshot SHA-256 (uncompressed): ebd4a7bb0669d4e5aa98fdb261b403eb48446fe9b681d909d0128e0bf8764bb9
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 934
+GET https://api.twitter.com/2/users/2847221717/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-23T13:27:10.461Z to 2026-12-23T13:27:10.868Z, HTTP 200, SHA-256 7884ae0c315c5ffda39f2e02bb6e792fe15bf64ccfe61ee17663ebeb59b1ecc8
+Private snapshot SHA-256 (uncompressed): f0575b2bfcb0c38caaf887f064da85c55557b5d6750e599866f784c4ad040339
