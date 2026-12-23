@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 153306997_FOLLOW_jaredkushner_RSA_Observer_87c9fc456d9f.txt
+Original SHA-256: 0b737d3ab75abf4abc75543f79fbd517f4c00a9e3dc3029d004d983db163e530
+Change: FOLLOW @jaredkushner (ID 29547260) -> @RSA_Observer (ID 347311010)
+Original observation (UTC): 2026-12-23T15:33:06.997Z
+Verified at (UTC): 2026-12-23T16:03:14.373Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-23T15:33:16.820Z
+Profile response SHA-256: 48d9cc06e292fb14abbccb240fb477e15b1596ead7fcddc5482c5d2499abda61
+Latest visible post (UTC): 2026-12-23T15:12:51Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 3286
+GET https://api.twitter.com/2/users/29547260/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-23T16:03:12.873Z to 2026-12-23T16:03:13.250Z, HTTP 200, SHA-256 45bc32f9297c37874bb412f352de43b0827e0a0cfd7ff664623a7afd17a7c3f2
+Page 2: 2026-12-23T16:03:13.252Z to 2026-12-23T16:03:13.692Z, HTTP 200, SHA-256 2dde0bd508c56bbe2fbed956035a5b5dbc752b0dba394fd3956d9630684c6333
+Page 3: 2026-12-23T16:03:13.698Z to 2026-12-23T16:03:14.093Z, HTTP 200, SHA-256 2bc9366199b08dba0cb22aef96dc9d526c22c93145c29c95a50c9d98e7967cfa
+Page 4: 2026-12-23T16:03:14.096Z to 2026-12-23T16:03:14.373Z, HTTP 200, SHA-256 8c545d2ed0431fcbe4c909018786fecc7c1ad1dcf53b226e6a21013f59975ed4
+Private snapshot SHA-256 (uncompressed): be71c402c07da48bd36fcce7ff098ef05b8baffc86fa376e59a6c246461bd50a
