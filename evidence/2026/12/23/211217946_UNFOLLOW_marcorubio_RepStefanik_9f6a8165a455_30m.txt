@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 211217946_UNFOLLOW_marcorubio_RepStefanik_9f6a8165a455.txt
+Original SHA-256: 05d46464ea51d04b1cf8d2eedbc081341fd658b55adc17a74e4c172a7397d355
+Change: UNFOLLOW @marcorubio (ID 15745368) -> @RepStefanik (ID 2962813893)
+Original observation (UTC): 2026-12-23T21:12:17.946Z
+Verified at (UTC): 2026-12-23T21:42:19.937Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-23T21:12:27.149Z
+Profile response SHA-256: 9880b6eaf8eb2f5b20dbdc5a2a35de2177d0978f88f383fb68fbfb0e4cb12ec7
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2599
+GET https://api.twitter.com/2/users/15745368/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-23T21:42:18.860Z to 2026-12-23T21:42:19.229Z, HTTP 200, SHA-256 1d8170df063c070b93ef4d021bebccc1ee2b4556f2a7645f45470ce85010709b
+Page 2: 2026-12-23T21:42:19.233Z to 2026-12-23T21:42:19.646Z, HTTP 200, SHA-256 5105bc81defda724309ed9c06f4160e9c353d854a38243f451a10871b03d6b92
+Page 3: 2026-12-23T21:42:19.650Z to 2026-12-23T21:42:19.937Z, HTTP 200, SHA-256 0d45f2fd72bb9b54860cbcdc12e92910cedc689092b774104a83822771dba426
+Private snapshot SHA-256 (uncompressed): 51fd0638b81a2ca4ecd5b7447b9415d2b9143e19e4bba8f05ce152c2597695e7
