@@ -1,0 +1,25 @@
+Platform Alerts | X following list observation
+Evidence ID: 222009272_FOLLOW_donaldjtrumpjr_RepOgles_53292ad971d9
+Change: FOLLOW (inferred from usernames only, provisional)
+Source: @donaldjtrumpjr (ID 39344374) https://x.com/donaldjtrumpjr
+Target: @RepOgles (ID 1603110823014141952) https://x.com/RepOgles
+X account fields (JSON extract): {"id":"1603110823014141952","name":"Rep. Andy Ogles","username":"RepOgles"}
+Observed at (UTC): 2026-12-23T22:20:09.272Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2353
+Legacy username list only. File modification time (UTC): 2026-12-15T11:51:27Z
+Original response and exact check time unavailable.
+Private snapshot SHA-256 (uncompressed): bd75c09b679e0fd9ee77adba1d46ab48313d5d77875b842ee33554be610380bd
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2353
+GET https://api.twitter.com/2/users/39344374/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-23T22:20:08.095Z to 2026-12-23T22:20:08.510Z, HTTP 200, SHA-256 6ecfbba0885690e69b6444c4e0c9108e69e2500854f922ec1ac18905759e43cf
+Page 2: 2026-12-23T22:20:08.518Z to 2026-12-23T22:20:08.992Z, HTTP 200, SHA-256 9e9a37b1fff52b916b7ef16342e5eeea877ebd50a88c7038c1b61c5fa92877a6
+Page 3: 2026-12-23T22:20:08.996Z to 2026-12-23T22:20:09.272Z, HTTP 200, SHA-256 50d4ed19a822f3e5296d3a26d8608e81c7810aed911aad2cb3e8086b9948aa3f
+Private snapshot SHA-256 (uncompressed): 4777f8da2ec20af59e9bb2588aceff5ce137b63f2c29597e74ddcce45243fd4f
