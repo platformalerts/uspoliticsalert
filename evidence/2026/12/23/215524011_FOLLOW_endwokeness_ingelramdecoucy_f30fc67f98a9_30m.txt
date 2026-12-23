@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 215524011_FOLLOW_endwokeness_ingelramdecoucy_f30fc67f98a9.txt
+Original SHA-256: 696cd7cbac35eb2f7ddf526cb192061f5e0e0b12f55acff11bc39ac374e9b1f0
+Change: FOLLOW @endwokeness (ID 1552795969959636992) -> @ingelramdecoucy (ID 1298662249654095873)
+Original observation (UTC): 2026-12-23T21:55:24.011Z
+Verified at (UTC): 2026-12-23T22:25:33.501Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-23T21:55:25.043Z
+Profile response SHA-256: e4f42e9b904ba4c81998581a9e5baec8b9f10f69a6983ff1db9e1c30135fe9ea
+Latest visible post (UTC): 2026-12-23T21:14:30Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1445
+GET https://api.twitter.com/2/users/1552795969959636992/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-23T22:25:32.848Z to 2026-12-23T22:25:33.231Z, HTTP 200, SHA-256 af6169e526d98e6d541be81240ded5436e81e518c45308da9a78eb1c735f0651
+Page 2: 2026-12-23T22:25:33.234Z to 2026-12-23T22:25:33.501Z, HTTP 200, SHA-256 facfc9b843427494c5c3d013aa8e21644db36b75ec4578ead8251c8d1adfcb62
+Private snapshot SHA-256 (uncompressed): d4171446468d8db30bedb655534f3f6b86f469d2041af60098e38508647ad615
