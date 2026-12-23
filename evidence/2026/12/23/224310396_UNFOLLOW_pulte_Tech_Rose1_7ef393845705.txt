@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 224310396_UNFOLLOW_pulte_Tech_Rose1_7ef393845705
+Change: UNFOLLOW (inferred from account IDs)
+Source: @pulte (ID 25029495) https://x.com/pulte
+Target: @Tech_Rose1 (ID 1939177376170319872) https://x.com/Tech_Rose1
+X account fields (JSON extract): {"id":"1939177376170319872","name":"Jack","username":"Tech_Rose1"}
+Observed at (UTC): 2026-12-23T22:43:10.396Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1379
+GET https://api.twitter.com/2/users/25029495/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-23T01:56:07.500Z to 2026-12-23T01:56:07.839Z, HTTP 200, SHA-256 61380671cff6dc60dfc33b454fe3de49787ed6fec44c682703301329cf77ee91
+Page 2: 2026-12-23T01:56:07.841Z to 2026-12-23T01:56:08.112Z, HTTP 200, SHA-256 d65a78d2bef807c074ec195e0e6d2dd0d6504b6e2a51400775b4a00690e254df
+Private snapshot SHA-256 (uncompressed): 45c856fb9092778180b6e4035bdb9928771ebf321b44ac98bcf867e53b5c5b7d
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1378
+GET https://api.twitter.com/2/users/25029495/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-23T22:43:09.749Z to 2026-12-23T22:43:10.125Z, HTTP 200, SHA-256 152b18f1d2cb2b58468ade5d1655a1b8796917861d9225edb83cf2b14804630e
+Page 2: 2026-12-23T22:43:10.128Z to 2026-12-23T22:43:10.396Z, HTTP 200, SHA-256 9a24d7155a1a9db31a399de1e709a0d833111c9374fe52319f69a4565ae7d45b
+Private snapshot SHA-256 (uncompressed): be9fa24aeae333c72d5efa43356d86c4d526426424c5e89a0b877e42a6e763e2
