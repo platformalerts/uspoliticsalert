@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 071612587_FOLLOW_ourrevolution_allenanalysis_d202cd45aa39.txt
+Original SHA-256: c0f9742585c674a03340759dbde5520c20935c09c6a19081ce0d996927e41402
+Change: FOLLOW @ourrevolution (ID 753623149929869312) -> @allenanalysis (ID 2898790691)
+Original observation (UTC): 2026-12-23T07:16:12.587Z
+Verified at (UTC): 2026-12-23T07:46:20.915Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-23T07:16:20.093Z
+Profile response SHA-256: 2ba17c129d74bd12b1b0739ceceb91485bebded1be57d18f971ea49c75b19aca
+Latest visible post (UTC): 2026-12-23T04:10:21Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2766
+GET https://api.twitter.com/2/users/753623149929869312/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-23T07:46:19.607Z to 2026-12-23T07:46:19.989Z, HTTP 200, SHA-256 2ed71e6c29602fc0727b30279797084f2161d981226d69325852bc9f06bc4e2b
+Page 2: 2026-12-23T07:46:19.992Z to 2026-12-23T07:46:20.549Z, HTTP 200, SHA-256 80982b5b28657707c435edd11a3dc116a60d0c2420c309ac616ad11f4d4a091a
+Page 3: 2026-12-23T07:46:20.552Z to 2026-12-23T07:46:20.915Z, HTTP 200, SHA-256 393cdf1593ca50562048d8a7367505969d368cd6ceafa108482b92e75684f3ee
+Private snapshot SHA-256 (uncompressed): 7d01edb467a1dcc9f995acbccfba060f5d2e59cd193f5417019d65b2cbeafe77
