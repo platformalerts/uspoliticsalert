@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 033247834_FOLLOW_endwokeness_dark_garbaggio_701224f9bf00.txt
+Original SHA-256: 730d277473dfee40627aeecb772926a6ac57daa7470e9cd96615fd92890fea2d
+Change: FOLLOW @endwokeness (ID 1552795969959636992) -> @dark_garbaggio (ID 1343678911369117697)
+Original observation (UTC): 2026-12-23T03:32:47.834Z
+Verified at (UTC): 2026-12-23T04:02:57.767Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-23T03:32:51.124Z
+Profile response SHA-256: 2e624c2079b8c265f9ef9e322fafff39b137a63cf63809f1feb3cff489c2ee91
+Latest visible post (UTC): 2026-12-23T02:53:55Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1443
+GET https://api.twitter.com/2/users/1552795969959636992/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-23T04:02:56.989Z to 2026-12-23T04:02:57.431Z, HTTP 200, SHA-256 fe410d10a7f30ee615d11d1db1709b9f4d692518f65788d2e7440ba0ebfde8b8
+Page 2: 2026-12-23T04:02:57.433Z to 2026-12-23T04:02:57.767Z, HTTP 200, SHA-256 e826a04439bcc1a7ffe390bcb66538d002343eb0f438eaf370bc189990ba4e74
+Private snapshot SHA-256 (uncompressed): 58e6292b5b08dd1fd3d077452cf9ff2e4e98245b23606a317b6163beb04f42e4
