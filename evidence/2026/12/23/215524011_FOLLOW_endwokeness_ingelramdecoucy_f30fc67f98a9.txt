@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 215524011_FOLLOW_endwokeness_ingelramdecoucy_f30fc67f98a9
+Change: FOLLOW (inferred from account IDs)
+Source: @endwokeness (ID 1552795969959636992) https://x.com/endwokeness
+Target: @ingelramdecoucy (ID 1298662249654095873) https://x.com/ingelramdecoucy
+X account fields (JSON extract): {"id":"1298662249654095873","name":"Enguerrand VII de Coucy","username":"ingelramdecoucy"}
+Observed at (UTC): 2026-12-23T21:55:24.011Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1444
+GET https://api.twitter.com/2/users/1552795969959636992/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-23T17:33:10.140Z to 2026-12-23T17:33:10.546Z, HTTP 200, SHA-256 002c5b6852889977e2aa4264ba254dbafb8ae28ead63a80871a76341847c278c
+Page 2: 2026-12-23T17:33:10.553Z to 2026-12-23T17:33:10.851Z, HTTP 200, SHA-256 e4232c3c18488933667612847451f93a744546cc550599fc2aad173f72a5e878
+Private snapshot SHA-256 (uncompressed): ff0575d4370bc73dd3a537c585cee8425521220b493c612a6237e7c31e3678b8
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1445
+GET https://api.twitter.com/2/users/1552795969959636992/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-23T21:55:23.267Z to 2026-12-23T21:55:23.710Z, HTTP 200, SHA-256 af6169e526d98e6d541be81240ded5436e81e518c45308da9a78eb1c735f0651
+Page 2: 2026-12-23T21:55:23.712Z to 2026-12-23T21:55:24.011Z, HTTP 200, SHA-256 facfc9b843427494c5c3d013aa8e21644db36b75ec4578ead8251c8d1adfcb62
+Private snapshot SHA-256 (uncompressed): 391e238daf4f014def9020656faf38ab2ec1430a2125c11d28292e7f1caf787f
