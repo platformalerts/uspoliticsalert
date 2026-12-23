@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 231020657_UNFOLLOW_aipac_RepStefanik_c60cac13a974
+Change: UNFOLLOW (inferred from account IDs)
+Source: @aipac (ID 15987296) https://x.com/aipac
+Target: @RepStefanik (ID 2962813893) https://x.com/RepStefanik
+X account fields (JSON extract): {"id":"2962813893","name":"Rep. Elise Stefanik","username":"RepStefanik"}
+Observed at (UTC): 2026-12-23T23:10:20.657Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2861
+GET https://api.twitter.com/2/users/15987296/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-23T17:49:12.173Z to 2026-12-23T17:49:12.579Z, HTTP 200, SHA-256 e472b35ba2ffc82423600359002af5680ac8f030413a02a44eda789579f3d49a
+Page 2: 2026-12-23T17:49:12.584Z to 2026-12-23T17:49:12.966Z, HTTP 200, SHA-256 99b3c6cbc7b7874a5b9313f5572d348c4e272b7624b196986348382c2a5788d1
+Page 3: 2026-12-23T17:49:12.973Z to 2026-12-23T17:49:13.399Z, HTTP 200, SHA-256 30d334f2f49a783433afc0126b208dac8e0fbef7b01cf15f788dcb646d6d4917
+Private snapshot SHA-256 (uncompressed): 035a721d55af42efa157372bf5445acb66e97ed00d4ec60c40cf677bebb13519
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2860
+GET https://api.twitter.com/2/users/15987296/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-23T23:10:19.364Z to 2026-12-23T23:10:19.736Z, HTTP 200, SHA-256 e472b35ba2ffc82423600359002af5680ac8f030413a02a44eda789579f3d49a
+Page 2: 2026-12-23T23:10:19.741Z to 2026-12-23T23:10:20.273Z, HTTP 200, SHA-256 1e187c7dbb87c8b2eeb4bc0af0bb4390b192c141097b845e4f7b1474b5dfdc8e
+Page 3: 2026-12-23T23:10:20.280Z to 2026-12-23T23:10:20.657Z, HTTP 200, SHA-256 b88dc1f17f5d1a3c870073e8ab586c86ecdc43efa931cbdcc8b9516305eee099
+Private snapshot SHA-256 (uncompressed): a8ee120cc5c0fe5e2b1d442e4cd427bc0cfeb425a0885a35f7599e2351cc47d8
