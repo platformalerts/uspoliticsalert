@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 201309743_UNFOLLOW_fcc_RepStefanik_f0296c939352
+Change: UNFOLLOW (inferred from account IDs)
+Source: @fcc (ID 66369206) https://x.com/fcc
+Target: @RepStefanik (ID 2962813893) https://x.com/RepStefanik
+X account fields (JSON extract): {"id":"2962813893","name":"Rep. Elise Stefanik","username":"RepStefanik"}
+Observed at (UTC): 2026-12-23T20:13:09.743Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 301
+GET https://api.twitter.com/2/users/66369206/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-23T12:09:08.887Z to 2026-12-23T12:09:09.157Z, HTTP 200, SHA-256 7b9118f50ffa9a67708de32f60991a5e1295e3ed86f2036ee3f8f4641a3cc97a
+Private snapshot SHA-256 (uncompressed): 4f80afed237649e056ba127e21d8ee96eeb2ee568434b55446eb684125253e08
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 300
+GET https://api.twitter.com/2/users/66369206/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-23T20:13:09.488Z to 2026-12-23T20:13:09.743Z, HTTP 200, SHA-256 52ef9d2cb91e3e7c619810c330933439a65dc6552c29f33cd0f4d632c1a1b4df
+Private snapshot SHA-256 (uncompressed): 8310e91112bd522505b37e2d858a6ec56cd52789a759fcdb32a4f7f76c44491f
