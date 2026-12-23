@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 191511968_UNFOLLOW_jamesblairusa_ZoDaJew_e5b6fdc20a9a.txt
+Original SHA-256: f68ba06600fb49f762abbeb2e4c2f85c6e13dfae89f42ffcb0059e0280f8592c
+Change: UNFOLLOW @jamesblairusa (ID 1061762696) -> @ZoDaJew (ID 1892975288776359936)
+Original observation (UTC): 2026-12-23T19:15:11.968Z
+Verified at (UTC): 2026-12-23T19:45:20.899Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: suspended
+Checked at (UTC): 2026-12-23T19:15:18.428Z
+Profile response SHA-256: 09c719b43848d20de9c0d09aa6b07181bbcc65a2aece64a0ceced73af95dfd61
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2085
+GET https://api.twitter.com/2/users/1061762696/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-23T19:45:19.849Z to 2026-12-23T19:45:20.212Z, HTTP 200, SHA-256 80c68cfa1b7606119c3d012e3ecbda0e6774e4f996cd81432e07653cda552e03
+Page 2: 2026-12-23T19:45:20.216Z to 2026-12-23T19:45:20.632Z, HTTP 200, SHA-256 c3714a77fcd010ce4b177974582d64fc1e0af32de168309fe985944b5eac6f46
+Page 3: 2026-12-23T19:45:20.641Z to 2026-12-23T19:45:20.899Z, HTTP 200, SHA-256 d6919939fdb69f87887c3f33c3d54860097df0db02f5148caa041e2277f933d0
+Private snapshot SHA-256 (uncompressed): 36ab6c817725053f761ffb18996b81cb50efa463fd7e82dd2fac0c2a1692b326
