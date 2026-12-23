@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 204924223_UNFOLLOW_katiezacharia_RepStefanik_f7fe1f09e093
+Change: UNFOLLOW (inferred from account IDs)
+Source: @katiezacharia (ID 1589725007189458947) https://x.com/katiezacharia
+Target: @RepStefanik (ID 2962813893) https://x.com/RepStefanik
+X account fields (JSON extract): {"id":"2962813893","name":"Rep. Elise Stefanik","username":"RepStefanik"}
+Observed at (UTC): 2026-12-23T20:49:24.223Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2640
+GET https://api.twitter.com/2/users/1589725007189458947/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-23T17:41:07.160Z to 2026-12-23T17:41:07.582Z, HTTP 200, SHA-256 ff00c3786ae5dc1e368fb25575f76db8ce5b30627a3cb65cf1c993b4cb197d78
+Page 2: 2026-12-23T17:41:07.583Z to 2026-12-23T17:41:08.013Z, HTTP 200, SHA-256 2201ec18b76613a5f5e5694d450902e38343bd93f7bd8959c0cf334fa32af0ee
+Page 3: 2026-12-23T17:41:08.016Z to 2026-12-23T17:41:08.316Z, HTTP 200, SHA-256 7f03e0a6bf0641bbb7e60c3782ece69cc392023c3c314c1b00074810347e4e6b
+Private snapshot SHA-256 (uncompressed): 70869b6cc677bc43ca5333bbcc165191b2b5c2b9735a0c4697f11c5a7bd72bfd
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2639
+GET https://api.twitter.com/2/users/1589725007189458947/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-23T20:49:23.160Z to 2026-12-23T20:49:23.511Z, HTTP 200, SHA-256 ff00c3786ae5dc1e368fb25575f76db8ce5b30627a3cb65cf1c993b4cb197d78
+Page 2: 2026-12-23T20:49:23.513Z to 2026-12-23T20:49:23.893Z, HTTP 200, SHA-256 f9f21a5535bbe8ce1650b80a565e906147d2c844f7dbef255c7e71eb0f4c578a
+Page 3: 2026-12-23T20:49:23.897Z to 2026-12-23T20:49:24.223Z, HTTP 200, SHA-256 189be6551330efc3f7acbb7cc70e626f9c043ff7191ff25788ec64cd680a5027
+Private snapshot SHA-256 (uncompressed): d9428273be1057b45da3a6c8db67027078827d1d78b6ebb2e5dc3b68d70d12fd
