@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 134310117_UNFOLLOW_jordanbpeterson_AncientCWS_38e742c0ce53
+Change: UNFOLLOW (inferred from account IDs)
+Source: @jordanbpeterson (ID 95092020) https://x.com/jordanbpeterson
+Target: @AncientCWS (ID 254705372) https://x.com/AncientCWS
+X account fields (JSON extract): {"id":"254705372","name":"Cory See","username":"AncientCWS"}
+Observed at (UTC): 2026-12-23T13:43:10.117Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1645
+GET https://api.twitter.com/2/users/95092020/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-21T18:54:10.241Z to 2026-12-21T18:54:10.780Z, HTTP 200, SHA-256 961294ea413eac3333e16bbde118489a093c81536012cbe35878f7baa3f4f4be
+Page 2: 2026-12-21T18:54:10.782Z to 2026-12-21T18:54:11.076Z, HTTP 200, SHA-256 4e68c96f3f6bad85be803839ea67b91079623519301067aca926d9a48bc943ca
+Private snapshot SHA-256 (uncompressed): 49415f2540dc252b736d436696bbd5e75715d841334e4ad94bb17d7be1e9aaff
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1644
+GET https://api.twitter.com/2/users/95092020/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-23T13:43:09.393Z to 2026-12-23T13:43:09.755Z, HTTP 200, SHA-256 604ca5574ecdb0ffa8048a8bd6b867040ddd3288bf54ba167a6f8ac59e4741db
+Page 2: 2026-12-23T13:43:09.760Z to 2026-12-23T13:43:10.117Z, HTTP 200, SHA-256 0726fa66b2b94dfc21b1bca4f4625c02b26921da0801c5d7bb8c9886160df89b
+Private snapshot SHA-256 (uncompressed): 94c0d66ec5ffecf43cfd80824dee032e62269533194c39423ecb89b0a1a417dd
