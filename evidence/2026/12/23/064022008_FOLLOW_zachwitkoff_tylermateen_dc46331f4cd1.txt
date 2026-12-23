@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 064022008_FOLLOW_zachwitkoff_tylermateen_dc46331f4cd1
+Change: FOLLOW (inferred from account IDs)
+Source: @zachwitkoff (ID 1521842620410089472) https://x.com/zachwitkoff
+Target: @tylermateen (ID 1120219944) https://x.com/tylermateen
+X account fields (JSON extract): {"id":"1120219944","name":"Tyler Mateen","username":"tylermateen"}
+Observed at (UTC): 2026-12-23T06:40:22.008Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 477
+GET https://api.twitter.com/2/users/1521842620410089472/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-22T03:05:13.886Z to 2026-12-22T03:05:14.209Z, HTTP 200, SHA-256 b69b13037a33cce4655258fa388074a59850d8be655296da4c2b7518a02f7c7a
+Private snapshot SHA-256 (uncompressed): 09bb0d13434eb506e64a018fcadb3663909a10467a29b69ff54f1ec6d8df3718
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 478
+GET https://api.twitter.com/2/users/1521842620410089472/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-23T06:40:21.671Z to 2026-12-23T06:40:22.008Z, HTTP 200, SHA-256 8b17d0dcc1fe40d5d78b5fc3405897b844fe5bfe5ca1f9613903275f3ed52309
+Private snapshot SHA-256 (uncompressed): b6255563886ade7e05dcdb964d45361248b0d3bbd3fcccc74fe150b25cfe4128
