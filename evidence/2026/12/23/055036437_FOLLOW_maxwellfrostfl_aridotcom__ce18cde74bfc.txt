@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 055036437_FOLLOW_maxwellfrostfl_aridotcom__ce18cde74bfc
+Change: FOLLOW (inferred from account IDs)
+Source: @maxwellfrostfl (ID 67309671) https://x.com/maxwellfrostfl
+Target: @aridotcom_ (ID 179167045) https://x.com/aridotcom_
+X account fields (JSON extract): {"id":"179167045","name":"ari.","username":"aridotcom_"}
+Observed at (UTC): 2026-12-23T05:50:36.437Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2981
+GET https://api.twitter.com/2/users/67309671/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-22T22:19:21.439Z to 2026-12-22T22:19:21.785Z, HTTP 200, SHA-256 922b47c5561385eabc08e109c14273d08c647649452766839b8bb794dcca755c
+Page 2: 2026-12-22T22:19:21.789Z to 2026-12-22T22:19:22.180Z, HTTP 200, SHA-256 f5eff8e3e294aa94d1fcfa8118ec81ab62517b6b2c0b84f2a15dd81699195144
+Page 3: 2026-12-22T22:19:22.184Z to 2026-12-22T22:19:22.915Z, HTTP 200, SHA-256 cee9b71c673476d2d888a183c9217990520cc7e9defac572a03b7b973be61a09
+Private snapshot SHA-256 (uncompressed): b852786bf39829dd72c336f7cd7169fd872b2558b4b3d91937965d5cc27155b7
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2982
+GET https://api.twitter.com/2/users/67309671/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-23T05:50:35.203Z to 2026-12-23T05:50:35.617Z, HTTP 200, SHA-256 bf66e17583b6439371d00ad90a6a37779b2f09f474f4832e4da3c37fc61edf44
+Page 2: 2026-12-23T05:50:35.620Z to 2026-12-23T05:50:36.043Z, HTTP 200, SHA-256 f5eff8e3e294aa94d1fcfa8118ec81ab62517b6b2c0b84f2a15dd81699195144
+Page 3: 2026-12-23T05:50:36.049Z to 2026-12-23T05:50:36.437Z, HTTP 200, SHA-256 8dd6082d54c28ee8b6a67cac3b8429fb8fc68be879b05778615889cd1b9c779b
+Private snapshot SHA-256 (uncompressed): 48019cd91219c7d90aba1ca19d655022c6a6af9126fa8e136ef5dfe4bc123812
