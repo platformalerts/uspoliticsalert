@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 185625530_UNFOLLOW_nrsc_USChamberEPD_5f9deaac368c.txt
+Original SHA-256: 6fbf8aca12d2ae64e6f26121141f51c6452eb099c577e8037b1bedc13ad75499
+Change: UNFOLLOW @nrsc (ID 5693842) -> @USChamberEPD (ID 19366401)
+Original observation (UTC): 2026-12-23T18:56:25.530Z
+Verified at (UTC): 2026-12-23T19:26:29.057Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-23T18:56:33.149Z
+Profile response SHA-256: 88256298a00105ae5f7cc5aa83cdd1276ca0add89595ace9f5a14f702b4e35cb
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2885
+GET https://api.twitter.com/2/users/5693842/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-23T19:26:27.859Z to 2026-12-23T19:26:28.220Z, HTTP 200, SHA-256 f3971155e10c000bee68d4754a3b62466f6784930cc169c156b53fb6e9442d96
+Page 2: 2026-12-23T19:26:28.222Z to 2026-12-23T19:26:28.694Z, HTTP 200, SHA-256 a5f018848110287f72c5174b5d4f3088746a726cba1756721e1cdae9b370f89f
+Page 3: 2026-12-23T19:26:28.697Z to 2026-12-23T19:26:29.057Z, HTTP 200, SHA-256 fc5528abf652b7709bbc0a24e6885ec687a2e385ba7051edfe8c8f3564868554
+Private snapshot SHA-256 (uncompressed): a5b2d31d43a0df39af030c45d6bb7e5d7de9ff1405cafac0151b00dd490be528
