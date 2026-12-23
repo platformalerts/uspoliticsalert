@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 172816070_FOLLOW_natemorris_TheDailyRetard_20b7de56027f
+Change: FOLLOW (inferred from account IDs)
+Source: @natemorris (ID 18659230) https://x.com/natemorris
+Target: @TheDailyRetard (ID 2100086711758028800) https://x.com/TheDailyRetard
+X account fields (JSON extract): {"id":"2100086711758028800","name":"The Daily Retard","username":"TheDailyRetard"}
+Observed at (UTC): 2026-12-23T17:28:16.070Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1133
+GET https://api.twitter.com/2/users/18659230/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-23T13:39:41.040Z to 2026-12-23T13:39:41.527Z, HTTP 200, SHA-256 e97c24c618c54bc4965a8553485911bf51cc374902ba1aeecc9bb5d980a67c1c
+Page 2: 2026-12-23T13:39:41.530Z to 2026-12-23T13:39:41.789Z, HTTP 200, SHA-256 0d774719989b0da8f2bde6fb8fac02bef5a0f5c58f01fb9529950b316d8a5fe1
+Private snapshot SHA-256 (uncompressed): 76769ae61c4582c55bf37e44dd69b7231b94618d667141b2dfe4ee8ffd04e48c
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1135
+GET https://api.twitter.com/2/users/18659230/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-23T17:28:15.421Z to 2026-12-23T17:28:15.813Z, HTTP 200, SHA-256 41c00a490d3b567298a55ce3dc05ae1b9118ef8434f71759abc67d842e27c292
+Page 2: 2026-12-23T17:28:15.815Z to 2026-12-23T17:28:16.070Z, HTTP 200, SHA-256 8e1d15149cd3bd2f0314e192bb06aae8b57b41ea1cd38f683040b4560da3d040
+Private snapshot SHA-256 (uncompressed): abf5f4d4c9cac2603f05ba12065571ce37e8165b64dc59f35017abc36bc78c96
