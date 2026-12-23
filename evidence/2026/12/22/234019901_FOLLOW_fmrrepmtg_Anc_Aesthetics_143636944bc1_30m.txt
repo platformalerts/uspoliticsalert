@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 234019901_FOLLOW_fmrrepmtg_Anc_Aesthetics_143636944bc1.txt
+Original SHA-256: f3717ff27fa9c1cb925216d5c3dab1f5cdb8d79f455ce9c8cee483b1e0d435f3
+Change: FOLLOW @fmrrepmtg (ID 1344356576786866176) -> @Anc_Aesthetics (ID 1498032293671325699)
+Original observation (UTC): 2026-12-22T23:40:19.901Z
+Verified at (UTC): 2026-12-23T00:10:29.599Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-22T23:40:22.069Z
+Profile response SHA-256: cde5685ba494ed28ba083c5616dbf54fb48b6d4be73f72b1cae091b7099e24e4
+Latest visible post (UTC): 2026-12-22T23:07:17Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1022
+GET https://api.twitter.com/2/users/1344356576786866176/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-23T00:10:28.845Z to 2026-12-23T00:10:29.328Z, HTTP 200, SHA-256 f290cd24c2788deaf1a4fedba2445701bf9ca9f1ff3c6b0eb921a7bf3d6060be
+Page 2: 2026-12-23T00:10:29.330Z to 2026-12-23T00:10:29.599Z, HTTP 200, SHA-256 c72cae7e93682c9e2f52ca9124be45bdacc4c2c287edd3f262864f824ebf50b4
+Private snapshot SHA-256 (uncompressed): 6945eaea02790c97aabace8a19b9da42e46eb18c67fe4e9be17469328893653a
