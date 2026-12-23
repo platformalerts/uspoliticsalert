@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 223019714_UNFOLLOW_housesmallbiz_SmallBizNation_2db15bfc393a.txt
+Original SHA-256: b826c20594102147bae5e47c951191fd0ded27c6e987b880f9820be5b11b686b
+Change: UNFOLLOW @housesmallbiz (ID 2978291435) -> @SmallBizNation (ID 2444437591)
+Original observation (UTC): 2026-12-23T22:30:19.714Z
+Verified at (UTC): 2026-12-23T23:00:25.217Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-23T22:30:20.387Z
+Profile response SHA-256: 9a670a7769a88557eb551df1a63c2f41a3f21353e4e0f10716dc39a872cb49b0
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 847
+GET https://api.twitter.com/2/users/2978291435/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-23T23:00:24.863Z to 2026-12-23T23:00:25.217Z, HTTP 200, SHA-256 67d5a5ee7c7e4a53e19567d404626b95766b188d93e7342168c8416fc92a1d53
+Private snapshot SHA-256 (uncompressed): 0fced84672382734f39720f368051d6ead955a1100ee8f9f2103c9cb5789f3e4
