@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 203727231_UNFOLLOW_karolineleavitt_RepStefanik_5a69ca74e6ef.txt
+Original SHA-256: 2b2d425b05484c10d00d61c938bcc067b253215750fd51f6d4821ddaab8ed8cd
+Change: UNFOLLOW @karolineleavitt (ID 844732519966801921) -> @RepStefanik (ID 2962813893)
+Original observation (UTC): 2026-12-23T20:37:27.231Z
+Verified at (UTC): 2026-12-23T21:07:35.269Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-23T20:37:33.573Z
+Profile response SHA-256: 9880b6eaf8eb2f5b20dbdc5a2a35de2177d0978f88f383fb68fbfb0e4cb12ec7
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 3018
+GET https://api.twitter.com/2/users/844732519966801921/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-23T21:07:33.860Z to 2026-12-23T21:07:34.270Z, HTTP 200, SHA-256 faaef6d4893166bfc366e3784339945e0dd229fa50a379a6be7fa1f8dabbf92b
+Page 2: 2026-12-23T21:07:34.273Z to 2026-12-23T21:07:34.643Z, HTTP 200, SHA-256 7c4764e862e4891cd171525769e4f5bdc05dc7e437b3b8bc87525f53356b2f83
+Page 3: 2026-12-23T21:07:34.653Z to 2026-12-23T21:07:35.056Z, HTTP 200, SHA-256 ac9626f09b78ee41d13aba27139655d88f453ed0bc59990d9bf85b3849987920
+Page 4: 2026-12-23T21:07:35.064Z to 2026-12-23T21:07:35.269Z, HTTP 200, SHA-256 d65f83994fdd95b408ce54de6989903e31b9235fbadbd06bcbf59173b6755f82
+Private snapshot SHA-256 (uncompressed): 2645b77341909e536ceba4eb40b34b635bb83d5e1895eb8f3c7c93640ea8642c
