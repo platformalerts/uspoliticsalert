@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 141725257_UNFOLLOW_scaramucci_DeepLeaksHQ_1147dd73a92f.txt
+Original SHA-256: c4469d4de0a0034f0027bd1fbf438c0d6936fb8223f82cfc2b3a87cadd58c701
+Change: UNFOLLOW @scaramucci (ID 24578794) -> @DeepLeaksHQ (ID 2051621646507884544)
+Original observation (UTC): 2026-12-23T14:17:25.257Z
+Verified at (UTC): 2026-12-23T14:47:30.927Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-23T14:17:33.028Z
+Profile response SHA-256: bca52c5c3a2645c7cfb4f50c862a0c8f1071d882432babff063f0f33b80dbd9d
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 4189
+GET https://api.twitter.com/2/users/24578794/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-23T14:47:28.847Z to 2026-12-23T14:47:29.322Z, HTTP 200, SHA-256 55e1c74db5379247cc988177fd7ffa8d763a253c333507c0a882a018ae490d5a
+Page 2: 2026-12-23T14:47:29.326Z to 2026-12-23T14:47:29.791Z, HTTP 200, SHA-256 57f344f63dfe215cecee0ae493b6ffd03d936a685fe38db66cf302b3f38fed5a
+Page 3: 2026-12-23T14:47:29.794Z to 2026-12-23T14:47:30.250Z, HTTP 200, SHA-256 281816016038ffd2a316c4f09f98a5171d27df7050297623714c859bb5689fa9
+Page 4: 2026-12-23T14:47:30.255Z to 2026-12-23T14:47:30.667Z, HTTP 200, SHA-256 964a991d96cf83ff5aeacf783f40f34a0ee0e2a841eaaed541026c894dabe178
+Page 5: 2026-12-23T14:47:30.671Z to 2026-12-23T14:47:30.927Z, HTTP 200, SHA-256 cc241f8a5e046e261b7545bc760451c0026c91e2168acedaacced1c5ece3d8bc
+Private snapshot SHA-256 (uncompressed): d9bad38bd7c0fd17642ddafc5fe544af5417ede63d675621244b01e5844df79d
