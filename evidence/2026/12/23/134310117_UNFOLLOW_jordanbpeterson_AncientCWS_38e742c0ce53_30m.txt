@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 134310117_UNFOLLOW_jordanbpeterson_AncientCWS_38e742c0ce53.txt
+Original SHA-256: c6b82d7795130cb5e98bcd2d9637c8b127801959b9dbf2e735d05aebf6bfc17c
+Change: UNFOLLOW @jordanbpeterson (ID 95092020) -> @AncientCWS (ID 254705372)
+Original observation (UTC): 2026-12-23T13:43:10.117Z
+Verified at (UTC): 2026-12-23T14:13:11.970Z
+Elapsed seconds: 1801
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-23T13:43:18.143Z
+Profile response SHA-256: 2c587b7351c6ee89e84dc6da363d680648feba0a810e71bd6c2cd37e81a2cc6e
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1644
+GET https://api.twitter.com/2/users/95092020/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-23T14:13:11.091Z to 2026-12-23T14:13:11.626Z, HTTP 200, SHA-256 604ca5574ecdb0ffa8048a8bd6b867040ddd3288bf54ba167a6f8ac59e4741db
+Page 2: 2026-12-23T14:13:11.628Z to 2026-12-23T14:13:11.970Z, HTTP 200, SHA-256 0726fa66b2b94dfc21b1bca4f4625c02b26921da0801c5d7bb8c9886160df89b
+Private snapshot SHA-256 (uncompressed): edafee512ff0f106de87eac7e4140194cb4ee749945e0182d9e533a183bfe38b
