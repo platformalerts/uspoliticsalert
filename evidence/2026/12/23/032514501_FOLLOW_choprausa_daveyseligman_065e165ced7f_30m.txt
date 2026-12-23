@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 032514501_FOLLOW_choprausa_daveyseligman_065e165ced7f.txt
+Original SHA-256: 978a46d77d0a4afdff01065b2040e7998832afd7531d952d026f589902365923
+Change: FOLLOW @choprausa (ID 991763034304598016) -> @daveyseligman (ID 143480977)
+Original observation (UTC): 2026-12-23T03:25:14.501Z
+Verified at (UTC): 2026-12-23T03:55:20.191Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-23T03:25:21.409Z
+Profile response SHA-256: 66cb580757ace534f1903121b0fced2495643aae096e4061ee3a9d0ba55a4a5d
+Latest visible post (UTC): 2026-12-22T21:48:36Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 116
+GET https://api.twitter.com/2/users/991763034304598016/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-23T03:55:19.952Z to 2026-12-23T03:55:20.191Z, HTTP 200, SHA-256 291c1547aa0ebae4210f5f9f0b40441b1e617618a3a80a27ecdea1ec2dd8aa66
+Private snapshot SHA-256 (uncompressed): aeb0abfb8aa9fa975344e86a9a8327984c21393b3a27236219e8a565a8bb0550
