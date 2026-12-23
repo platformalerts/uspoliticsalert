@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 215920217_UNFOLLOW_jbletlow_RepStefanik_ab3405af4715
+Change: UNFOLLOW (inferred from account IDs)
+Source: @jbletlow (ID 19039789) https://x.com/jbletlow
+Target: @RepStefanik (ID 2962813893) https://x.com/RepStefanik
+X account fields (JSON extract): {"id":"2962813893","name":"Rep. Elise Stefanik","username":"RepStefanik"}
+Observed at (UTC): 2026-12-23T21:59:20.217Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 645
+GET https://api.twitter.com/2/users/19039789/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-23T17:10:00.122Z to 2026-12-23T17:10:00.516Z, HTTP 200, SHA-256 2c27b6589f09548fcf84c7af55a31d4b6900d597d6f3d2246d3b106543e754de
+Private snapshot SHA-256 (uncompressed): 5c048773f5eb1f31c15da607d5af97f8ed32578b6e0b2298f6c1100bbb785d02
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 644
+GET https://api.twitter.com/2/users/19039789/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-23T21:59:19.921Z to 2026-12-23T21:59:20.217Z, HTTP 200, SHA-256 81ab24be254b8904bc471af00348a66e4d16bb2f44fee3282c338878d80dc660
+Private snapshot SHA-256 (uncompressed): 806e1d2cef3b39ab332a84294d300be387b0a0dcfd2432b0855c87677def286b
