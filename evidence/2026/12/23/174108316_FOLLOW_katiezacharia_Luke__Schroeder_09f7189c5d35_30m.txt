@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 174108316_FOLLOW_katiezacharia_Luke__Schroeder_09f7189c5d35.txt
+Original SHA-256: 9ae34b969812efd0135cca17afb393123aa80dbc4ba6fb991919b3abbbec8b09
+Change: FOLLOW @katiezacharia (ID 1589725007189458947) -> @Luke__Schroeder (ID 2753617151)
+Original observation (UTC): 2026-12-23T17:41:08.316Z
+Verified at (UTC): 2026-12-23T18:11:18.715Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-23T17:41:12.814Z
+Profile response SHA-256: c49463f91c6b36f79267a90abc4d1a428407627d6b2c69eb0180b9629426b2f4
+Latest visible post (UTC): 2026-12-23T17:40:19Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2640
+GET https://api.twitter.com/2/users/1589725007189458947/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-23T18:11:17.463Z to 2026-12-23T18:11:17.871Z, HTTP 200, SHA-256 ff00c3786ae5dc1e368fb25575f76db8ce5b30627a3cb65cf1c993b4cb197d78
+Page 2: 2026-12-23T18:11:17.873Z to 2026-12-23T18:11:18.336Z, HTTP 200, SHA-256 2201ec18b76613a5f5e5694d450902e38343bd93f7bd8959c0cf334fa32af0ee
+Page 3: 2026-12-23T18:11:18.341Z to 2026-12-23T18:11:18.715Z, HTTP 200, SHA-256 7f03e0a6bf0641bbb7e60c3782ece69cc392023c3c314c1b00074810347e4e6b
+Private snapshot SHA-256 (uncompressed): 2160f5f043141dd76021fff6f7def7cf40c2365173a7ff138128512a4c5f9150
