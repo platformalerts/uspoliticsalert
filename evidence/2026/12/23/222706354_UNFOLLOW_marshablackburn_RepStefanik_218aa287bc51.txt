@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 222706354_UNFOLLOW_marshablackburn_RepStefanik_218aa287bc51
+Change: UNFOLLOW (inferred from account IDs)
+Source: @marshablackburn (ID 278145569) https://x.com/marshablackburn
+Target: @RepStefanik (ID 2962813893) https://x.com/RepStefanik
+X account fields (JSON extract): {"id":"2962813893","name":"Rep. Elise Stefanik","username":"RepStefanik"}
+Observed at (UTC): 2026-12-23T22:27:06.354Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2044
+GET https://api.twitter.com/2/users/278145569/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-23T18:20:10.231Z to 2026-12-23T18:20:10.626Z, HTTP 200, SHA-256 3f1b19bb12a3072caa9e7f1a99898ffbf1968cb71dbce1e683f6ee83b6571942
+Page 2: 2026-12-23T18:20:10.633Z to 2026-12-23T18:20:11.073Z, HTTP 200, SHA-256 05020e3f48e55ed9a3b29c4ce7750e0788311b0f2ffbfada4dbbb2a0380ff77f
+Page 3: 2026-12-23T18:20:11.078Z to 2026-12-23T18:20:11.326Z, HTTP 200, SHA-256 e30f72da378d13f3e471b73a96d7de7355bc12b9507bbd1db8bf8c949635d378
+Private snapshot SHA-256 (uncompressed): 5b65cce70c17519551af735e7581ffb67d7388ab576cbe2d6ebca65d3c1d2a2e
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2043
+GET https://api.twitter.com/2/users/278145569/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-23T22:27:05.213Z to 2026-12-23T22:27:05.700Z, HTTP 200, SHA-256 9f9aee6c054c3378d7c8b7092ef58fab8cd3ac8179c23f631c75d06c9969e4c8
+Page 2: 2026-12-23T22:27:05.704Z to 2026-12-23T22:27:06.125Z, HTTP 200, SHA-256 0d4f2f75f77b504a7390060e908c31795d7ee4cb6b6fbe54d381ce1078b011f9
+Page 3: 2026-12-23T22:27:06.130Z to 2026-12-23T22:27:06.354Z, HTTP 200, SHA-256 ff3b4d1efbc6a1f5d41b473af16d5c2f1f921d8945e8eb9cf0832e3c2da325df
+Private snapshot SHA-256 (uncompressed): 6a1beccb2a012a701f717b1c1e0805b0919ffc15641b0d5bbd5280d8556abdb0
