@@ -1,0 +1,22 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 070511115_UNFOLLOW_katiemiller_Benioff_1c0f5a2b51fe.txt
+Original SHA-256: 2eff3020593e8603dbc31dafe9b8df1801d84c7aec21c08e78447b3dee6b9371
+Change: UNFOLLOW @katiemiller (ID 240504013) -> @Benioff (ID 22330739)
+Original observation (UTC): 2026-12-23T07:05:11.115Z
+Verified at (UTC): 2026-12-23T07:35:14.301Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-23T07:05:20.141Z
+Profile response SHA-256: a5fa121c12b18e1f6ed22de0d709a5a39d0e658cf905ca05751119e6ffaa6620
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 925
+GET https://api.twitter.com/2/users/240504013/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-23T07:35:13.869Z to 2026-12-23T07:35:14.301Z, HTTP 200, SHA-256 d29493073d196148039bfe7741fd0f58cc36677083a8bc192213710c9b6d61d3
+Private snapshot SHA-256 (uncompressed): 38036407628226e4be07fc67f8bdf80176b5ad56c01e4328656c7b138015944c
