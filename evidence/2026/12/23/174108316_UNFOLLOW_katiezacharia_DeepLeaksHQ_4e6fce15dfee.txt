@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 174108316_UNFOLLOW_katiezacharia_DeepLeaksHQ_4e6fce15dfee
+Change: UNFOLLOW (inferred from account IDs)
+Source: @katiezacharia (ID 1589725007189458947) https://x.com/katiezacharia
+Target: @DeepLeaksHQ (ID 2051621646507884544) https://x.com/DeepLeaksHQ
+X account fields (JSON extract): {"id":"2051621646507884544","name":"Deep Leaks","username":"DeepLeaksHQ"}
+Observed at (UTC): 2026-12-23T17:41:08.316Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2639
+GET https://api.twitter.com/2/users/1589725007189458947/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-22T16:42:12.656Z to 2026-12-22T16:42:13.120Z, HTTP 200, SHA-256 316ef33604e4e619ba7a7e3b87039720022ded042def2c244c77cffe41a5e790
+Page 2: 2026-12-22T16:42:13.124Z to 2026-12-22T16:42:13.574Z, HTTP 200, SHA-256 ee2ce7063bab3b00a26960e2eb5f4a9197992b69b488be0a71f480a7dc2bec46
+Page 3: 2026-12-22T16:42:13.580Z to 2026-12-22T16:42:13.924Z, HTTP 200, SHA-256 189be6551330efc3f7acbb7cc70e626f9c043ff7191ff25788ec64cd680a5027
+Private snapshot SHA-256 (uncompressed): a35bee8e1f535a397c9afcf75fb01eb8bbc5b9c0a3847c72a760d8ccc7b44619
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2640
+GET https://api.twitter.com/2/users/1589725007189458947/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-23T17:41:07.160Z to 2026-12-23T17:41:07.582Z, HTTP 200, SHA-256 ff00c3786ae5dc1e368fb25575f76db8ce5b30627a3cb65cf1c993b4cb197d78
+Page 2: 2026-12-23T17:41:07.583Z to 2026-12-23T17:41:08.013Z, HTTP 200, SHA-256 2201ec18b76613a5f5e5694d450902e38343bd93f7bd8959c0cf334fa32af0ee
+Page 3: 2026-12-23T17:41:08.016Z to 2026-12-23T17:41:08.316Z, HTTP 200, SHA-256 7f03e0a6bf0641bbb7e60c3782ece69cc392023c3c314c1b00074810347e4e6b
+Private snapshot SHA-256 (uncompressed): 70869b6cc677bc43ca5333bbcc165191b2b5c2b9735a0c4697f11c5a7bd72bfd
