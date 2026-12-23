@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 071612587_FOLLOW_ourrevolution_allenanalysis_d202cd45aa39
+Change: FOLLOW (inferred from account IDs)
+Source: @ourrevolution (ID 753623149929869312) https://x.com/ourrevolution
+Target: @allenanalysis (ID 2898790691) https://x.com/allenanalysis
+X account fields (JSON extract): {"id":"2898790691","name":"Brian Allen","username":"allenanalysis"}
+Observed at (UTC): 2026-12-23T07:16:12.587Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2765
+GET https://api.twitter.com/2/users/753623149929869312/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-22T22:24:21.226Z to 2026-12-22T22:24:21.671Z, HTTP 200, SHA-256 7f4c53c25cb7499bd216792f602f66b7c3e52bccb188f9c574b8c9f392115336
+Page 2: 2026-12-22T22:24:21.673Z to 2026-12-22T22:24:22.086Z, HTTP 200, SHA-256 4a8fc9433bb9bcfd580f1d095601dc3be21dded897c674ef70d0864c192530f1
+Page 3: 2026-12-22T22:24:22.091Z to 2026-12-22T22:24:22.440Z, HTTP 200, SHA-256 fd454487beef4e73764cdb68d98593ce20c814774074bbce7394fefdee5be27f
+Private snapshot SHA-256 (uncompressed): ee54235a325c9720bd4ed0842640b0d2a7758eac0ebd31b11a320494123193de
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2766
+GET https://api.twitter.com/2/users/753623149929869312/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-23T07:16:11.289Z to 2026-12-23T07:16:11.825Z, HTTP 200, SHA-256 2ed71e6c29602fc0727b30279797084f2161d981226d69325852bc9f06bc4e2b
+Page 2: 2026-12-23T07:16:11.828Z to 2026-12-23T07:16:12.239Z, HTTP 200, SHA-256 80982b5b28657707c435edd11a3dc116a60d0c2420c309ac616ad11f4d4a091a
+Page 3: 2026-12-23T07:16:12.245Z to 2026-12-23T07:16:12.587Z, HTTP 200, SHA-256 393cdf1593ca50562048d8a7367505969d368cd6ceafa108482b92e75684f3ee
+Private snapshot SHA-256 (uncompressed): b802f34e50f033a0ae6810c4da7efdf14a7ccf7969c749d29970249abf3ecc63
