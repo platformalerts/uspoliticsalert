@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 032514501_FOLLOW_choprausa_daveyseligman_065e165ced7f
+Change: FOLLOW (inferred from account IDs)
+Source: @choprausa (ID 991763034304598016) https://x.com/choprausa
+Target: @daveyseligman (ID 143480977) https://x.com/daveyseligman
+X account fields (JSON extract): {"id":"143480977","name":"David Seligman","username":"daveyseligman"}
+Observed at (UTC): 2026-12-23T03:25:14.501Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 115
+GET https://api.twitter.com/2/users/991763034304598016/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-22T17:45:23.869Z to 2026-12-22T17:45:24.127Z, HTTP 200, SHA-256 bfd3fd5eab80165844ac7cb4892c6132b3cad898ffc37db8bc6235722e31d38b
+Private snapshot SHA-256 (uncompressed): 0b4af9711c1579116fcdbafa62b8433aef87036c01162a2fdbdb883acc139335
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 116
+GET https://api.twitter.com/2/users/991763034304598016/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-23T03:25:14.232Z to 2026-12-23T03:25:14.501Z, HTTP 200, SHA-256 291c1547aa0ebae4210f5f9f0b40441b1e617618a3a80a27ecdea1ec2dd8aa66
+Private snapshot SHA-256 (uncompressed): 2de8402dbc3a7d4d2f8d8ad3ecc39eb7be3ea76feb51e341a17dd54aa0fe0b72
