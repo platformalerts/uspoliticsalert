@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 045123202_UNFOLLOW_mtgreenee_HungryTrucker_3bafe5e388ae.txt
+Original SHA-256: 64bfe7eec4befbe21512179df8096b46859a0390a459053579eb008d71b6484f
+Change: UNFOLLOW @mtgreenee (ID 826065164504006657) -> @HungryTrucker (ID 277355403)
+Original observation (UTC): 2026-12-23T04:51:23.202Z
+Verified at (UTC): 2026-12-23T05:21:33.958Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: suspended
+Checked at (UTC): 2026-12-23T04:51:34.001Z
+Profile response SHA-256: c877bcacd14adb45bba641dcebc76b843e5d41ab2dc88da2b833ee01529ed5e3
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1951
+GET https://api.twitter.com/2/users/826065164504006657/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-23T05:21:32.865Z to 2026-12-23T05:21:33.540Z, HTTP 200, SHA-256 3edb00cb479046ef2ca4a08d634247cd807bbd51f5a5073cdd3df9a5cc64f5f7
+Page 2: 2026-12-23T05:21:33.542Z to 2026-12-23T05:21:33.958Z, HTTP 200, SHA-256 9158dbcfa856e43b084403e8dcf3a3ee4ea4edb79f91eabda60d147be0f08b59
+Private snapshot SHA-256 (uncompressed): e2a94ea98fd2cf9756000defbd5628f1d3b43e76c4dcade0e0452c8da27c4397
