@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 052127592_UNFOLLOW_acyn_Benioff_180cb97d7e5f.txt
+Original SHA-256: 861aefe992b08ae238f1de82347cdc48ba12ea3ee5c244653751d730ce150906
+Change: UNFOLLOW @acyn (ID 16635277) -> @Benioff (ID 22330739)
+Original observation (UTC): 2026-12-23T05:21:27.592Z
+Verified at (UTC): 2026-12-23T05:51:39.476Z
+Elapsed seconds: 1812
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-23T05:21:34.435Z
+Profile response SHA-256: a5fa121c12b18e1f6ed22de0d709a5a39d0e658cf905ca05751119e6ffaa6620
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 5477
+GET https://api.twitter.com/2/users/16635277/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2026-12-23T05:51:36.855Z to 2026-12-23T05:51:37.526Z, HTTP 200, SHA-256 789c05b16f75c17a69a530204d51d844689d3e649e26041d7bffbf37474dfa41
+Page 2: 2026-12-23T05:51:37.528Z to 2026-12-23T05:51:37.887Z, HTTP 200, SHA-256 5e1d0c692a1e2223b0e3fffa74f3bdba40caaf9be0fc8eedef7e4426f318c4cd
+Page 3: 2026-12-23T05:51:37.890Z to 2026-12-23T05:51:38.304Z, HTTP 200, SHA-256 064937184ec15c1fa3fda934c4b5164f6ca5ce2daaf79580c26545fe281cc866
+Page 4: 2026-12-23T05:51:38.307Z to 2026-12-23T05:51:38.746Z, HTTP 200, SHA-256 15e0d884517273ca70e0b33ef82c657876f057762d2be702169f04a40f9acc01
+Page 5: 2026-12-23T05:51:38.753Z to 2026-12-23T05:51:39.165Z, HTTP 200, SHA-256 6451906d426a9e1a5026a9722db31b0752271c037488b8c087db5c7e458874e5
+Page 6: 2026-12-23T05:51:39.168Z to 2026-12-23T05:51:39.476Z, HTTP 200, SHA-256 d29d0ec34466d2b7282d311feea3715fb50830e3534a0f8269632c030518d2b9
+Private snapshot SHA-256 (uncompressed): 2be4719d7e1bea6b748231a5d0b7180cc59692c0723ce10fb64ef0b3b4d74f8b
