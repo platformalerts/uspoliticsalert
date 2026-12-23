@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 103620844_UNFOLLOW_jackposobiec_TheAndrewMeyer_81cabb5a3056
+Change: UNFOLLOW (inferred from account IDs)
+Source: @jackposobiec (ID 592730371) https://x.com/jackposobiec
+Target: @TheAndrewMeyer (ID 176140156) https://x.com/TheAndrewMeyer
+X account fields (JSON extract): {"id":"176140156","name":"Dr. Andrew Meyer 🔥","username":"TheAndrewMeyer"}
+Observed at (UTC): 2026-12-23T10:36:20.844Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 988
+GET https://api.twitter.com/2/users/592730371/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-23T03:10:14.023Z to 2026-12-23T03:10:14.570Z, HTTP 200, SHA-256 6ddd201f4ce6b7326d379905245b971f0fe03ed283ebb166214250fcefa10ab5
+Private snapshot SHA-256 (uncompressed): 6737f75c20bb887983edc109ae514ceb94f25efdd33334bb3fdbbe3c0ede886e
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 988
+GET https://api.twitter.com/2/users/592730371/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-23T10:36:20.383Z to 2026-12-23T10:36:20.844Z, HTTP 200, SHA-256 5c49ffdb24d6c460dd12f907e33600d1f424fb5f11483fa466e1121d22953868
+Private snapshot SHA-256 (uncompressed): 228faf1f1f37e2c39c14936a397548296a4f3674d5c5c08b83437837606703d0
