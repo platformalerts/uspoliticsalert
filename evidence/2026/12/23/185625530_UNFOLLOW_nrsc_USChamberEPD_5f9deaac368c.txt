@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 185625530_UNFOLLOW_nrsc_USChamberEPD_5f9deaac368c
+Change: UNFOLLOW (inferred from account IDs)
+Source: @nrsc (ID 5693842) https://x.com/nrsc
+Target: @USChamberEPD (ID 19366401) https://x.com/USChamberEPD
+X account fields (JSON extract): {"id":"19366401","name":"Employment Policy","username":"USChamberEPD"}
+Observed at (UTC): 2026-12-23T18:56:25.530Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2886
+GET https://api.twitter.com/2/users/5693842/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-23T11:13:05.014Z to 2026-12-23T11:13:05.471Z, HTTP 200, SHA-256 d3136bf82d047d1dae5f34d305044d60b49f3a83dafe85ec65587464b9eee4b5
+Page 2: 2026-12-23T11:13:05.474Z to 2026-12-23T11:13:05.980Z, HTTP 200, SHA-256 7e29a94f0f92ff0649a811f5003d6df4ebd7aee3dbe13f8e4fb739e681ff5d17
+Page 3: 2026-12-23T11:13:05.982Z to 2026-12-23T11:13:06.378Z, HTTP 200, SHA-256 ab525020aecb68086d7e09ed16feb31de321470753883869605e63a2a8701337
+Private snapshot SHA-256 (uncompressed): 739588f3e95a61efd9e6409399cbc1cc22ce66cc1ae4e7531849f1b916d9ae4b
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2885
+GET https://api.twitter.com/2/users/5693842/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-23T18:56:24.248Z to 2026-12-23T18:56:24.725Z, HTTP 200, SHA-256 f3971155e10c000bee68d4754a3b62466f6784930cc169c156b53fb6e9442d96
+Page 2: 2026-12-23T18:56:24.729Z to 2026-12-23T18:56:25.191Z, HTTP 200, SHA-256 a5f018848110287f72c5174b5d4f3088746a726cba1756721e1cdae9b370f89f
+Page 3: 2026-12-23T18:56:25.194Z to 2026-12-23T18:56:25.530Z, HTTP 200, SHA-256 fc5528abf652b7709bbc0a24e6885ec687a2e385ba7051edfe8c8f3564868554
+Private snapshot SHA-256 (uncompressed): de99f47998c8fe08f0a24bfef757db306a3e64bfdf01bf5d6592555de8b24fa1
