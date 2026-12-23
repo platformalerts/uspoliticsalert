@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 203718718_UNFOLLOW_elisestefanik_RepStefanik_eed30bb9dc75.txt
+Original SHA-256: 29ec44aed1410763e5f72b878e0f94afead5de802274106961042b2ea4b5bc08
+Change: UNFOLLOW @elisestefanik (ID 109579534) -> @RepStefanik (ID 2962813893)
+Original observation (UTC): 2026-12-23T20:37:18.718Z
+Verified at (UTC): 2026-12-23T21:07:23.531Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-23T20:37:22.152Z
+Profile response SHA-256: 9880b6eaf8eb2f5b20dbdc5a2a35de2177d0978f88f383fb68fbfb0e4cb12ec7
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1550
+GET https://api.twitter.com/2/users/109579534/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-23T21:07:22.847Z to 2026-12-23T21:07:23.241Z, HTTP 200, SHA-256 e41c061227cdfe76e8941b154e1ee231001517083426914752e50a68678ea2b5
+Page 2: 2026-12-23T21:07:23.244Z to 2026-12-23T21:07:23.531Z, HTTP 200, SHA-256 7dacb03b5d4a7552e289dfdb857571c278258b29122768c6009a38c25176067e
+Private snapshot SHA-256 (uncompressed): c59e4fba8b6a0a1a5cf6fc11b33317d59086a8b6d1aaf21028a4957981230f30
