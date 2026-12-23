@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 033247834_FOLLOW_endwokeness_dark_garbaggio_701224f9bf00
+Change: FOLLOW (inferred from account IDs)
+Source: @endwokeness (ID 1552795969959636992) https://x.com/endwokeness
+Target: @dark_garbaggio (ID 1343678911369117697) https://x.com/dark_garbaggio
+X account fields (JSON extract): {"id":"1343678911369117697","name":"garbaggio","username":"dark_garbaggio"}
+Observed at (UTC): 2026-12-23T03:32:47.834Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1442
+GET https://api.twitter.com/2/users/1552795969959636992/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-22T22:59:06.978Z to 2026-12-22T22:59:07.356Z, HTTP 200, SHA-256 64a645fb36bff6e1d8d317c225d48db8ed70e942894ca676e47354ad560bc564
+Page 2: 2026-12-22T22:59:07.361Z to 2026-12-22T22:59:07.646Z, HTTP 200, SHA-256 2f9274f551a7259be9846fa877dd21b830beb3212912578bf1d3b70b8e671705
+Private snapshot SHA-256 (uncompressed): e3019c5915c83d670b1bfab3e8ef02d7e57bc077e994b82f5258509315a4f8ac
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1443
+GET https://api.twitter.com/2/users/1552795969959636992/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-23T03:32:47.110Z to 2026-12-23T03:32:47.542Z, HTTP 200, SHA-256 fe410d10a7f30ee615d11d1db1709b9f4d692518f65788d2e7440ba0ebfde8b8
+Page 2: 2026-12-23T03:32:47.545Z to 2026-12-23T03:32:47.834Z, HTTP 200, SHA-256 e826a04439bcc1a7ffe390bcb66538d002343eb0f438eaf370bc189990ba4e74
+Private snapshot SHA-256 (uncompressed): 3354cca9bc5e9b85d88801af31418782e06fac9e1eae59ae2d3954eb049c6fed
