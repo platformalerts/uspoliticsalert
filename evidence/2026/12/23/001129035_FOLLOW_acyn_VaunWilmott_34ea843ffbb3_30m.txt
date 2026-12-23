@@ -1,0 +1,29 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 001129035_FOLLOW_acyn_VaunWilmott_34ea843ffbb3.txt
+Original SHA-256: 2aaaea642751fab50fe49bbb84b135be4128e16219d0f337ccd3e80034c031ce
+Change: FOLLOW @acyn (ID 16635277) -> @VaunWilmott (ID 494271814)
+Original observation (UTC): 2026-12-23T00:11:29.035Z
+Verified at (UTC): 2026-12-23T00:41:38.401Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-23T00:11:35.151Z
+Profile response SHA-256: 8c9924be1b1597949ca1d8b51f812509bbac00ac6205677278a4fdb83512aa81
+Latest visible post (UTC): 2026-11-13T17:25:24Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 5478
+GET https://api.twitter.com/2/users/16635277/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2026-12-23T00:41:35.940Z to 2026-12-23T00:41:36.325Z, HTTP 200, SHA-256 f0e1ad74d9817dd91158996192318a9f5f0f88a9662ebba0fd68763824df5dc0
+Page 2: 2026-12-23T00:41:36.329Z to 2026-12-23T00:41:36.848Z, HTTP 200, SHA-256 e4e92ebf85cc91e484c5d1a144daaf910546d20ae76009bb4c2f30413b20fa61
+Page 3: 2026-12-23T00:41:36.852Z to 2026-12-23T00:41:37.268Z, HTTP 200, SHA-256 fc77c3e27f03a5863c24d9d4700d25e1bfc9fee7a4c169bf8f6ebe093b013ce7
+Page 4: 2026-12-23T00:41:37.273Z to 2026-12-23T00:41:37.719Z, HTTP 200, SHA-256 4091d4cd75489541fdca9a65dec5272db5e4c9ab07c83e73c9c22b67ce76a336
+Page 5: 2026-12-23T00:41:37.724Z to 2026-12-23T00:41:38.092Z, HTTP 200, SHA-256 c6cef2240d9b715c37b9f60be94f9a45a1e2102ee7ac27853e58b446eef122ce
+Page 6: 2026-12-23T00:41:38.099Z to 2026-12-23T00:41:38.401Z, HTTP 200, SHA-256 e211597e5ae5d3d6d89e758306ada134f49696d97750ddbd4dad80592e21998f
+Private snapshot SHA-256 (uncompressed): b314d73a990a6d401041bcc7919a30555797517f9b1f36a42d490e123801d230
