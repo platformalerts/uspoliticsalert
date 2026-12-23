@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 070511115_UNFOLLOW_katiemiller_Benioff_1c0f5a2b51fe
+Change: UNFOLLOW (inferred from account IDs)
+Source: @katiemiller (ID 240504013) https://x.com/katiemiller
+Target: @Benioff (ID 22330739) https://x.com/Benioff
+X account fields (JSON extract): {"id":"22330739","name":"Marc Benioff","username":"Benioff"}
+Observed at (UTC): 2026-12-23T07:05:11.115Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 926
+GET https://api.twitter.com/2/users/240504013/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-22T12:32:28.115Z to 2026-12-22T12:32:28.561Z, HTTP 200, SHA-256 a8a9b79a3967a9950717499e8cd7eea6a131b1348eb8f40e5877bc6385c6d0af
+Private snapshot SHA-256 (uncompressed): b0a73211d5f91f37de294a8282021c7aa56f77de1a66f0b50752be1b177f91af
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 925
+GET https://api.twitter.com/2/users/240504013/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-23T07:05:10.655Z to 2026-12-23T07:05:11.115Z, HTTP 200, SHA-256 d29493073d196148039bfe7741fd0f58cc36677083a8bc192213710c9b6d61d3
+Private snapshot SHA-256 (uncompressed): 7451bdb99037b482476344a0608f031b16ba24dd8cff9e822cf169faa1c84730
