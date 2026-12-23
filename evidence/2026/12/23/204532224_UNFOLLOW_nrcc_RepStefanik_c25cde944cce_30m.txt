@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 204532224_UNFOLLOW_nrcc_RepStefanik_c25cde944cce.txt
+Original SHA-256: 5f00e440c4edc2e5c6b09adb5480d1f3faf467f9e82de7096e4b58d449c4f3a2
+Change: UNFOLLOW @nrcc (ID 5496932) -> @RepStefanik (ID 2962813893)
+Original observation (UTC): 2026-12-23T20:45:32.224Z
+Verified at (UTC): 2026-12-23T21:15:37.564Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-23T20:45:39.046Z
+Profile response SHA-256: 9880b6eaf8eb2f5b20dbdc5a2a35de2177d0978f88f383fb68fbfb0e4cb12ec7
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 794
+GET https://api.twitter.com/2/users/5496932/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-23T21:15:37.095Z to 2026-12-23T21:15:37.564Z, HTTP 200, SHA-256 dd68b51fc30148e753f31f9cdf537600a1768a87500f3f3beec78204b19e9779
+Private snapshot SHA-256 (uncompressed): 9fb1008f47e64bf4bfc60f95d64bea75b9a538b8cabaa67f154eecb55b0b5987
