@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 220020031_UNFOLLOW_lpnational_MericanDreamz_61cb51ef792b.txt
+Original SHA-256: 6f4ef0dfca9a480bb83057d532c39bc3e1dcc12c23c9bdef2ef166f6d094e77e
+Change: UNFOLLOW @lpnational (ID 31464977) -> @MericanDreamz (ID 1850963112880717828)
+Original observation (UTC): 2026-12-23T22:00:20.031Z
+Verified at (UTC): 2026-12-23T22:30:33.809Z
+Elapsed seconds: 1813
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: suspended
+Checked at (UTC): 2026-12-23T22:00:32.117Z
+Profile response SHA-256: 2f0fe45e67b4e3c00739762db397ecd46326a2f162094dadc37e49c0283abf00
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 6676
+GET https://api.twitter.com/2/users/31464977/following?max_results=1000
+Pages: 7 (no further token)
+Page 1: 2026-12-23T22:30:30.849Z to 2026-12-23T22:30:31.195Z, HTTP 200, SHA-256 32b5f2b5cd4ec9164c3d30078bc691021d651ffa9abc5720751a509b118525bd
+Page 2: 2026-12-23T22:30:31.198Z to 2026-12-23T22:30:31.636Z, HTTP 200, SHA-256 f1743f01da1815e01590ab62d65e5891eda864e32609628415353a2fe4edb35c
+Page 3: 2026-12-23T22:30:31.644Z to 2026-12-23T22:30:31.995Z, HTTP 200, SHA-256 5d824bdeb99f5861ef463da7fe9ee0286431d98884b629eb5de62bdcb6423271
+Page 4: 2026-12-23T22:30:32.004Z to 2026-12-23T22:30:32.432Z, HTTP 200, SHA-256 07a7dba8d10ec6ff7cb51f91437c96a96c62b922c0cdba97e77e5924d2335e24
+Page 5: 2026-12-23T22:30:32.440Z to 2026-12-23T22:30:33.027Z, HTTP 200, SHA-256 792a8f428a4dbf1815de52f7b954ac49d6e135b5280a013280bee76d2e1ef24b
+Page 6: 2026-12-23T22:30:33.032Z to 2026-12-23T22:30:33.441Z, HTTP 200, SHA-256 e895755d19651614cee754ebdc6879ee363558fe26a7d3cd8fb86a94658e46fc
+Page 7: 2026-12-23T22:30:33.446Z to 2026-12-23T22:30:33.809Z, HTTP 200, SHA-256 64a9fe5ef7f1d9e260a0a2f5445c157883ed68a5ebb789bb7d1d18818bad1abd
+Private snapshot SHA-256 (uncompressed): aae2678bc3ea698a045bda9ccb55d431e0b38a8f1bdd7d5069488899b513f2ea
