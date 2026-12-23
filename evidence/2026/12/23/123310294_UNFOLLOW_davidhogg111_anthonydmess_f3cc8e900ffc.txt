@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 123310294_UNFOLLOW_davidhogg111_anthonydmess_f3cc8e900ffc
+Change: UNFOLLOW (inferred from account IDs)
+Source: @davidhogg111 (ID 1915033663) https://x.com/davidhogg111
+Target: @anthonydmess (ID 745332763193151488) https://x.com/anthonydmess
+X account fields (JSON extract): {"id":"745332763193151488","name":"Anthony Messenger","username":"anthonydmess"}
+Observed at (UTC): 2026-12-23T12:33:10.294Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2813
+GET https://api.twitter.com/2/users/1915033663/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-23T01:19:20.545Z to 2026-12-23T01:19:21.049Z, HTTP 200, SHA-256 d0b1560e21735d320f1e727a28d0b6419f65ed859f92af6d146b342014f5e668
+Page 2: 2026-12-23T01:19:21.053Z to 2026-12-23T01:19:21.521Z, HTTP 200, SHA-256 8d4ff56b263df4f571ca3b91616c2f770d714d701133c71004f8c55a90ebb3a8
+Page 3: 2026-12-23T01:19:21.525Z to 2026-12-23T01:19:21.855Z, HTTP 200, SHA-256 653de24367446edfb213ccfb1df4148d608be78ec35c732921c689b496195718
+Private snapshot SHA-256 (uncompressed): 15ea10bfb4ccda71366843fd7a51f0054ca755406314028c683be7ccf0b4c771
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2813
+GET https://api.twitter.com/2/users/1915033663/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-23T12:33:09.078Z to 2026-12-23T12:33:09.455Z, HTTP 200, SHA-256 6b90e5cf458f7718554786fa818a76858a609492ce63f33648571d920537c744
+Page 2: 2026-12-23T12:33:09.460Z to 2026-12-23T12:33:09.856Z, HTTP 200, SHA-256 657439b5be6891e6ce0d294fe2027c365843a47bcc4a4570dd08da6154e42f69
+Page 3: 2026-12-23T12:33:09.863Z to 2026-12-23T12:33:10.294Z, HTTP 200, SHA-256 8052b1ad77be9d649ace3b850e01604df7c1496d50ca80bc6c0d24d4880d1098
+Private snapshot SHA-256 (uncompressed): c8eba78cee81f52df55fc590d57ae72940a9c9ad65192092fcb5c4b99b731950
