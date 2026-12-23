@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 174108316_UNFOLLOW_katiezacharia_DeepLeaksHQ_4e6fce15dfee.txt
+Original SHA-256: ddc71b309d535bb487dd61d61c5b2dc08fa1ee8f7df9492816f17b7765618291
+Change: UNFOLLOW @katiezacharia (ID 1589725007189458947) -> @DeepLeaksHQ (ID 2051621646507884544)
+Original observation (UTC): 2026-12-23T17:41:08.316Z
+Verified at (UTC): 2026-12-23T18:11:18.715Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-23T17:41:13.466Z
+Profile response SHA-256: bca52c5c3a2645c7cfb4f50c862a0c8f1071d882432babff063f0f33b80dbd9d
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2640
+GET https://api.twitter.com/2/users/1589725007189458947/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-23T18:11:17.463Z to 2026-12-23T18:11:17.871Z, HTTP 200, SHA-256 ff00c3786ae5dc1e368fb25575f76db8ce5b30627a3cb65cf1c993b4cb197d78
+Page 2: 2026-12-23T18:11:17.873Z to 2026-12-23T18:11:18.336Z, HTTP 200, SHA-256 2201ec18b76613a5f5e5694d450902e38343bd93f7bd8959c0cf334fa32af0ee
+Page 3: 2026-12-23T18:11:18.341Z to 2026-12-23T18:11:18.715Z, HTTP 200, SHA-256 7f03e0a6bf0641bbb7e60c3782ece69cc392023c3c314c1b00074810347e4e6b
+Private snapshot SHA-256 (uncompressed): 2160f5f043141dd76021fff6f7def7cf40c2365173a7ff138128512a4c5f9150
