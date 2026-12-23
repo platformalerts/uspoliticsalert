@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 164119021_FOLLOW_karilake_therealmbilly_5b5f9c33fcb1
+Change: FOLLOW (inferred from account IDs)
+Source: @karilake (ID 1082197856) https://x.com/karilake
+Target: @therealmbilly (ID 880934145421127680) https://x.com/therealmbilly
+X account fields (JSON extract): {"id":"880934145421127680","name":"Mike 🌻🇺🇦","username":"therealmbilly"}
+Observed at (UTC): 2026-12-23T16:41:19.021Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1072
+GET https://api.twitter.com/2/users/1082197856/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-22T05:39:04.716Z to 2026-12-22T05:39:05.075Z, HTTP 200, SHA-256 213604ad13accf9ad9011fb73e592fbe5736501613d75b7dec8d856021a66af0
+Page 2: 2026-12-22T05:39:05.077Z to 2026-12-22T05:39:05.311Z, HTTP 200, SHA-256 dcc94dcc028c03183c4d86f79a51ad1b271b1bb66482412aee75fff71dfcb0e1
+Private snapshot SHA-256 (uncompressed): 4e24fd98bdbc5b983a88c1aaeab576e281f70ffe208b9c89e0410bc9c9cbc3c5
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1074
+GET https://api.twitter.com/2/users/1082197856/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-23T16:41:18.313Z to 2026-12-23T16:41:18.783Z, HTTP 200, SHA-256 045b38bec4043e2d8f4cbaaf13a5acd69c3fa65be39d7cb6f2ce50694b69e620
+Page 2: 2026-12-23T16:41:18.789Z to 2026-12-23T16:41:19.021Z, HTTP 200, SHA-256 c61f64e5b91cd16754deb97038e9bf08678b9e41a3e5a93fcf369f1930ca1c4d
+Private snapshot SHA-256 (uncompressed): 77073e112dcb2fa359f741e81a508941945966b17c02836fc1dc4e9d3a8a1edb
