@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 223019714_UNFOLLOW_housesmallbiz_USChamberCCMC_408c0d16118f
+Change: UNFOLLOW (inferred from account IDs)
+Source: @housesmallbiz (ID 2978291435) https://x.com/housesmallbiz
+Target: @USChamberCCMC (ID 2433943670) https://x.com/USChamberCCMC
+X account fields (JSON extract): {"id":"2433943670","name":"Capital Markets","username":"USChamberCCMC"}
+Observed at (UTC): 2026-12-23T22:30:19.714Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 850
+GET https://api.twitter.com/2/users/2978291435/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-23T02:10:37.754Z to 2026-12-23T02:10:38.143Z, HTTP 200, SHA-256 6ada47e2c5791137657fedbb4243d7faf865249e2276ff1c74eff712a59ee77b
+Private snapshot SHA-256 (uncompressed): ca5122f42c5668e787cec8893140aff05127b31a55d02b495b8f0035dc081e2b
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 847
+GET https://api.twitter.com/2/users/2978291435/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-23T22:30:19.367Z to 2026-12-23T22:30:19.714Z, HTTP 200, SHA-256 67d5a5ee7c7e4a53e19567d404626b95766b188d93e7342168c8416fc92a1d53
+Private snapshot SHA-256 (uncompressed): cb52250d0b4be0e5ce0e1001fa5ff181e8a1d4ba8e126eba65626ea72d23b8ed
