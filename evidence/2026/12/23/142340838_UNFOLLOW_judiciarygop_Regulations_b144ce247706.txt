@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 142340838_UNFOLLOW_judiciarygop_Regulations_b144ce247706
+Change: UNFOLLOW (inferred from account IDs)
+Source: @judiciarygop (ID 1131917492) https://x.com/judiciarygop
+Target: @Regulations (ID 2411561366) https://x.com/Regulations
+X account fields (JSON extract): {"id":"2411561366","name":"Regulatory Affairs","username":"Regulations"}
+Observed at (UTC): 2026-12-23T14:23:40.838Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 822
+GET https://api.twitter.com/2/users/1131917492/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-23T00:46:50.836Z to 2026-12-23T00:46:51.232Z, HTTP 200, SHA-256 ae6eb53081f3b17d25cba563e9df5e38ecea26555740d9528320f1a294e2dae9
+Private snapshot SHA-256 (uncompressed): cb04edbe4b8063e20053cafcc71b1c35c71a1a28408e42b7345b6a2ea908bc67
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 821
+GET https://api.twitter.com/2/users/1131917492/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-23T14:23:40.364Z to 2026-12-23T14:23:40.838Z, HTTP 200, SHA-256 ab8bd33f403d4d6874b676f67e24d6241650d9df53ec4af106e0217deb092416
+Private snapshot SHA-256 (uncompressed): 66ccf7151483b98e270834ca35bc44a4849d4b71b0777b0f2dc4d40c40de54ff
