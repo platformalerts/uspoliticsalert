@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 172816070_FOLLOW_natemorris_oldstocky_dcf2770f81c5.txt
+Original SHA-256: d59ac458f248a919084382b4d5ab0390e5931263dadca5f4fb123155a577e265
+Change: FOLLOW @natemorris (ID 18659230) -> @oldstocky (ID 805813819956166656)
+Original observation (UTC): 2026-12-23T17:28:16.070Z
+Verified at (UTC): 2026-12-23T17:58:27.503Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-23T17:28:19.274Z
+Profile response SHA-256: e2417def46590fcdd3edaab10624e6b2795a35291c7272d9ba0403a3fad37d87
+Latest visible post (UTC): 2026-12-23T16:54:40Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1135
+GET https://api.twitter.com/2/users/18659230/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-23T17:58:26.856Z to 2026-12-23T17:58:27.247Z, HTTP 200, SHA-256 41c00a490d3b567298a55ce3dc05ae1b9118ef8434f71759abc67d842e27c292
+Page 2: 2026-12-23T17:58:27.251Z to 2026-12-23T17:58:27.503Z, HTTP 200, SHA-256 8e1d15149cd3bd2f0314e192bb06aae8b57b41ea1cd38f683040b4560da3d040
+Private snapshot SHA-256 (uncompressed): 35812b6630ab9fed555f38003179dafa0d3499a744e1d0b710a88695fe0ebf96
