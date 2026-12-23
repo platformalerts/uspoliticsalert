@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 195310986_FOLLOW_basedmikelee_derekporter__95293d825808.txt
+Original SHA-256: 0b9310c2ff9ecfa2f3fc204693f490b9d860237c0d685d94f4ddb2ce0d9b7be1
+Change: FOLLOW @basedmikelee (ID 1551266822460162051) -> @derekporter_ (ID 124651023)
+Original observation (UTC): 2026-12-23T19:53:10.986Z
+Verified at (UTC): 2026-12-23T20:23:13.136Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-23T19:53:15.289Z
+Profile response SHA-256: a73e245d84cdea00bf8fa24c80955e2db20a953c79737dafed1a840a98632c0c
+Latest visible post (UTC): 2026-12-23T19:49:11Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4102
+GET https://api.twitter.com/2/users/1551266822460162051/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-23T20:23:11.283Z to 2026-12-23T20:23:11.774Z, HTTP 200, SHA-256 4928b5e5b6a0a8ef179127f37438b446f0e9d4922a218c9423203397b4a97286
+Page 2: 2026-12-23T20:23:11.776Z to 2026-12-23T20:23:12.121Z, HTTP 200, SHA-256 66a626233d6eef9763e569050e4b11bd22f4f4d90d97289c201043324dac4318
+Page 3: 2026-12-23T20:23:12.127Z to 2026-12-23T20:23:12.526Z, HTTP 200, SHA-256 b4f99ce9bea926e3ecf3bbe79de2d17e052d0c3603a3c66edd70b411507a0a28
+Page 4: 2026-12-23T20:23:12.536Z to 2026-12-23T20:23:12.903Z, HTTP 200, SHA-256 9a4f92922af03410b6450a8ad594113eb4c66d379bfd4f302534f8cc39d577cb
+Page 5: 2026-12-23T20:23:12.907Z to 2026-12-23T20:23:13.136Z, HTTP 200, SHA-256 c79ad758018fe71b00fbe5a401ff08d44005ca219e45e8ffb483cb9f55585620
+Private snapshot SHA-256 (uncompressed): 9863f8ae53276dd7858c208fd54d57a08b7cd195d581b18c9d01428acb00a65f
