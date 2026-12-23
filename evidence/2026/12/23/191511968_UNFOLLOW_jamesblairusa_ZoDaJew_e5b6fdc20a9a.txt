@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 191511968_UNFOLLOW_jamesblairusa_ZoDaJew_e5b6fdc20a9a
+Change: UNFOLLOW (inferred from account IDs)
+Source: @jamesblairusa (ID 1061762696) https://x.com/jamesblairusa
+Target: @ZoDaJew (ID 1892975288776359936) https://x.com/ZoDaJew
+X account fields (JSON extract): {"id":"1892975288776359936","name":"Average Zoe","username":"ZoDaJew"}
+Observed at (UTC): 2026-12-23T19:15:11.968Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2085
+GET https://api.twitter.com/2/users/1061762696/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-22T18:02:26.975Z to 2026-12-22T18:02:27.380Z, HTTP 200, SHA-256 635d9be44eb3b4c685529df0d55a825e513a3354ea71590bd31e49bc32ed7277
+Page 2: 2026-12-22T18:02:27.384Z to 2026-12-22T18:02:27.827Z, HTTP 200, SHA-256 c3714a77fcd010ce4b177974582d64fc1e0af32de168309fe985944b5eac6f46
+Page 3: 2026-12-22T18:02:27.831Z to 2026-12-22T18:02:28.088Z, HTTP 200, SHA-256 d6919939fdb69f87887c3f33c3d54860097df0db02f5148caa041e2277f933d0
+Private snapshot SHA-256 (uncompressed): f3819ebfcdd96e385cb076e3e794495556fa07f25ec1388c7ed619bf2c9b2e41
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2085
+GET https://api.twitter.com/2/users/1061762696/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-23T19:15:10.987Z to 2026-12-23T19:15:11.356Z, HTTP 200, SHA-256 80c68cfa1b7606119c3d012e3ecbda0e6774e4f996cd81432e07653cda552e03
+Page 2: 2026-12-23T19:15:11.361Z to 2026-12-23T19:15:11.699Z, HTTP 200, SHA-256 c3714a77fcd010ce4b177974582d64fc1e0af32de168309fe985944b5eac6f46
+Page 3: 2026-12-23T19:15:11.704Z to 2026-12-23T19:15:11.968Z, HTTP 200, SHA-256 d6919939fdb69f87887c3f33c3d54860097df0db02f5148caa041e2277f933d0
+Private snapshot SHA-256 (uncompressed): 559b7d818a94cc72e6b499ecc9c4582ed0d49c567b3ae4822e80ddbb2ecb2365
