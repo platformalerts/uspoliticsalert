@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 180122205_UNFOLLOW_cagop_USChamberEPD_f3a8442f97dc
+Change: UNFOLLOW (inferred from account IDs)
+Source: @cagop (ID 15966258) https://x.com/cagop
+Target: @USChamberEPD (ID 19366401) https://x.com/USChamberEPD
+X account fields (JSON extract): {"id":"19366401","name":"Employment Policy","username":"USChamberEPD"}
+Observed at (UTC): 2026-12-23T18:01:22.205Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2700
+GET https://api.twitter.com/2/users/15966258/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-23T10:47:03.181Z to 2026-12-23T10:47:03.599Z, HTTP 200, SHA-256 a9b99ebb09e4a52c30c6f305b23940772c773fddbb69cf070401a5cfe2740c05
+Page 2: 2026-12-23T10:47:03.600Z to 2026-12-23T10:47:04.135Z, HTTP 200, SHA-256 d2acf9bf58814afb6d7f89d1e46a57e941eb4aa58bc0bc7ff2294a8216bc0b50
+Page 3: 2026-12-23T10:47:04.139Z to 2026-12-23T10:47:04.494Z, HTTP 200, SHA-256 4f6db69dbf16ecbed4241700dc697f2dfd6c85eb8974935437aab4cf767ca590
+Private snapshot SHA-256 (uncompressed): f7d1605feb6af2bd10f9bcf86161d3a6bc2cae72f4b27dc40f8a9f7b44c4a7a2
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2699
+GET https://api.twitter.com/2/users/15966258/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-23T18:01:21.055Z to 2026-12-23T18:01:21.449Z, HTTP 200, SHA-256 a9b99ebb09e4a52c30c6f305b23940772c773fddbb69cf070401a5cfe2740c05
+Page 2: 2026-12-23T18:01:21.453Z to 2026-12-23T18:01:21.872Z, HTTP 200, SHA-256 d2acf9bf58814afb6d7f89d1e46a57e941eb4aa58bc0bc7ff2294a8216bc0b50
+Page 3: 2026-12-23T18:01:21.874Z to 2026-12-23T18:01:22.205Z, HTTP 200, SHA-256 b70686c8f6a1fb9a0a17ef3c53f54f4f093e0d18ccc8bb41d068810d3434d42c
+Private snapshot SHA-256 (uncompressed): 878a87ab7c54b98642e85fbf95a2fe86a0c6fd533e1036ce09d214cd8964549a
