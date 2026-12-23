@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 063722539_UNFOLLOW_basedmikelee_Benioff_11b5451e735e.txt
+Original SHA-256: bce1604ceecbcd98714ae2a3361d4ddd251f59c0500c05e401830df1eefa3919
+Change: UNFOLLOW @basedmikelee (ID 1551266822460162051) -> @Benioff (ID 22330739)
+Original observation (UTC): 2026-12-23T06:37:22.539Z
+Verified at (UTC): 2026-12-23T07:07:33.091Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-23T06:37:28.871Z
+Profile response SHA-256: a5fa121c12b18e1f6ed22de0d709a5a39d0e658cf905ca05751119e6ffaa6620
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 4102
+GET https://api.twitter.com/2/users/1551266822460162051/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-23T07:07:30.977Z to 2026-12-23T07:07:31.427Z, HTTP 200, SHA-256 56734f66c36e4bafd6c82617d2c753ee35f05f26d6bace897ac74984d5d779b1
+Page 2: 2026-12-23T07:07:31.430Z to 2026-12-23T07:07:31.947Z, HTTP 200, SHA-256 32e0f1ae5f38261740e49fdc39e9e5da46781a8887332b736371212a1a65a730
+Page 3: 2026-12-23T07:07:31.951Z to 2026-12-23T07:07:32.365Z, HTTP 200, SHA-256 5fd3027c93293d441c675b1a7953ba6cdeda6db79ab52a122e027373d3f09866
+Page 4: 2026-12-23T07:07:32.374Z to 2026-12-23T07:07:32.850Z, HTTP 200, SHA-256 7a5de380d7b0177446627a1de6be64d45db42d650ccd56d751cc5a0088eccbbf
+Page 5: 2026-12-23T07:07:32.855Z to 2026-12-23T07:07:33.091Z, HTTP 200, SHA-256 c79ad758018fe71b00fbe5a401ff08d44005ca219e45e8ffb483cb9f55585620
+Private snapshot SHA-256 (uncompressed): f39a2f1b0d201df9a18498ebf23f8f27ea56c66134cc825a5825ebb25f95af1e
