@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 224310396_UNFOLLOW_pulte_Tech_Rose1_7ef393845705.txt
+Original SHA-256: 449d0734f32780c9251b60aa0c96c25c6f8612ec56efae8a882d30e6ae8fc207
+Change: UNFOLLOW @pulte (ID 25029495) -> @Tech_Rose1 (ID 1939177376170319872)
+Original observation (UTC): 2026-12-23T22:43:10.396Z
+Verified at (UTC): 2026-12-23T23:13:19.500Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: suspended
+Checked at (UTC): 2026-12-23T22:43:10.911Z
+Profile response SHA-256: fbd519fbeb8bd1cba3bea0da991a4cbc2a66d1d617fdeaa570a58066ad736789
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1378
+GET https://api.twitter.com/2/users/25029495/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-23T23:13:18.849Z to 2026-12-23T23:13:19.235Z, HTTP 200, SHA-256 152b18f1d2cb2b58468ade5d1655a1b8796917861d9225edb83cf2b14804630e
+Page 2: 2026-12-23T23:13:19.240Z to 2026-12-23T23:13:19.500Z, HTTP 200, SHA-256 9a24d7155a1a9db31a399de1e709a0d833111c9374fe52319f69a4565ae7d45b
+Private snapshot SHA-256 (uncompressed): 5598610f98c1a83bf0fe20036b6d7059dbcd0e06e449796385de7062e528fa3e
