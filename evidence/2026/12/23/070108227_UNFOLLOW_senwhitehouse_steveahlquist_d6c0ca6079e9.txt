@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 070108227_UNFOLLOW_senwhitehouse_steveahlquist_d6c0ca6079e9
+Change: UNFOLLOW (inferred from account IDs)
+Source: @senwhitehouse (ID 242555999) https://x.com/senwhitehouse
+Target: @steveahlquist (ID 18883155) https://x.com/steveahlquist
+X account fields (JSON extract): {"id":"18883155","name":"SAhlquist","username":"steveahlquist"}
+Observed at (UTC): 2026-12-23T07:01:08.227Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1981
+GET https://api.twitter.com/2/users/242555999/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-22T23:04:03.603Z to 2026-12-22T23:04:04.010Z, HTTP 200, SHA-256 910ca42b456563ec743c2684e50ef851adaaa2de354f7241f68e1034e94c7dbe
+Page 2: 2026-12-22T23:04:04.014Z to 2026-12-22T23:04:04.446Z, HTTP 200, SHA-256 a9d7528f59e42dbd2c7015df64599c4ebe1c5221196b34e1f8ced2a53fc0b417
+Private snapshot SHA-256 (uncompressed): 0e422231d7627dcba362415c5093104450ec3dbf032687bb499deb77d5cecaa2
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1980
+GET https://api.twitter.com/2/users/242555999/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-23T07:01:07.424Z to 2026-12-23T07:01:07.848Z, HTTP 200, SHA-256 0af58cbc975975240d147079e7da4a299e5659bb491a174a4e164c787cb04b56
+Page 2: 2026-12-23T07:01:07.852Z to 2026-12-23T07:01:08.227Z, HTTP 200, SHA-256 aab704cf479178119e1807a908a1b27b4ee5e5772c18095f782f212bb9911a20
+Private snapshot SHA-256 (uncompressed): 36583039bdaa79440acf0648e5a52fc435beb20b053bcf2203f1834f8e5afc56
