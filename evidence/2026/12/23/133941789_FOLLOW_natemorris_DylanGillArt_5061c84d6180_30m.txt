@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 133941789_FOLLOW_natemorris_DylanGillArt_5061c84d6180.txt
+Original SHA-256: 54fac392643229946bf4e5607b48f6480805b224733a6ed880604e334c3b8481
+Change: FOLLOW @natemorris (ID 18659230) -> @DylanGillArt (ID 704316139988500482)
+Original observation (UTC): 2026-12-23T13:39:41.789Z
+Verified at (UTC): 2026-12-23T14:09:46.973Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-23T13:39:44.411Z
+Profile response SHA-256: 8f0f8fdb34dd0d8435bf45d0d35e7a87a6be20b25cbc5f20068e190fa0affb6b
+Latest visible post (UTC): 2026-12-23T13:00:03Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1133
+GET https://api.twitter.com/2/users/18659230/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-23T14:09:46.275Z to 2026-12-23T14:09:46.670Z, HTTP 200, SHA-256 e97c24c618c54bc4965a8553485911bf51cc374902ba1aeecc9bb5d980a67c1c
+Page 2: 2026-12-23T14:09:46.672Z to 2026-12-23T14:09:46.973Z, HTTP 200, SHA-256 0d774719989b0da8f2bde6fb8fac02bef5a0f5c58f01fb9529950b316d8a5fe1
+Private snapshot SHA-256 (uncompressed): 5dd96408f84bfb2d555b33f8c6715e656efdb9d396cd1c0e01d6a25aecbeac8e
