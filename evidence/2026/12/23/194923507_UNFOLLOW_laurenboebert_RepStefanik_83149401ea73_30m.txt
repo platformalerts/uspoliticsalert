@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 194923507_UNFOLLOW_laurenboebert_RepStefanik_83149401ea73.txt
+Original SHA-256: f8da54402790f2816ca6f79954195e55ae83b912cc24964f7487696491bd552d
+Change: UNFOLLOW @laurenboebert (ID 1201670995435646976) -> @RepStefanik (ID 2962813893)
+Original observation (UTC): 2026-12-23T19:49:23.507Z
+Verified at (UTC): 2026-12-23T20:19:33.923Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-23T19:49:32.090Z
+Profile response SHA-256: 9880b6eaf8eb2f5b20dbdc5a2a35de2177d0978f88f383fb68fbfb0e4cb12ec7
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2040
+GET https://api.twitter.com/2/users/1201670995435646976/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-23T20:19:32.848Z to 2026-12-23T20:19:33.250Z, HTTP 200, SHA-256 fd667ebda78cff428f8c9edf772dc80a4598e26921eca6207d609162756d4b28
+Page 2: 2026-12-23T20:19:33.253Z to 2026-12-23T20:19:33.685Z, HTTP 200, SHA-256 0a02af257ffa366565ccdfb44e16baec015c4c4971555a41675de301591614f5
+Page 3: 2026-12-23T20:19:33.692Z to 2026-12-23T20:19:33.923Z, HTTP 200, SHA-256 97885ed3f332d887769368a8238cd692b69d3f6198bdeaef5fe82c83270554d1
+Private snapshot SHA-256 (uncompressed): b05db5e773f1ad30f9dd0aaa4bbe5ba0dd15437fee794f5ae93a03c13fc6fa2a
