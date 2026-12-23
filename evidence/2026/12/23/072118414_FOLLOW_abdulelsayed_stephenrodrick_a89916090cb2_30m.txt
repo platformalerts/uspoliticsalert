@@ -1,0 +1,29 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 072118414_FOLLOW_abdulelsayed_stephenrodrick_a89916090cb2.txt
+Original SHA-256: def6a3175e9bf5a04b1c8dbfd5ecbdc859e53e28d3343a9e17adc0df85fe5079
+Change: FOLLOW @abdulelsayed (ID 35516339) -> @stephenrodrick (ID 190833141)
+Original observation (UTC): 2026-12-23T07:21:18.414Z
+Verified at (UTC): 2026-12-23T07:51:29.442Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-23T07:21:27.073Z
+Profile response SHA-256: 95a35661ccbf1832de4bd8a560f8c8250659d63d798d13921c2fdebb95a2390d
+Latest visible post (UTC): 2026-12-23T06:30:17Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 5902
+GET https://api.twitter.com/2/users/35516339/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2026-12-23T07:51:26.846Z to 2026-12-23T07:51:27.212Z, HTTP 200, SHA-256 ec18856220586f30f39344a656e573a0c1fb5a4c51e66b202d004818a0979b60
+Page 2: 2026-12-23T07:51:27.215Z to 2026-12-23T07:51:27.598Z, HTTP 200, SHA-256 08f6f99e4dc996df0ab0cc5f5b436cc9126711b15f1abbed2578ad02eb456a01
+Page 3: 2026-12-23T07:51:27.601Z to 2026-12-23T07:51:27.949Z, HTTP 200, SHA-256 3d6bbc77945b5b45dd9c1b9da50113b25428b5b144038f9b0bee1ade7c2d799f
+Page 4: 2026-12-23T07:51:27.953Z to 2026-12-23T07:51:28.398Z, HTTP 200, SHA-256 81b280964fe67587add58f5e5b1806433fcbdf1b71e3b9f3566652d514d12fa0
+Page 5: 2026-12-23T07:51:28.406Z to 2026-12-23T07:51:29.116Z, HTTP 200, SHA-256 f2ee4c1f66e0cbc26b38ee3b2615df1c07b274351207e019c5c12dcd3a54b7a6
+Page 6: 2026-12-23T07:51:29.118Z to 2026-12-23T07:51:29.442Z, HTTP 200, SHA-256 7e8725c311b5903d7d69fdf2ee2ff8c25bb02df38c5e116d44a1c37a95eabd48
+Private snapshot SHA-256 (uncompressed): 223a67d768323ea672330e724498b201a9995e4a723aa53d8450119347206ad8
