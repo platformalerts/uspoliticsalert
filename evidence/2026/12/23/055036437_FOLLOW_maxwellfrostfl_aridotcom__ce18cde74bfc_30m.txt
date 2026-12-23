@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 055036437_FOLLOW_maxwellfrostfl_aridotcom__ce18cde74bfc.txt
+Original SHA-256: 7f3590524589d8a421f2358c47e514a957448bedcc0c5f6e257548fba72d470f
+Change: FOLLOW @maxwellfrostfl (ID 67309671) -> @aridotcom_ (ID 179167045)
+Original observation (UTC): 2026-12-23T05:50:36.437Z
+Verified at (UTC): 2026-12-23T06:20:42.070Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-23T05:50:43.424Z
+Profile response SHA-256: 1befdc99cf181cd4dc4e833422b7c6de965cfb272ac6dbaa99deec6b3668965d
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2982
+GET https://api.twitter.com/2/users/67309671/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-23T06:20:40.855Z to 2026-12-23T06:20:41.252Z, HTTP 200, SHA-256 bf66e17583b6439371d00ad90a6a37779b2f09f474f4832e4da3c37fc61edf44
+Page 2: 2026-12-23T06:20:41.254Z to 2026-12-23T06:20:41.654Z, HTTP 200, SHA-256 f5eff8e3e294aa94d1fcfa8118ec81ab62517b6b2c0b84f2a15dd81699195144
+Page 3: 2026-12-23T06:20:41.659Z to 2026-12-23T06:20:42.070Z, HTTP 200, SHA-256 8dd6082d54c28ee8b6a67cac3b8429fb8fc68be879b05778615889cd1b9c779b
+Private snapshot SHA-256 (uncompressed): e62f1fd2bb225c20c164c4b3d2910309260b6e37500b5d6f59f80acbde84846d
