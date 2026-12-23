@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 164119021_FOLLOW_karilake_bot_ff30d964d71b.txt
+Original SHA-256: 150937d232af6f5b3b14ac98f593c18c67782b40cbde2574af14fa79999449c5
+Change: FOLLOW @karilake (ID 1082197856) -> @bot (ID 2085838061347217408)
+Original observation (UTC): 2026-12-23T16:41:19.021Z
+Verified at (UTC): 2026-12-23T17:11:28.520Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-23T16:41:27.403Z
+Profile response SHA-256: f4a143625b82d1dd41ab03a4d06e7464e701ee30568227c169bcd5849e8b19ed
+Latest visible post (UTC): 2026-12-23T16:41:23Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1074
+GET https://api.twitter.com/2/users/1082197856/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-23T17:11:27.941Z to 2026-12-23T17:11:28.273Z, HTTP 200, SHA-256 045b38bec4043e2d8f4cbaaf13a5acd69c3fa65be39d7cb6f2ce50694b69e620
+Page 2: 2026-12-23T17:11:28.277Z to 2026-12-23T17:11:28.520Z, HTTP 200, SHA-256 c61f64e5b91cd16754deb97038e9bf08678b9e41a3e5a93fcf369f1930ca1c4d
+Private snapshot SHA-256 (uncompressed): c049ed4e9808aad00a6862435d4aa762df4c1ef0b7331654693fce9d1ceed4d9
