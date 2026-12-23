@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 123310294_FOLLOW_davidhogg111_aridotcom__a51b08cf408d.txt
+Original SHA-256: 0f20ae4d9c772291791b46564a19a9366df1a9aa9d724ca241b00a7be2d32ff9
+Change: FOLLOW @davidhogg111 (ID 1915033663) -> @aridotcom_ (ID 179167045)
+Original observation (UTC): 2026-12-23T12:33:10.294Z
+Verified at (UTC): 2026-12-23T13:03:19.136Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-23T12:33:14.027Z
+Profile response SHA-256: 1befdc99cf181cd4dc4e833422b7c6de965cfb272ac6dbaa99deec6b3668965d
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2813
+GET https://api.twitter.com/2/users/1915033663/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-23T13:03:17.855Z to 2026-12-23T13:03:18.227Z, HTTP 200, SHA-256 6b90e5cf458f7718554786fa818a76858a609492ce63f33648571d920537c744
+Page 2: 2026-12-23T13:03:18.229Z to 2026-12-23T13:03:18.760Z, HTTP 200, SHA-256 657439b5be6891e6ce0d294fe2027c365843a47bcc4a4570dd08da6154e42f69
+Page 3: 2026-12-23T13:03:18.765Z to 2026-12-23T13:03:19.136Z, HTTP 200, SHA-256 8052b1ad77be9d649ace3b850e01604df7c1496d50ca80bc6c0d24d4880d1098
+Private snapshot SHA-256 (uncompressed): 110b06b2f8cb40d322c97365835c4b9c5766b5abd7856f1def136ac7f9cfa4eb
