@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 103620844_FOLLOW_jackposobiec_CaravelCapitan_51ab203289c5.txt
+Original SHA-256: e8e21f2e51b302ef0b6304528959c9028fb02dd50d11d9305050ac53082500ae
+Change: FOLLOW @jackposobiec (ID 592730371) -> @CaravelCapitan (ID 1981877754166648832)
+Original observation (UTC): 2026-12-23T10:36:20.844Z
+Verified at (UTC): 2026-12-23T11:06:22.416Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-23T10:36:31.304Z
+Profile response SHA-256: a784d6d9ce343f15e5b99004505cdb7f6c05e3a9e3fa9db1a94b1a1bf95b6048
+Latest visible post (UTC): 2026-12-23T05:31:58Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 988
+GET https://api.twitter.com/2/users/592730371/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-23T11:06:22.013Z to 2026-12-23T11:06:22.416Z, HTTP 200, SHA-256 5c49ffdb24d6c460dd12f907e33600d1f424fb5f11483fa466e1121d22953868
+Private snapshot SHA-256 (uncompressed): 2962361d1f2c08c3a9dec54ad62d6451ac43a91020f663e66900e5be90398ad2
