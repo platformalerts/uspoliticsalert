@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 013508733_FOLLOW_basedmikelee_LizaGoitein_911481acc76c.txt
+Original SHA-256: fa1a0296e662a4a9212de0b65eb7d44d72b681b3df50c8baf433fc88dfa8c3fd
+Change: FOLLOW @basedmikelee (ID 1551266822460162051) -> @LizaGoitein (ID 3094790117)
+Original observation (UTC): 2026-12-23T01:35:08.733Z
+Verified at (UTC): 2026-12-23T02:05:12.671Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-23T01:35:10.091Z
+Profile response SHA-256: 85c740d4a482d65774ca9a00afbb74a4a9a495e0bf7db0a6bf2e055d125991c4
+Latest visible post (UTC): 2026-12-22T17:43:50Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4101
+GET https://api.twitter.com/2/users/1551266822460162051/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-23T02:05:10.863Z to 2026-12-23T02:05:11.256Z, HTTP 200, SHA-256 8c04757f19c03b7b360993705c611cd249dd09299ea26d4e66f468ac8937a756
+Page 2: 2026-12-23T02:05:11.259Z to 2026-12-23T02:05:11.599Z, HTTP 200, SHA-256 ef9adab9c02470cc55385727aeefc5f68a0efa2101617c119d6d5f57eb436aaf
+Page 3: 2026-12-23T02:05:11.607Z to 2026-12-23T02:05:11.957Z, HTTP 200, SHA-256 e42dda3ab3b82c003a0670ee3a5491c0fd1b7a143508d45822f4b63ddaa5a8e2
+Page 4: 2026-12-23T02:05:11.961Z to 2026-12-23T02:05:12.420Z, HTTP 200, SHA-256 7ced185416cf7d187c363dd9b764f921598b44647505153112364e31921de710
+Page 5: 2026-12-23T02:05:12.425Z to 2026-12-23T02:05:12.671Z, HTTP 200, SHA-256 97bb0e358a52f56d410f5cd7ed2fcb5c2985aa3b16e13fd068abf89b59c543da
+Private snapshot SHA-256 (uncompressed): b723d920c50a2bb1fcdafc029aadd77904e67fa983650f36b2130c685395580b
