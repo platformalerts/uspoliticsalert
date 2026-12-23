@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 121120872_UNFOLLOW_tedcruz_LFRGary_b7c99321a003.txt
+Original SHA-256: 164428769e391aabdffeb5323737164efec2f30ddfe955a365b22dd6c2a282fa
+Change: UNFOLLOW @tedcruz (ID 23022687) -> @LFRGary (ID 16142297)
+Original observation (UTC): 2026-12-23T12:11:20.872Z
+Verified at (UTC): 2026-12-23T12:41:24.224Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: suspended
+Checked at (UTC): 2026-12-23T12:11:28.052Z
+Profile response SHA-256: 35e448ca8faddc3cbc5887a7b45e1fb8a590a911e4d010999e93ad344670b43f
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 5428
+GET https://api.twitter.com/2/users/23022687/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2026-12-23T12:41:21.852Z to 2026-12-23T12:41:22.381Z, HTTP 200, SHA-256 37390d9a693c56be6e36c75cd129e154a8a4582c322ba704c88c68c726b565d3
+Page 2: 2026-12-23T12:41:22.383Z to 2026-12-23T12:41:22.799Z, HTTP 200, SHA-256 5a189aed77a4763a90ef4e976bbb47372c87169ec4b4d9bcb0888ee09ebbae4d
+Page 3: 2026-12-23T12:41:22.804Z to 2026-12-23T12:41:23.151Z, HTTP 200, SHA-256 0f12b6eb8c0829a4fe084c17ad4c9d220d67dc0029af3eed4a924da82cb1ad20
+Page 4: 2026-12-23T12:41:23.156Z to 2026-12-23T12:41:23.520Z, HTTP 200, SHA-256 8542c183a504e8f5a6e1d9c1da2802a87e3e2cd64a9cd82a241930db8b30081e
+Page 5: 2026-12-23T12:41:23.521Z to 2026-12-23T12:41:23.934Z, HTTP 200, SHA-256 3a8462eaf22c51b374cf7ad3dbe079f26ad6c9f4d7238ad0874f385cea7780ad
+Page 6: 2026-12-23T12:41:23.937Z to 2026-12-23T12:41:24.224Z, HTTP 200, SHA-256 2721a3c98c5226109c0cd935680fa6d2bc63d9165a2f8a5b2dbf1ea559d9ec82
+Private snapshot SHA-256 (uncompressed): aabaf0a9400c67208fcb600fb103a8a7e76331ec548282fdb0ea32a441f1c26e
