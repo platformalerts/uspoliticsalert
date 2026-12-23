@@ -1,0 +1,30 @@
+Platform Alerts | X following list observation
+Evidence ID: 203727231_UNFOLLOW_karolineleavitt_RepStefanik_5a69ca74e6ef
+Change: UNFOLLOW (inferred from account IDs)
+Source: @karolineleavitt (ID 844732519966801921) https://x.com/karolineleavitt
+Target: @RepStefanik (ID 2962813893) https://x.com/RepStefanik
+X account fields (JSON extract): {"id":"2962813893","name":"Rep. Elise Stefanik","username":"RepStefanik"}
+Observed at (UTC): 2026-12-23T20:37:27.231Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 3017
+GET https://api.twitter.com/2/users/844732519966801921/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-22T15:40:20.523Z to 2026-12-22T15:40:20.934Z, HTTP 200, SHA-256 3ebbeb3f8599c514c05be331bf6cdd530d39faa4301095d48fd57bb963bcbc9f
+Page 2: 2026-12-22T15:40:20.938Z to 2026-12-22T15:40:21.447Z, HTTP 200, SHA-256 2b09313eb4fb41faf0c8fba2afc0bfded0d00751ad3465caabf2dc6872d514cc
+Page 3: 2026-12-22T15:40:21.453Z to 2026-12-22T15:40:21.833Z, HTTP 200, SHA-256 5605cd458a86c11bbeb87414a73afc3e7dd1576c6d1e78de8b4906fcf64978d3
+Page 4: 2026-12-22T15:40:21.836Z to 2026-12-22T15:40:22.118Z, HTTP 200, SHA-256 855d31b8fdc34de60baf8a8918ba55e2d4125815218ce9d18e4d83c40f8ec166
+Private snapshot SHA-256 (uncompressed): 9a31947a3f19202f4a9311542aa7ecd6acce3acb06e4ba408613654de7325f0b
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 3018
+GET https://api.twitter.com/2/users/844732519966801921/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-23T20:37:25.807Z to 2026-12-23T20:37:26.289Z, HTTP 200, SHA-256 faaef6d4893166bfc366e3784339945e0dd229fa50a379a6be7fa1f8dabbf92b
+Page 2: 2026-12-23T20:37:26.294Z to 2026-12-23T20:37:26.616Z, HTTP 200, SHA-256 7c4764e862e4891cd171525769e4f5bdc05dc7e437b3b8bc87525f53356b2f83
+Page 3: 2026-12-23T20:37:26.619Z to 2026-12-23T20:37:27.023Z, HTTP 200, SHA-256 ac9626f09b78ee41d13aba27139655d88f453ed0bc59990d9bf85b3849987920
+Page 4: 2026-12-23T20:37:27.026Z to 2026-12-23T20:37:27.231Z, HTTP 200, SHA-256 d65f83994fdd95b408ce54de6989903e31b9235fbadbd06bcbf59173b6755f82
+Private snapshot SHA-256 (uncompressed): c3435e87d89da7065527d6ed3c585c339323f1b129842b4b0b332fb5bfbf3830
