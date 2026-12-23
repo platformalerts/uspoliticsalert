@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 075627420_FOLLOW_natemorris_ElectionVintage_d47d5e8dfadf.txt
+Original SHA-256: 805c6f36d1f280e28702f14ba959d4032bc31388319abe2ba96d0282b9f26909
+Change: FOLLOW @natemorris (ID 18659230) -> @ElectionVintage (ID 1382567430455705600)
+Original observation (UTC): 2026-12-23T07:56:27.420Z
+Verified at (UTC): 2026-12-23T08:26:38.550Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-23T07:56:37.024Z
+Profile response SHA-256: dea1559b0bfdc9586db987671636ac16ef0204598cee77bd0019b1fb25bdaeb5
+Latest visible post (UTC): 2026-12-22T05:48:05Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1132
+GET https://api.twitter.com/2/users/18659230/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-23T08:26:37.851Z to 2026-12-23T08:26:38.306Z, HTTP 200, SHA-256 7d5cdbf0b4c9fcfd203ee3a558af57639788da36966a4271a8ed2c31b26ed361
+Page 2: 2026-12-23T08:26:38.308Z to 2026-12-23T08:26:38.550Z, HTTP 200, SHA-256 d8179c55d3a82efc76b8a29172cc2fc6b5bd69f7a1234863fdad635efa668837
+Private snapshot SHA-256 (uncompressed): 30dd2a1613074d6d989cd7b76d26bad4a3001f63b527c738ccce2ba63da9e19b
