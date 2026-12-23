@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 215429883_UNFOLLOW_megynkelly_RepStefanik_ef1b6f9a924e.txt
+Original SHA-256: 4db7078c8d961985251dd9bc3103518b0bcaaf1ce036bbb3e53167fce45f02bc
+Change: UNFOLLOW @megynkelly (ID 110445334) -> @RepStefanik (ID 2962813893)
+Original observation (UTC): 2026-12-23T21:54:29.883Z
+Verified at (UTC): 2026-12-23T22:26:51.874Z
+Elapsed seconds: 1942
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-23T21:54:31.194Z
+Profile response SHA-256: 9880b6eaf8eb2f5b20dbdc5a2a35de2177d0978f88f383fb68fbfb0e4cb12ec7
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 4316
+GET https://api.twitter.com/2/users/110445334/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-23T22:26:49.877Z to 2026-12-23T22:26:50.234Z, HTTP 200, SHA-256 2ec1ec4cee5ccb11e847610d21482369cbe972717fb135c71c50be8effd03327
+Page 2: 2026-12-23T22:26:50.237Z to 2026-12-23T22:26:50.801Z, HTTP 200, SHA-256 4264ae95f8f942ed562e069300e092dc32ccd19fc832e99d70481a20e1e176f8
+Page 3: 2026-12-23T22:26:50.805Z to 2026-12-23T22:26:51.193Z, HTTP 200, SHA-256 42d8de1ce30757aeacdcd9184eef098626fc32a29afef040cef15d9cac9057f7
+Page 4: 2026-12-23T22:26:51.199Z to 2026-12-23T22:26:51.610Z, HTTP 200, SHA-256 60388272f06c4833242ab9776d74897d99eaf8fd0cf82bc95525a9019f4bb5d9
+Page 5: 2026-12-23T22:26:51.612Z to 2026-12-23T22:26:51.874Z, HTTP 200, SHA-256 a84cc2475bd8b58b98dc5cfb9ff57528111c567fcf19a2d029fd1ff7a9bb346d
+Private snapshot SHA-256 (uncompressed): 7c5ef55ef78ccfa186e9a4734fb5a7f1040cf8eaed10db29a6e983ca7be508b9
