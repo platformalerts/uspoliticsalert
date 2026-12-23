@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 203556305_UNFOLLOW_petebuttigieg_RepStefanik_dacc32fd827c.txt
+Original SHA-256: d0cd53903d448d4b13207a39abd2e6b093dde7e4a02161295f4c1218e44ff932
+Change: UNFOLLOW @petebuttigieg (ID 226222147) -> @RepStefanik (ID 2962813893)
+Original observation (UTC): 2026-12-23T20:35:56.305Z
+Verified at (UTC): 2026-12-23T21:06:06.357Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-23T20:36:05.253Z
+Profile response SHA-256: 9880b6eaf8eb2f5b20dbdc5a2a35de2177d0978f88f383fb68fbfb0e4cb12ec7
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2655
+GET https://api.twitter.com/2/users/226222147/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-23T21:06:04.957Z to 2026-12-23T21:06:05.369Z, HTTP 200, SHA-256 4f146e1b3c54db4c2158c8aa3c9fc3ca762019471dffec6b4bcf353466ba1732
+Page 2: 2026-12-23T21:06:05.373Z to 2026-12-23T21:06:05.992Z, HTTP 200, SHA-256 1fe0186f29ca5b311edf9aa31a6cfeebd97f11ca906fe9ccbc4913da55bbeea8
+Page 3: 2026-12-23T21:06:05.997Z to 2026-12-23T21:06:06.357Z, HTTP 200, SHA-256 0b16df4ef3492dbfe96f2a49c8fe606bf73bea7f35ce2270a2ede293a9a0e5ca
+Private snapshot SHA-256 (uncompressed): 83b1145aa570c486a8cc16eaeaa0ea300ecad2cd06f44e77e934103a106618d1
