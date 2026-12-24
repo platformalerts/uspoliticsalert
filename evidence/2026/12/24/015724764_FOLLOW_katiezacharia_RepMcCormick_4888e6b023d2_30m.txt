@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 015724764_FOLLOW_katiezacharia_RepMcCormick_4888e6b023d2.txt
+Original SHA-256: d6d22c72306ab7b2a547129b6545e98fe3799ecafa5a1515c1204cf807f101df
+Change: FOLLOW @katiezacharia (ID 1589725007189458947) -> @RepMcCormick (ID 1610689483929780225)
+Original observation (UTC): 2026-12-24T01:57:24.764Z
+Verified at (UTC): 2026-12-24T02:27:32.941Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-24T01:57:30.111Z
+Profile response SHA-256: 95013e75a2e96cc545d7e496dc109430e1bf3a65f994dd4e6b23cd5a85c8984a
+Latest visible post (UTC): 2026-12-24T00:32:21Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2639
+GET https://api.twitter.com/2/users/1589725007189458947/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-24T02:27:31.858Z to 2026-12-24T02:27:32.265Z, HTTP 200, SHA-256 8962bc61e21b77e6154c4eea8e8f0f6d08ceb5cc716bae178251e496a82bf356
+Page 2: 2026-12-24T02:27:32.269Z to 2026-12-24T02:27:32.606Z, HTTP 200, SHA-256 afcff461c96f76f9fe8a91e3c04e7d71eff5cf05d7fe86ea4c281a1c8342ccc4
+Page 3: 2026-12-24T02:27:32.614Z to 2026-12-24T02:27:32.941Z, HTTP 200, SHA-256 189be6551330efc3f7acbb7cc70e626f9c043ff7191ff25788ec64cd680a5027
+Private snapshot SHA-256 (uncompressed): 76d4b9fbfa5d6b09b0af48bee0add96b9a3fbb454243c1818fad0606a4cd587d
