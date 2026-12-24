@@ -1,0 +1,32 @@
+Platform Alerts | X following list observation
+Evidence ID: 051218483_UNFOLLOW_cpac_Matthew_Reen_d720282639d9
+Change: UNFOLLOW (inferred from account IDs)
+Source: @cpac (ID 120295432) https://x.com/cpac
+Target: @Matthew_Reen (ID 376195843) https://x.com/Matthew_Reen
+X account fields (JSON extract): {"id":"376195843","name":"MR","username":"Matthew_Reen"}
+Observed at (UTC): 2026-12-24T05:12:18.483Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 5000
+GET https://api.twitter.com/2/users/120295432/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-23T15:38:22.101Z to 2026-12-23T15:38:22.506Z, HTTP 200, SHA-256 effd5ba08bb7b866bafbdbe384b3a16e06bc1e9f76a1ad3b779921ddc8017068
+Page 2: 2026-12-23T15:38:22.508Z to 2026-12-23T15:38:22.928Z, HTTP 200, SHA-256 98754bbca8d7aa35a94917d7538c30ebc54b179c987ada3b2da87a6c88e4ca5a
+Page 3: 2026-12-23T15:38:22.932Z to 2026-12-23T15:38:23.331Z, HTTP 200, SHA-256 b49d1e0c2b81fe8d4fee5f87ed03113265c2620489d124cf4eca3d3c306f4c1b
+Page 4: 2026-12-23T15:38:23.334Z to 2026-12-23T15:38:23.738Z, HTTP 200, SHA-256 eaed4e58cdc3d9450754fb7bc041e181cfc41a4bac8c3e9408f836e4be25af5d
+Page 5: 2026-12-23T15:38:23.743Z to 2026-12-23T15:38:24.195Z, HTTP 200, SHA-256 4b98de19a5c8dd5d9904974176346dad1dd32e6f6f74932d064f6862328355e1
+Private snapshot SHA-256 (uncompressed): 2c994c4c0da6de411da2fe05c592838e7a92882c7b6b42a7ad928c1d704b5eb8
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 4998
+GET https://api.twitter.com/2/users/120295432/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-24T05:12:16.719Z to 2026-12-24T05:12:17.066Z, HTTP 200, SHA-256 effd5ba08bb7b866bafbdbe384b3a16e06bc1e9f76a1ad3b779921ddc8017068
+Page 2: 2026-12-24T05:12:17.071Z to 2026-12-24T05:12:17.463Z, HTTP 200, SHA-256 0adaaccf7609012f410c2cf5ccff722c9466801eeba970bbfbb39929c02d67f5
+Page 3: 2026-12-24T05:12:17.468Z to 2026-12-24T05:12:17.801Z, HTTP 200, SHA-256 e4354daa8810fbc8f2e4266ace54a2a637425f5d421b14ab34a8d8536f694603
+Page 4: 2026-12-24T05:12:17.808Z to 2026-12-24T05:12:18.135Z, HTTP 200, SHA-256 356eccd11e2913782fd3fd751cc7d898b93a8e90183a7588be994225659748d8
+Page 5: 2026-12-24T05:12:18.139Z to 2026-12-24T05:12:18.483Z, HTTP 200, SHA-256 6c29a14fc61a6d8e24853f90556e22a98ce9e51ee19306c9e939e6e52b341d5b
+Private snapshot SHA-256 (uncompressed): 74615266ee1adf1f088d55556a68305eb257ee84ea88d8b30e2a394e23001574
