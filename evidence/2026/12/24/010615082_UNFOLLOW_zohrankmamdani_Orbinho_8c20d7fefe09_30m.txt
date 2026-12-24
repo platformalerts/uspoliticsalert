@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 010615082_UNFOLLOW_zohrankmamdani_Orbinho_8c20d7fefe09.txt
+Original SHA-256: 0c23203d945435acc1cd0d2cee713457e1b8bc2d21ae3f2f83db0d3fddacd5e4
+Change: UNFOLLOW @zohrankmamdani (ID 266980765) -> @Orbinho (ID 60026651)
+Original observation (UTC): 2026-12-24T01:06:15.082Z
+Verified at (UTC): 2026-12-24T01:36:22.195Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-24T01:06:25.238Z
+Profile response SHA-256: 6a52734efd0496ca8a667ee3cbd72e4d1893808354a2da851b956aecc6ae762e
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 998
+GET https://api.twitter.com/2/users/266980765/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-24T01:36:21.853Z to 2026-12-24T01:36:22.195Z, HTTP 200, SHA-256 d9eec729b00bc8713ec65523973ba88691ad2aba25d3cbb851b63e038e8dad0e
+Private snapshot SHA-256 (uncompressed): 51937b47b3cbf6c77c62b43e3728ec1d7f5a140b93c73e522dac57318cfc34d1
