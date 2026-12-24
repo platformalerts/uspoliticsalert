@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 082122914_UNFOLLOW_basedmikelee_earth_tracker_781c03c56b93.txt
+Original SHA-256: 2c211480dcef34e5e83731b7c817389dd5350c0e14c6f5950b7dd71f3256c7e8
+Change: UNFOLLOW @basedmikelee (ID 1551266822460162051) -> @earth_tracker (ID 1807719012547407872)
+Original observation (UTC): 2026-12-24T08:21:22.914Z
+Verified at (UTC): 2026-12-24T08:51:29.695Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: suspended
+Checked at (UTC): 2026-12-24T08:21:33.140Z
+Profile response SHA-256: 11ab06c947b1cc21aa95c4d74e48c75367ff3a72e396f1ca30ed7c5ea11ebb84
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 4101
+GET https://api.twitter.com/2/users/1551266822460162051/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-24T08:51:27.853Z to 2026-12-24T08:51:28.278Z, HTTP 200, SHA-256 4928b5e5b6a0a8ef179127f37438b446f0e9d4922a218c9423203397b4a97286
+Page 2: 2026-12-24T08:51:28.282Z to 2026-12-24T08:51:28.642Z, HTTP 200, SHA-256 4fc037c1907df930cbfcaacac75594073da7489619d31c7faec29e58e11046c3
+Page 3: 2026-12-24T08:51:28.646Z to 2026-12-24T08:51:29.004Z, HTTP 200, SHA-256 5d74ac7a5ee3131d41a2b8c2459c251ca97ead8af4802827d557d8723c113175
+Page 4: 2026-12-24T08:51:29.016Z to 2026-12-24T08:51:29.455Z, HTTP 200, SHA-256 63c14f528b28cbee5650204864e7480750524cf2888c71bb9434ac9c5bcff075
+Page 5: 2026-12-24T08:51:29.465Z to 2026-12-24T08:51:29.695Z, HTTP 200, SHA-256 97bb0e358a52f56d410f5cd7ed2fcb5c2985aa3b16e13fd068abf89b59c543da
+Private snapshot SHA-256 (uncompressed): a564068b1b67e51bc87f920f3523642f95494483e37743977f30e35cb3d85681
