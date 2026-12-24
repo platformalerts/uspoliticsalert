@@ -1,0 +1,30 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 014550583_FOLLOW_jamestalarico_Men_Queue_f4e08cff362a.txt
+Original SHA-256: e15cc2a12586672b65a3d0d80f37d96c10e67ac005867de3dc28f8beae1762c7
+Change: FOLLOW @jamestalarico (ID 77098233) -> @Men_Queue (ID 1982814112515276800)
+Original observation (UTC): 2026-12-24T01:45:50.583Z
+Verified at (UTC): 2026-12-24T02:15:59.379Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-24T01:45:57.511Z
+Profile response SHA-256: 20f0ff5dbce74f7cc52f53ae149a9fde9628d0009a1d3bbf9e2ba0c4edafbbcd
+Latest visible post (UTC): 2026-12-23T20:52:15Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 6154
+GET https://api.twitter.com/2/users/77098233/following?max_results=1000
+Pages: 7 (no further token)
+Page 1: 2026-12-24T02:15:56.850Z to 2026-12-24T02:15:57.223Z, HTTP 200, SHA-256 a0a5a9851c0f05b3879ea45f31f87759d77cba8da350b5d4a96286812aa69f21
+Page 2: 2026-12-24T02:15:57.226Z to 2026-12-24T02:15:57.692Z, HTTP 200, SHA-256 3c5a72331bf62912039d49eb71fc85023a30bdbc938c6dbd888f1ffbaa0569da
+Page 3: 2026-12-24T02:15:57.696Z to 2026-12-24T02:15:58.046Z, HTTP 200, SHA-256 98ec822c849c763c5acdad6c439dc06854c0afd872b4d062a6c1fb07798e9aa5
+Page 4: 2026-12-24T02:15:58.049Z to 2026-12-24T02:15:58.404Z, HTTP 200, SHA-256 843245215a03e29308f92242f8875f6b721473a35cd5d617fbe3f579153829d1
+Page 5: 2026-12-24T02:15:58.411Z to 2026-12-24T02:15:58.790Z, HTTP 200, SHA-256 d7d1b0fa3c05bd7c2a54870c7b3aab05e56ba53b69ccdf621d02dfe671977613
+Page 6: 2026-12-24T02:15:58.797Z to 2026-12-24T02:15:59.165Z, HTTP 200, SHA-256 a009eea2b5d4f11604b9e3acbae76d4e17150bd821f5f6a351ddfbc8477df7bb
+Page 7: 2026-12-24T02:15:59.169Z to 2026-12-24T02:15:59.379Z, HTTP 200, SHA-256 6685339ce60bc70274da5cb3729a97abf9cf77151c7d19100e0c97823a1d2964
+Private snapshot SHA-256 (uncompressed): 5ba2f86cc8550c14cbd4a8ce527348bd5ee798a1a385ccd34a486a22f2408d82
