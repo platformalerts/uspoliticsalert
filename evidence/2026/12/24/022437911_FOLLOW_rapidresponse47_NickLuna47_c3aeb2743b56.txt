@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 022437911_FOLLOW_rapidresponse47_NickLuna47_c3aeb2743b56
+Change: FOLLOW (inferred from account IDs)
+Source: @rapidresponse47 (ID 1881451105454002176) https://x.com/rapidresponse47
+Target: @NickLuna47 (ID 2110420933248679936) https://x.com/NickLuna47
+X account fields (JSON extract): {"id":"2110420933248679936","name":"Nicholas Luna","username":"NickLuna47"}
+Observed at (UTC): 2026-12-24T02:24:37.911Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 69
+GET https://api.twitter.com/2/users/1881451105454002176/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-22T21:22:09.503Z to 2026-12-22T21:22:09.735Z, HTTP 200, SHA-256 68e30d337a9659e02e8517ea7836acafb904a1338fa7f8a7af9e8b669519dfaf
+Private snapshot SHA-256 (uncompressed): 62b24a273155ebc08209f9286eb843a7680d1c2182189aa2c4250416ff70e177
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 70
+GET https://api.twitter.com/2/users/1881451105454002176/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-24T02:24:37.686Z to 2026-12-24T02:24:37.911Z, HTTP 200, SHA-256 5626af6ad09a0ef2719a5d97bda7055db19488bc80059256f24f4c02fb5482c0
+Private snapshot SHA-256 (uncompressed): c2ee49cdab2bc1ad702ee4e265f2d3434ce763b279152fa83f01df058531479d
