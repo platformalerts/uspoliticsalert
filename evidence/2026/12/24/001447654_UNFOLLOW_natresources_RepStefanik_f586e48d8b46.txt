@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 001447654_UNFOLLOW_natresources_RepStefanik_f586e48d8b46
+Change: UNFOLLOW (inferred from account IDs)
+Source: @natresources (ID 41445718) https://x.com/natresources
+Target: @RepStefanik (ID 2962813893) https://x.com/RepStefanik
+X account fields (JSON extract): {"id":"2962813893","name":"Rep. Elise Stefanik","username":"RepStefanik"}
+Observed at (UTC): 2026-12-24T00:14:47.654Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1366
+GET https://api.twitter.com/2/users/41445718/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-23T11:08:16.074Z to 2026-12-23T11:08:16.406Z, HTTP 200, SHA-256 5b8ecf464c1783015c3b3b4a9d02129cb526fd418fdc62ba277a1577ba052cbd
+Page 2: 2026-12-23T11:08:16.408Z to 2026-12-23T11:08:16.697Z, HTTP 200, SHA-256 ef9b21ab0e50ecd9cd6b0675a60c1dd61fe5b6281add10b2918fa658b9d41ce0
+Private snapshot SHA-256 (uncompressed): 9efb6a38583bab479e26269ec160eebd3c05e2719227158807d7b9c27c9ddaf8
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1365
+GET https://api.twitter.com/2/users/41445718/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-24T00:14:46.981Z to 2026-12-24T00:14:47.337Z, HTTP 200, SHA-256 c10fd9e61b5d2fe85067fafc015b9517ba57ac33a0858021addf40e7664c8d86
+Page 2: 2026-12-24T00:14:47.339Z to 2026-12-24T00:14:47.654Z, HTTP 200, SHA-256 ec65eeeb5770802fa2e948697a283be56354b9c06f2c38158fab6800effbabcf
+Private snapshot SHA-256 (uncompressed): 97e76ea0bbb60d468f9ceed66247d04d71fe4e1a7984512d2468057b80858f68
