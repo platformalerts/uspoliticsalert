@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 015724764_UNFOLLOW_katiezacharia_earth_tracker_ea0a02a42e22.txt
+Original SHA-256: 522ce02ebf173cd54d9db0c578e5cb2594e5e85b4f2411f2e80dee56bb20a296
+Change: UNFOLLOW @katiezacharia (ID 1589725007189458947) -> @earth_tracker (ID 1807719012547407872)
+Original observation (UTC): 2026-12-24T01:57:24.764Z
+Verified at (UTC): 2026-12-24T02:27:32.941Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: suspended
+Checked at (UTC): 2026-12-24T01:57:30.341Z
+Profile response SHA-256: 11ab06c947b1cc21aa95c4d74e48c75367ff3a72e396f1ca30ed7c5ea11ebb84
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2639
+GET https://api.twitter.com/2/users/1589725007189458947/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-24T02:27:31.858Z to 2026-12-24T02:27:32.265Z, HTTP 200, SHA-256 8962bc61e21b77e6154c4eea8e8f0f6d08ceb5cc716bae178251e496a82bf356
+Page 2: 2026-12-24T02:27:32.269Z to 2026-12-24T02:27:32.606Z, HTTP 200, SHA-256 afcff461c96f76f9fe8a91e3c04e7d71eff5cf05d7fe86ea4c281a1c8342ccc4
+Page 3: 2026-12-24T02:27:32.614Z to 2026-12-24T02:27:32.941Z, HTTP 200, SHA-256 189be6551330efc3f7acbb7cc70e626f9c043ff7191ff25788ec64cd680a5027
+Private snapshot SHA-256 (uncompressed): 76d4b9fbfa5d6b09b0af48bee0add96b9a3fbb454243c1818fad0606a4cd587d
