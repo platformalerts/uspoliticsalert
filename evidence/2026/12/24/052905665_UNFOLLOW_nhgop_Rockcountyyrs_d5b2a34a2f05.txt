@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 052905665_UNFOLLOW_nhgop_Rockcountyyrs_d5b2a34a2f05
+Change: UNFOLLOW (inferred from account IDs)
+Source: @nhgop (ID 67356654) https://x.com/nhgop
+Target: @Rockcountyyrs (ID 2098584565191172101) https://x.com/Rockcountyyrs
+X account fields (JSON extract): {"id":"2098584565191172101","name":"Rockingham County Young Republicans","username":"Rockcountyyrs"}
+Observed at (UTC): 2026-12-24T05:29:05.665Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 781
+GET https://api.twitter.com/2/users/67356654/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-23T15:12:04.438Z to 2026-12-23T15:12:04.835Z, HTTP 200, SHA-256 efefa8445b030a46583339dd517e3d3955d53fd1472d94306b39d6ffafbb6fac
+Private snapshot SHA-256 (uncompressed): 708c86f661cbd520b14bd453a4c92efc6bd2d3ea4cdaea94d9bd8cf800393b09
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 780
+GET https://api.twitter.com/2/users/67356654/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-24T05:29:05.317Z to 2026-12-24T05:29:05.665Z, HTTP 200, SHA-256 401518ba1437a229919318b9f4775265eca2597a7a3e197cacf814016b2bc3fd
+Private snapshot SHA-256 (uncompressed): 2559d77f835518fcf962dc8236de0d77de03382f58bc8cfcae0581f60eed6813
