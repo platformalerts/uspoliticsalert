@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 124308640_UNFOLLOW_marshablackburn_SteveKayser_0bc738a834fe.txt
+Original SHA-256: 9b51cc8fccc2e4117e64a392dbb1151fcba29bd76fb3b223c2fcb50b50eb7f28
+Change: UNFOLLOW @marshablackburn (ID 278145569) -> @SteveKayser (ID 14346219)
+Original observation (UTC): 2026-12-24T12:43:08.640Z
+Verified at (UTC): 2026-12-24T13:13:16.992Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-24T12:43:17.034Z
+Profile response SHA-256: 643fe40f468e830d963cdece15780aa8c10e391cc434b1df72d730e3db332ec4
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2042
+GET https://api.twitter.com/2/users/278145569/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-24T13:13:15.851Z to 2026-12-24T13:13:16.275Z, HTTP 200, SHA-256 9f9aee6c054c3378d7c8b7092ef58fab8cd3ac8179c23f631c75d06c9969e4c8
+Page 2: 2026-12-24T13:13:16.278Z to 2026-12-24T13:13:16.742Z, HTTP 200, SHA-256 e644f4d926862bf59c56e041a2d1104972b4cbad4493c58eaba89d6cf63ea061
+Page 3: 2026-12-24T13:13:16.747Z to 2026-12-24T13:13:16.992Z, HTTP 200, SHA-256 969b3e4eea457a35147090e9e2834335e29dfee855848326cca300b4268fea1f
+Private snapshot SHA-256 (uncompressed): 43095ae1975c811bd1a5b3673bee75f4adb98f89719fc074eb7a31cd647ddae8
