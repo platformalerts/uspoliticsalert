@@ -1,0 +1,22 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 082914563_UNFOLLOW_ingrahamangle_IndiaTales7_080594bd8150.txt
+Original SHA-256: 21eba7c6f78cc647fe8f2ac22120cfe98ff0cf64302367a91b353ead8fcad305
+Change: UNFOLLOW @ingrahamangle (ID 50769180) -> @IndiaTales7 (ID 1188891492883918848)
+Original observation (UTC): 2026-12-24T08:29:14.563Z
+Verified at (UTC): 2026-12-24T08:59:20.179Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: suspended
+Checked at (UTC): 2026-12-24T08:29:19.871Z
+Profile response SHA-256: 8af39a79b4213a7d090e9f7b6fe77b93f4222e2c7435d419ea166afbc08d3c34
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 903
+GET https://api.twitter.com/2/users/50769180/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-24T08:59:19.845Z to 2026-12-24T08:59:20.179Z, HTTP 200, SHA-256 047973ed4a9e17b08f196198b3faf48570c30dd22f38189404c6d45b32c0658a
+Private snapshot SHA-256 (uncompressed): b8a065cbb0f36f649898df60bcea4b95685e2c4903246fcbbfaf906883feefb3
