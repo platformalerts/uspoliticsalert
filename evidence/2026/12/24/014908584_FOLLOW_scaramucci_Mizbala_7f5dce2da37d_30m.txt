@@ -1,0 +1,29 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 014908584_FOLLOW_scaramucci_Mizbala_7f5dce2da37d.txt
+Original SHA-256: da1eaf61b4d8d8f6e4781e2a7ddf3fd4b5e233aa64c422071e8c916c863e60f9
+Change: FOLLOW @scaramucci (ID 24578794) -> @Mizbala (ID 14351241)
+Original observation (UTC): 2026-12-24T01:49:08.584Z
+Verified at (UTC): 2026-12-24T02:19:16.744Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: reactivated?
+Checked at (UTC): 2026-12-24T01:49:14.101Z
+Profile response SHA-256: 2a195f57cb6286e2ce59a172c3a37ad4d75d7039224ec0d642747cb2e065d1bb
+Latest visible post (UTC): 2018-04-16T16:34:28Z
+Post date derived from the most recent post ID returned by X.
+Possible reactivation only. No visible post in over 180 days does not establish reactivation.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4190
+GET https://api.twitter.com/2/users/24578794/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-24T02:19:14.848Z to 2026-12-24T02:19:15.239Z, HTTP 200, SHA-256 55e1c74db5379247cc988177fd7ffa8d763a253c333507c0a882a018ae490d5a
+Page 2: 2026-12-24T02:19:15.242Z to 2026-12-24T02:19:15.667Z, HTTP 200, SHA-256 57f344f63dfe215cecee0ae493b6ffd03d936a685fe38db66cf302b3f38fed5a
+Page 3: 2026-12-24T02:19:15.672Z to 2026-12-24T02:19:16.071Z, HTTP 200, SHA-256 281816016038ffd2a316c4f09f98a5171d27df7050297623714c859bb5689fa9
+Page 4: 2026-12-24T02:19:16.073Z to 2026-12-24T02:19:16.492Z, HTTP 200, SHA-256 99cb108efd0384362c16a586c6f27ccd2f9f4e2877479bb22b1d78bd96196d12
+Page 5: 2026-12-24T02:19:16.495Z to 2026-12-24T02:19:16.744Z, HTTP 200, SHA-256 f298266f18329f8d5d434e71399765afccb16b6f075a827e863fd30691101b7d
+Private snapshot SHA-256 (uncompressed): d7046f2be3743753e9cb6180369ca369d43ab0e34ffde7b0f88e727e1bf4b8d9
