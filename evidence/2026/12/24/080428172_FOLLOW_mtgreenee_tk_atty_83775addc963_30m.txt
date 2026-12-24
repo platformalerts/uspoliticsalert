@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 080428172_FOLLOW_mtgreenee_tk_atty_83775addc963.txt
+Original SHA-256: e87c0a7769ec5c14be126dc2399af3d7d26babcc04ba5213bbf4f67908854f0b
+Change: FOLLOW @mtgreenee (ID 826065164504006657) -> @tk_atty (ID 2253860190)
+Original observation (UTC): 2026-12-24T08:04:28.172Z
+Verified at (UTC): 2026-12-24T08:34:30.343Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: reactivated?
+Checked at (UTC): 2026-12-24T08:04:31.765Z
+Profile response SHA-256: 98f998142c2f7038e8d2cc0ce20cb7aa57f025f59be59436052028af0a7282dd
+Latest visible post (UTC): 2019-10-03T17:28:52Z
+Post date derived from the most recent post ID returned by X.
+Possible reactivation only. No visible post in over 180 days does not establish reactivation.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1951
+GET https://api.twitter.com/2/users/826065164504006657/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-24T08:34:29.597Z to 2026-12-24T08:34:29.937Z, HTTP 200, SHA-256 bbfcb8fe9ecdf0feb82ca58c667bc85275e2afa62b05282a6fcc5f866ef98099
+Page 2: 2026-12-24T08:34:29.940Z to 2026-12-24T08:34:30.343Z, HTTP 200, SHA-256 0cde84313d243d668b64d7de94daef1add7906de161ee67d177ca255b73683fb
+Private snapshot SHA-256 (uncompressed): c217f714227cdd843a50350ee6dc091c0fca1e07b28c9f0b30066fffd0bb9f2e
