@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 060428703_UNFOLLOW_mtgreenee_RepStefanik_e04a0a40b0ae
+Change: UNFOLLOW (inferred from account IDs)
+Source: @mtgreenee (ID 826065164504006657) https://x.com/mtgreenee
+Target: @RepStefanik (ID 2962813893) https://x.com/RepStefanik
+X account fields (JSON extract): {"id":"2962813893","name":"Rep. Elise Stefanik","username":"RepStefanik"}
+Observed at (UTC): 2026-12-24T06:04:28.703Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1951
+GET https://api.twitter.com/2/users/826065164504006657/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-23T04:51:22.440Z to 2026-12-23T04:51:22.817Z, HTTP 200, SHA-256 3edb00cb479046ef2ca4a08d634247cd807bbd51f5a5073cdd3df9a5cc64f5f7
+Page 2: 2026-12-23T04:51:22.821Z to 2026-12-23T04:51:23.202Z, HTTP 200, SHA-256 9158dbcfa856e43b084403e8dcf3a3ee4ea4edb79f91eabda60d147be0f08b59
+Private snapshot SHA-256 (uncompressed): a742d6a1a50b1ae1a342bc29e34ea60f508843bc7b32dceb3191594698d52104
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1950
+GET https://api.twitter.com/2/users/826065164504006657/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-24T06:04:27.893Z to 2026-12-24T06:04:28.349Z, HTTP 200, SHA-256 bbfcb8fe9ecdf0feb82ca58c667bc85275e2afa62b05282a6fcc5f866ef98099
+Page 2: 2026-12-24T06:04:28.355Z to 2026-12-24T06:04:28.703Z, HTTP 200, SHA-256 a6ad01385c3fab97a1e94b321bc1ed457c189b9568e90d5363a5a0eca74facff
+Private snapshot SHA-256 (uncompressed): b734fca1b8af38c739ddb2f4c14fde96438b34920c31971f9f26024dc3cec8fa
