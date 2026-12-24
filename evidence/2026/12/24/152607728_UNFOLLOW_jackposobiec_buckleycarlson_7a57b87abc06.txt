@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 152607728_UNFOLLOW_jackposobiec_buckleycarlson_7a57b87abc06
+Change: UNFOLLOW (inferred from account IDs)
+Source: @jackposobiec (ID 592730371) https://x.com/jackposobiec
+Target: @buckleycarlson (ID 136399966) https://x.com/buckleycarlson
+X account fields (JSON extract): {"id":"136399966","name":"Buckley Carlson","username":"buckleycarlson"}
+Observed at (UTC): 2026-12-24T15:26:07.728Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 988
+GET https://api.twitter.com/2/users/592730371/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-24T02:55:44.064Z to 2026-12-24T02:55:44.410Z, HTTP 200, SHA-256 5c49ffdb24d6c460dd12f907e33600d1f424fb5f11483fa466e1121d22953868
+Private snapshot SHA-256 (uncompressed): d49ebce7d16662ec2fcf670fa22e4a371225cd2e10f106705e3e5faf8f0f22bf
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 987
+GET https://api.twitter.com/2/users/592730371/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-24T15:26:07.271Z to 2026-12-24T15:26:07.728Z, HTTP 200, SHA-256 95bfff33cc922b48b8ad39fdff067c7916bbe1a8560f5add5f2fccf195e4675c
+Private snapshot SHA-256 (uncompressed): 7fc9ac1fe493713dfea08317e3ed50e8f841365037157f2ecfb630039ddccb3a
