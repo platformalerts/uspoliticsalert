@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 205908878_FOLLOW_grimezsz_DeepLeaksHQ_00c0276e0d5e.txt
+Original SHA-256: 4fade499585815bbe66eea7ca1c60da10418a6c044d897cf2796bb0a21c17390
+Change: FOLLOW @grimezsz (ID 276540738) -> @DeepLeaksHQ (ID 2051621646507884544)
+Original observation (UTC): 2026-12-24T20:59:08.878Z
+Verified at (UTC): 2026-12-24T21:29:18.464Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-24T20:59:15.874Z
+Profile response SHA-256: a68681a3bc594028deda7271ab42311b5b29b09d726b9b6dab1822f8b61ee69a
+Latest visible post (UTC): 2026-12-22T15:16:51Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 3889
+GET https://api.twitter.com/2/users/276540738/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-24T21:29:16.868Z to 2026-12-24T21:29:17.254Z, HTTP 200, SHA-256 3cc33cc64623db5d4c51bf8a6fcd06d8b04f5b432baa94c3ae56edcc639a0bd4
+Page 2: 2026-12-24T21:29:17.257Z to 2026-12-24T21:29:17.667Z, HTTP 200, SHA-256 545bb9e8b5a557d153dd27983867b91c7414e1f13c6464b29ac5d837f31e38e1
+Page 3: 2026-12-24T21:29:17.682Z to 2026-12-24T21:29:18.069Z, HTTP 200, SHA-256 8f7ee1fea5d54db0c1ae89730084d24f5e607eeea9f4f286b1103361db20b5d5
+Page 4: 2026-12-24T21:29:18.074Z to 2026-12-24T21:29:18.464Z, HTTP 200, SHA-256 2b6d4e2f0235fe66b55becfce747432bc63b6436e087c3a7ab55b21f903da14f
+Private snapshot SHA-256 (uncompressed): 39729edc5cad9f1f863e12bb3ebbf24ff2f49de4c61b23809d19ae5be1ca3a2d
