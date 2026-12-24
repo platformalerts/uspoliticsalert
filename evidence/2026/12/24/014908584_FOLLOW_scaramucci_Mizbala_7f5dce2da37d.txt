@@ -1,0 +1,32 @@
+Platform Alerts | X following list observation
+Evidence ID: 014908584_FOLLOW_scaramucci_Mizbala_7f5dce2da37d
+Change: FOLLOW (inferred from account IDs)
+Source: @scaramucci (ID 24578794) https://x.com/scaramucci
+Target: @Mizbala (ID 14351241) https://x.com/Mizbala
+X account fields (JSON extract): {"id":"14351241","name":"Mizbala מזבלה","username":"Mizbala"}
+Observed at (UTC): 2026-12-24T01:49:08.584Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 4189
+GET https://api.twitter.com/2/users/24578794/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-23T14:17:23.112Z to 2026-12-23T14:17:23.515Z, HTTP 200, SHA-256 55e1c74db5379247cc988177fd7ffa8d763a253c333507c0a882a018ae490d5a
+Page 2: 2026-12-23T14:17:23.517Z to 2026-12-23T14:17:23.942Z, HTTP 200, SHA-256 57f344f63dfe215cecee0ae493b6ffd03d936a685fe38db66cf302b3f38fed5a
+Page 3: 2026-12-23T14:17:23.948Z to 2026-12-23T14:17:24.483Z, HTTP 200, SHA-256 281816016038ffd2a316c4f09f98a5171d27df7050297623714c859bb5689fa9
+Page 4: 2026-12-23T14:17:24.487Z to 2026-12-23T14:17:24.965Z, HTTP 200, SHA-256 964a991d96cf83ff5aeacf783f40f34a0ee0e2a841eaaed541026c894dabe178
+Page 5: 2026-12-23T14:17:24.967Z to 2026-12-23T14:17:25.257Z, HTTP 200, SHA-256 cc241f8a5e046e261b7545bc760451c0026c91e2168acedaacced1c5ece3d8bc
+Private snapshot SHA-256 (uncompressed): b3df877b81f09dbc171f26d5de9e727d9918d8317b4527be7bf6d37b528a63c8
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 4190
+GET https://api.twitter.com/2/users/24578794/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-24T01:49:06.139Z to 2026-12-24T01:49:06.507Z, HTTP 200, SHA-256 55e1c74db5379247cc988177fd7ffa8d763a253c333507c0a882a018ae490d5a
+Page 2: 2026-12-24T01:49:06.513Z to 2026-12-24T01:49:06.888Z, HTTP 200, SHA-256 57f344f63dfe215cecee0ae493b6ffd03d936a685fe38db66cf302b3f38fed5a
+Page 3: 2026-12-24T01:49:06.894Z to 2026-12-24T01:49:07.258Z, HTTP 200, SHA-256 281816016038ffd2a316c4f09f98a5171d27df7050297623714c859bb5689fa9
+Page 4: 2026-12-24T01:49:07.263Z to 2026-12-24T01:49:08.251Z, HTTP 200, SHA-256 99cb108efd0384362c16a586c6f27ccd2f9f4e2877479bb22b1d78bd96196d12
+Page 5: 2026-12-24T01:49:08.254Z to 2026-12-24T01:49:08.584Z, HTTP 200, SHA-256 f298266f18329f8d5d434e71399765afccb16b6f075a827e863fd30691101b7d
+Private snapshot SHA-256 (uncompressed): 39efff16b8fa0bb87c9b2184e2c4adf0589b47f7538e158df42390030d2f3d98
