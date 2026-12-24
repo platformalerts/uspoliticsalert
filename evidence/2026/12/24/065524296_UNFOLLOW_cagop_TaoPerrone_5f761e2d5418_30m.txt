@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 065524296_UNFOLLOW_cagop_TaoPerrone_5f761e2d5418.txt
+Original SHA-256: 7a91f7a40182b1ce9881ec510d445121bf078095dd1bf119b6ccbabd78f6189b
+Change: UNFOLLOW @cagop (ID 15966258) -> @TaoPerrone (ID 28676291)
+Original observation (UTC): 2026-12-24T06:55:24.296Z
+Verified at (UTC): 2026-12-24T07:25:32.066Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-24T06:55:28.999Z
+Profile response SHA-256: 3a3f3ba3920500cccdad1395c2a8d779eb6fd62c86422dabd2e28de3d4bbd7b3
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2698
+GET https://api.twitter.com/2/users/15966258/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-24T07:25:30.940Z to 2026-12-24T07:25:31.345Z, HTTP 200, SHA-256 a9b99ebb09e4a52c30c6f305b23940772c773fddbb69cf070401a5cfe2740c05
+Page 2: 2026-12-24T07:25:31.349Z to 2026-12-24T07:25:31.750Z, HTTP 200, SHA-256 d5b9e9016003259bca8e3fbf3ecdf234bf284a7efffe6136c78a38ec88e040b3
+Page 3: 2026-12-24T07:25:31.757Z to 2026-12-24T07:25:32.066Z, HTTP 200, SHA-256 5b0c2e55a2b54bb625d8c79a90a2d500144eac276a4676535df955f9b8b56793
+Private snapshot SHA-256 (uncompressed): 2754b64a5584b97d735d29f843be9e335089ae65aff495743f8fc4a359f286be
