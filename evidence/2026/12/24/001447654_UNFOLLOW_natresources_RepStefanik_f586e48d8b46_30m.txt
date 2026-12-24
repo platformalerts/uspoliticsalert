@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 001447654_UNFOLLOW_natresources_RepStefanik_f586e48d8b46.txt
+Original SHA-256: a438721e2ef20f9e9f68d0c333454a877977cce18d18dae7d6e53dbc278ce86a
+Change: UNFOLLOW @natresources (ID 41445718) -> @RepStefanik (ID 2962813893)
+Original observation (UTC): 2026-12-24T00:14:47.654Z
+Verified at (UTC): 2026-12-24T00:44:54.628Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-24T00:14:54.063Z
+Profile response SHA-256: 9880b6eaf8eb2f5b20dbdc5a2a35de2177d0978f88f383fb68fbfb0e4cb12ec7
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1365
+GET https://api.twitter.com/2/users/41445718/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-24T00:44:53.857Z to 2026-12-24T00:44:54.329Z, HTTP 200, SHA-256 c10fd9e61b5d2fe85067fafc015b9517ba57ac33a0858021addf40e7664c8d86
+Page 2: 2026-12-24T00:44:54.332Z to 2026-12-24T00:44:54.628Z, HTTP 200, SHA-256 ec65eeeb5770802fa2e948697a283be56354b9c06f2c38158fab6800effbabcf
+Private snapshot SHA-256 (uncompressed): de8ae2998e5868558dcfc4f1e4392bb3ac855fc9e8be740d8683abf6a7dab2e8
