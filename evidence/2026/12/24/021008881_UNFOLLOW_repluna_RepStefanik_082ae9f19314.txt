@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 021008881_UNFOLLOW_repluna_RepStefanik_082ae9f19314
+Change: UNFOLLOW (inferred from account IDs)
+Source: @repluna (ID 1610230835289923584) https://x.com/repluna
+Target: @RepStefanik (ID 2962813893) https://x.com/RepStefanik
+X account fields (JSON extract): {"id":"2962813893","name":"Rep. Elise Stefanik","username":"RepStefanik"}
+Observed at (UTC): 2026-12-24T02:10:08.881Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 382
+GET https://api.twitter.com/2/users/1610230835289923584/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-22T08:23:07.590Z to 2026-12-22T08:23:07.887Z, HTTP 200, SHA-256 7674e4a8319d49f4568b6054ba1c64457ad83d2deddefc0845e1300d30f91d57
+Private snapshot SHA-256 (uncompressed): f39a53512be18c39bb2e76bf5bb37f472d4eaf9ef57359bda7705c256638044d
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 381
+GET https://api.twitter.com/2/users/1610230835289923584/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-24T02:10:08.599Z to 2026-12-24T02:10:08.881Z, HTTP 200, SHA-256 390fbb2a6b08083002c50b8db8644cb434b7593da44faa836371fab44bca396c
+Private snapshot SHA-256 (uncompressed): 621885b74b9448d6a2928ceba485f8bc635aa07f13735d4b37a7e14190991490
