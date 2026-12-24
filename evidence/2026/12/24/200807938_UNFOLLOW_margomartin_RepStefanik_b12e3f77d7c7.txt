@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 200807938_UNFOLLOW_margomartin_RepStefanik_b12e3f77d7c7
+Change: UNFOLLOW (inferred from account IDs)
+Source: @margomartin (ID 214677606) https://x.com/margomartin
+Target: @RepStefanik (ID 2962813893) https://x.com/RepStefanik
+X account fields (JSON extract): {"id":"2962813893","name":"Rep. Elise Stefanik","username":"RepStefanik"}
+Observed at (UTC): 2026-12-24T20:08:07.938Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 820
+GET https://api.twitter.com/2/users/214677606/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-23T18:12:14.627Z to 2026-12-23T18:12:15.025Z, HTTP 200, SHA-256 f67e16cfa55656f790d2c660533837c538062e43e8f59cd31be1e286db90e27b
+Private snapshot SHA-256 (uncompressed): 8e5b9efb167e106e697afe9ea78c54096a7cbf13e0129ec363e4a96fe8fb1e27
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 819
+GET https://api.twitter.com/2/users/214677606/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-24T20:08:07.539Z to 2026-12-24T20:08:07.938Z, HTTP 200, SHA-256 7e5f83076d606721dc240fa3c346904f3a9d02964b2977de0b714b986d48a96a
+Private snapshot SHA-256 (uncompressed): fc6c69f049b442a9928ccca320028a59197aa81ce93202295cfdc8243b799fa2
