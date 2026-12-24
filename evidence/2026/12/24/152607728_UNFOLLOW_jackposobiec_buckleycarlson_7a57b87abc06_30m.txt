@@ -1,0 +1,22 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 152607728_UNFOLLOW_jackposobiec_buckleycarlson_7a57b87abc06.txt
+Original SHA-256: 5d6fb9ef70801c5dc2a2b4c7cc77c6b1ba7744bc475aee63f8ed0cb6f390c5cb
+Change: UNFOLLOW @jackposobiec (ID 592730371) -> @buckleycarlson (ID 136399966)
+Original observation (UTC): 2026-12-24T15:26:07.728Z
+Verified at (UTC): 2026-12-24T15:56:13.305Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-24T15:26:17.277Z
+Profile response SHA-256: 0f8d6c0f729b5e9689f9cb193234bc7ab4248353e1b00ae035582fee059a4159
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 987
+GET https://api.twitter.com/2/users/592730371/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-24T15:56:12.839Z to 2026-12-24T15:56:13.305Z, HTTP 200, SHA-256 95bfff33cc922b48b8ad39fdff067c7916bbe1a8560f5add5f2fccf195e4675c
+Private snapshot SHA-256 (uncompressed): 83abe51972c1209d3f355b6ee20258e65d1869d569642149e04e5005f33102bc
