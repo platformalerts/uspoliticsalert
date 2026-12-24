@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 113734058_UNFOLLOW_cpac_JourdysWorld_b8bb0b65a10e.txt
+Original SHA-256: dd2f97ed29c9dbdc7ffd9006e81d37e1a4e686fb577a13f82fd0a50b41de7fbe
+Change: UNFOLLOW @cpac (ID 120295432) -> @JourdysWorld (ID 107630631)
+Original observation (UTC): 2026-12-24T11:37:34.058Z
+Verified at (UTC): 2026-12-24T12:07:45.894Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: suspended
+Checked at (UTC): 2026-12-24T11:37:43.074Z
+Profile response SHA-256: 3f08369fbd3490e188c48aefe34e20af95ad66c44c1d4c3766dbc4621a2bd9be
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 4997
+GET https://api.twitter.com/2/users/120295432/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-24T12:07:43.850Z to 2026-12-24T12:07:44.287Z, HTTP 200, SHA-256 effd5ba08bb7b866bafbdbe384b3a16e06bc1e9f76a1ad3b779921ddc8017068
+Page 2: 2026-12-24T12:07:44.291Z to 2026-12-24T12:07:44.685Z, HTTP 200, SHA-256 0adaaccf7609012f410c2cf5ccff722c9466801eeba970bbfbb39929c02d67f5
+Page 3: 2026-12-24T12:07:44.688Z to 2026-12-24T12:07:45.095Z, HTTP 200, SHA-256 e4354daa8810fbc8f2e4266ace54a2a637425f5d421b14ab34a8d8536f694603
+Page 4: 2026-12-24T12:07:45.097Z to 2026-12-24T12:07:45.528Z, HTTP 200, SHA-256 356eccd11e2913782fd3fd751cc7d898b93a8e90183a7588be994225659748d8
+Page 5: 2026-12-24T12:07:45.529Z to 2026-12-24T12:07:45.894Z, HTTP 200, SHA-256 3e4d9ff9f1e0e5dd9b2d8e488d59ce9d3d92874fab1c12c07258c2f688c9d049
+Private snapshot SHA-256 (uncompressed): b12e1b8ed88a07513e93169c52b8e2cbc4e5dc5ad6811c6176e7fdb9c9c60821
