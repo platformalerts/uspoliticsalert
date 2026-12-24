@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 012311529_UNFOLLOW_ciadirector_RepStefanik_79df53b93de2.txt
+Original SHA-256: ee777065e997e98fe9928823fec3d22388eadeb67fc0f6cf772348929ddab783
+Change: UNFOLLOW @ciadirector (ID 2847221717) -> @RepStefanik (ID 2962813893)
+Original observation (UTC): 2026-12-24T01:23:11.529Z
+Verified at (UTC): 2026-12-24T01:53:12.260Z
+Elapsed seconds: 1801
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-24T01:23:21.025Z
+Profile response SHA-256: 9880b6eaf8eb2f5b20dbdc5a2a35de2177d0978f88f383fb68fbfb0e4cb12ec7
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 933
+GET https://api.twitter.com/2/users/2847221717/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-24T01:53:11.868Z to 2026-12-24T01:53:12.260Z, HTTP 200, SHA-256 703e65a9348f5ff41bc6a1a4642ab94c1d7132b461eef6cac0cea6647f03ef0b
+Private snapshot SHA-256 (uncompressed): c0069089b36e4bab36dcfd0c50a43568cd5b9e6e3efc2f9da790d086e15c1252
