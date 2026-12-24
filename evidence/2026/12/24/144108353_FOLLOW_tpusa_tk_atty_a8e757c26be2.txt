@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 144108353_FOLLOW_tpusa_tk_atty_a8e757c26be2
+Change: FOLLOW (inferred from account IDs)
+Source: @tpusa (ID 491719838) https://x.com/tpusa
+Target: @tk_atty (ID 2253860190) https://x.com/tk_atty
+X account fields (JSON extract): {"id":"2253860190","name":"Terri King","username":"tk_atty"}
+Observed at (UTC): 2026-12-24T14:41:08.353Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1871
+GET https://api.twitter.com/2/users/491719838/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-23T23:09:13.133Z to 2026-12-23T23:09:13.623Z, HTTP 200, SHA-256 0ebba7b7cf62f22c8cf6b8f810d4e805aaed4e9132596e67a5d1ebc67b2c7876
+Page 2: 2026-12-23T23:09:13.628Z to 2026-12-23T23:09:14.049Z, HTTP 200, SHA-256 768558f0b8e317f7647217160a0d5595f5b0e6e7b0c404706495045f402b12ef
+Private snapshot SHA-256 (uncompressed): cfe347370a50e92df8b6b71432f5a68c65d4c501593c12b50793e9cbe3d1eeb2
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1872
+GET https://api.twitter.com/2/users/491719838/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-24T14:41:07.429Z to 2026-12-24T14:41:07.997Z, HTTP 200, SHA-256 0ebba7b7cf62f22c8cf6b8f810d4e805aaed4e9132596e67a5d1ebc67b2c7876
+Page 2: 2026-12-24T14:41:08.002Z to 2026-12-24T14:41:08.353Z, HTTP 200, SHA-256 115d9e7522aaadf41c16ea41d985d6b06f90ec1e4c8331b81e4babe35092c45c
+Private snapshot SHA-256 (uncompressed): 1cb32042157d215c49341339e7ded1f5b83a4e37c08e555c671f2d212d143d1f
