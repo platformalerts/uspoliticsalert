@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 153328006_FOLLOW_nickjfuentes_catechumengroyp_f8434485e00c
+Change: FOLLOW (inferred from account IDs)
+Source: @nickjfuentes (ID 2442888666) https://x.com/nickjfuentes
+Target: @catechumengroyp (ID 1965880536544718856) https://x.com/catechumengroyp
+X account fields (JSON extract): {"id":"1965880536544718856","name":"roach","username":"catechumengroyp"}
+Observed at (UTC): 2026-12-24T15:33:28.006Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 521
+GET https://api.twitter.com/2/users/2442888666/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-23T08:07:09.167Z to 2026-12-23T08:07:09.473Z, HTTP 200, SHA-256 01cac6c8666a238132f92962be9213505759c388937cf4948045d2f2949d8478
+Private snapshot SHA-256 (uncompressed): c152551dcf6c9e89a995af9fc1a97c3a089797d0716b4faf77896b61864d83a5
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 522
+GET https://api.twitter.com/2/users/2442888666/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-24T15:33:27.669Z to 2026-12-24T15:33:28.006Z, HTTP 200, SHA-256 0ad6545c7a7ba43a9b3ea283750351c003fc11bb3e08adcce3656064f0cce3ba
+Private snapshot SHA-256 (uncompressed): 71ac0450f1472baf58ead1d1017a3d17f2d8a4d25d487e2c1b558ebb245173b2
