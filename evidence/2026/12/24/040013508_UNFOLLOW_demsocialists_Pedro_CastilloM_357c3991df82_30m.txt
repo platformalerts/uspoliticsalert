@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 040013508_UNFOLLOW_demsocialists_Pedro_CastilloM_357c3991df82.txt
+Original SHA-256: 5eac25412daba77f303e4781e7ca9bdce77e19efbbe8cf678971f6e232db4c0d
+Change: UNFOLLOW @demsocialists (ID 355591226) -> @Pedro_CastilloM (ID 904385876)
+Original observation (UTC): 2026-12-24T04:00:13.508Z
+Verified at (UTC): 2026-12-24T04:30:22.867Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-24T04:00:21.218Z
+Profile response SHA-256: b808bc726fda9eacedce7b2b08959fd6a014b899c469aa9cd3e43b3b77bc96b5
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 4636
+GET https://api.twitter.com/2/users/355591226/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-24T04:30:20.848Z to 2026-12-24T04:30:21.302Z, HTTP 200, SHA-256 0c1cfbdfa4cc8b3957dda1417887df3257d5ca9ff81d88a3340d8519f28a8b6b
+Page 2: 2026-12-24T04:30:21.305Z to 2026-12-24T04:30:21.651Z, HTTP 200, SHA-256 c014fbb894aeccf184f69a67ca66a6cfc0579235a562f330ead04f1141b4215f
+Page 3: 2026-12-24T04:30:21.659Z to 2026-12-24T04:30:22.033Z, HTTP 200, SHA-256 debd63bc8289118694ab2f0a922d4cc2c171c0340c80de78a72570f7e428c33f
+Page 4: 2026-12-24T04:30:22.038Z to 2026-12-24T04:30:22.557Z, HTTP 200, SHA-256 7bedac775316f7d9bb54494f43b83f13e9404dbeaee9f5264071aa7d31682cc9
+Page 5: 2026-12-24T04:30:22.561Z to 2026-12-24T04:30:22.867Z, HTTP 200, SHA-256 71f39149177ad39d6683dac0a81d4b9f83a30d8f7a253ae60368ad82c548a0bc
+Private snapshot SHA-256 (uncompressed): 7a5a2143c47d6bb305dcba7ca4065021faf56641ff859f91acb7cec3775043a3
