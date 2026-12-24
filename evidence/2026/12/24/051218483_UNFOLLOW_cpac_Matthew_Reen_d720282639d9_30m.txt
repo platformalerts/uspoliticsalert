@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 051218483_UNFOLLOW_cpac_Matthew_Reen_d720282639d9.txt
+Original SHA-256: 44bf4b6ff9c100d16b0af741b5dce1460b1e0cb884dc461ef801df94ba88cdca
+Change: UNFOLLOW @cpac (ID 120295432) -> @Matthew_Reen (ID 376195843)
+Original observation (UTC): 2026-12-24T05:12:18.483Z
+Verified at (UTC): 2026-12-24T05:42:24.292Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-24T05:12:28.043Z
+Profile response SHA-256: 6710d1020b91e83c7acd5f936e61e26fa9bbcd589f3b9352cf3b9956e9406ab2
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 4998
+GET https://api.twitter.com/2/users/120295432/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-24T05:42:22.188Z to 2026-12-24T05:42:22.562Z, HTTP 200, SHA-256 effd5ba08bb7b866bafbdbe384b3a16e06bc1e9f76a1ad3b779921ddc8017068
+Page 2: 2026-12-24T05:42:22.568Z to 2026-12-24T05:42:22.918Z, HTTP 200, SHA-256 0adaaccf7609012f410c2cf5ccff722c9466801eeba970bbfbb39929c02d67f5
+Page 3: 2026-12-24T05:42:22.922Z to 2026-12-24T05:42:23.454Z, HTTP 200, SHA-256 e4354daa8810fbc8f2e4266ace54a2a637425f5d421b14ab34a8d8536f694603
+Page 4: 2026-12-24T05:42:23.458Z to 2026-12-24T05:42:23.894Z, HTTP 200, SHA-256 356eccd11e2913782fd3fd751cc7d898b93a8e90183a7588be994225659748d8
+Page 5: 2026-12-24T05:42:23.897Z to 2026-12-24T05:42:24.292Z, HTTP 200, SHA-256 6c29a14fc61a6d8e24853f90556e22a98ce9e51ee19306c9e939e6e52b341d5b
+Private snapshot SHA-256 (uncompressed): 1c6494c7d435b3893fa8c366708c3a6a42737c6f0e2e7c0fd8baa4d024c229dd
