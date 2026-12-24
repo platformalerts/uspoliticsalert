@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 024922359_UNFOLLOW_freedomcaucus_RepStefanik_70b2f1a73bff
+Change: UNFOLLOW (inferred from account IDs)
+Source: @freedomcaucus (ID 2990729241) https://x.com/freedomcaucus
+Target: @RepStefanik (ID 2962813893) https://x.com/RepStefanik
+X account fields (JSON extract): {"id":"2962813893","name":"Rep. Elise Stefanik","username":"RepStefanik"}
+Observed at (UTC): 2026-12-24T02:49:22.359Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1180
+GET https://api.twitter.com/2/users/2990729241/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-22T09:02:22.373Z to 2026-12-22T09:02:22.840Z, HTTP 200, SHA-256 7b8dd5a6ba495cd045a1bc1324694e285d646d54828ee4a55a172feae7a8aea3
+Page 2: 2026-12-22T09:02:22.843Z to 2026-12-22T09:02:23.104Z, HTTP 200, SHA-256 bad5ebee34dfe80888fe5927fbfc525959ad927d67e77e160a693c0068e16119
+Private snapshot SHA-256 (uncompressed): 636e8e26ef78b333f8086a1aa225f9c59bbd890b86a3f3e757576e8a884b9db5
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1179
+GET https://api.twitter.com/2/users/2990729241/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-24T02:49:21.571Z to 2026-12-24T02:49:22.097Z, HTTP 200, SHA-256 7b8dd5a6ba495cd045a1bc1324694e285d646d54828ee4a55a172feae7a8aea3
+Page 2: 2026-12-24T02:49:22.102Z to 2026-12-24T02:49:22.359Z, HTTP 200, SHA-256 1aac02512b82abde0b691284949ff3d53be3dfc8a2b1927750e31889b8fa6ecf
+Private snapshot SHA-256 (uncompressed): 69249a7888338a00a4964efd406018ee4f01c09eb88280256ab75cc32056c1dc
