@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 205426502_FOLLOW_basedmikelee_TheExMoCringe_4ab69809dbb0.txt
+Original SHA-256: f6f6a60247c7fe3f7f2a0304c21946544879010721914740f2519256845ee9e6
+Change: FOLLOW @basedmikelee (ID 1551266822460162051) -> @TheExMoCringe (ID 1101003177074155520)
+Original observation (UTC): 2026-12-24T20:54:26.502Z
+Verified at (UTC): 2026-12-24T21:24:35.532Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-24T20:54:35.321Z
+Profile response SHA-256: 68af272b684cadfc1d885f8a266108ef90f4a6370f243b2d12c1ec81a27ebdb6
+Latest visible post (UTC): 2026-12-24T15:54:54Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4102
+GET https://api.twitter.com/2/users/1551266822460162051/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-24T21:24:33.852Z to 2026-12-24T21:24:34.201Z, HTTP 200, SHA-256 823be41b0b3ec879ec5f522f5a099e2fd13d81749e552fbc0816edef088deb08
+Page 2: 2026-12-24T21:24:34.204Z to 2026-12-24T21:24:34.547Z, HTTP 200, SHA-256 80d79b21199102233575af1b25f629acc6ad2fcc2de3564cc99d9b57f6d53ea3
+Page 3: 2026-12-24T21:24:34.554Z to 2026-12-24T21:24:34.894Z, HTTP 200, SHA-256 80c29c36b66ce10dd339a43bc5047d7616d9a4b9a4aceecb07966da9e63d68dd
+Page 4: 2026-12-24T21:24:34.904Z to 2026-12-24T21:24:35.248Z, HTTP 200, SHA-256 9a4f92922af03410b6450a8ad594113eb4c66d379bfd4f302534f8cc39d577cb
+Page 5: 2026-12-24T21:24:35.262Z to 2026-12-24T21:24:35.532Z, HTTP 200, SHA-256 c79ad758018fe71b00fbe5a401ff08d44005ca219e45e8ffb483cb9f55585620
+Private snapshot SHA-256 (uncompressed): 27a15d8d1c2a80c23bf195db285b4f0b7e50f2aa00ca42ddf5fa7bd21ef94fbb
