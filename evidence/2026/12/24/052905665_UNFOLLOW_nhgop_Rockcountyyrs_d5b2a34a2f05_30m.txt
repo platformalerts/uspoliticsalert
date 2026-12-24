@@ -1,0 +1,22 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 052905665_UNFOLLOW_nhgop_Rockcountyyrs_d5b2a34a2f05.txt
+Original SHA-256: 3d06b25f1f3d474a4e9c9f6ab388ebae54429ee5364be13cb346594ded8eb359
+Change: UNFOLLOW @nhgop (ID 67356654) -> @Rockcountyyrs (ID 2098584565191172101)
+Original observation (UTC): 2026-12-24T05:29:05.665Z
+Verified at (UTC): 2026-12-24T05:59:08.168Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: suspended
+Checked at (UTC): 2026-12-24T05:29:16.144Z
+Profile response SHA-256: 42bda9815e46463f6d8ec6015c4b2277b4283aa64ed910b5cb7173cf80c8acec
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 780
+GET https://api.twitter.com/2/users/67356654/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-24T05:59:07.842Z to 2026-12-24T05:59:08.168Z, HTTP 200, SHA-256 401518ba1437a229919318b9f4775265eca2597a7a3e197cacf814016b2bc3fd
+Private snapshot SHA-256 (uncompressed): 40b8791b6a422fae39696769a0c5e3952c97f6704a2dffe76841895565445fd9
