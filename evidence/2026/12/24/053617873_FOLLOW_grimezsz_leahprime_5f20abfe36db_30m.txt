@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 053617873_FOLLOW_grimezsz_leahprime_5f20abfe36db.txt
+Original SHA-256: 233ce2f7a1037e526dd857eac11bae44b081e653e8d8f8e4bc73a1c61490b8e0
+Change: FOLLOW @grimezsz (ID 276540738) -> @leahprime (ID 1257104506439041024)
+Original observation (UTC): 2026-12-24T05:36:17.873Z
+Verified at (UTC): 2026-12-24T06:06:25.469Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-24T05:36:23.544Z
+Profile response SHA-256: 85df34b198722bf0ffdde54cf5f57ad80b3da6c9777e53eb1eef5834d63165a6
+Latest visible post (UTC): 2026-12-24T02:28:38Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 3888
+GET https://api.twitter.com/2/users/276540738/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-24T06:06:23.847Z to 2026-12-24T06:06:24.325Z, HTTP 200, SHA-256 25c22374d924d75bed9e7631f7e848e6b5b4e28b92ade54466cf289c97098a3f
+Page 2: 2026-12-24T06:06:24.328Z to 2026-12-24T06:06:24.702Z, HTTP 200, SHA-256 32476c8568261fe2f3b39241bd5f81b52033e83dc2106affc023d0105198a215
+Page 3: 2026-12-24T06:06:24.707Z to 2026-12-24T06:06:25.085Z, HTTP 200, SHA-256 ac1828cd66694eb262f560f349f46996756fe085907a9d6e1baf538cb0fb1845
+Page 4: 2026-12-24T06:06:25.089Z to 2026-12-24T06:06:25.469Z, HTTP 200, SHA-256 d76c03b55a5459ea6998f7a221f930ea373227508271438ec3f12e1bd8cba737
+Private snapshot SHA-256 (uncompressed): 6a6d9ee5fb7590e37ea8b63504dd4d5dd02c07aaeac3c4611d246f62e60e8687
