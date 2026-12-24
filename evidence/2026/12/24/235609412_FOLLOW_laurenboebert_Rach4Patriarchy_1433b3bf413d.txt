@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 235609412_FOLLOW_laurenboebert_Rach4Patriarchy_1433b3bf413d
+Change: FOLLOW (inferred from account IDs)
+Source: @laurenboebert (ID 1201670995435646976) https://x.com/laurenboebert
+Target: @Rach4Patriarchy (ID 163071725) https://x.com/Rach4Patriarchy
+X account fields (JSON extract): {"id":"163071725","name":"Rachel Wilson","username":"Rach4Patriarchy"}
+Observed at (UTC): 2026-12-24T23:56:09.412Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2041
+GET https://api.twitter.com/2/users/1201670995435646976/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-24T17:39:31.452Z to 2026-12-24T17:39:31.884Z, HTTP 200, SHA-256 88989d4e2a324f0f81aae452f244f711d5e5f02704277f3f9246c3509abd0a4d
+Page 2: 2026-12-24T17:39:31.890Z to 2026-12-24T17:39:32.661Z, HTTP 200, SHA-256 a5f251a0bbb61b5853872427097bc07aa8fbe2ad370117a9a774433da7d367ae
+Page 3: 2026-12-24T17:39:32.663Z to 2026-12-24T17:39:32.871Z, HTTP 200, SHA-256 5c146ba8388b5fdd7ec8b67207d56cff75a0916e03221ea2a1809ac44cc6ed6c
+Private snapshot SHA-256 (uncompressed): 6bc7dc88e0971f7986984c2c2960b3c16a763b5069a46e9036fe376c8450fdb7
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2042
+GET https://api.twitter.com/2/users/1201670995435646976/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-24T23:56:08.447Z to 2026-12-24T23:56:08.799Z, HTTP 200, SHA-256 20d9f845994d2d0323a62fa4dada2949c5d87ff0108479075ba9c0cb6185c148
+Page 2: 2026-12-24T23:56:08.810Z to 2026-12-24T23:56:09.177Z, HTTP 200, SHA-256 9f883551cb13d0ef22656af7e2319d7f8c371c1b28949f70de02f1fd74d7b367
+Page 3: 2026-12-24T23:56:09.180Z to 2026-12-24T23:56:09.412Z, HTTP 200, SHA-256 e518c1ebcf8ad9f42a4458072ad4c06931187ed2bedd737f34bb2a0d675015e5
+Private snapshot SHA-256 (uncompressed): a1e0f19580304aee48c5280146c225e0ced7ca95d95965e031b1a477d2052859
