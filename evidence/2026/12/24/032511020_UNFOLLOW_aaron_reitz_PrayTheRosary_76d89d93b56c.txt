@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 032511020_UNFOLLOW_aaron_reitz_PrayTheRosary_76d89d93b56c
+Change: UNFOLLOW (inferred from account IDs)
+Source: @aaron_reitz (ID 2697193014) https://x.com/aaron_reitz
+Target: @PrayTheRosary (ID 1457480515477442568) https://x.com/PrayTheRosary
+X account fields (JSON extract): {"id":"1457480515477442568","name":"Pray The Rosary","username":"PrayTheRosary"}
+Observed at (UTC): 2026-12-24T03:25:11.020Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2990
+GET https://api.twitter.com/2/users/2697193014/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-23T22:25:23.221Z to 2026-12-23T22:25:23.575Z, HTTP 200, SHA-256 48fdeedce8fbd51cc7f737ea622a25f9ea31a6aaf9f5e89f0ad76686db0f05f2
+Page 2: 2026-12-23T22:25:23.577Z to 2026-12-23T22:25:23.922Z, HTTP 200, SHA-256 a2e257fd983b61318c5ca07272135b6ebdd09519319df4d2815ddf5e1ea8b25c
+Page 3: 2026-12-23T22:25:23.927Z to 2026-12-23T22:25:24.301Z, HTTP 200, SHA-256 d146f7a2da74ccb45a198d25896d06c3db1ec593b706f7445c877585d506286f
+Private snapshot SHA-256 (uncompressed): d4f714f9e2fc613470fcb0c286c6c686c0c7403d39323d187e286d77edf6aab8
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2989
+GET https://api.twitter.com/2/users/2697193014/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-24T03:25:09.858Z to 2026-12-24T03:25:10.255Z, HTTP 200, SHA-256 48fdeedce8fbd51cc7f737ea622a25f9ea31a6aaf9f5e89f0ad76686db0f05f2
+Page 2: 2026-12-24T03:25:10.262Z to 2026-12-24T03:25:10.658Z, HTTP 200, SHA-256 63f46116111801c504cff267f5b9029ba78e7931692482566183de7169a25905
+Page 3: 2026-12-24T03:25:10.668Z to 2026-12-24T03:25:11.020Z, HTTP 200, SHA-256 9edfff703e0ae8bd46b683e40adf90614ffa8285cd311263633cc96ab69082c9
+Private snapshot SHA-256 (uncompressed): 39110024a9edeb8c6ee928fb7cff9881c7f98ab37c500fe290b1741194525575
