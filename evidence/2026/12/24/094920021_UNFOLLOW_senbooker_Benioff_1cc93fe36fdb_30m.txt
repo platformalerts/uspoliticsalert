@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 094920021_UNFOLLOW_senbooker_Benioff_1cc93fe36fdb.txt
+Original SHA-256: cbfb244593534b9a3109db9be7aab64ac36fffa9e3c78e7e5523e76970849cb0
+Change: UNFOLLOW @senbooker (ID 2167097881) -> @Benioff (ID 22330739)
+Original observation (UTC): 2026-12-24T09:49:20.021Z
+Verified at (UTC): 2026-12-24T10:19:30.720Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-24T09:49:21.677Z
+Profile response SHA-256: a5fa121c12b18e1f6ed22de0d709a5a39d0e658cf905ca05751119e6ffaa6620
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 4294
+GET https://api.twitter.com/2/users/2167097881/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-24T10:19:28.855Z to 2026-12-24T10:19:29.219Z, HTTP 200, SHA-256 acd27fb73bce674f26b41e7f7e7645766d6f5f105be4b9beceeb28d288de129a
+Page 2: 2026-12-24T10:19:29.223Z to 2026-12-24T10:19:29.578Z, HTTP 200, SHA-256 5cb4a163444747c02b39c779b240d7c5a1d2dc0717b39f1718e3752678285a29
+Page 3: 2026-12-24T10:19:29.582Z to 2026-12-24T10:19:30.025Z, HTTP 200, SHA-256 782edbf02eb670d9f345bb6489cf8eb328adf3189c57b6fc122f0825a99f8c5d
+Page 4: 2026-12-24T10:19:30.031Z to 2026-12-24T10:19:30.455Z, HTTP 200, SHA-256 bdd5d763865256d4fd7934e8eb95353b9bf4177d1da9313819300a019e2a30fe
+Page 5: 2026-12-24T10:19:30.458Z to 2026-12-24T10:19:30.720Z, HTTP 200, SHA-256 1079585516ba722f9e685780f882c94b077e84cb1e5fe167edf055b61560b1c0
+Private snapshot SHA-256 (uncompressed): 08268493b4e860772e0746d879e54cbeab2f53d08442a6af1fe4018c0a64c4b4
