@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 015724764_FOLLOW_katiezacharia_RepMcCormick_4888e6b023d2
+Change: FOLLOW (inferred from account IDs)
+Source: @katiezacharia (ID 1589725007189458947) https://x.com/katiezacharia
+Target: @RepMcCormick (ID 1610689483929780225) https://x.com/RepMcCormick
+X account fields (JSON extract): {"id":"1610689483929780225","name":"Congressman Rich McCormick, MBA MD","username":"RepMcCormick"}
+Observed at (UTC): 2026-12-24T01:57:24.764Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2639
+GET https://api.twitter.com/2/users/1589725007189458947/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-23T20:49:23.160Z to 2026-12-23T20:49:23.511Z, HTTP 200, SHA-256 ff00c3786ae5dc1e368fb25575f76db8ce5b30627a3cb65cf1c993b4cb197d78
+Page 2: 2026-12-23T20:49:23.513Z to 2026-12-23T20:49:23.893Z, HTTP 200, SHA-256 f9f21a5535bbe8ce1650b80a565e906147d2c844f7dbef255c7e71eb0f4c578a
+Page 3: 2026-12-23T20:49:23.897Z to 2026-12-23T20:49:24.223Z, HTTP 200, SHA-256 189be6551330efc3f7acbb7cc70e626f9c043ff7191ff25788ec64cd680a5027
+Private snapshot SHA-256 (uncompressed): d9428273be1057b45da3a6c8db67027078827d1d78b6ebb2e5dc3b68d70d12fd
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2639
+GET https://api.twitter.com/2/users/1589725007189458947/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-24T01:57:23.545Z to 2026-12-24T01:57:23.939Z, HTTP 200, SHA-256 8962bc61e21b77e6154c4eea8e8f0f6d08ceb5cc716bae178251e496a82bf356
+Page 2: 2026-12-24T01:57:23.943Z to 2026-12-24T01:57:24.325Z, HTTP 200, SHA-256 afcff461c96f76f9fe8a91e3c04e7d71eff5cf05d7fe86ea4c281a1c8342ccc4
+Page 3: 2026-12-24T01:57:24.331Z to 2026-12-24T01:57:24.764Z, HTTP 200, SHA-256 189be6551330efc3f7acbb7cc70e626f9c043ff7191ff25788ec64cd680a5027
+Private snapshot SHA-256 (uncompressed): 1ac76d8261ebf396bc4b70e935f271ef968e0990760a88e9052edd5409986ed5
