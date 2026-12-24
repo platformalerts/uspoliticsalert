@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 132515061_FOLLOW_senatortimscott_kpbarall_f28e08a80920
+Change: FOLLOW (inferred from usernames only, provisional)
+Source: @senatortimscott (ID 217543151) https://x.com/senatortimscott
+Target: @kpbarall (ID 24625199) https://x.com/kpbarall
+X account fields (JSON extract): {"id":"24625199","name":"Karen Paikin Barall","username":"kpbarall"}
+Observed at (UTC): 2026-12-24T13:25:15.061Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 3630
+Legacy username list only. File modification time (UTC): 2026-12-15T11:30:19Z
+Original response and exact check time unavailable.
+Private snapshot SHA-256 (uncompressed): f114e7088163082475f75493b231ab6dfafecec6ce2d847d5db0e5ecd2005224
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 3627
+GET https://api.twitter.com/2/users/217543151/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-24T13:25:13.285Z to 2026-12-24T13:25:13.840Z, HTTP 200, SHA-256 ec545ea0a5815ac8450d0fde9134f2d30602eaa5c6a6f589697323c6d037492a
+Page 2: 2026-12-24T13:25:13.845Z to 2026-12-24T13:25:14.238Z, HTTP 200, SHA-256 cd94114e0713bd39e18f267858013448809aa6e5b20abed76de2dea40d652123
+Page 3: 2026-12-24T13:25:14.240Z to 2026-12-24T13:25:14.718Z, HTTP 200, SHA-256 8b297f77486796c6e8b185bb53c66347941b720463720e38091424e9c80ec5f0
+Page 4: 2026-12-24T13:25:14.722Z to 2026-12-24T13:25:15.061Z, HTTP 200, SHA-256 37b8d27b8ac00cbf078b4fc9ac6f94eb4ff0f6153ab863a3b640a714a2456a31
+Private snapshot SHA-256 (uncompressed): f12c857c33eaf40320ce11bfe264ac1fd266cf4e0a906b0f7a8994c7c13f93bd
