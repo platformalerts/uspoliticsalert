@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 032511020_UNFOLLOW_aaron_reitz_PrayTheRosary_76d89d93b56c.txt
+Original SHA-256: 14e422f7876aa32fe57f599afc77417cdb064f2bd339febe3b3f87134ec143ae
+Change: UNFOLLOW @aaron_reitz (ID 2697193014) -> @PrayTheRosary (ID 1457480515477442568)
+Original observation (UTC): 2026-12-24T03:25:11.020Z
+Verified at (UTC): 2026-12-24T03:55:17.947Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-24T03:25:18.721Z
+Profile response SHA-256: 6768e314dd8904a5146a45483b8c7c70a0520b24f22b67315aeb74de7534ea75
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2989
+GET https://api.twitter.com/2/users/2697193014/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-24T03:55:16.840Z to 2026-12-24T03:55:17.186Z, HTTP 200, SHA-256 48fdeedce8fbd51cc7f737ea622a25f9ea31a6aaf9f5e89f0ad76686db0f05f2
+Page 2: 2026-12-24T03:55:17.189Z to 2026-12-24T03:55:17.582Z, HTTP 200, SHA-256 63f46116111801c504cff267f5b9029ba78e7931692482566183de7169a25905
+Page 3: 2026-12-24T03:55:17.592Z to 2026-12-24T03:55:17.947Z, HTTP 200, SHA-256 9edfff703e0ae8bd46b683e40adf90614ffa8285cd311263633cc96ab69082c9
+Private snapshot SHA-256 (uncompressed): 29784c7711880368a2637966f23aa4990293926ddb8f1cc30466811daa9c5bfa
