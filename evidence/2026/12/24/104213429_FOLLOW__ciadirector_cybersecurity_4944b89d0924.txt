@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 104213429_FOLLOW__ciadirector_cybersecurity_4944b89d0924
+Change: FOLLOW (inferred from account IDs)
+Source: @_ciadirector (ID 2847221717) https://x.com/_ciadirector
+Target: @cybersecurity (ID 3174046251) https://x.com/cybersecurity
+X account fields (JSON extract): {"id":"3174046251","name":"@cybersecurity","username":"cybersecurity"}
+Observed at (UTC): 2026-12-24T10:42:13.429Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 933
+GET https://api.twitter.com/2/users/2847221717/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-23T23:52:05.965Z to 2026-12-23T23:52:06.354Z, HTTP 200, SHA-256 703e65a9348f5ff41bc6a1a4642ab94c1d7132b461eef6cac0cea6647f03ef0b
+Private snapshot SHA-256 (uncompressed): e4147853628029341f52157437de18781639d1091c9911a9d25230eff41cdea9
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 934
+GET https://api.twitter.com/2/users/2847221717/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-24T10:42:13.050Z to 2026-12-24T10:42:13.429Z, HTTP 200, SHA-256 a107ba3a6051400369b593fb1755fcf3f360aa0d568800a9772727bf00e9fc65
+Private snapshot SHA-256 (uncompressed): 664d7cc95d416eba5c0cd04a04444905bd39596234a57af6d8adb54d083e54b3
