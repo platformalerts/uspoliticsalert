@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 114941701_UNFOLLOW_jamesblairusa_Leektrades__c95b3f670b77
+Change: UNFOLLOW (inferred from account IDs)
+Source: @jamesblairusa (ID 1061762696) https://x.com/jamesblairusa
+Target: @Leektrades_ (ID 1326309675915210752) https://x.com/Leektrades_
+X account fields (JSON extract): {"id":"1326309675915210752","name":".","username":"Leektrades_"}
+Observed at (UTC): 2026-12-24T11:49:41.701Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2085
+GET https://api.twitter.com/2/users/1061762696/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-23T19:15:10.987Z to 2026-12-23T19:15:11.356Z, HTTP 200, SHA-256 80c68cfa1b7606119c3d012e3ecbda0e6774e4f996cd81432e07653cda552e03
+Page 2: 2026-12-23T19:15:11.361Z to 2026-12-23T19:15:11.699Z, HTTP 200, SHA-256 c3714a77fcd010ce4b177974582d64fc1e0af32de168309fe985944b5eac6f46
+Page 3: 2026-12-23T19:15:11.704Z to 2026-12-23T19:15:11.968Z, HTTP 200, SHA-256 d6919939fdb69f87887c3f33c3d54860097df0db02f5148caa041e2277f933d0
+Private snapshot SHA-256 (uncompressed): 559b7d818a94cc72e6b499ecc9c4582ed0d49c567b3ae4822e80ddbb2ecb2365
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2084
+GET https://api.twitter.com/2/users/1061762696/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-24T11:49:40.642Z to 2026-12-24T11:49:41.121Z, HTTP 200, SHA-256 19cd415aee0f995d170f649457d142911910d2b5e694c5b2b10104c606be02b2
+Page 2: 2026-12-24T11:49:41.123Z to 2026-12-24T11:49:41.470Z, HTTP 200, SHA-256 a504059d4d3e53b6fd82535a06f2356853f7b5769621803c90d7ff8e3bf570c9
+Page 3: 2026-12-24T11:49:41.475Z to 2026-12-24T11:49:41.701Z, HTTP 200, SHA-256 758fba9db25e308960b751b6f09e26f5d0ac9daa3e2e1687c9ee9304a1d30553
+Private snapshot SHA-256 (uncompressed): 12c791483c8e460c497fc4da3467a1640ebe2fcd8b42f810007750774640a7f3
