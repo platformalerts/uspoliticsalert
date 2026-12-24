@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 021111770_UNFOLLOW_speakerjohnson_RepStefanik_dc535b85f774
+Change: UNFOLLOW (inferred from account IDs)
+Source: @speakerjohnson (ID 827279765287559171) https://x.com/speakerjohnson
+Target: @RepStefanik (ID 2962813893) https://x.com/RepStefanik
+X account fields (JSON extract): {"id":"2962813893","name":"Rep. Elise Stefanik","username":"RepStefanik"}
+Observed at (UTC): 2026-12-24T02:11:11.770Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 751
+GET https://api.twitter.com/2/users/827279765287559171/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-23T13:13:19.061Z to 2026-12-23T13:13:19.367Z, HTTP 200, SHA-256 def10fb6ce249030896fdd5e04c93f552fb18c6a49924eea3e12466d9234b772
+Private snapshot SHA-256 (uncompressed): ca07ae44b677d2f15501e0afe4cba234f9baee6a161965fb1f2a87af81119d4f
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 750
+GET https://api.twitter.com/2/users/827279765287559171/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-24T02:11:11.421Z to 2026-12-24T02:11:11.770Z, HTTP 200, SHA-256 a17267b5a3c89e5dced56c6f3b586c986d19cfc4266827c306b721a6e6cdea18
+Private snapshot SHA-256 (uncompressed): d4651d7d81e389f271a398cfa227a187fd291bcd63e5ad148e2b597da948b5d0
