@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 144108353_FOLLOW_tpusa_tk_atty_a8e757c26be2.txt
+Original SHA-256: fda2c8146c013284098d39cee188aeb6f07997104bbfac8ee45f874b358255c9
+Change: FOLLOW @tpusa (ID 491719838) -> @tk_atty (ID 2253860190)
+Original observation (UTC): 2026-12-24T14:41:08.353Z
+Verified at (UTC): 2026-12-24T15:11:11.681Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: reactivated?
+Checked at (UTC): 2026-12-24T14:41:11.087Z
+Profile response SHA-256: 98f998142c2f7038e8d2cc0ce20cb7aa57f025f59be59436052028af0a7282dd
+Latest visible post (UTC): 2019-10-03T17:28:52Z
+Post date derived from the most recent post ID returned by X.
+Possible reactivation only. No visible post in over 180 days does not establish reactivation.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1872
+GET https://api.twitter.com/2/users/491719838/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-24T15:11:10.847Z to 2026-12-24T15:11:11.354Z, HTTP 200, SHA-256 0ebba7b7cf62f22c8cf6b8f810d4e805aaed4e9132596e67a5d1ebc67b2c7876
+Page 2: 2026-12-24T15:11:11.356Z to 2026-12-24T15:11:11.681Z, HTTP 200, SHA-256 115d9e7522aaadf41c16ea41d985d6b06f90ec1e4c8331b81e4babe35092c45c
+Private snapshot SHA-256 (uncompressed): a0615c541765eae426eef63386ea08e99780f6bac7d7dc8fc5469891b2604644
