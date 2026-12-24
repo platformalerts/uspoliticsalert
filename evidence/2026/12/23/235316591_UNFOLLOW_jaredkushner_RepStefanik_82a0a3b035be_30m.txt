@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 235316591_UNFOLLOW_jaredkushner_RepStefanik_82a0a3b035be.txt
+Original SHA-256: d3caa65781ff81ddd7b9aaae3aeb1346c441046d90c3db854d8b339126632baf
+Change: UNFOLLOW @jaredkushner (ID 29547260) -> @RepStefanik (ID 2962813893)
+Original observation (UTC): 2026-12-23T23:53:16.591Z
+Verified at (UTC): 2026-12-24T00:23:20.263Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-23T23:53:27.016Z
+Profile response SHA-256: 9880b6eaf8eb2f5b20dbdc5a2a35de2177d0978f88f383fb68fbfb0e4cb12ec7
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 3285
+GET https://api.twitter.com/2/users/29547260/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-24T00:23:18.841Z to 2026-12-24T00:23:19.196Z, HTTP 200, SHA-256 c97e26d4315814c49e1f3a82407fa6ca74cb3325486ab3f0157252561258c428
+Page 2: 2026-12-24T00:23:19.199Z to 2026-12-24T00:23:19.551Z, HTTP 200, SHA-256 2dde0bd508c56bbe2fbed956035a5b5dbc752b0dba394fd3956d9630684c6333
+Page 3: 2026-12-24T00:23:19.556Z to 2026-12-24T00:23:19.991Z, HTTP 200, SHA-256 5806e71b30d5bd9c9c7647583c40a99ac00df86c105f30769bd30c398c386ffd
+Page 4: 2026-12-24T00:23:19.998Z to 2026-12-24T00:23:20.263Z, HTTP 200, SHA-256 4c5ccd1437d9586175d157c2fd9aaf01f0d6136f0d7a0cf984de2ce8581d7d18
+Private snapshot SHA-256 (uncompressed): 7ecf8736eb1ecd48966b9886001f64e2aa6c7b773fb5422de72ebbcbf771708b
