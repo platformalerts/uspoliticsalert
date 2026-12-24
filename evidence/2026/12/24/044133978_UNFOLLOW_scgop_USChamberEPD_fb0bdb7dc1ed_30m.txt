@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 044133978_UNFOLLOW_scgop_USChamberEPD_fb0bdb7dc1ed.txt
+Original SHA-256: 10afd9b4fb401cbc7acc01638825d68d66ac74e4de52b431b7381ca08b2983cd
+Change: UNFOLLOW @scgop (ID 17819471) -> @USChamberEPD (ID unknown)
+Original observation (UTC): 2026-12-24T04:41:33.978Z
+Verified at (UTC): 2026-12-24T05:11:35.866Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+Provisional comparison by username only. A rename may change the result.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-24T04:41:40.904Z
+Profile response SHA-256: e082fd2cc187b6fb635fc3803d867c0ff3851ebe6b20ff48d1ca56b8b4d48e2d
+X profile lookup: resource-not-found. Permanent deletion is not established.
+Only the previous username was available. A handle change is possible.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2337
+GET https://api.twitter.com/2/users/17819471/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-24T05:11:34.849Z to 2026-12-24T05:11:35.210Z, HTTP 200, SHA-256 265ade0033fa7625838c96bc77796b397cc1bf931c0a8f1fbffa6b9ff6f2a922
+Page 2: 2026-12-24T05:11:35.212Z to 2026-12-24T05:11:35.573Z, HTTP 200, SHA-256 79c84cd4e2a2920546fbfb6b6f841d8d7eed06bf15991a0f1c428b7a8d5cd1b2
+Page 3: 2026-12-24T05:11:35.577Z to 2026-12-24T05:11:35.866Z, HTTP 200, SHA-256 c0eaaff7c8a299a72a99b50625d987860aa544ad976ed7c901e899ee6354e257
+Private snapshot SHA-256 (uncompressed): f60f65a88867ef35dc28c28c16fed2b8a298c023ea8fb49a0453be63d62276b8
