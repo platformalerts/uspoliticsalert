@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 132515061_FOLLOW_senatortimscott_kpbarall_f28e08a80920.txt
+Original SHA-256: 5512a5d12c5d0767f2fbd05f6d485f61d600f8d88f347a222bcc936b57e5bdd6
+Change: FOLLOW @senatortimscott (ID 217543151) -> @kpbarall (ID 24625199)
+Original observation (UTC): 2026-12-24T13:25:15.061Z
+Verified at (UTC): 2026-12-24T13:55:21.427Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-24T13:25:24.720Z
+Profile response SHA-256: fccad320b3ac53a359c9b470c511826b7a2f0eb886394b37256a49bf2cf11da0
+Latest visible post (UTC): 2026-12-17T23:26:33Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 3627
+GET https://api.twitter.com/2/users/217543151/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-24T13:55:19.842Z to 2026-12-24T13:55:20.297Z, HTTP 200, SHA-256 ec545ea0a5815ac8450d0fde9134f2d30602eaa5c6a6f589697323c6d037492a
+Page 2: 2026-12-24T13:55:20.301Z to 2026-12-24T13:55:20.735Z, HTTP 200, SHA-256 cd94114e0713bd39e18f267858013448809aa6e5b20abed76de2dea40d652123
+Page 3: 2026-12-24T13:55:20.740Z to 2026-12-24T13:55:21.151Z, HTTP 200, SHA-256 8b297f77486796c6e8b185bb53c66347941b720463720e38091424e9c80ec5f0
+Page 4: 2026-12-24T13:55:21.157Z to 2026-12-24T13:55:21.427Z, HTTP 200, SHA-256 37b8d27b8ac00cbf078b4fc9ac6f94eb4ff0f6153ab863a3b640a714a2456a31
+Private snapshot SHA-256 (uncompressed): c0ca0c90f697c02a4feeb019b49a81791f37c6a02a37b92d1fed5a8aa20ecf9c
