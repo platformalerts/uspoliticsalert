@@ -1,0 +1,30 @@
+Platform Alerts | X following list observation
+Evidence ID: 053617873_FOLLOW_grimezsz_136Division_5c78b8b02df0
+Change: FOLLOW (inferred from account IDs)
+Source: @grimezsz (ID 276540738) https://x.com/grimezsz
+Target: @136Division (ID 135813522) https://x.com/136Division
+X account fields (JSON extract): {"id":"135813522","name":"☯︎Modern Taoist Thought☯︎","username":"136Division"}
+Observed at (UTC): 2026-12-24T05:36:17.873Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 3887
+GET https://api.twitter.com/2/users/276540738/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-23T19:10:10.232Z to 2026-12-23T19:10:10.606Z, HTTP 200, SHA-256 1285459b2e5249b35cf8a4f3c63daa3f343cabb12c596c7cf2f1f48f66fe8583
+Page 2: 2026-12-23T19:10:10.613Z to 2026-12-23T19:10:11.078Z, HTTP 200, SHA-256 e8698a9d8c0ff690e59434bab67b722a57d445f7c80806d12ca58d221e092ece
+Page 3: 2026-12-23T19:10:11.095Z to 2026-12-23T19:10:11.433Z, HTTP 200, SHA-256 fb17387de2462e81d5e79db59ef3c4d91bff1823ca44243e36cc88e41e375f52
+Page 4: 2026-12-23T19:10:11.438Z to 2026-12-23T19:10:11.793Z, HTTP 200, SHA-256 90ddce837520bd09c30cbc9e6202a96eb1a5cbc9c8e6f5075ae32240feb5099f
+Private snapshot SHA-256 (uncompressed): 41a15090fa6efecd4dce148d6c3703a86195f32145e8a053a5db3360f65c0d7f
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 3888
+GET https://api.twitter.com/2/users/276540738/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-24T05:36:16.203Z to 2026-12-24T05:36:16.718Z, HTTP 200, SHA-256 25c22374d924d75bed9e7631f7e848e6b5b4e28b92ade54466cf289c97098a3f
+Page 2: 2026-12-24T05:36:16.722Z to 2026-12-24T05:36:17.090Z, HTTP 200, SHA-256 32476c8568261fe2f3b39241bd5f81b52033e83dc2106affc023d0105198a215
+Page 3: 2026-12-24T05:36:17.105Z to 2026-12-24T05:36:17.444Z, HTTP 200, SHA-256 ac1828cd66694eb262f560f349f46996756fe085907a9d6e1baf538cb0fb1845
+Page 4: 2026-12-24T05:36:17.450Z to 2026-12-24T05:36:17.873Z, HTTP 200, SHA-256 d76c03b55a5459ea6998f7a221f930ea373227508271438ec3f12e1bd8cba737
+Private snapshot SHA-256 (uncompressed): 06be6b38f59f8de77e5c7efacb9265b43901b0d6c8b8ae264ba42f9181a07e09
