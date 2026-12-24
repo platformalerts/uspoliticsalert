@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 055524967_FOLLOW_endwokeness_TheReclamare_33357aa812ef.txt
+Original SHA-256: 9439d3a995b1a8bca858dc8ff73ae850cf66f0490796baaeb204ecbebdec011c
+Change: FOLLOW @endwokeness (ID 1552795969959636992) -> @TheReclamare (ID 1464630787781939204)
+Original observation (UTC): 2026-12-24T05:55:24.967Z
+Verified at (UTC): 2026-12-24T06:25:28.548Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-24T05:55:28.940Z
+Profile response SHA-256: d2268458bf8a99db0fd2d8e928d3cf85d474b260a724c9a53b56c8e42b190ed3
+Latest visible post (UTC): 2026-08-13T21:31:41Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1446
+GET https://api.twitter.com/2/users/1552795969959636992/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-24T06:25:27.854Z to 2026-12-24T06:25:28.240Z, HTTP 200, SHA-256 9f6696d80d8b7ff4913d7043c2d594baaad6a963161245ac0a25c949a2876be9
+Page 2: 2026-12-24T06:25:28.244Z to 2026-12-24T06:25:28.548Z, HTTP 200, SHA-256 8c48e4f13c37291342d28d9c9dbbffdf5b8d08ff096810e7a9c4cab95c7f92ec
+Private snapshot SHA-256 (uncompressed): 8b91a7b6ec28c5eeb55662afaa35236bbb489ca140fa44488dac5c4f9cc6dcad
