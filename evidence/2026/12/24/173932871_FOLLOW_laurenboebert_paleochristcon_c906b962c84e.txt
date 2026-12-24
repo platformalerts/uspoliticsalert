@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 173932871_FOLLOW_laurenboebert_paleochristcon_c906b962c84e
+Change: FOLLOW (inferred from account IDs)
+Source: @laurenboebert (ID 1201670995435646976) https://x.com/laurenboebert
+Target: @paleochristcon (ID 1371581088586420229) https://x.com/paleochristcon
+X account fields (JSON extract): {"id":"1371581088586420229","name":"Andrew Wilson","username":"paleochristcon"}
+Observed at (UTC): 2026-12-24T17:39:32.871Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2040
+GET https://api.twitter.com/2/users/1201670995435646976/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-23T21:54:09.899Z to 2026-12-23T21:54:10.397Z, HTTP 200, SHA-256 fd667ebda78cff428f8c9edf772dc80a4598e26921eca6207d609162756d4b28
+Page 2: 2026-12-23T21:54:10.399Z to 2026-12-23T21:54:10.798Z, HTTP 200, SHA-256 0a02af257ffa366565ccdfb44e16baec015c4c4971555a41675de301591614f5
+Page 3: 2026-12-23T21:54:10.805Z to 2026-12-23T21:54:11.025Z, HTTP 200, SHA-256 97885ed3f332d887769368a8238cd692b69d3f6198bdeaef5fe82c83270554d1
+Private snapshot SHA-256 (uncompressed): ca59af4a5c6642cc385eb8ac520e7cdeb21f71ce7da63f9f6e13c1c0620b70a8
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2041
+GET https://api.twitter.com/2/users/1201670995435646976/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-24T17:39:31.452Z to 2026-12-24T17:39:31.884Z, HTTP 200, SHA-256 88989d4e2a324f0f81aae452f244f711d5e5f02704277f3f9246c3509abd0a4d
+Page 2: 2026-12-24T17:39:31.890Z to 2026-12-24T17:39:32.661Z, HTTP 200, SHA-256 a5f251a0bbb61b5853872427097bc07aa8fbe2ad370117a9a774433da7d367ae
+Page 3: 2026-12-24T17:39:32.663Z to 2026-12-24T17:39:32.871Z, HTTP 200, SHA-256 5c146ba8388b5fdd7ec8b67207d56cff75a0916e03221ea2a1809ac44cc6ed6c
+Private snapshot SHA-256 (uncompressed): 6bc7dc88e0971f7986984c2c2960b3c16a763b5069a46e9036fe376c8450fdb7
