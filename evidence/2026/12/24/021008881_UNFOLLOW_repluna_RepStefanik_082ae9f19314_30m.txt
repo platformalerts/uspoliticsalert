@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 021008881_UNFOLLOW_repluna_RepStefanik_082ae9f19314.txt
+Original SHA-256: ebb1a35e72e6af2689d83b187f21d7da3ac465005aff77ba6d34e4507689730c
+Change: UNFOLLOW @repluna (ID 1610230835289923584) -> @RepStefanik (ID 2962813893)
+Original observation (UTC): 2026-12-24T02:10:08.881Z
+Verified at (UTC): 2026-12-24T02:40:14.119Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-24T02:10:19.362Z
+Profile response SHA-256: 9880b6eaf8eb2f5b20dbdc5a2a35de2177d0978f88f383fb68fbfb0e4cb12ec7
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 381
+GET https://api.twitter.com/2/users/1610230835289923584/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-24T02:40:13.854Z to 2026-12-24T02:40:14.119Z, HTTP 200, SHA-256 390fbb2a6b08083002c50b8db8644cb434b7593da44faa836371fab44bca396c
+Private snapshot SHA-256 (uncompressed): 8ed877ab7e900c4d1aad6a6369f0ba270e05cc0512c9545793a6770c01c256c0
