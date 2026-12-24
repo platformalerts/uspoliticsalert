@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 104213429_FOLLOW__ciadirector_cybersecurity_4944b89d0924.txt
+Original SHA-256: 109e3295df75e34948c3a98d899c1d1540223184cb10cad35f46aaf15a4de573
+Change: FOLLOW @_ciadirector (ID 2847221717) -> @cybersecurity (ID 3174046251)
+Original observation (UTC): 2026-12-24T10:42:13.429Z
+Verified at (UTC): 2026-12-24T11:12:20.654Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: reactivated?
+Checked at (UTC): 2026-12-24T10:42:15.077Z
+Profile response SHA-256: 21d396fb7b7b0df16845a890a22915bbd596e1fc80b3b51a211341708672a538
+Latest visible post (UTC): 2024-06-12T18:04:18Z
+Post date derived from the most recent post ID returned by X.
+Possible reactivation only. No visible post in over 180 days does not establish reactivation.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 934
+GET https://api.twitter.com/2/users/2847221717/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-24T11:12:20.242Z to 2026-12-24T11:12:20.654Z, HTTP 200, SHA-256 a107ba3a6051400369b593fb1755fcf3f360aa0d568800a9772727bf00e9fc65
+Private snapshot SHA-256 (uncompressed): 18c1febb58caca8c87f6d4970fc5c66341092b2b40e90794a3792e34c2d0fbe0
