@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 055524967_FOLLOW_endwokeness_TheReclamare_33357aa812ef
+Change: FOLLOW (inferred from account IDs)
+Source: @endwokeness (ID 1552795969959636992) https://x.com/endwokeness
+Target: @TheReclamare (ID 1464630787781939204) https://x.com/TheReclamare
+X account fields (JSON extract): {"id":"1464630787781939204","name":"The Reclamare","username":"TheReclamare"}
+Observed at (UTC): 2026-12-24T05:55:24.967Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1445
+GET https://api.twitter.com/2/users/1552795969959636992/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-23T21:55:23.267Z to 2026-12-23T21:55:23.710Z, HTTP 200, SHA-256 af6169e526d98e6d541be81240ded5436e81e518c45308da9a78eb1c735f0651
+Page 2: 2026-12-23T21:55:23.712Z to 2026-12-23T21:55:24.011Z, HTTP 200, SHA-256 facfc9b843427494c5c3d013aa8e21644db36b75ec4578ead8251c8d1adfcb62
+Private snapshot SHA-256 (uncompressed): 391e238daf4f014def9020656faf38ab2ec1430a2125c11d28292e7f1caf787f
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1446
+GET https://api.twitter.com/2/users/1552795969959636992/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-24T05:55:24.194Z to 2026-12-24T05:55:24.706Z, HTTP 200, SHA-256 9f6696d80d8b7ff4913d7043c2d594baaad6a963161245ac0a25c949a2876be9
+Page 2: 2026-12-24T05:55:24.708Z to 2026-12-24T05:55:24.967Z, HTTP 200, SHA-256 8c48e4f13c37291342d28d9c9dbbffdf5b8d08ff096810e7a9c4cab95c7f92ec
+Private snapshot SHA-256 (uncompressed): 2b18125242ed1a11613c2ff3576afe67629cefc65babe41a9cae0ce947762c9e
