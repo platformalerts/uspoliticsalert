@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 083107824_FOLLOW_katiezacharia_VaughnHillyard_6174adf7a06e
+Change: FOLLOW (inferred from account IDs)
+Source: @katiezacharia (ID 1589725007189458947) https://x.com/katiezacharia
+Target: @VaughnHillyard (ID 68611923) https://x.com/VaughnHillyard
+X account fields (JSON extract): {"id":"68611923","name":"Vaughn Hillyard","username":"VaughnHillyard"}
+Observed at (UTC): 2026-12-24T08:31:07.824Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2639
+GET https://api.twitter.com/2/users/1589725007189458947/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-24T01:57:23.545Z to 2026-12-24T01:57:23.939Z, HTTP 200, SHA-256 8962bc61e21b77e6154c4eea8e8f0f6d08ceb5cc716bae178251e496a82bf356
+Page 2: 2026-12-24T01:57:23.943Z to 2026-12-24T01:57:24.325Z, HTTP 200, SHA-256 afcff461c96f76f9fe8a91e3c04e7d71eff5cf05d7fe86ea4c281a1c8342ccc4
+Page 3: 2026-12-24T01:57:24.331Z to 2026-12-24T01:57:24.764Z, HTTP 200, SHA-256 189be6551330efc3f7acbb7cc70e626f9c043ff7191ff25788ec64cd680a5027
+Private snapshot SHA-256 (uncompressed): 1ac76d8261ebf396bc4b70e935f271ef968e0990760a88e9052edd5409986ed5
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2640
+GET https://api.twitter.com/2/users/1589725007189458947/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-24T08:31:06.402Z to 2026-12-24T08:31:06.872Z, HTTP 200, SHA-256 2b456e4762b518d58232f10408bfcd4f5ed986a5438a74403d013f25bff0dce9
+Page 2: 2026-12-24T08:31:06.878Z to 2026-12-24T08:31:07.312Z, HTTP 200, SHA-256 d429ccb1b204dc98ef35ab773ed8c2288af8ae5da7f330b3bcb50e104232f594
+Page 3: 2026-12-24T08:31:07.316Z to 2026-12-24T08:31:07.824Z, HTTP 200, SHA-256 7f03e0a6bf0641bbb7e60c3782ece69cc392023c3c314c1b00074810347e4e6b
+Private snapshot SHA-256 (uncompressed): d1181211c3da7cec39cf5bb09d3cef2fcaa0bb846912b2ea8ff8ee2abbe82961
