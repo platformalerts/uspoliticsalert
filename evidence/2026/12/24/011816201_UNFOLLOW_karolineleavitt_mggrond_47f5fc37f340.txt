@@ -1,0 +1,30 @@
+Platform Alerts | X following list observation
+Evidence ID: 011816201_UNFOLLOW_karolineleavitt_mggrond_47f5fc37f340
+Change: UNFOLLOW (inferred from account IDs)
+Source: @karolineleavitt (ID 844732519966801921) https://x.com/karolineleavitt
+Target: @mggrond (ID 897899329574359040) https://x.com/mggrond
+X account fields (JSON extract): {"id":"897899329574359040","name":"Mike Grondahl","username":"mggrond"}
+Observed at (UTC): 2026-12-24T01:18:16.201Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 3018
+GET https://api.twitter.com/2/users/844732519966801921/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-23T20:37:25.807Z to 2026-12-23T20:37:26.289Z, HTTP 200, SHA-256 faaef6d4893166bfc366e3784339945e0dd229fa50a379a6be7fa1f8dabbf92b
+Page 2: 2026-12-23T20:37:26.294Z to 2026-12-23T20:37:26.616Z, HTTP 200, SHA-256 7c4764e862e4891cd171525769e4f5bdc05dc7e437b3b8bc87525f53356b2f83
+Page 3: 2026-12-23T20:37:26.619Z to 2026-12-23T20:37:27.023Z, HTTP 200, SHA-256 ac9626f09b78ee41d13aba27139655d88f453ed0bc59990d9bf85b3849987920
+Page 4: 2026-12-23T20:37:27.026Z to 2026-12-23T20:37:27.231Z, HTTP 200, SHA-256 d65f83994fdd95b408ce54de6989903e31b9235fbadbd06bcbf59173b6755f82
+Private snapshot SHA-256 (uncompressed): c3435e87d89da7065527d6ed3c585c339323f1b129842b4b0b332fb5bfbf3830
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 3017
+GET https://api.twitter.com/2/users/844732519966801921/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-24T01:18:14.907Z to 2026-12-24T01:18:15.261Z, HTTP 200, SHA-256 faaef6d4893166bfc366e3784339945e0dd229fa50a379a6be7fa1f8dabbf92b
+Page 2: 2026-12-24T01:18:15.263Z to 2026-12-24T01:18:15.595Z, HTTP 200, SHA-256 e64937cfd6bfeb6e958f49c37f28baee90e57eb79fc322b22e7caba2bc0eff1c
+Page 3: 2026-12-24T01:18:15.599Z to 2026-12-24T01:18:15.944Z, HTTP 200, SHA-256 d65f156a257bb2ea67eeaa8ef7ebf72b4ecf1d790185045ef58ba4957b7c3ee7
+Page 4: 2026-12-24T01:18:15.948Z to 2026-12-24T01:18:16.201Z, HTTP 200, SHA-256 855d31b8fdc34de60baf8a8918ba55e2d4125815218ce9d18e4d83c40f8ec166
+Private snapshot SHA-256 (uncompressed): 4e9d7962aad374952a62d7979c908bf5a47933260fb9ee1cbcc8df133a2efc53
