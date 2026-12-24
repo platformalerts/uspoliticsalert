@@ -1,0 +1,22 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 022437911_FOLLOW_rapidresponse47_NickLuna47_c3aeb2743b56.txt
+Original SHA-256: 26194f845e708faa12ee87b2c17b38d441b336ceaa3499cc6f3929f767a710e9
+Change: FOLLOW @rapidresponse47 (ID 1881451105454002176) -> @NickLuna47 (ID 2110420933248679936)
+Original observation (UTC): 2026-12-24T02:24:37.911Z
+Verified at (UTC): 2026-12-24T02:54:49.292Z
+Elapsed seconds: 1812
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-24T02:24:48.018Z
+Profile response SHA-256: a6c3d8553654a78d73946ed4a9ccd77291d47285fe825353e69abe41b54fea9b
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 70
+GET https://api.twitter.com/2/users/1881451105454002176/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-24T02:54:49.072Z to 2026-12-24T02:54:49.292Z, HTTP 200, SHA-256 5626af6ad09a0ef2719a5d97bda7055db19488bc80059256f24f4c02fb5482c0
+Private snapshot SHA-256 (uncompressed): fc14f1c1d4fa16bc3899b3d6a324db01edc99453385c2dfe20fe5710be06f381
