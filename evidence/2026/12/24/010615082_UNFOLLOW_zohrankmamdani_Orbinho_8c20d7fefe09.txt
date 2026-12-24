@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 010615082_UNFOLLOW_zohrankmamdani_Orbinho_8c20d7fefe09
+Change: UNFOLLOW (inferred from account IDs)
+Source: @zohrankmamdani (ID 266980765) https://x.com/zohrankmamdani
+Target: @Orbinho (ID 60026651) https://x.com/Orbinho
+X account fields (JSON extract): {"id":"60026651","name":"Orbinho","username":"Orbinho"}
+Observed at (UTC): 2026-12-24T01:06:15.082Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 999
+GET https://api.twitter.com/2/users/266980765/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-23T19:05:11.820Z to 2026-12-23T19:05:12.253Z, HTTP 200, SHA-256 d26c69d722532102f06154e8ad925ce10643d133c9d712a9edba6c5343b3ad0e
+Private snapshot SHA-256 (uncompressed): 374c03ac45e376036f023359415907ed2f615d3a1a9ba73e48e9c16d6502ca22
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 998
+GET https://api.twitter.com/2/users/266980765/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-24T01:06:14.722Z to 2026-12-24T01:06:15.082Z, HTTP 200, SHA-256 d9eec729b00bc8713ec65523973ba88691ad2aba25d3cbb851b63e038e8dad0e
+Private snapshot SHA-256 (uncompressed): 28ba1de2eea45121c4c748437fe45ca543e3f2486e1673dcdaba797991464fcc
