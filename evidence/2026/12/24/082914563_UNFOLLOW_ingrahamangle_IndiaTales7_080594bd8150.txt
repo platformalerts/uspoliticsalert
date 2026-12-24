@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 082914563_UNFOLLOW_ingrahamangle_IndiaTales7_080594bd8150
+Change: UNFOLLOW (inferred from account IDs)
+Source: @ingrahamangle (ID 50769180) https://x.com/ingrahamangle
+Target: @IndiaTales7 (ID 1188891492883918848) https://x.com/IndiaTales7
+X account fields (JSON extract): {"id":"1188891492883918848","name":"Raghu","username":"IndiaTales7"}
+Observed at (UTC): 2026-12-24T08:29:14.563Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 904
+GET https://api.twitter.com/2/users/50769180/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-23T23:23:18.687Z to 2026-12-23T23:23:19.076Z, HTTP 200, SHA-256 33de7435c270a6a1581d6e87f505dc44af137220e184b82955c00f435f55f9c2
+Private snapshot SHA-256 (uncompressed): 822d914fd27f61d005754cd69ef5cffdadb0a909926b9c1417889c712ecd55c5
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 903
+GET https://api.twitter.com/2/users/50769180/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-24T08:29:14.169Z to 2026-12-24T08:29:14.563Z, HTTP 200, SHA-256 047973ed4a9e17b08f196198b3faf48570c30dd22f38189404c6d45b32c0658a
+Private snapshot SHA-256 (uncompressed): ab7e927290570f00cb7dd5a532c3a45cb18b5b6f8f759d90870182fb971febfd
