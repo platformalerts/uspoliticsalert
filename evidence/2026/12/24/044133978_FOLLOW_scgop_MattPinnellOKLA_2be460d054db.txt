@@ -1,0 +1,25 @@
+Platform Alerts | X following list observation
+Evidence ID: 044133978_FOLLOW_scgop_MattPinnellOKLA_2be460d054db
+Change: FOLLOW (inferred from usernames only, provisional)
+Source: @scgop (ID 17819471) https://x.com/scgop
+Target: @MattPinnellOKLA (ID 21975415) https://x.com/MattPinnellOKLA
+X account fields (JSON extract): {"id":"21975415","name":"Matt Pinnell","username":"MattPinnellOKLA"}
+Observed at (UTC): 2026-12-24T04:41:33.978Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2338
+Legacy username list only. File modification time (UTC): 2026-12-15T10:37:21Z
+Original response and exact check time unavailable.
+Private snapshot SHA-256 (uncompressed): 68f3a142879c97827801f8d9f9927f4ed7d32202b3c5eececaee36802520e863
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2337
+GET https://api.twitter.com/2/users/17819471/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-24T04:41:33.024Z to 2026-12-24T04:41:33.357Z, HTTP 200, SHA-256 265ade0033fa7625838c96bc77796b397cc1bf931c0a8f1fbffa6b9ff6f2a922
+Page 2: 2026-12-24T04:41:33.360Z to 2026-12-24T04:41:33.720Z, HTTP 200, SHA-256 79c84cd4e2a2920546fbfb6b6f841d8d7eed06bf15991a0f1c428b7a8d5cd1b2
+Page 3: 2026-12-24T04:41:33.721Z to 2026-12-24T04:41:33.978Z, HTTP 200, SHA-256 c0eaaff7c8a299a72a99b50625d987860aa544ad976ed7c901e899ee6354e257
+Private snapshot SHA-256 (uncompressed): 7965c7ef00fdf1d85a2c5bd5b5f1be22ebcd61bad57c7c08d0cfa063b5d9111b
