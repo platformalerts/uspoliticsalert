@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 235206354_UNFOLLOW__ciadirector_cybersecurity_7f46c646f169.txt
+Original SHA-256: b3c23dcc7b0252b11be6bd020706da5be9745ac5ba91a5ce16d6deee77cd2c4e
+Change: UNFOLLOW @_ciadirector (ID 2847221717) -> @cybersecurity (ID 3174046251)
+Original observation (UTC): 2026-12-23T23:52:06.354Z
+Verified at (UTC): 2026-12-24T00:22:14.247Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-23T23:52:11.273Z
+Profile response SHA-256: f1c917d8de31ab2efee76483e0a38f3ae6c4507fb105ffffb24d974f4c56d497
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 933
+GET https://api.twitter.com/2/users/2847221717/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-24T00:22:13.867Z to 2026-12-24T00:22:14.247Z, HTTP 200, SHA-256 703e65a9348f5ff41bc6a1a4642ab94c1d7132b461eef6cac0cea6647f03ef0b
+Private snapshot SHA-256 (uncompressed): 7e49252e6a389864c397112bea9e61aac5646ef3df306da10f2dbc1c729efce5
