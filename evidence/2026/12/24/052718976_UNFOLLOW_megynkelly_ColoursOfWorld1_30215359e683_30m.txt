@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 052718976_UNFOLLOW_megynkelly_ColoursOfWorld1_30215359e683.txt
+Original SHA-256: a7772aabb8d9df402d5b2ecfa17707a69476c2874377240a17800e0bd37a4cbb
+Change: UNFOLLOW @megynkelly (ID 110445334) -> @ColoursOfWorld1 (ID 1482982770913976324)
+Original observation (UTC): 2026-12-24T05:27:18.976Z
+Verified at (UTC): 2026-12-24T05:57:29.758Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: suspended
+Checked at (UTC): 2026-12-24T05:27:27.967Z
+Profile response SHA-256: 4ad816df242f24804275090abe7c1230eed66e22bcb2df97853e4e1e2e849a37
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 4315
+GET https://api.twitter.com/2/users/110445334/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-24T05:57:27.849Z to 2026-12-24T05:57:28.220Z, HTTP 200, SHA-256 c973471dbc293cca92b7b35f8411455d2d51775d81f3a13bac4ce80c673c37fe
+Page 2: 2026-12-24T05:57:28.224Z to 2026-12-24T05:57:28.600Z, HTTP 200, SHA-256 878ebe3f2ed79b0b0e6371b0df7c6d95954dd93d85bfb735550a1a6de887ca33
+Page 3: 2026-12-24T05:57:28.607Z to 2026-12-24T05:57:29.038Z, HTTP 200, SHA-256 8475659b343d234c8be72c49e1fbd041e6e167c90eb816628d9df761cebaced4
+Page 4: 2026-12-24T05:57:29.046Z to 2026-12-24T05:57:29.467Z, HTTP 200, SHA-256 2434de0d001a9141e5388cc38d6c97b70c89071dcf802ef61929b7c0e16ce199
+Page 5: 2026-12-24T05:57:29.471Z to 2026-12-24T05:57:29.758Z, HTTP 200, SHA-256 2c85226b42291d949c6c055f987d78f86579cb0efedb815a55ffc4bf7ee7cc86
+Private snapshot SHA-256 (uncompressed): 6e35d4bad3d4d37969d7a18a7ef60da68951b717cb03446225c72d95aeee5c16
