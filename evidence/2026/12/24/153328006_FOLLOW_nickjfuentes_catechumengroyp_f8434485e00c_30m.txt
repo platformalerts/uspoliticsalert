@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 153328006_FOLLOW_nickjfuentes_catechumengroyp_f8434485e00c.txt
+Original SHA-256: d23e4e6855a1751aa2f489a9b76a7f7299efb8d13ce9fca36f181e26efbda092
+Change: FOLLOW @nickjfuentes (ID 2442888666) -> @catechumengroyp (ID 1965880536544718856)
+Original observation (UTC): 2026-12-24T15:33:28.006Z
+Verified at (UTC): 2026-12-24T16:03:34.464Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-24T15:33:29.230Z
+Profile response SHA-256: a2a69e168c13589b684de53e7f2fbde7b7b490948d078e58c3799b67f003ecd9
+Latest visible post (UTC): 2026-12-23T22:18:27Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 522
+GET https://api.twitter.com/2/users/2442888666/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-24T16:03:33.978Z to 2026-12-24T16:03:34.464Z, HTTP 200, SHA-256 0ad6545c7a7ba43a9b3ea283750351c003fc11bb3e08adcce3656064f0cce3ba
+Private snapshot SHA-256 (uncompressed): 0375d7584728e3a11ca7c996fca3a3cfef87d7cb275f12d83c93480b37242b9d
