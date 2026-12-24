@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 053617873_FOLLOW_grimezsz_136Division_5c78b8b02df0.txt
+Original SHA-256: f90e3ab491075da9ca06126d47e82e6f9adbd1ec02204cf6d23c6fea7963e18c
+Change: FOLLOW @grimezsz (ID 276540738) -> @136Division (ID 135813522)
+Original observation (UTC): 2026-12-24T05:36:17.873Z
+Verified at (UTC): 2026-12-24T06:06:25.469Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-24T05:36:23.287Z
+Profile response SHA-256: 73843582a3f57069cd5855b81dd0b06f11e3bffa59c70f59781bcd826509e38d
+Latest visible post (UTC): 2026-09-16T05:54:55Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 3888
+GET https://api.twitter.com/2/users/276540738/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-24T06:06:23.847Z to 2026-12-24T06:06:24.325Z, HTTP 200, SHA-256 25c22374d924d75bed9e7631f7e848e6b5b4e28b92ade54466cf289c97098a3f
+Page 2: 2026-12-24T06:06:24.328Z to 2026-12-24T06:06:24.702Z, HTTP 200, SHA-256 32476c8568261fe2f3b39241bd5f81b52033e83dc2106affc023d0105198a215
+Page 3: 2026-12-24T06:06:24.707Z to 2026-12-24T06:06:25.085Z, HTTP 200, SHA-256 ac1828cd66694eb262f560f349f46996756fe085907a9d6e1baf538cb0fb1845
+Page 4: 2026-12-24T06:06:25.089Z to 2026-12-24T06:06:25.469Z, HTTP 200, SHA-256 d76c03b55a5459ea6998f7a221f930ea373227508271438ec3f12e1bd8cba737
+Private snapshot SHA-256 (uncompressed): 6a6d9ee5fb7590e37ea8b63504dd4d5dd02c07aaeac3c4611d246f62e60e8687
