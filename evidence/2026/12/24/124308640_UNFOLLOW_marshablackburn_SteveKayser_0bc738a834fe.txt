@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 124308640_UNFOLLOW_marshablackburn_SteveKayser_0bc738a834fe
+Change: UNFOLLOW (inferred from account IDs)
+Source: @marshablackburn (ID 278145569) https://x.com/marshablackburn
+Target: @SteveKayser (ID 14346219) https://x.com/SteveKayser
+X account fields (JSON extract): {"id":"14346219","name":"Steve Kayser","username":"SteveKayser"}
+Observed at (UTC): 2026-12-24T12:43:08.640Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2043
+GET https://api.twitter.com/2/users/278145569/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-24T11:19:20.108Z to 2026-12-24T11:19:20.453Z, HTTP 200, SHA-256 9f9aee6c054c3378d7c8b7092ef58fab8cd3ac8179c23f631c75d06c9969e4c8
+Page 2: 2026-12-24T11:19:20.454Z to 2026-12-24T11:19:20.795Z, HTTP 200, SHA-256 0d4f2f75f77b504a7390060e908c31795d7ee4cb6b6fbe54d381ce1078b011f9
+Page 3: 2026-12-24T11:19:20.799Z to 2026-12-24T11:19:21.020Z, HTTP 200, SHA-256 ff3b4d1efbc6a1f5d41b473af16d5c2f1f921d8945e8eb9cf0832e3c2da325df
+Private snapshot SHA-256 (uncompressed): e50981b16f9ac50d8051d610ad9ac6dea84521bdeb1a7f4461ae9049b7a427f7
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2042
+GET https://api.twitter.com/2/users/278145569/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-24T12:43:07.633Z to 2026-12-24T12:43:08.073Z, HTTP 200, SHA-256 9f9aee6c054c3378d7c8b7092ef58fab8cd3ac8179c23f631c75d06c9969e4c8
+Page 2: 2026-12-24T12:43:08.076Z to 2026-12-24T12:43:08.422Z, HTTP 200, SHA-256 e644f4d926862bf59c56e041a2d1104972b4cbad4493c58eaba89d6cf63ea061
+Page 3: 2026-12-24T12:43:08.425Z to 2026-12-24T12:43:08.640Z, HTTP 200, SHA-256 969b3e4eea457a35147090e9e2834335e29dfee855848326cca300b4268fea1f
+Private snapshot SHA-256 (uncompressed): 903118ce296b4a8a1c92a6d758721c97002bf88cc6ad74bfc6193df32750d13d
