@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 163922641_UNFOLLOW_jaredkushner_IndiaTales7_e936ec92e575.txt
+Original SHA-256: a053259340b74dd3e8d8a0a3f9ed8d48782af9e814663c495fe31fafb90f5613
+Change: UNFOLLOW @jaredkushner (ID 29547260) -> @IndiaTales7 (ID 1188891492883918848)
+Original observation (UTC): 2026-12-24T16:39:22.641Z
+Verified at (UTC): 2026-12-24T17:09:32.269Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: suspended
+Checked at (UTC): 2026-12-24T16:39:28.576Z
+Profile response SHA-256: 8af39a79b4213a7d090e9f7b6fe77b93f4222e2c7435d419ea166afbc08d3c34
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 3283
+GET https://api.twitter.com/2/users/29547260/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-24T17:09:30.851Z to 2026-12-24T17:09:31.202Z, HTTP 200, SHA-256 c76d3f1bd08625070f7806459e68ec61b15d67782c337b5ac0349ffcef3adf9b
+Page 2: 2026-12-24T17:09:31.207Z to 2026-12-24T17:09:31.610Z, HTTP 200, SHA-256 d067bedfe0feb1151a174f5323eb99ff1cff3b82d23d7d58a2dd2005cf5152a3
+Page 3: 2026-12-24T17:09:31.616Z to 2026-12-24T17:09:31.993Z, HTTP 200, SHA-256 358b74e78c7fd97c98974755cb3f7ce1bc0df0ff2b2189ddb0051c6a22334c3b
+Page 4: 2026-12-24T17:09:31.998Z to 2026-12-24T17:09:32.269Z, HTTP 200, SHA-256 c1c6e4363a5d0e7a3fbc13da2da9d8d18fa7a8b170f76f0adda5f9561967616e
+Private snapshot SHA-256 (uncompressed): 67a5a0b65959f0d87414b8b10ab100afc9e364abc6aa755f6e66ff42b8fb7b75
