@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 045328983_UNFOLLOW_ivankatrump_RepStefanik_325696d9e724
+Change: UNFOLLOW (inferred from account IDs)
+Source: @ivankatrump (ID 52544275) https://x.com/ivankatrump
+Target: @RepStefanik (ID 2962813893) https://x.com/RepStefanik
+X account fields (JSON extract): {"id":"2962813893","name":"Rep. Elise Stefanik","username":"RepStefanik"}
+Observed at (UTC): 2026-12-24T04:53:28.983Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1833
+GET https://api.twitter.com/2/users/52544275/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-23T05:05:17.581Z to 2026-12-23T05:05:17.977Z, HTTP 200, SHA-256 a0711ecf38523d2fa56fab6270e7002a67ae41e2c3e3259e455729f934b42ad7
+Page 2: 2026-12-23T05:05:17.978Z to 2026-12-23T05:05:18.373Z, HTTP 200, SHA-256 cb5cead40a2781a34412f1d4aa554a6922105ce082ff921334de99be171159e0
+Private snapshot SHA-256 (uncompressed): 1d316687381c93f6d11f2a8af5fe3b035e9fc8180a8e69eb02c79f586c50c911
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1832
+GET https://api.twitter.com/2/users/52544275/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-24T04:53:28.276Z to 2026-12-24T04:53:28.650Z, HTTP 200, SHA-256 4c34f13a2cecd78eb71bd11e9380a88337eb390472d599ccd3037d3e4d12f574
+Page 2: 2026-12-24T04:53:28.653Z to 2026-12-24T04:53:28.983Z, HTTP 200, SHA-256 64ec40762b3ea674680d338ca0f2c8adfdf9e42515e4acad8edf95911d95e86e
+Private snapshot SHA-256 (uncompressed): ff178702e072e9ac4e25926a1674d45bd21553c6d5f8caf3590225b0789da58c
