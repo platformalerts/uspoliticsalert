@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 154007022_UNFOLLOW_housegop_RepStefanik_b3413c688bcd
+Change: UNFOLLOW (inferred from account IDs)
+Source: @housegop (ID 15207668) https://x.com/housegop
+Target: @RepStefanik (ID 2962813893) https://x.com/RepStefanik
+X account fields (JSON extract): {"id":"2962813893","name":"Rep. Elise Stefanik","username":"RepStefanik"}
+Observed at (UTC): 2026-12-24T15:40:07.022Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 673
+GET https://api.twitter.com/2/users/15207668/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-23T15:19:22.097Z to 2026-12-23T15:19:22.396Z, HTTP 200, SHA-256 d856bcacc4ef00fdff852e1acf0ca2356203eafc954afe5201defc08dd2d581e
+Private snapshot SHA-256 (uncompressed): aaea2c600483c2e199e0e7de3752eebbc55e1cc608934485cd3df48437ce590d
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 672
+GET https://api.twitter.com/2/users/15207668/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-24T15:40:06.700Z to 2026-12-24T15:40:07.022Z, HTTP 200, SHA-256 1e6e4cf8aad03c1e2c6d7d3c9406ef1fb268a138cd3a0dcccbefc87d285310dc
+Private snapshot SHA-256 (uncompressed): eab83df321293453837f421a57503c81064e9d173f878f140d849c1e6781b139
