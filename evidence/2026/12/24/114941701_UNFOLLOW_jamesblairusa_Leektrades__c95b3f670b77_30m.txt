@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 114941701_UNFOLLOW_jamesblairusa_Leektrades__c95b3f670b77.txt
+Original SHA-256: eb7d80083c42294c132e617de24d4e8490316af6ad664d52734b623dca261e86
+Change: UNFOLLOW @jamesblairusa (ID 1061762696) -> @Leektrades_ (ID 1326309675915210752)
+Original observation (UTC): 2026-12-24T11:49:41.701Z
+Verified at (UTC): 2026-12-24T12:19:48.314Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-24T11:49:46.246Z
+Profile response SHA-256: 8187cff202944ca180c49ad7594e866ec20c552801e52cd1f4a0f0934519baf0
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2084
+GET https://api.twitter.com/2/users/1061762696/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-24T12:19:47.093Z to 2026-12-24T12:19:47.607Z, HTTP 200, SHA-256 19cd415aee0f995d170f649457d142911910d2b5e694c5b2b10104c606be02b2
+Page 2: 2026-12-24T12:19:47.610Z to 2026-12-24T12:19:48.032Z, HTTP 200, SHA-256 a504059d4d3e53b6fd82535a06f2356853f7b5769621803c90d7ff8e3bf570c9
+Page 3: 2026-12-24T12:19:48.035Z to 2026-12-24T12:19:48.314Z, HTTP 200, SHA-256 758fba9db25e308960b751b6f09e26f5d0ac9daa3e2e1687c9ee9304a1d30553
+Private snapshot SHA-256 (uncompressed): 7c8b727f8d58a1cbe0c3ca395d3b1bba07b322a1100fb0080075908ca3d561cd
