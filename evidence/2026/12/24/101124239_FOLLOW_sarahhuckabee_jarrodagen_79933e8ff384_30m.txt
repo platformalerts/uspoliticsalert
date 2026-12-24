@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 101124239_FOLLOW_sarahhuckabee_jarrodagen_79933e8ff384.txt
+Original SHA-256: 8c6cb4322ab9be5cc39a091ee869fd07ee66cc049290678783878c59a6ba3455
+Change: FOLLOW @sarahhuckabee (ID 5509762) -> @jarrodagen (ID 16364678)
+Original observation (UTC): 2026-12-24T10:11:24.239Z
+Verified at (UTC): 2026-12-24T10:41:31.940Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-24T10:11:30.281Z
+Profile response SHA-256: b6461d3dfa7a13cf21a289c3db1bc7a7ae9f0202de52ad72f62af8a62b61a502
+Latest visible post (UTC): 2026-12-24T00:45:08Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 3337
+GET https://api.twitter.com/2/users/5509762/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-24T10:41:30.494Z to 2026-12-24T10:41:30.852Z, HTTP 200, SHA-256 956255140f7489afd8e4479dab7716ca111651b7cdde5b074ad2dce00a307349
+Page 2: 2026-12-24T10:41:30.856Z to 2026-12-24T10:41:31.204Z, HTTP 200, SHA-256 7b9332dcc775f1bdfdc96636c8bce052a810cb5eca12e6954fd3308e18a22a9b
+Page 3: 2026-12-24T10:41:31.209Z to 2026-12-24T10:41:31.684Z, HTTP 200, SHA-256 d8111680f03d103b1b6b7b07e971f8b3702b0b177643255ae4cbe08fb4b57e9e
+Page 4: 2026-12-24T10:41:31.687Z to 2026-12-24T10:41:31.940Z, HTTP 200, SHA-256 84a2b6921441192dd11f4be5ee24df439f2d02dddc9636e7df04c721f6bcfe1f
+Private snapshot SHA-256 (uncompressed): 24f1e3098c1874565ff7ad5cf5b03fc1c554bc821582b2f04da7ee22fe9e2fc3
