@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 234009203_UNFOLLOW_hasanthehun_eczemasurvivor_cf5740a42f10
+Change: UNFOLLOW (inferred from account IDs)
+Source: @hasanthehun (ID 326756275) https://x.com/hasanthehun
+Target: @eczemasurvivor (ID 1959547075) https://x.com/eczemasurvivor
+X account fields (JSON extract): {"id":"1959547075","name":"reaghan","username":"eczemasurvivor"}
+Observed at (UTC): 2026-12-24T23:40:09.203Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2677
+GET https://api.twitter.com/2/users/326756275/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-24T00:09:41.584Z to 2026-12-24T00:09:41.944Z, HTTP 200, SHA-256 9da22c443c5f00db6680a9370b5c019cc7c1766537f08bc4d231f2633bac0394
+Page 2: 2026-12-24T00:09:41.947Z to 2026-12-24T00:09:42.380Z, HTTP 200, SHA-256 fdbc46d4f2be508a01c18baa1befca5db373b593be7403d8336432b8ff3b2e47
+Page 3: 2026-12-24T00:09:42.383Z to 2026-12-24T00:09:42.774Z, HTTP 200, SHA-256 27c2b9ef0569f356c4dee7cd1ed2c8012d7fa6d041f874870cac6951f343f8a1
+Private snapshot SHA-256 (uncompressed): c5f15240c7c1673b219d434af1df188baf4adca4a766cf7b5f869c08dd63aaec
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2676
+GET https://api.twitter.com/2/users/326756275/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-24T23:40:08.118Z to 2026-12-24T23:40:08.486Z, HTTP 200, SHA-256 0682deae9f176b79220061b4817878e6fd5876ff8e103af294d7ec2b6f5901a4
+Page 2: 2026-12-24T23:40:08.488Z to 2026-12-24T23:40:08.867Z, HTTP 200, SHA-256 80385556ef4755fb771ae5bff4b7c80704bf9d69fec4f2656eb470a2b473918b
+Page 3: 2026-12-24T23:40:08.873Z to 2026-12-24T23:40:09.203Z, HTTP 200, SHA-256 a2cb98b4456382923b2f47b0ad1b2a41ab8bb55550aab504b0440550fcf6870f
+Private snapshot SHA-256 (uncompressed): f24660ffde96559206a0db77cff160388510eda4ecc0c377ebbe8153937cea18
