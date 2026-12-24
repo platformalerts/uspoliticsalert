@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 142612352_UNFOLLOW_jamesokeefeiii_MikeM72715204_3d404d0e4065
+Change: UNFOLLOW (inferred from account IDs)
+Source: @jamesokeefeiii (ID 16989178) https://x.com/jamesokeefeiii
+Target: @MikeM72715204 (ID 1458350154092793857) https://x.com/MikeM72715204
+X account fields (JSON extract): {"id":"1458350154092793857","name":"NotBoredEnough","username":"MikeM72715204"}
+Observed at (UTC): 2026-12-24T14:26:12.352Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2539
+GET https://api.twitter.com/2/users/16989178/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-24T04:37:36.843Z to 2026-12-24T04:37:37.209Z, HTTP 200, SHA-256 5569663a58fb57c44757163dbec6e349cfcbe8e543f715357c444c10332ae5de
+Page 2: 2026-12-24T04:37:37.212Z to 2026-12-24T04:37:37.626Z, HTTP 200, SHA-256 704504ac6f9c98ef3f6f36c29894ae377bdfaade85222a11582499b64b924994
+Page 3: 2026-12-24T04:37:37.631Z to 2026-12-24T04:37:37.911Z, HTTP 200, SHA-256 24c08a58f24693eedc5d41d12f9dc7e9bf738dd9c70372c79d0db7b3e00da7da
+Private snapshot SHA-256 (uncompressed): 9f2dcd612efe7f50cb036eb952b341ea3d97dcf292fd434545a3addac5818cf5
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2538
+GET https://api.twitter.com/2/users/16989178/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-24T14:26:11.239Z to 2026-12-24T14:26:11.648Z, HTTP 200, SHA-256 9ada8112a26ad06055ea52d22178335aed6041af8cd89047b411f5556818b18f
+Page 2: 2026-12-24T14:26:11.651Z to 2026-12-24T14:26:12.035Z, HTTP 200, SHA-256 8c12a9b509653bb1b61e6228a54660f5bcae84d4a622b607c756b14d0a1be158
+Page 3: 2026-12-24T14:26:12.040Z to 2026-12-24T14:26:12.352Z, HTTP 200, SHA-256 768410df56a4c903aa56b5f0d9556c60d9300fc61e4aba8e6f13d90d09a38bd0
+Private snapshot SHA-256 (uncompressed): 8a75feb91e0ba5cbcd2fb6b711b1fa7f2b309eefc351ceb9a3bd03b56a523e67
