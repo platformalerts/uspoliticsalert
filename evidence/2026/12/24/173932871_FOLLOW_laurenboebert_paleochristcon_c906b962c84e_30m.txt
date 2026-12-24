@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 173932871_FOLLOW_laurenboebert_paleochristcon_c906b962c84e.txt
+Original SHA-256: 8d99b94a1ccb5b0a3a098bd7ab6d64d8d990c2372ac97723b5ffaa25c2e93d65
+Change: FOLLOW @laurenboebert (ID 1201670995435646976) -> @paleochristcon (ID 1371581088586420229)
+Original observation (UTC): 2026-12-24T17:39:32.871Z
+Verified at (UTC): 2026-12-24T18:09:35.973Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-24T17:39:38.203Z
+Profile response SHA-256: bcbce0fad11609e46fb3f026ec05c63cac3bf862e81e8096a2d16599977fe47b
+Latest visible post (UTC): 2026-12-24T11:55:43Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2041
+GET https://api.twitter.com/2/users/1201670995435646976/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-24T18:09:34.880Z to 2026-12-24T18:09:35.260Z, HTTP 200, SHA-256 88989d4e2a324f0f81aae452f244f711d5e5f02704277f3f9246c3509abd0a4d
+Page 2: 2026-12-24T18:09:35.263Z to 2026-12-24T18:09:35.736Z, HTTP 200, SHA-256 a5f251a0bbb61b5853872427097bc07aa8fbe2ad370117a9a774433da7d367ae
+Page 3: 2026-12-24T18:09:35.740Z to 2026-12-24T18:09:35.973Z, HTTP 200, SHA-256 5c146ba8388b5fdd7ec8b67207d56cff75a0916e03221ea2a1809ac44cc6ed6c
+Private snapshot SHA-256 (uncompressed): 7de258e1dfd9b68268a3bd19db7b57c97a80f90883317ea9e2453d192015ab6b
