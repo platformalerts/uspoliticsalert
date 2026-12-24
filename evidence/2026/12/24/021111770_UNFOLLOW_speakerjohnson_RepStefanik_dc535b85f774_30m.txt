@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 021111770_UNFOLLOW_speakerjohnson_RepStefanik_dc535b85f774.txt
+Original SHA-256: b6996461e1fb60444506eee97cf0d5490051ee1229f2b63d1c3ae5e025f5348c
+Change: UNFOLLOW @speakerjohnson (ID 827279765287559171) -> @RepStefanik (ID 2962813893)
+Original observation (UTC): 2026-12-24T02:11:11.770Z
+Verified at (UTC): 2026-12-24T02:41:21.205Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-24T02:11:18.557Z
+Profile response SHA-256: 9880b6eaf8eb2f5b20dbdc5a2a35de2177d0978f88f383fb68fbfb0e4cb12ec7
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 750
+GET https://api.twitter.com/2/users/827279765287559171/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-24T02:41:20.851Z to 2026-12-24T02:41:21.205Z, HTTP 200, SHA-256 a17267b5a3c89e5dced56c6f3b586c986d19cfc4266827c306b721a6e6cdea18
+Private snapshot SHA-256 (uncompressed): d16d26012cd5510f9969b6fe1d7091884b46a95e98fd96f217c6100b790b1217
