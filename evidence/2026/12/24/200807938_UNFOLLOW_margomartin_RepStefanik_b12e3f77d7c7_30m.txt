@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 200807938_UNFOLLOW_margomartin_RepStefanik_b12e3f77d7c7.txt
+Original SHA-256: c27d629d4c337be439c60ccedba088b1596b16ef191ab3484826593ff040f210
+Change: UNFOLLOW @margomartin (ID 214677606) -> @RepStefanik (ID 2962813893)
+Original observation (UTC): 2026-12-24T20:08:07.938Z
+Verified at (UTC): 2026-12-24T20:38:11.202Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-24T20:08:15.051Z
+Profile response SHA-256: 9880b6eaf8eb2f5b20dbdc5a2a35de2177d0978f88f383fb68fbfb0e4cb12ec7
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 819
+GET https://api.twitter.com/2/users/214677606/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-24T20:38:10.869Z to 2026-12-24T20:38:11.202Z, HTTP 200, SHA-256 7e5f83076d606721dc240fa3c346904f3a9d02964b2977de0b714b986d48a96a
+Private snapshot SHA-256 (uncompressed): 05ec0e40505e44ce9a655c7f3844a61ed44c150d7074c2aa99167214690d6eb3
