@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 063053775_UNFOLLOW_natemorris_Benioff_79cb3c3e23c5.txt
+Original SHA-256: ebadea11e209ff83ccf00260d0bbe52a702c53c77edb707cbffdd72222b9cebb
+Change: UNFOLLOW @natemorris (ID 18659230) -> @Benioff (ID 22330739)
+Original observation (UTC): 2026-12-25T06:30:53.775Z
+Verified at (UTC): 2026-12-25T07:00:55.425Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-25T06:31:04.090Z
+Profile response SHA-256: a5fa121c12b18e1f6ed22de0d709a5a39d0e658cf905ca05751119e6ffaa6620
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1134
+GET https://api.twitter.com/2/users/18659230/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-25T07:00:54.858Z to 2026-12-25T07:00:55.188Z, HTTP 200, SHA-256 41c00a490d3b567298a55ce3dc05ae1b9118ef8434f71759abc67d842e27c292
+Page 2: 2026-12-25T07:00:55.191Z to 2026-12-25T07:00:55.425Z, HTTP 200, SHA-256 e4e53c55d9205052af4750f35102e7535fb3c5877fb2f79f39e015c2e8752e48
+Private snapshot SHA-256 (uncompressed): ca98e2482ca06e7058e567c5a316afa580e74b745863a9507418be90bb1f6edd
