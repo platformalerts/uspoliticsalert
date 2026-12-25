@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 191814071_FOLLOW_amascent__chiproytx_970999dba094.txt
+Original SHA-256: 1e19e9dddcb0cd0492bd855f1251de75a29044c3da0e1ef4edc5c058e9858c7c
+Change: FOLLOW @amascent_ (ID 2093121681237708800) -> @chiproytx (ID 1257667158)
+Original observation (UTC): 2026-12-25T19:18:14.071Z
+Verified at (UTC): 2026-12-25T19:48:16.087Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-25T19:18:20.039Z
+Profile response SHA-256: a3af95dac8dcc00a111847530db2f224e7dd4430a6ea5de63bdf6ab4ed79d9cf
+Latest visible post (UTC): 2026-12-25T16:31:59Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 21
+GET https://api.twitter.com/2/users/2093121681237708800/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-25T19:48:15.870Z to 2026-12-25T19:48:16.087Z, HTTP 200, SHA-256 050d87e8f94c7e250e883ba961c2070fc5fd9576c45c886786ae4db8d588061c
+Private snapshot SHA-256 (uncompressed): 50de89a5cec5d35a10bca2abc1baf2f54ae8907bc5784c00afb5164d9f38d93f
