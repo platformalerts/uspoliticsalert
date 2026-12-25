@@ -1,0 +1,31 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 084812826_FOLLOW_nickiminaj_N8empire1_217f17ae072b.txt
+Original SHA-256: 7edba3abacb74fc83296dbc0aa587c88e238a962d36591ba57caff753535df85
+Change: FOLLOW @nickiminaj (ID 35787166) -> @N8empire1 (ID 1568599003943641093)
+Original observation (UTC): 2026-12-25T08:48:12.826Z
+Verified at (UTC): 2026-12-25T09:18:26.842Z
+Elapsed seconds: 1814
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: reactivated?
+Checked at (UTC): 2026-12-25T08:48:22.829Z
+Profile response SHA-256: bfd8c04ec59185988e249e68d759f1c6b3fab36514f91e7c958d9d08f6b9f20c
+Latest visible post (UTC): 2024-02-03T00:26:13Z
+Post date derived from the most recent post ID returned by X.
+Possible reactivation only. No visible post in over 180 days does not establish reactivation.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 6912
+GET https://api.twitter.com/2/users/35787166/following?max_results=1000
+Pages: 7 (no further token)
+Page 1: 2026-12-25T09:18:24.110Z to 2026-12-25T09:18:24.522Z, HTTP 200, SHA-256 ecb06e21c22f7eab0227b44036f07d0bfc88b2ea2af1bd6d8892868e96280624
+Page 2: 2026-12-25T09:18:24.527Z to 2026-12-25T09:18:25.009Z, HTTP 200, SHA-256 11bf94ed5da38a9b868d5d3b72307e8e1a33f5928bdbfac9834a8a8dc2b881f3
+Page 3: 2026-12-25T09:18:25.019Z to 2026-12-25T09:18:25.364Z, HTTP 200, SHA-256 966596b8b7282113dfe131118dec97c2ffe47c8ad1fa8db89e4060352c8b284d
+Page 4: 2026-12-25T09:18:25.384Z to 2026-12-25T09:18:25.685Z, HTTP 200, SHA-256 5c1d6729f96183b7dcca815a6cf89aa419eca0f4212ad2df0275a28f5f7882ed
+Page 5: 2026-12-25T09:18:25.691Z to 2026-12-25T09:18:26.011Z, HTTP 200, SHA-256 e7063f87db346d75f180ba0a8aaf1041628799239d7cad0101d1fdaa482c9654
+Page 6: 2026-12-25T09:18:26.016Z to 2026-12-25T09:18:26.514Z, HTTP 200, SHA-256 cc57c4b692849f091050987b1e5f138a7217ad5034f4ab393c903511161b1c85
+Page 7: 2026-12-25T09:18:26.517Z to 2026-12-25T09:18:26.842Z, HTTP 200, SHA-256 a0992ce3e09bb95ae6a042b9c9878026e9ff65d142ecb4f17cbecc21ef589847
+Private snapshot SHA-256 (uncompressed): 99e2dbecad820f3561bc58171c35f377d7218f505410b5453fea117645224fa5
