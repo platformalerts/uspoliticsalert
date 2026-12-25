@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 191814071_FOLLOW_amascent__chiproytx_970999dba094
+Change: FOLLOW (inferred from account IDs)
+Source: @amascent_ (ID 2093121681237708800) https://x.com/amascent_
+Target: @chiproytx (ID 1257667158) https://x.com/chiproytx
+X account fields (JSON extract): {"id":"1257667158","name":"Chip Roy","username":"chiproytx"}
+Observed at (UTC): 2026-12-25T19:18:14.071Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 20
+GET https://api.twitter.com/2/users/2093121681237708800/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-25T01:01:16.979Z to 2026-12-25T01:01:17.209Z, HTTP 200, SHA-256 f2e8005f2ea88a51f3b850dd26afbadfdce3eff818bbbf9609f17828f7d99bb3
+Private snapshot SHA-256 (uncompressed): e7b06c588e0a1fd17837a7615724388b7ee0faa40cebe1e3f60c6189aea6381b
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 21
+GET https://api.twitter.com/2/users/2093121681237708800/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-25T19:18:13.860Z to 2026-12-25T19:18:14.071Z, HTTP 200, SHA-256 050d87e8f94c7e250e883ba961c2070fc5fd9576c45c886786ae4db8d588061c
+Private snapshot SHA-256 (uncompressed): 8d4146a37dde67c5829b0cd2920efaee084bdc16266eb2bb2b03539eeb425491
