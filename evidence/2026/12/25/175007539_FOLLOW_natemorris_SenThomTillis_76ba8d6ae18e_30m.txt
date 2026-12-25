@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 175007539_FOLLOW_natemorris_SenThomTillis_76ba8d6ae18e.txt
+Original SHA-256: 89d80ea6056609954b402e6ae685f2c45d805cd2ab92f97dae0d81b675d5c678
+Change: FOLLOW @natemorris (ID 18659230) -> @SenThomTillis (ID 2964174789)
+Original observation (UTC): 2026-12-25T17:50:07.539Z
+Verified at (UTC): 2026-12-25T18:20:08.975Z
+Elapsed seconds: 1801
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-25T17:50:13.393Z
+Profile response SHA-256: 6ffd7ff87f83f0b6fd87136287183bd8cddd9a9db1e1068bf58250ccca7b440b
+Latest visible post (UTC): 2026-12-25T13:00:01Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1135
+GET https://api.twitter.com/2/users/18659230/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-25T18:20:08.305Z to 2026-12-25T18:20:08.731Z, HTTP 200, SHA-256 c5ab3efc0aa992a5cdbd3f903449971e88949ee7d2917b703e3b4b1794230f7b
+Page 2: 2026-12-25T18:20:08.734Z to 2026-12-25T18:20:08.975Z, HTTP 200, SHA-256 4432e63f65c4721e61c1da6ef1d9923499d78dc351582da978d453da960c7d98
+Private snapshot SHA-256 (uncompressed): 57f7516e864c9d8e6f7fcedb4c4a002e30e39eb2654fa9514bffb9da8b271b62
