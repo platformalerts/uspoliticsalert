@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 084716343_FOLLOW_davidhogg111_0xReflection_240e32481336
+Change: FOLLOW (inferred from account IDs)
+Source: @davidhogg111 (ID 1915033663) https://x.com/davidhogg111
+Target: @0xReflection (ID 1352213635922341889) https://x.com/0xReflection
+X account fields (JSON extract): {"id":"1352213635922341889","name":"Reflection🪩","username":"0xReflection"}
+Observed at (UTC): 2026-12-25T08:47:16.343Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2813
+GET https://api.twitter.com/2/users/1915033663/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-24T07:12:08.269Z to 2026-12-24T07:12:08.713Z, HTTP 200, SHA-256 6b90e5cf458f7718554786fa818a76858a609492ce63f33648571d920537c744
+Page 2: 2026-12-24T07:12:08.720Z to 2026-12-24T07:12:09.049Z, HTTP 200, SHA-256 657439b5be6891e6ce0d294fe2027c365843a47bcc4a4570dd08da6154e42f69
+Page 3: 2026-12-24T07:12:09.052Z to 2026-12-24T07:12:09.419Z, HTTP 200, SHA-256 8052b1ad77be9d649ace3b850e01604df7c1496d50ca80bc6c0d24d4880d1098
+Private snapshot SHA-256 (uncompressed): 3647696f8b5abf2462bdf1278c04e962347ca6cae06b556e39d31251a55690c6
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2815
+GET https://api.twitter.com/2/users/1915033663/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-25T08:47:15.195Z to 2026-12-25T08:47:15.630Z, HTTP 200, SHA-256 5dae364354a93c372a5df91dfe2f1a0a0e73a283e89bd1c4e065f8a944f9ed3d
+Page 2: 2026-12-25T08:47:15.631Z to 2026-12-25T08:47:15.994Z, HTTP 200, SHA-256 a99d783760f78afc83c4430dbff3e80652c838b0726c410f1477357679b1a635
+Page 3: 2026-12-25T08:47:16.002Z to 2026-12-25T08:47:16.343Z, HTTP 200, SHA-256 5cc5990dedc303f70701dbabf1ca76b871aaebfecd75f7589e63a87b67e735bc
+Private snapshot SHA-256 (uncompressed): 71fd950f3e5dc8dffb8629aa65004323670440ea48effee05734c7e3ef249539
