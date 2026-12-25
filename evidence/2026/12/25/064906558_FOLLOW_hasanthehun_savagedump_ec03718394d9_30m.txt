@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 064906558_FOLLOW_hasanthehun_savagedump_ec03718394d9.txt
+Original SHA-256: 8cef94e905e24195e5b283f472a64692790cc45897ed8c44b76037ffeca45dd8
+Change: FOLLOW @hasanthehun (ID 326756275) -> @savagedump (ID 762397102974590976)
+Original observation (UTC): 2026-12-25T06:49:06.558Z
+Verified at (UTC): 2026-12-25T07:19:16.055Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-25T06:49:08.165Z
+Profile response SHA-256: 67b8f87cc1bb8ba92f569da410f84f0ccb44e55ff44cfde41e54b328c1663f15
+Latest visible post (UTC): 2026-12-25T06:16:43Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2677
+GET https://api.twitter.com/2/users/326756275/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-25T07:19:14.834Z to 2026-12-25T07:19:15.216Z, HTTP 200, SHA-256 e2808d10bfdeb4ba8a8b862ae62affc2340e9c9c45624204cc68e610e482a5be
+Page 2: 2026-12-25T07:19:15.218Z to 2026-12-25T07:19:15.762Z, HTTP 200, SHA-256 b1d244ba18ff65d182eb6e06ceef3442f0c55f58575a9f77460328de6963aa17
+Page 3: 2026-12-25T07:19:15.768Z to 2026-12-25T07:19:16.055Z, HTTP 200, SHA-256 e8b17aa0245309b7dbe2441995943155a38293ecc842bf7102610bab900a411c
+Private snapshot SHA-256 (uncompressed): 196096a6a9fffc04cfae0e0d3d75d68629d1eb1c46301df5c4e03b3b10837d7a
