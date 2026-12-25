@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 192116967_UNFOLLOW_katiezacharia_RedXTruth2050_ad100a005465
+Change: UNFOLLOW (inferred from account IDs)
+Source: @katiezacharia (ID 1589725007189458947) https://x.com/katiezacharia
+Target: @RedXTruth2050 (ID 1424841822954733573) https://x.com/RedXTruth2050
+X account fields (JSON extract): {"id":"1424841822954733573","name":"Brand New News🌃🌻🌴","username":"RedXTruth2050"}
+Observed at (UTC): 2026-12-25T19:21:16.967Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2640
+GET https://api.twitter.com/2/users/1589725007189458947/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-25T14:31:05.172Z to 2026-12-25T14:31:05.686Z, HTTP 200, SHA-256 33ca11824f5aa7512c0200df4bc1ca0d8de6beb395fc670535cea154a880cbfb
+Page 2: 2026-12-25T14:31:05.691Z to 2026-12-25T14:31:06.148Z, HTTP 200, SHA-256 d4a01dbb907e286a3e46255225352363853169f0aa47fff13b0ce12d111e559c
+Page 3: 2026-12-25T14:31:06.156Z to 2026-12-25T14:31:06.547Z, HTTP 200, SHA-256 d6467e03dbc5cfc56d328ede6ff024339675a1467caa9c0deedb4d560ea5eee9
+Private snapshot SHA-256 (uncompressed): 079564c8bd6761f5b91c46bd1f724175a4c46ae8ec394a42e14d89b57739c0a2
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2639
+GET https://api.twitter.com/2/users/1589725007189458947/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-25T19:21:15.757Z to 2026-12-25T19:21:16.175Z, HTTP 200, SHA-256 009d2d6f05eb81c5614ecbfce1f506302f3d9cda21b5d319363bf0babe575142
+Page 2: 2026-12-25T19:21:16.178Z to 2026-12-25T19:21:16.571Z, HTTP 200, SHA-256 d429ccb1b204dc98ef35ab773ed8c2288af8ae5da7f330b3bcb50e104232f594
+Page 3: 2026-12-25T19:21:16.576Z to 2026-12-25T19:21:16.967Z, HTTP 200, SHA-256 126e12c6daf3efdd6fd3cc4d8b0e62762c57d8129895647ebda1c8be7667bee3
+Private snapshot SHA-256 (uncompressed): 920e1ed068a5a481decaabc7c8715655a342871a0deb4c9e0282a9f418a327be
