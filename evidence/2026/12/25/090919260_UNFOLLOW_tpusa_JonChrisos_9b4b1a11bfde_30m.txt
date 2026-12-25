@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 090919260_UNFOLLOW_tpusa_JonChrisos_9b4b1a11bfde.txt
+Original SHA-256: a6d67ed415c10ceb4543ef6b0ca3e3c984eb228bf8dbf42856ee5155ba26f610
+Change: UNFOLLOW @tpusa (ID 491719838) -> @JonChrisos (ID 20506012)
+Original observation (UTC): 2026-12-25T09:09:19.260Z
+Verified at (UTC): 2026-12-25T09:39:28.667Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-25T09:09:22.789Z
+Profile response SHA-256: ac7cb2d4052949d0f7515e92817920005c5388bde012ac39d86ad9c1a04802b2
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1871
+GET https://api.twitter.com/2/users/491719838/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-25T09:39:27.955Z to 2026-12-25T09:39:28.309Z, HTTP 200, SHA-256 f84f68aab805e40dcfc79c40c590101674af8103cef3dc6e6a412e5c3bd6b78c
+Page 2: 2026-12-25T09:39:28.312Z to 2026-12-25T09:39:28.667Z, HTTP 200, SHA-256 a662429144d236a31eedec0715fdce280d6e18a9d4bd7672a5b6ecf7775994ec
+Private snapshot SHA-256 (uncompressed): 55b96b44d93bc882196553b81a6fc0e50720564f6c9468336f99e366d6702ae3
