@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 191411633_FOLLOW_benniegthompson_aleric33_3a88af7b7962
+Change: FOLLOW (inferred from account IDs)
+Source: @benniegthompson (ID 82453460) https://x.com/benniegthompson
+Target: @aleric33 (ID 2128009436463865856) https://x.com/aleric33
+X account fields (JSON extract): {"id":"2128009436463865856","name":"Alex Erickson","username":"aleric33"}
+Observed at (UTC): 2026-12-25T19:14:11.633Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 596
+GET https://api.twitter.com/2/users/82453460/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-25T12:13:22.863Z to 2026-12-25T12:13:23.257Z, HTTP 200, SHA-256 8e08c95c70ecbca1ed596f19e1487de36193a20104f5331e7a371d87c6edf89a
+Private snapshot SHA-256 (uncompressed): 02dbf1cc659e5c96b608fe37af30c90839078617b7e92548d807b9182f120ff0
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 597
+GET https://api.twitter.com/2/users/82453460/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-25T19:14:11.277Z to 2026-12-25T19:14:11.633Z, HTTP 200, SHA-256 c3529d657c3806a00385af53766f358ad4ea07db25031ffe034a0a18840a9d09
+Private snapshot SHA-256 (uncompressed): 38d1d256de9dfcf5aae9b25499b28c93a681ef9f50243141d76b297b1c32c488
