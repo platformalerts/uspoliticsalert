@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 090919260_UNFOLLOW_tpusa_JonChrisos_9b4b1a11bfde
+Change: UNFOLLOW (inferred from account IDs)
+Source: @tpusa (ID 491719838) https://x.com/tpusa
+Target: @JonChrisos (ID 20506012) https://x.com/JonChrisos
+X account fields (JSON extract): {"id":"20506012","name":"Jon Chrisos","username":"JonChrisos"}
+Observed at (UTC): 2026-12-25T09:09:19.260Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1872
+GET https://api.twitter.com/2/users/491719838/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-24T14:41:07.429Z to 2026-12-24T14:41:07.997Z, HTTP 200, SHA-256 0ebba7b7cf62f22c8cf6b8f810d4e805aaed4e9132596e67a5d1ebc67b2c7876
+Page 2: 2026-12-24T14:41:08.002Z to 2026-12-24T14:41:08.353Z, HTTP 200, SHA-256 115d9e7522aaadf41c16ea41d985d6b06f90ec1e4c8331b81e4babe35092c45c
+Private snapshot SHA-256 (uncompressed): 1cb32042157d215c49341339e7ded1f5b83a4e37c08e555c671f2d212d143d1f
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1871
+GET https://api.twitter.com/2/users/491719838/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-25T09:09:18.577Z to 2026-12-25T09:09:18.943Z, HTTP 200, SHA-256 f84f68aab805e40dcfc79c40c590101674af8103cef3dc6e6a412e5c3bd6b78c
+Page 2: 2026-12-25T09:09:18.945Z to 2026-12-25T09:09:19.260Z, HTTP 200, SHA-256 a662429144d236a31eedec0715fdce280d6e18a9d4bd7672a5b6ecf7775994ec
+Private snapshot SHA-256 (uncompressed): 1f84faba63bd308272f9a858ba49b7761b6d06d65b15fc34fe65d7f8f67add6b
