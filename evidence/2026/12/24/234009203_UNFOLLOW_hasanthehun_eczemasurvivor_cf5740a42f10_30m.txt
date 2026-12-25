@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 234009203_UNFOLLOW_hasanthehun_eczemasurvivor_cf5740a42f10.txt
+Original SHA-256: 3db5f2accccb18646881a34cc8b6fb4d75ed9aaa2ef2b22530cac6053e7e9e51
+Change: UNFOLLOW @hasanthehun (ID 326756275) -> @eczemasurvivor (ID 1959547075)
+Original observation (UTC): 2026-12-24T23:40:09.203Z
+Verified at (UTC): 2026-12-25T00:10:17.644Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-24T23:40:11.413Z
+Profile response SHA-256: 59e02dc798c1ef60bd07de4db768747f73e9ce44994cd3658150bb4205d58654
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2676
+GET https://api.twitter.com/2/users/326756275/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-25T00:10:16.518Z to 2026-12-25T00:10:16.904Z, HTTP 200, SHA-256 0682deae9f176b79220061b4817878e6fd5876ff8e103af294d7ec2b6f5901a4
+Page 2: 2026-12-25T00:10:16.907Z to 2026-12-25T00:10:17.250Z, HTTP 200, SHA-256 80385556ef4755fb771ae5bff4b7c80704bf9d69fec4f2656eb470a2b473918b
+Page 3: 2026-12-25T00:10:17.253Z to 2026-12-25T00:10:17.644Z, HTTP 200, SHA-256 a2cb98b4456382923b2f47b0ad1b2a41ab8bb55550aab504b0440550fcf6870f
+Private snapshot SHA-256 (uncompressed): 0247fe087828c462fbbf4f6d3a5c3cd5d99bcf913c72fdb61e7505e5c99747e6
