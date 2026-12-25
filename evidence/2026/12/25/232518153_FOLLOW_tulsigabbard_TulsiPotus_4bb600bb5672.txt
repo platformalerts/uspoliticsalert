@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 232518153_FOLLOW_tulsigabbard_TulsiPotus_4bb600bb5672
+Change: FOLLOW (inferred from account IDs)
+Source: @tulsigabbard (ID 26637348) https://x.com/tulsigabbard
+Target: @TulsiPotus (ID 1039883795623800832) https://x.com/TulsiPotus
+X account fields (JSON extract): {"id":"1039883795623800832","name":"Tulsi For President","username":"TulsiPotus"}
+Observed at (UTC): 2026-12-25T23:25:18.153Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1225
+GET https://api.twitter.com/2/users/26637348/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-25T12:25:07.606Z to 2026-12-25T12:25:08.046Z, HTTP 200, SHA-256 cd3a31e09952ae3f41ac95bc506406bc5e2c05cad495e249d236759dcc68135b
+Page 2: 2026-12-25T12:25:08.051Z to 2026-12-25T12:25:08.335Z, HTTP 200, SHA-256 562466a11f98de047ac379e8e4e91e1098af16ffb256715826d92c2177788bca
+Private snapshot SHA-256 (uncompressed): 9d952bda99f829b30d58117744d645eb13824f69b41676a1aafcb58e589cbda8
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1226
+GET https://api.twitter.com/2/users/26637348/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-25T23:25:17.474Z to 2026-12-25T23:25:17.859Z, HTTP 200, SHA-256 b015c4c84232dbb3dc1b3740408c29c8555c2ea97f6dbff50d720af4dd690e99
+Page 2: 2026-12-25T23:25:17.864Z to 2026-12-25T23:25:18.153Z, HTTP 200, SHA-256 57427c21acc63991b5be8db510d41e493706624f95ab5a6ed020b85ba3168cb9
+Private snapshot SHA-256 (uncompressed): 71be47a846ddc1e48cd9d4e4f9ed098677a42b25dc69c0b8c6a8ad90e964d7a9
