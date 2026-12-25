@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 063053775_UNFOLLOW_natemorris_Benioff_79cb3c3e23c5
+Change: UNFOLLOW (inferred from account IDs)
+Source: @natemorris (ID 18659230) https://x.com/natemorris
+Target: @Benioff (ID 22330739) https://x.com/Benioff
+X account fields (JSON extract): {"id":"22330739","name":"Marc Benioff","username":"Benioff"}
+Observed at (UTC): 2026-12-25T06:30:53.775Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1135
+GET https://api.twitter.com/2/users/18659230/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-24T14:50:19.283Z to 2026-12-24T14:50:19.707Z, HTTP 200, SHA-256 41c00a490d3b567298a55ce3dc05ae1b9118ef8434f71759abc67d842e27c292
+Page 2: 2026-12-24T14:50:19.711Z to 2026-12-24T14:50:19.947Z, HTTP 200, SHA-256 8e1d15149cd3bd2f0314e192bb06aae8b57b41ea1cd38f683040b4560da3d040
+Private snapshot SHA-256 (uncompressed): 5180fe746e1f4ec0d8b82690cef22e4d724661d5a735e3946505be769680c5a0
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1134
+GET https://api.twitter.com/2/users/18659230/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-25T06:30:53.130Z to 2026-12-25T06:30:53.538Z, HTTP 200, SHA-256 41c00a490d3b567298a55ce3dc05ae1b9118ef8434f71759abc67d842e27c292
+Page 2: 2026-12-25T06:30:53.540Z to 2026-12-25T06:30:53.775Z, HTTP 200, SHA-256 e4e53c55d9205052af4750f35102e7535fb3c5877fb2f79f39e015c2e8752e48
+Private snapshot SHA-256 (uncompressed): 8f0927cf591cbf816784fc4a5bf1d6682726049ab480289b8e1a42fbff2c66df
