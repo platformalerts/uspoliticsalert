@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 234009203_FOLLOW_hasanthehun_So8res_3e52414110d4.txt
+Original SHA-256: 1452eeae32e86945a2c25eec71ffb946df9ae63c8718b8929f1817dd6dc60f74
+Change: FOLLOW @hasanthehun (ID 326756275) -> @So8res (ID 245375936)
+Original observation (UTC): 2026-12-24T23:40:09.203Z
+Verified at (UTC): 2026-12-25T00:10:17.644Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-24T23:40:11.173Z
+Profile response SHA-256: 292438de8c2e6c0f443df978533da079304283cbe5198b8fcc63216bead09f8e
+Latest visible post (UTC): 2026-12-24T20:38:23Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2676
+GET https://api.twitter.com/2/users/326756275/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-25T00:10:16.518Z to 2026-12-25T00:10:16.904Z, HTTP 200, SHA-256 0682deae9f176b79220061b4817878e6fd5876ff8e103af294d7ec2b6f5901a4
+Page 2: 2026-12-25T00:10:16.907Z to 2026-12-25T00:10:17.250Z, HTTP 200, SHA-256 80385556ef4755fb771ae5bff4b7c80704bf9d69fec4f2656eb470a2b473918b
+Page 3: 2026-12-25T00:10:17.253Z to 2026-12-25T00:10:17.644Z, HTTP 200, SHA-256 a2cb98b4456382923b2f47b0ad1b2a41ab8bb55550aab504b0440550fcf6870f
+Private snapshot SHA-256 (uncompressed): 0247fe087828c462fbbf4f6d3a5c3cd5d99bcf913c72fdb61e7505e5c99747e6
