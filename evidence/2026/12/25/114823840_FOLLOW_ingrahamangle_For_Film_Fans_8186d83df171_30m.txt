@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 114823840_FOLLOW_ingrahamangle_For_Film_Fans_8186d83df171.txt
+Original SHA-256: dbb660d30a4b002253d17dcf3ffe2ef5302b7c8bc28aea5d5fee46369a83dd06
+Change: FOLLOW @ingrahamangle (ID 50769180) -> @For_Film_Fans (ID 4494698121)
+Original observation (UTC): 2026-12-25T11:48:23.840Z
+Verified at (UTC): 2026-12-25T12:18:24.670Z
+Elapsed seconds: 1801
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-25T11:48:25.584Z
+Profile response SHA-256: 1d611d42503fd95cb54d8fb2e2ab0d1d037ebe28294ef66b1ed41ea6c891eccf
+Latest visible post (UTC): 2026-12-25T11:47:29Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 905
+GET https://api.twitter.com/2/users/50769180/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-25T12:18:24.182Z to 2026-12-25T12:18:24.670Z, HTTP 200, SHA-256 1442b84a02a836b6d56c69af52b55b0c10245b37005d36cb0f0b6f1205e94fa2
+Private snapshot SHA-256 (uncompressed): 489a6241e1c9953bbe10a1dc7e6d5d41273d87a1715257c230b76c742d8e40b5
