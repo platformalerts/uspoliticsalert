@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 191411633_FOLLOW_benniegthompson_aleric33_3a88af7b7962.txt
+Original SHA-256: a15c25a7cde129406e7cccc8bff29028bc57ecb8708edf1ac4b16a753ea82530
+Change: FOLLOW @benniegthompson (ID 82453460) -> @aleric33 (ID 2128009436463865856)
+Original observation (UTC): 2026-12-25T19:14:11.633Z
+Verified at (UTC): 2026-12-25T19:44:20.131Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-25T19:14:12.039Z
+Profile response SHA-256: 73f0f32b33e3409c280e7677981dd02ba85925e2f788aee61c1fc95b278a47d5
+Latest visible post (UTC): 2026-12-25T19:02:30Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 597
+GET https://api.twitter.com/2/users/82453460/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-25T19:44:19.849Z to 2026-12-25T19:44:20.131Z, HTTP 200, SHA-256 c3529d657c3806a00385af53766f358ad4ea07db25031ffe034a0a18840a9d09
+Private snapshot SHA-256 (uncompressed): e08e13157c4db8a80fd8b8e9111dfdd2c44d370e38b2ce3f7d89d14c082954e2
