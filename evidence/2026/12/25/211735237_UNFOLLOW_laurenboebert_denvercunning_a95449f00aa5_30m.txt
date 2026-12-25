@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 211735237_UNFOLLOW_laurenboebert_denvercunning_a95449f00aa5.txt
+Original SHA-256: fefafad76c554288c7f711a5f1231d14cff73c2d4b49cd521c4d7142350bb7a2
+Change: UNFOLLOW @laurenboebert (ID 1201670995435646976) -> @denvercunning (ID 18606984)
+Original observation (UTC): 2026-12-25T21:17:35.237Z
+Verified at (UTC): 2026-12-25T21:47:37.976Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-25T21:17:46.083Z
+Profile response SHA-256: 17ba151aa93388c102f8feaf475a7dd8e86f9afef2cf9db60b9fd282d83725c9
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2041
+GET https://api.twitter.com/2/users/1201670995435646976/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-25T21:47:36.873Z to 2026-12-25T21:47:37.294Z, HTTP 200, SHA-256 f6d35ec6e0328a6330fdb1859709cb9c7589bbe0cc0793432161b97be9362220
+Page 2: 2026-12-25T21:47:37.297Z to 2026-12-25T21:47:37.737Z, HTTP 200, SHA-256 a5f251a0bbb61b5853872427097bc07aa8fbe2ad370117a9a774433da7d367ae
+Page 3: 2026-12-25T21:47:37.743Z to 2026-12-25T21:47:37.976Z, HTTP 200, SHA-256 5c146ba8388b5fdd7ec8b67207d56cff75a0916e03221ea2a1809ac44cc6ed6c
+Private snapshot SHA-256 (uncompressed): 535da065b71c9e54a2dcdfbdeac78d093894e72b9239d7a0c4173969c743ef42
