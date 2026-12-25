@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 232518153_FOLLOW_tulsigabbard_TulsiPotus_4bb600bb5672.txt
+Original SHA-256: b1390f55eeb4623338b737eaa44c64207b90fbef833ab36294f4601bb2aa3b7d
+Change: FOLLOW @tulsigabbard (ID 26637348) -> @TulsiPotus (ID 1039883795623800832)
+Original observation (UTC): 2026-12-25T23:25:18.153Z
+Verified at (UTC): 2026-12-25T23:55:29.496Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-25T23:25:23.197Z
+Profile response SHA-256: 7dfd4e49a0593cc42fd9602cfbfd40ed994ce4d61195086bfcaa5387f5a54508
+Latest visible post (UTC): 2026-12-25T18:20:56Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1226
+GET https://api.twitter.com/2/users/26637348/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-25T23:55:28.846Z to 2026-12-25T23:55:29.230Z, HTTP 200, SHA-256 b015c4c84232dbb3dc1b3740408c29c8555c2ea97f6dbff50d720af4dd690e99
+Page 2: 2026-12-25T23:55:29.233Z to 2026-12-25T23:55:29.496Z, HTTP 200, SHA-256 57427c21acc63991b5be8db510d41e493706624f95ab5a6ed020b85ba3168cb9
+Private snapshot SHA-256 (uncompressed): 6756ec0335ef4957d02ab1d48e4c5e746374e6f70739d80de0bcc0eff8ab7361
