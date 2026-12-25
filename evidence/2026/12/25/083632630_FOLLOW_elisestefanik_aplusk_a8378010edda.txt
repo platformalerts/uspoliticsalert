@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 083632630_FOLLOW_elisestefanik_aplusk_a8378010edda
+Change: FOLLOW (inferred from account IDs)
+Source: @elisestefanik (ID 109579534) https://x.com/elisestefanik
+Target: @aplusk (ID 19058681) https://x.com/aplusk
+X account fields (JSON extract): {"id":"19058681","name":"ashton kutcher","username":"aplusk"}
+Observed at (UTC): 2026-12-25T08:36:32.630Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1550
+GET https://api.twitter.com/2/users/109579534/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-24T19:12:10.102Z to 2026-12-24T19:12:10.467Z, HTTP 200, SHA-256 5def08053ff5944d94a72e28375f680541b0e0a635877a59e03e5b622af57bf3
+Page 2: 2026-12-24T19:12:10.470Z to 2026-12-24T19:12:10.864Z, HTTP 200, SHA-256 7dacb03b5d4a7552e289dfdb857571c278258b29122768c6009a38c25176067e
+Private snapshot SHA-256 (uncompressed): 2f209ebbe3866c9c97b3add718a79ac3b7f92e03a5cd6affc8b4b3a86c65554f
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1551
+GET https://api.twitter.com/2/users/109579534/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-25T08:36:31.865Z to 2026-12-25T08:36:32.267Z, HTTP 200, SHA-256 f669cb5175b3c39478d638a86f6d294209867f397080543c9564f0efaa02b6b4
+Page 2: 2026-12-25T08:36:32.270Z to 2026-12-25T08:36:32.630Z, HTTP 200, SHA-256 5cf07ca08606f52630619bbecc5f3a39a8dd45adb14c6a161f3203014e68a953
+Private snapshot SHA-256 (uncompressed): 28dd9e2ae7f68f391b03eca69d7f8f3d5417fc449365a37481d86c31a3714aba
