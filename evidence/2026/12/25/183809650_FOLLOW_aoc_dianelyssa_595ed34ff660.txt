@@ -1,0 +1,32 @@
+Platform Alerts | X following list observation
+Evidence ID: 183809650_FOLLOW_aoc_dianelyssa_595ed34ff660
+Change: FOLLOW (inferred from account IDs)
+Source: @aoc (ID 138203134) https://x.com/aoc
+Target: @dianelyssa (ID 224494638) https://x.com/dianelyssa
+X account fields (JSON extract): {"id":"224494638","name":"maybe: diane","username":"dianelyssa"}
+Observed at (UTC): 2026-12-25T18:38:09.650Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 4373
+GET https://api.twitter.com/2/users/138203134/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-25T16:11:05.591Z to 2026-12-25T16:11:05.951Z, HTTP 200, SHA-256 fc4241ad92e673bb45f12312afc3ee5b84d986ee7dfee526d8eecde6c6ed05a1
+Page 2: 2026-12-25T16:11:05.955Z to 2026-12-25T16:11:06.530Z, HTTP 200, SHA-256 cb415dd171ad45f4ac7264ac6170efa1e5bdcd166e263559daeb0c8cdc6508b4
+Page 3: 2026-12-25T16:11:06.533Z to 2026-12-25T16:11:06.930Z, HTTP 200, SHA-256 58198da9f4070caae5af5798a09712f574d4c64dad1ecfc6afda51ea1fc0cdac
+Page 4: 2026-12-25T16:11:06.932Z to 2026-12-25T16:11:07.338Z, HTTP 200, SHA-256 32e05694cb21f9319f4fd237d6a96cc7ff348c57eae17d8450005bb8b2c7f7a5
+Page 5: 2026-12-25T16:11:07.341Z to 2026-12-25T16:11:07.615Z, HTTP 200, SHA-256 9cfdd145ceecaa173b45df0e5ef12eff24517f7da1293ae1b55ff0d56da40c94
+Private snapshot SHA-256 (uncompressed): c040287013b784569844044c9f0f144b242938d3b020ae3dc0a730a2571929d3
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 4374
+GET https://api.twitter.com/2/users/138203134/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-25T18:38:07.784Z to 2026-12-25T18:38:08.178Z, HTTP 200, SHA-256 fc4241ad92e673bb45f12312afc3ee5b84d986ee7dfee526d8eecde6c6ed05a1
+Page 2: 2026-12-25T18:38:08.182Z to 2026-12-25T18:38:08.594Z, HTTP 200, SHA-256 cb415dd171ad45f4ac7264ac6170efa1e5bdcd166e263559daeb0c8cdc6508b4
+Page 3: 2026-12-25T18:38:08.596Z to 2026-12-25T18:38:08.990Z, HTTP 200, SHA-256 58198da9f4070caae5af5798a09712f574d4c64dad1ecfc6afda51ea1fc0cdac
+Page 4: 2026-12-25T18:38:08.993Z to 2026-12-25T18:38:09.347Z, HTTP 200, SHA-256 76ccc436dc73be5f79779423d4266c823492c001657ef3a058d33ba56c14a2b9
+Page 5: 2026-12-25T18:38:09.353Z to 2026-12-25T18:38:09.650Z, HTTP 200, SHA-256 80d32c39f57eefff0cb8ab1902ec0028b268a6796eba3264c1aa19162b94e2f7
+Private snapshot SHA-256 (uncompressed): 36200d9d0bed080b1d0527101a430c587d2f59540e9d3036e8a7c583d62adb94
