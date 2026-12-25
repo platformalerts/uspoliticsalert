@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 232227456_FOLLOW_jordanbpeterson_authenticWMN_abdb385a9834
+Change: FOLLOW (inferred from account IDs)
+Source: @jordanbpeterson (ID 95092020) https://x.com/jordanbpeterson
+Target: @authenticWMN (ID 1623250242438045704) https://x.com/authenticWMN
+X account fields (JSON extract): {"id":"1623250242438045704","name":"K","username":"authenticWMN"}
+Observed at (UTC): 2026-12-25T23:22:27.456Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1644
+GET https://api.twitter.com/2/users/95092020/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-24T20:25:10.831Z to 2026-12-24T20:25:11.262Z, HTTP 200, SHA-256 604ca5574ecdb0ffa8048a8bd6b867040ddd3288bf54ba167a6f8ac59e4741db
+Page 2: 2026-12-24T20:25:11.268Z to 2026-12-24T20:25:11.664Z, HTTP 200, SHA-256 0726fa66b2b94dfc21b1bca4f4625c02b26921da0801c5d7bb8c9886160df89b
+Private snapshot SHA-256 (uncompressed): e93d6d7673ce78bd982e247318d5cf6de8b285ade858950649349dca47457c1c
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1645
+GET https://api.twitter.com/2/users/95092020/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-25T23:22:26.791Z to 2026-12-25T23:22:27.118Z, HTTP 200, SHA-256 9e68b529f42c67a569fc741cc8c5fdaabbba0da72d12a88bcdd522553c62874d
+Page 2: 2026-12-25T23:22:27.124Z to 2026-12-25T23:22:27.456Z, HTTP 200, SHA-256 4e68c96f3f6bad85be803839ea67b91079623519301067aca926d9a48bc943ca
+Private snapshot SHA-256 (uncompressed): 3a2eef8db68651d7b4ee1b86341ecf6a71f7717e3fe696afe77165399163ec52
