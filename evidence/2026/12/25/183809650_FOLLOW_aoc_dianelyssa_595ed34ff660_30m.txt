@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 183809650_FOLLOW_aoc_dianelyssa_595ed34ff660.txt
+Original SHA-256: 4ba06fb17c80bf1b2a49d923d76ecdbe2b251c732ee03bc7dd270a7c1bf5dffc
+Change: FOLLOW @aoc (ID 138203134) -> @dianelyssa (ID 224494638)
+Original observation (UTC): 2026-12-25T18:38:09.650Z
+Verified at (UTC): 2026-12-25T19:08:13.789Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-25T18:38:17.107Z
+Profile response SHA-256: 93cf83660352a6f4335c74ec696d50030d928673db837704cc74f0e34090ac19
+Latest visible post (UTC): 2026-12-25T18:25:36Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4374
+GET https://api.twitter.com/2/users/138203134/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-25T19:08:11.854Z to 2026-12-25T19:08:12.228Z, HTTP 200, SHA-256 fc4241ad92e673bb45f12312afc3ee5b84d986ee7dfee526d8eecde6c6ed05a1
+Page 2: 2026-12-25T19:08:12.230Z to 2026-12-25T19:08:12.636Z, HTTP 200, SHA-256 cb415dd171ad45f4ac7264ac6170efa1e5bdcd166e263559daeb0c8cdc6508b4
+Page 3: 2026-12-25T19:08:12.643Z to 2026-12-25T19:08:13.068Z, HTTP 200, SHA-256 58198da9f4070caae5af5798a09712f574d4c64dad1ecfc6afda51ea1fc0cdac
+Page 4: 2026-12-25T19:08:13.071Z to 2026-12-25T19:08:13.458Z, HTTP 200, SHA-256 76ccc436dc73be5f79779423d4266c823492c001657ef3a058d33ba56c14a2b9
+Page 5: 2026-12-25T19:08:13.461Z to 2026-12-25T19:08:13.789Z, HTTP 200, SHA-256 80d32c39f57eefff0cb8ab1902ec0028b268a6796eba3264c1aa19162b94e2f7
+Private snapshot SHA-256 (uncompressed): ad94e638a5c572d455bca8f5c8d1f100a1209d812ce1a43dfbc0e34d90140369
