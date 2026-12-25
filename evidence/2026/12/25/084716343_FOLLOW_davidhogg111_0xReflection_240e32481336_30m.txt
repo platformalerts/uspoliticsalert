@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 084716343_FOLLOW_davidhogg111_0xReflection_240e32481336.txt
+Original SHA-256: 1931b8f3f73e9bdfe799f82d1feb50ed6b728bc081796d6c01249bb95aed88ba
+Change: FOLLOW @davidhogg111 (ID 1915033663) -> @0xReflection (ID 1352213635922341889)
+Original observation (UTC): 2026-12-25T08:47:16.343Z
+Verified at (UTC): 2026-12-25T09:17:27.209Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-25T08:47:17.042Z
+Profile response SHA-256: 69325ca01d46f62b1bf459e5c181295387c7a924d145c71ca3384338cf98fa32
+Latest visible post (UTC): 2026-12-24T22:26:49Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2815
+GET https://api.twitter.com/2/users/1915033663/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-25T09:17:25.855Z to 2026-12-25T09:17:26.332Z, HTTP 200, SHA-256 5dae364354a93c372a5df91dfe2f1a0a0e73a283e89bd1c4e065f8a944f9ed3d
+Page 2: 2026-12-25T09:17:26.336Z to 2026-12-25T09:17:26.851Z, HTTP 200, SHA-256 a99d783760f78afc83c4430dbff3e80652c838b0726c410f1477357679b1a635
+Page 3: 2026-12-25T09:17:26.859Z to 2026-12-25T09:17:27.209Z, HTTP 200, SHA-256 5cc5990dedc303f70701dbabf1ca76b871aaebfecd75f7589e63a87b67e735bc
+Private snapshot SHA-256 (uncompressed): 9038612d4f23546c89cf9aa2bc73549253f03290589eae0de8fa304dcb3d0b74
