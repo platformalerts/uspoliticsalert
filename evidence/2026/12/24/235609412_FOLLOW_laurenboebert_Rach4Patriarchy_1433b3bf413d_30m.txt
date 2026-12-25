@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 235609412_FOLLOW_laurenboebert_Rach4Patriarchy_1433b3bf413d.txt
+Original SHA-256: 1879366c54a00a4d3c63933292005a260da46c7745dcdb48a839f1aa0bd55b8e
+Change: FOLLOW @laurenboebert (ID 1201670995435646976) -> @Rach4Patriarchy (ID 163071725)
+Original observation (UTC): 2026-12-24T23:56:09.412Z
+Verified at (UTC): 2026-12-25T00:28:30.957Z
+Elapsed seconds: 1941
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-24T23:56:18.013Z
+Profile response SHA-256: 31d7ada188004ebde82fbf1eb090fcade37b07c4e597f6be55239aec01bd650f
+Latest visible post (UTC): 2026-12-24T21:13:54Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2042
+GET https://api.twitter.com/2/users/1201670995435646976/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-25T00:28:29.849Z to 2026-12-25T00:28:30.260Z, HTTP 200, SHA-256 20d9f845994d2d0323a62fa4dada2949c5d87ff0108479075ba9c0cb6185c148
+Page 2: 2026-12-25T00:28:30.263Z to 2026-12-25T00:28:30.729Z, HTTP 200, SHA-256 9f883551cb13d0ef22656af7e2319d7f8c371c1b28949f70de02f1fd74d7b367
+Page 3: 2026-12-25T00:28:30.733Z to 2026-12-25T00:28:30.957Z, HTTP 200, SHA-256 e518c1ebcf8ad9f42a4458072ad4c06931187ed2bedd737f34bb2a0d675015e5
+Private snapshot SHA-256 (uncompressed): a3e927c2a100eba030d457a27c81d3f66ff445920ec18f820fb21cd20de990f8
