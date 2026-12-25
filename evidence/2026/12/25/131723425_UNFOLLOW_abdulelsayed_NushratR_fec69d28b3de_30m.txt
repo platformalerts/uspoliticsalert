@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 131723425_UNFOLLOW_abdulelsayed_NushratR_fec69d28b3de.txt
+Original SHA-256: 4038a33cbd92029cdef0bac0360bab8068b5fae504f5036c314ed71a9b0c9fed
+Change: UNFOLLOW @abdulelsayed (ID 35516339) -> @NushratR (ID 220427349)
+Original observation (UTC): 2026-12-25T13:17:23.425Z
+Verified at (UTC): 2026-12-25T13:47:32.594Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-25T13:17:24.748Z
+Profile response SHA-256: 4b1f5a819baf45c8c8b1c3f36b5a1f1b335b12ac1d8c2d8414be0718f58debf7
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 5900
+GET https://api.twitter.com/2/users/35516339/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2026-12-25T13:47:29.858Z to 2026-12-25T13:47:30.256Z, HTTP 200, SHA-256 09b95fa54100497c602bad7d04d185ba071c573b015889e07236d5b435c68d5e
+Page 2: 2026-12-25T13:47:30.259Z to 2026-12-25T13:47:30.825Z, HTTP 200, SHA-256 e0dea8dc909d0cdbb9287dbc6fcc82aaf53fe3cf527b64b21115617508c94f27
+Page 3: 2026-12-25T13:47:30.830Z to 2026-12-25T13:47:31.221Z, HTTP 200, SHA-256 9aff7ac91a4975a0f245ba15dfc88282c02df6c49add0c700208cfeb9e1d790f
+Page 4: 2026-12-25T13:47:31.224Z to 2026-12-25T13:47:31.662Z, HTTP 200, SHA-256 f981f42c14e993ac4ec01e71cb2624caa3e87786f64c5ed99e3e8d28a3657f13
+Page 5: 2026-12-25T13:47:31.666Z to 2026-12-25T13:47:32.222Z, HTTP 200, SHA-256 e0080972eb4fc2a2cf309fe65e89b0d8101983bd66390661a119c1118536270d
+Page 6: 2026-12-25T13:47:32.227Z to 2026-12-25T13:47:32.594Z, HTTP 200, SHA-256 6f02c12fc64e93bfa793e185a730b4f7b6826eb32e01d632b1766a6aac6022d3
+Private snapshot SHA-256 (uncompressed): f6d9671e0590aef6b59cf3c0ee238d1cd6158c98d4db80baee47be7059dafdcd
