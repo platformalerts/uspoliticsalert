@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 232227456_FOLLOW_jordanbpeterson_authenticWMN_abdb385a9834.txt
+Original SHA-256: 192943b8111557ba4920986bbe6b92ed2757e35f1f4d74a222643da235f7cb1f
+Change: FOLLOW @jordanbpeterson (ID 95092020) -> @authenticWMN (ID 1623250242438045704)
+Original observation (UTC): 2026-12-25T23:22:27.456Z
+Verified at (UTC): 2026-12-25T23:52:36.531Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-25T23:22:28.546Z
+Profile response SHA-256: 4cd5dc4892cb807d65ecf3f65276cbc82c45d909cdfa7c52eee0e16a87ef6bb3
+Latest visible post (UTC): 2026-12-25T23:08:53Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1645
+GET https://api.twitter.com/2/users/95092020/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-25T23:52:35.753Z to 2026-12-25T23:52:36.189Z, HTTP 200, SHA-256 9e68b529f42c67a569fc741cc8c5fdaabbba0da72d12a88bcdd522553c62874d
+Page 2: 2026-12-25T23:52:36.191Z to 2026-12-25T23:52:36.531Z, HTTP 200, SHA-256 4e68c96f3f6bad85be803839ea67b91079623519301067aca926d9a48bc943ca
+Private snapshot SHA-256 (uncompressed): b99d77a59b995f2d68ecd58523dc6d3e1165ff52627ed81a8406dedd81b83f03
