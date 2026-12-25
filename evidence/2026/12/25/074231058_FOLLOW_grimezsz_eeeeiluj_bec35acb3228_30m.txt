@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 074231058_FOLLOW_grimezsz_eeeeiluj_bec35acb3228.txt
+Original SHA-256: e8cb3535047a9f622d0e21282f0fa28511e9230228c90d556b4abbd123c23159
+Change: FOLLOW @grimezsz (ID 276540738) -> @eeeeiluj (ID 1265833972493361152)
+Original observation (UTC): 2026-12-25T07:42:31.058Z
+Verified at (UTC): 2026-12-25T08:12:38.981Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-25T07:42:33.390Z
+Profile response SHA-256: ba949d71877c1c5173a8e8ce214e5ef17cea8e1215fbb83702a3e880f71bd997
+Latest visible post (UTC): 2026-12-24T06:21:04Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 3891
+GET https://api.twitter.com/2/users/276540738/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-25T08:12:36.874Z to 2026-12-25T08:12:37.243Z, HTTP 200, SHA-256 058572038888a39c161f0cf179232636d07840887778fb79d78f1379ba5c8907
+Page 2: 2026-12-25T08:12:37.247Z to 2026-12-25T08:12:37.669Z, HTTP 200, SHA-256 79d071bd87f4170717535af358ce85a9747e070be4000722de44e38bc888e736
+Page 3: 2026-12-25T08:12:37.675Z to 2026-12-25T08:12:38.332Z, HTTP 200, SHA-256 659547be390ac5e7bb31963627e31460fa2ae1eaae83c6d9d46a5d20de251392
+Page 4: 2026-12-25T08:12:38.334Z to 2026-12-25T08:12:38.981Z, HTTP 200, SHA-256 b89793af846fa53d01fb9e73672f5acec85b49d602128408eb19d4ab9f6fd9b6
+Private snapshot SHA-256 (uncompressed): df358a7d1c58ee51d48663178bec3dd2546912333938fed5e48114ec245ce825
