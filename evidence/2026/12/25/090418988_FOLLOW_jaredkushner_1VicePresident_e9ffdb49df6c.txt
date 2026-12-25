@@ -1,0 +1,30 @@
+Platform Alerts | X following list observation
+Evidence ID: 090418988_FOLLOW_jaredkushner_1VicePresident_e9ffdb49df6c
+Change: FOLLOW (inferred from account IDs)
+Source: @jaredkushner (ID 29547260) https://x.com/jaredkushner
+Target: @1VicePresident (ID 394011241) https://x.com/1VicePresident
+X account fields (JSON extract): {"id":"394011241","name":"Mehriban Aliyeva","username":"1VicePresident"}
+Observed at (UTC): 2026-12-25T09:04:18.988Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 3283
+GET https://api.twitter.com/2/users/29547260/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-24T20:29:22.267Z to 2026-12-24T20:29:22.700Z, HTTP 200, SHA-256 f2746344cff21b0aba649241fae6b01e77f96476f23207dfe4a7aeb3411b0cc5
+Page 2: 2026-12-24T20:29:22.706Z to 2026-12-24T20:29:23.089Z, HTTP 200, SHA-256 d067bedfe0feb1151a174f5323eb99ff1cff3b82d23d7d58a2dd2005cf5152a3
+Page 3: 2026-12-24T20:29:23.104Z to 2026-12-24T20:29:23.512Z, HTTP 200, SHA-256 358b74e78c7fd97c98974755cb3f7ce1bc0df0ff2b2189ddb0051c6a22334c3b
+Page 4: 2026-12-24T20:29:23.519Z to 2026-12-24T20:29:23.780Z, HTTP 200, SHA-256 c1c6e4363a5d0e7a3fbc13da2da9d8d18fa7a8b170f76f0adda5f9561967616e
+Private snapshot SHA-256 (uncompressed): 58a0e960a89d29294d593849df131e2c23cec862345eb57632e4aea11476ff41
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 3285
+GET https://api.twitter.com/2/users/29547260/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-25T09:04:17.387Z to 2026-12-25T09:04:17.774Z, HTTP 200, SHA-256 ce562d337ee0e26bb7309c7d3512aa5c25b35e250b4ccf17781c2018f48508b2
+Page 2: 2026-12-25T09:04:17.780Z to 2026-12-25T09:04:18.312Z, HTTP 200, SHA-256 9d5c8c7614e7dfd32b7fe1b8552c717276329f6ef3a3d38daf2b6217445fdfc0
+Page 3: 2026-12-25T09:04:18.323Z to 2026-12-25T09:04:18.694Z, HTTP 200, SHA-256 33999bdb004679ebd9764277480641be4a392c3484587c156e1bd5caa52ca8db
+Page 4: 2026-12-25T09:04:18.700Z to 2026-12-25T09:04:18.988Z, HTTP 200, SHA-256 cd423fa2dcd3bdbb09b549e693953198470f8c2be82f766b3527276bfc23e6f4
+Private snapshot SHA-256 (uncompressed): 35bd270a31e35c9b746139069a9f2ec180b0ddb79c1541a487afbda2b194157c
