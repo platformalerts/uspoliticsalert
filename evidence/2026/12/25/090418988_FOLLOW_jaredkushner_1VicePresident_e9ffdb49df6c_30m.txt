@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 090418988_FOLLOW_jaredkushner_1VicePresident_e9ffdb49df6c.txt
+Original SHA-256: 6f1c44993307cedf85f8921146902f97ff8fdc6d93a669aae4833c5d065a9e01
+Change: FOLLOW @jaredkushner (ID 29547260) -> @1VicePresident (ID 394011241)
+Original observation (UTC): 2026-12-25T09:04:18.988Z
+Verified at (UTC): 2026-12-25T09:34:25.308Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-25T09:04:24.044Z
+Profile response SHA-256: 6b1e36b59e026ce40f3008f9929d37f1b9d22fec0ffd8a49bd3e48df3e519693
+Latest visible post (UTC): 2026-12-24T15:49:58Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 3285
+GET https://api.twitter.com/2/users/29547260/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-25T09:34:23.956Z to 2026-12-25T09:34:24.338Z, HTTP 200, SHA-256 ce562d337ee0e26bb7309c7d3512aa5c25b35e250b4ccf17781c2018f48508b2
+Page 2: 2026-12-25T09:34:24.341Z to 2026-12-25T09:34:24.691Z, HTTP 200, SHA-256 9d5c8c7614e7dfd32b7fe1b8552c717276329f6ef3a3d38daf2b6217445fdfc0
+Page 3: 2026-12-25T09:34:24.707Z to 2026-12-25T09:34:25.066Z, HTTP 200, SHA-256 33999bdb004679ebd9764277480641be4a392c3484587c156e1bd5caa52ca8db
+Page 4: 2026-12-25T09:34:25.070Z to 2026-12-25T09:34:25.308Z, HTTP 200, SHA-256 cd423fa2dcd3bdbb09b549e693953198470f8c2be82f766b3527276bfc23e6f4
+Private snapshot SHA-256 (uncompressed): 5aa46f8264cc1e5b9ce1e52fb2d8ac1d8b88387f3aca235c636708ef543af558
