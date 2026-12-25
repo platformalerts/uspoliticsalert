@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 192116967_UNFOLLOW_katiezacharia_RedXTruth2050_ad100a005465.txt
+Original SHA-256: 5100dd4ee76193053325d380eeae9b960fa0b129a152a773438c7fac1cfa89a8
+Change: UNFOLLOW @katiezacharia (ID 1589725007189458947) -> @RedXTruth2050 (ID 1424841822954733573)
+Original observation (UTC): 2026-12-25T19:21:16.967Z
+Verified at (UTC): 2026-12-25T19:51:20.962Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-25T19:21:24.050Z
+Profile response SHA-256: 7b18703d04162f8e2c103917911c17a7bd295e439102193df8ac3c4acbefed85
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2639
+GET https://api.twitter.com/2/users/1589725007189458947/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-25T19:51:19.852Z to 2026-12-25T19:51:20.305Z, HTTP 200, SHA-256 009d2d6f05eb81c5614ecbfce1f506302f3d9cda21b5d319363bf0babe575142
+Page 2: 2026-12-25T19:51:20.308Z to 2026-12-25T19:51:20.668Z, HTTP 200, SHA-256 d429ccb1b204dc98ef35ab773ed8c2288af8ae5da7f330b3bcb50e104232f594
+Page 3: 2026-12-25T19:51:20.672Z to 2026-12-25T19:51:20.962Z, HTTP 200, SHA-256 126e12c6daf3efdd6fd3cc4d8b0e62762c57d8129895647ebda1c8be7667bee3
+Private snapshot SHA-256 (uncompressed): 52d3c8dacbf79dc1ca18c0aa76ad2ce723fb81b9fb57f77568c011c6078327ea
