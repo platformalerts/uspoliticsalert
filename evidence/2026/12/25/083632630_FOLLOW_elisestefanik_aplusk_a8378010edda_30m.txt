@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 083632630_FOLLOW_elisestefanik_aplusk_a8378010edda.txt
+Original SHA-256: d6a8365f23585b534a6fcefebd4c268d122d405a17bfb2cbfb9353bd7824bb1a
+Change: FOLLOW @elisestefanik (ID 109579534) -> @aplusk (ID 19058681)
+Original observation (UTC): 2026-12-25T08:36:32.630Z
+Verified at (UTC): 2026-12-25T09:06:35.539Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-25T08:36:42.061Z
+Profile response SHA-256: 80b746b9bb1bfaafa7f1ced08ab5b712cbda6d648fbd62ad82b1292dc28335ef
+Latest visible post (UTC): 2026-12-23T05:36:58Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1551
+GET https://api.twitter.com/2/users/109579534/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-25T09:06:34.844Z to 2026-12-25T09:06:35.252Z, HTTP 200, SHA-256 f669cb5175b3c39478d638a86f6d294209867f397080543c9564f0efaa02b6b4
+Page 2: 2026-12-25T09:06:35.256Z to 2026-12-25T09:06:35.539Z, HTTP 200, SHA-256 5cf07ca08606f52630619bbecc5f3a39a8dd45adb14c6a161f3203014e68a953
+Private snapshot SHA-256 (uncompressed): ddddea1ce1ebe9aa5e25c7a35a15b6cb2801346531e174cf8e05a33203e51d99
