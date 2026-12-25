@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 091114641_FOLLOW_sarahemcbride_elli_documents_ab06c536f86d.txt
+Original SHA-256: 5ce5abe85d80a60bd79d4f87f747cb634458015060e6acb4c72ea408b6109b60
+Change: FOLLOW @sarahemcbride (ID 272191896) -> @elli_documents (ID 1709954474100289536)
+Original observation (UTC): 2026-12-25T09:11:14.641Z
+Verified at (UTC): 2026-12-25T09:41:17.393Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-25T09:11:21.052Z
+Profile response SHA-256: 1b0f426964c3753d45aac539c20395c0fa662100b31c0c728d40a44998625992
+Latest visible post (UTC): 2026-12-25T02:12:23Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 3920
+GET https://api.twitter.com/2/users/272191896/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-25T09:41:15.863Z to 2026-12-25T09:41:16.262Z, HTTP 200, SHA-256 4d83a52f04a6576d68fa284629678f7b675f5d55e2ac60a1b1308cfe228b6e39
+Page 2: 2026-12-25T09:41:16.265Z to 2026-12-25T09:41:16.613Z, HTTP 200, SHA-256 947bb1d54ce3707318a8a7c0ba1918a3d3491f46f79303e1fa2d66b47536ea86
+Page 3: 2026-12-25T09:41:16.620Z to 2026-12-25T09:41:16.999Z, HTTP 200, SHA-256 6984150bcf30278831ca86b3c8e125ad2b86fbd02842ca18c72af66fef721295
+Page 4: 2026-12-25T09:41:17.002Z to 2026-12-25T09:41:17.393Z, HTTP 200, SHA-256 289844fd95137261118d7b617347a5bd887b87e694bfbd134b4d7dc50bce40fd
+Private snapshot SHA-256 (uncompressed): 139ca3e71b207502d84f79f90d23497da7ce13d02cb100f43bb493073d7658cb
