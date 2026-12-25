@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 064906558_FOLLOW_hasanthehun_savagedump_ec03718394d9
+Change: FOLLOW (inferred from account IDs)
+Source: @hasanthehun (ID 326756275) https://x.com/hasanthehun
+Target: @savagedump (ID 762397102974590976) https://x.com/savagedump
+X account fields (JSON extract): {"id":"762397102974590976","name":"adam","username":"savagedump"}
+Observed at (UTC): 2026-12-25T06:49:06.558Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2676
+GET https://api.twitter.com/2/users/326756275/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-25T06:00:13.872Z to 2026-12-25T06:00:14.220Z, HTTP 200, SHA-256 0682deae9f176b79220061b4817878e6fd5876ff8e103af294d7ec2b6f5901a4
+Page 2: 2026-12-25T06:00:14.223Z to 2026-12-25T06:00:14.675Z, HTTP 200, SHA-256 db6cb6ad71fc68ebbf64f784d86f71df7d4bd0568665697609d2b84f8887077b
+Page 3: 2026-12-25T06:00:14.678Z to 2026-12-25T06:00:15.019Z, HTTP 200, SHA-256 a2cb98b4456382923b2f47b0ad1b2a41ab8bb55550aab504b0440550fcf6870f
+Private snapshot SHA-256 (uncompressed): d76c92c42434a95e9ec1a280480788a403ec7b263ba1f3bbfa7bc3546f3587f4
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2677
+GET https://api.twitter.com/2/users/326756275/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-25T06:49:05.258Z to 2026-12-25T06:49:05.724Z, HTTP 200, SHA-256 e2808d10bfdeb4ba8a8b862ae62affc2340e9c9c45624204cc68e610e482a5be
+Page 2: 2026-12-25T06:49:05.731Z to 2026-12-25T06:49:06.247Z, HTTP 200, SHA-256 b1d244ba18ff65d182eb6e06ceef3442f0c55f58575a9f77460328de6963aa17
+Page 3: 2026-12-25T06:49:06.253Z to 2026-12-25T06:49:06.558Z, HTTP 200, SHA-256 e8b17aa0245309b7dbe2441995943155a38293ecc842bf7102610bab900a411c
+Private snapshot SHA-256 (uncompressed): 70e7ee012750851a36ec053b45fdd83defb44a671bbeab0b18353d891859c4ed
