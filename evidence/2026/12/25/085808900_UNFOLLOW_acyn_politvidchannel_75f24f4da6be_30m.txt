@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 085808900_UNFOLLOW_acyn_politvidchannel_75f24f4da6be.txt
+Original SHA-256: 3ce9ac588cef32753ed9c2ac3a637cac3b4aad1c066b4f726e8811f863615cf5
+Change: UNFOLLOW @acyn (ID 16635277) -> @politvidchannel (ID 4878610324)
+Original observation (UTC): 2026-12-25T08:58:08.900Z
+Verified at (UTC): 2026-12-25T09:28:18.360Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-25T08:58:16.958Z
+Profile response SHA-256: 5975bcdfb4b93ad9ecea6799345181e957013f2b9f387e54bb457535d30d208a
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 5477
+GET https://api.twitter.com/2/users/16635277/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2026-12-25T09:28:15.848Z to 2026-12-25T09:28:16.358Z, HTTP 200, SHA-256 57c80939177a69a2e2174bd66138447618a57c807b9b4ef5c335432f88c0c3d8
+Page 2: 2026-12-25T09:28:16.362Z to 2026-12-25T09:28:16.791Z, HTTP 200, SHA-256 5e1d0c692a1e2223b0e3fffa74f3bdba40caaf9be0fc8eedef7e4426f318c4cd
+Page 3: 2026-12-25T09:28:16.796Z to 2026-12-25T09:28:17.195Z, HTTP 200, SHA-256 064937184ec15c1fa3fda934c4b5164f6ca5ce2daaf79580c26545fe281cc866
+Page 4: 2026-12-25T09:28:17.200Z to 2026-12-25T09:28:17.616Z, HTTP 200, SHA-256 b8382ce67d2417871beb9723d6ecdb31cfd4713df8f0aeadb574110bcad20134
+Page 5: 2026-12-25T09:28:17.624Z to 2026-12-25T09:28:18.050Z, HTTP 200, SHA-256 bb3d0fc475e42e46ea21250dcdf4db1dad25bd98c107223d0565c9657dae5c2c
+Page 6: 2026-12-25T09:28:18.057Z to 2026-12-25T09:28:18.360Z, HTTP 200, SHA-256 cd63696455549f4c38482061baeb287c6a661c19e678303ad114c835aebd4d60
+Private snapshot SHA-256 (uncompressed): bc2bfbb73722e8926fcb514482c217746c41c5bc0a8910c824a346013151ef45
