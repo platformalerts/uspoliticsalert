@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 041105989_UNFOLLOW_katiezacharia_gotham0910_c54b82a41af0
+Change: UNFOLLOW (inferred from account IDs)
+Source: @katiezacharia (ID 1589725007189458947) https://x.com/katiezacharia
+Target: @gotham0910 (ID 1636768416840269826) https://x.com/gotham0910
+X account fields (JSON extract): {"id":"1636768416840269826","name":"🇺🇸USA🇺🇸","username":"gotham0910"}
+Observed at (UTC): 2026-12-25T04:11:05.989Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2641
+GET https://api.twitter.com/2/users/1589725007189458947/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-24T17:06:15.642Z to 2026-12-24T17:06:16.123Z, HTTP 200, SHA-256 33ca11824f5aa7512c0200df4bc1ca0d8de6beb395fc670535cea154a880cbfb
+Page 2: 2026-12-24T17:06:16.128Z to 2026-12-24T17:06:16.540Z, HTTP 200, SHA-256 d4a01dbb907e286a3e46255225352363853169f0aa47fff13b0ce12d111e559c
+Page 3: 2026-12-24T17:06:16.544Z to 2026-12-24T17:06:16.876Z, HTTP 200, SHA-256 a943717884d9f48176d6580c828c77c5d9f0ecc753b5103213027414860cdb21
+Private snapshot SHA-256 (uncompressed): e63a5a8257fcdb0778f67ba9adaa6c8b9fdeaba6998082ca8cd07f7970741061
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2640
+GET https://api.twitter.com/2/users/1589725007189458947/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-25T04:11:04.854Z to 2026-12-25T04:11:05.232Z, HTTP 200, SHA-256 33ca11824f5aa7512c0200df4bc1ca0d8de6beb395fc670535cea154a880cbfb
+Page 2: 2026-12-25T04:11:05.235Z to 2026-12-25T04:11:05.617Z, HTTP 200, SHA-256 d4a01dbb907e286a3e46255225352363853169f0aa47fff13b0ce12d111e559c
+Page 3: 2026-12-25T04:11:05.620Z to 2026-12-25T04:11:05.989Z, HTTP 200, SHA-256 d6467e03dbc5cfc56d328ede6ff024339675a1467caa9c0deedb4d560ea5eee9
+Private snapshot SHA-256 (uncompressed): 013e0445ee233d8769d8629018795a05375208fefcd3a0f6ce6a929009959ec4
