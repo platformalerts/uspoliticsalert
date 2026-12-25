@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 134318738_UNFOLLOW_maziehirono_Benioff_47a015fd02ca.txt
+Original SHA-256: 6d9f7d963499fce907e08e97f6cdb2c3074e845232f77cd5d63357fe23a7520e
+Change: UNFOLLOW @maziehirono (ID 92186819) -> @Benioff (ID 22330739)
+Original observation (UTC): 2026-12-25T13:43:18.738Z
+Verified at (UTC): 2026-12-25T14:13:25.608Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-25T13:43:30.013Z
+Profile response SHA-256: a5fa121c12b18e1f6ed22de0d709a5a39d0e658cf905ca05751119e6ffaa6620
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1569
+GET https://api.twitter.com/2/users/92186819/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-25T14:13:24.935Z to 2026-12-25T14:13:25.305Z, HTTP 200, SHA-256 300729f1986c019578a3926d87973573d275368ea16820aa87d72a2c26094e38
+Page 2: 2026-12-25T14:13:25.308Z to 2026-12-25T14:13:25.608Z, HTTP 200, SHA-256 fdba63ce7d2501265fa885978c20152d95945ab609ad3ab4060440e72ebadb76
+Private snapshot SHA-256 (uncompressed): 98cf9e8afee293fa9d244a22bda2f455c6be54ffda949b7680f8b9a0f43c75ae
