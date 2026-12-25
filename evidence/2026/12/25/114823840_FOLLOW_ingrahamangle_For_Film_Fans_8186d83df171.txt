@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 114823840_FOLLOW_ingrahamangle_For_Film_Fans_8186d83df171
+Change: FOLLOW (inferred from account IDs)
+Source: @ingrahamangle (ID 50769180) https://x.com/ingrahamangle
+Target: @For_Film_Fans (ID 4494698121) https://x.com/For_Film_Fans
+X account fields (JSON extract): {"id":"4494698121","name":"Michael Warburton","username":"For_Film_Fans"}
+Observed at (UTC): 2026-12-25T11:48:23.840Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 903
+GET https://api.twitter.com/2/users/50769180/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-24T19:28:22.061Z to 2026-12-24T19:28:22.549Z, HTTP 200, SHA-256 7c462b086e94f5b6d423deaf7760d14c3656d9f96aad5d637a30e3d7f0a5a9b7
+Private snapshot SHA-256 (uncompressed): e8514d5bff0516b5b4d13164befa6e6a7d5944ff3378f856aa208a08c4f8bd65
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 905
+GET https://api.twitter.com/2/users/50769180/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-25T11:48:23.470Z to 2026-12-25T11:48:23.840Z, HTTP 200, SHA-256 1442b84a02a836b6d56c69af52b55b0c10245b37005d36cb0f0b6f1205e94fa2
+Private snapshot SHA-256 (uncompressed): 65c0ba9bc6f5af20d0a0b36232d842459459c8f189cf0639ba3ce7647de9d612
