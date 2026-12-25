@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 004711038_FOLLOW_rubengallego__alibianco_07689d5299bf.txt
+Original SHA-256: 1d6a61b5260ab4d1826e5987130162096a77ca6f1689c434f1b95cd8d39a60ab
+Change: FOLLOW @rubengallego (ID 49217025) -> @_alibianco (ID 1384675217465872385)
+Original observation (UTC): 2026-12-25T00:47:11.038Z
+Verified at (UTC): 2026-12-25T01:17:18.966Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-25T00:47:15.097Z
+Profile response SHA-256: e3c91baf2b709f352f41d61a08fc3361b512a85e27b60b761af7c9a054b23049
+Latest visible post (UTC): 2026-12-24T23:41:34Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2778
+GET https://api.twitter.com/2/users/49217025/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-25T01:17:17.862Z to 2026-12-25T01:17:18.218Z, HTTP 200, SHA-256 f925f10a96e55ee4b91f670fdd397349c95a759e03a92b8590cda47f7bcd400c
+Page 2: 2026-12-25T01:17:18.222Z to 2026-12-25T01:17:18.586Z, HTTP 200, SHA-256 90e40251187889ceb4cd163eab949e9d4d9adc996e64addd279718c476443d4c
+Page 3: 2026-12-25T01:17:18.589Z to 2026-12-25T01:17:18.966Z, HTTP 200, SHA-256 312e22ae3ab494c76d1213b2e72e83ac3de6d3d0507e407349748167ce92c006
+Private snapshot SHA-256 (uncompressed): 951343c7f052389b5f9fdafd51f9e96cc7017d8690dfefdab69f09f17d131c6d
