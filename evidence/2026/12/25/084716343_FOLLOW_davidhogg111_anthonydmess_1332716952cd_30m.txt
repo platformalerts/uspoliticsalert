@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 084716343_FOLLOW_davidhogg111_anthonydmess_1332716952cd.txt
+Original SHA-256: c48eaeeb8162bef15b961baf5bded641386908708eeb904b16899249ccc424c8
+Change: FOLLOW @davidhogg111 (ID 1915033663) -> @anthonydmess (ID 745332763193151488)
+Original observation (UTC): 2026-12-25T08:47:16.343Z
+Verified at (UTC): 2026-12-25T09:17:27.209Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-25T08:47:17.435Z
+Profile response SHA-256: 7b60be9b0b949b9f48822d08456ba1de4cad2a0fb0c98f43248fff1d2ecdcf2e
+Latest visible post (UTC): 2026-12-17T01:30:17Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2815
+GET https://api.twitter.com/2/users/1915033663/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-25T09:17:25.855Z to 2026-12-25T09:17:26.332Z, HTTP 200, SHA-256 5dae364354a93c372a5df91dfe2f1a0a0e73a283e89bd1c4e065f8a944f9ed3d
+Page 2: 2026-12-25T09:17:26.336Z to 2026-12-25T09:17:26.851Z, HTTP 200, SHA-256 a99d783760f78afc83c4430dbff3e80652c838b0726c410f1477357679b1a635
+Page 3: 2026-12-25T09:17:26.859Z to 2026-12-25T09:17:27.209Z, HTTP 200, SHA-256 5cc5990dedc303f70701dbabf1ca76b871aaebfecd75f7589e63a87b67e735bc
+Private snapshot SHA-256 (uncompressed): 9038612d4f23546c89cf9aa2bc73549253f03290589eae0de8fa304dcb3d0b74
