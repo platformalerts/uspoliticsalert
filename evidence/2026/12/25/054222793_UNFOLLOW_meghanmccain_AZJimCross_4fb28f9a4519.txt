@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 054222793_UNFOLLOW_meghanmccain_AZJimCross_4fb28f9a4519
+Change: UNFOLLOW (inferred from account IDs)
+Source: @meghanmccain (ID 23176276) https://x.com/meghanmccain
+Target: @AZJimCross (ID 24806287) https://x.com/AZJimCross
+X account fields (JSON extract): {"id":"24806287","name":"Jim Cross","username":"AZJimCross"}
+Observed at (UTC): 2026-12-25T05:42:22.793Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 735
+GET https://api.twitter.com/2/users/23176276/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-24T21:29:09.488Z to 2026-12-24T21:29:09.899Z, HTTP 200, SHA-256 60955e5cc2060c96b999472b63430d3ca031cdd96988b1c0e546d8c80ee2c385
+Private snapshot SHA-256 (uncompressed): 60be07fc1c5cb8b5a43e702f90b06041ee9fa6fbcf08ae533599af9700e0ef9d
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 734
+GET https://api.twitter.com/2/users/23176276/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-25T05:42:22.329Z to 2026-12-25T05:42:22.793Z, HTTP 200, SHA-256 f861951fbf2000b674298a715d78f856e0fe16a9e515d45083e31efcee3dbd9b
+Private snapshot SHA-256 (uncompressed): 7894391d513873bf42b001fa05f4f3033cbf70dde7918135b07529b3486837b1
