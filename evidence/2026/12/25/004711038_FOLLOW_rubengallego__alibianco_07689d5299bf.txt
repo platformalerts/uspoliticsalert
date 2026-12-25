@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 004711038_FOLLOW_rubengallego__alibianco_07689d5299bf
+Change: FOLLOW (inferred from account IDs)
+Source: @rubengallego (ID 49217025) https://x.com/rubengallego
+Target: @_alibianco (ID 1384675217465872385) https://x.com/_alibianco
+X account fields (JSON extract): {"id":"1384675217465872385","name":"Ali Bianco","username":"_alibianco"}
+Observed at (UTC): 2026-12-25T00:47:11.038Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2777
+GET https://api.twitter.com/2/users/49217025/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-24T19:49:13.530Z to 2026-12-24T19:49:13.915Z, HTTP 200, SHA-256 daa072832d7d123a6a0a344ed3d82402db8c035ded495b2358bb60f525446933
+Page 2: 2026-12-24T19:49:13.916Z to 2026-12-24T19:49:14.412Z, HTTP 200, SHA-256 00c20eb242e29d3e6b0cf256c3ecf1ff49c737247a2a13902530248eb63ddeaf
+Page 3: 2026-12-24T19:49:14.417Z to 2026-12-24T19:49:14.765Z, HTTP 200, SHA-256 7c3769f595c197464151b5e4aecbf0199be4bc0d82bcdca37f85adb3c7abad8f
+Private snapshot SHA-256 (uncompressed): 117086af253dc566a93927d89202b590004140910ea6c41da7b92f20a04812d9
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2778
+GET https://api.twitter.com/2/users/49217025/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-25T00:47:09.208Z to 2026-12-25T00:47:09.556Z, HTTP 200, SHA-256 f925f10a96e55ee4b91f670fdd397349c95a759e03a92b8590cda47f7bcd400c
+Page 2: 2026-12-25T00:47:09.564Z to 2026-12-25T00:47:10.315Z, HTTP 200, SHA-256 90e40251187889ceb4cd163eab949e9d4d9adc996e64addd279718c476443d4c
+Page 3: 2026-12-25T00:47:10.317Z to 2026-12-25T00:47:11.038Z, HTTP 200, SHA-256 312e22ae3ab494c76d1213b2e72e83ac3de6d3d0507e407349748167ce92c006
+Private snapshot SHA-256 (uncompressed): 92a2bf0405fd839bb372e4fbb8842355ed86b89f59023f183c4bbfc9a2b14d95
