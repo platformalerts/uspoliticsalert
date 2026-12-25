@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 154512804_FOLLOW_sarahemcbride_deontjones_ed7c4894ed1d.txt
+Original SHA-256: cf31d44f5de48778f7094d0cafd23dd27c27f10cd6915c86f9223bc74c17cbca
+Change: FOLLOW @sarahemcbride (ID 272191896) -> @deontjones (ID 37488184)
+Original observation (UTC): 2026-12-25T15:45:12.804Z
+Verified at (UTC): 2026-12-25T16:15:17.222Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: reactivated?
+Checked at (UTC): 2026-12-25T15:45:18.064Z
+Profile response SHA-256: 0725926427cb32e61a6d099a515585d22e5dfb7609fd2321f1f1511f41e0c95c
+Latest visible post (UTC): 2024-12-31T10:15:15Z
+Post date derived from the most recent post ID returned by X.
+Possible reactivation only. No visible post in over 180 days does not establish reactivation.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 3921
+GET https://api.twitter.com/2/users/272191896/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-25T16:15:15.835Z to 2026-12-25T16:15:16.181Z, HTTP 200, SHA-256 9bec38e73edb7ee08a5d380a88570324ab5eb886a36f28f6d64a7f4a60db349c
+Page 2: 2026-12-25T16:15:16.183Z to 2026-12-25T16:15:16.513Z, HTTP 200, SHA-256 c6c4c379dbf3d6f19b7e7c3c612c92132db89e2ce8caac4d20d0329ec4013ff3
+Page 3: 2026-12-25T16:15:16.517Z to 2026-12-25T16:15:16.898Z, HTTP 200, SHA-256 646e4434565342d4c441070d176150d50e63cffa5261ac44ca4307d6e8225f03
+Page 4: 2026-12-25T16:15:16.899Z to 2026-12-25T16:15:17.222Z, HTTP 200, SHA-256 bb148023c88433ed01f5924c2d622d727d912babe7d5949bb5af3908d1a29353
+Private snapshot SHA-256 (uncompressed): 2a32dc177936883bb67cad51538b753a79ab9ea0c6c5d8322af531ec84ed0584
