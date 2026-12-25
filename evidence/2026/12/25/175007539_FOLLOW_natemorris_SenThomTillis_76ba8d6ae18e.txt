@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 175007539_FOLLOW_natemorris_SenThomTillis_76ba8d6ae18e
+Change: FOLLOW (inferred from account IDs)
+Source: @natemorris (ID 18659230) https://x.com/natemorris
+Target: @SenThomTillis (ID 2964174789) https://x.com/SenThomTillis
+X account fields (JSON extract): {"id":"2964174789","name":"Senator Thom Tillis","username":"SenThomTillis"}
+Observed at (UTC): 2026-12-25T17:50:07.539Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1134
+GET https://api.twitter.com/2/users/18659230/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-25T12:49:14.689Z to 2026-12-25T12:49:15.075Z, HTTP 200, SHA-256 41c00a490d3b567298a55ce3dc05ae1b9118ef8434f71759abc67d842e27c292
+Page 2: 2026-12-25T12:49:15.081Z to 2026-12-25T12:49:15.341Z, HTTP 200, SHA-256 e4e53c55d9205052af4750f35102e7535fb3c5877fb2f79f39e015c2e8752e48
+Private snapshot SHA-256 (uncompressed): 6ec121dec99d6240b444228cf1eb81cee323a47651c8c30deb9af6e1708f1dc6
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1135
+GET https://api.twitter.com/2/users/18659230/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-25T17:50:06.874Z to 2026-12-25T17:50:07.285Z, HTTP 200, SHA-256 c5ab3efc0aa992a5cdbd3f903449971e88949ee7d2917b703e3b4b1794230f7b
+Page 2: 2026-12-25T17:50:07.288Z to 2026-12-25T17:50:07.539Z, HTTP 200, SHA-256 4432e63f65c4721e61c1da6ef1d9923499d78dc351582da978d453da960c7d98
+Private snapshot SHA-256 (uncompressed): 0285750ce90f90e6932bffbe33ba82c75fd96accc785ee492827c3b9ef44a391
