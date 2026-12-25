@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 041105989_UNFOLLOW_katiezacharia_gotham0910_c54b82a41af0.txt
+Original SHA-256: f6856aa0f2a66ff26c1acf548c82f5aa47e31271e5d363a91919d46dbad99a8b
+Change: UNFOLLOW @katiezacharia (ID 1589725007189458947) -> @gotham0910 (ID 1636768416840269826)
+Original observation (UTC): 2026-12-25T04:11:05.989Z
+Verified at (UTC): 2026-12-25T04:41:10.354Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-25T04:11:16.760Z
+Profile response SHA-256: 5b9a0377c44535575624c9c007a156e5e1bffc33a791868b92bd00c953771cf5
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2640
+GET https://api.twitter.com/2/users/1589725007189458947/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-25T04:41:09.372Z to 2026-12-25T04:41:09.689Z, HTTP 200, SHA-256 33ca11824f5aa7512c0200df4bc1ca0d8de6beb395fc670535cea154a880cbfb
+Page 2: 2026-12-25T04:41:09.691Z to 2026-12-25T04:41:10.041Z, HTTP 200, SHA-256 d4a01dbb907e286a3e46255225352363853169f0aa47fff13b0ce12d111e559c
+Page 3: 2026-12-25T04:41:10.045Z to 2026-12-25T04:41:10.354Z, HTTP 200, SHA-256 d6467e03dbc5cfc56d328ede6ff024339675a1467caa9c0deedb4d560ea5eee9
+Private snapshot SHA-256 (uncompressed): d7c41b1cfe5ce5b60ea9278556a8d630031ed3d6da99e32354bd725dd92433e8
