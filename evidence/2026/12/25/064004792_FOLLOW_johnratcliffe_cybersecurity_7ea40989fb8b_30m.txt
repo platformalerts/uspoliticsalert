@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 064004792_FOLLOW_johnratcliffe_cybersecurity_7ea40989fb8b.txt
+Original SHA-256: 5bd4c7235f382bd390f0d9622d94d0a9e1931c928f9922e852cc319558f394ef
+Change: FOLLOW @johnratcliffe (ID 2847221717) -> @cybersecurity (ID 3174046251)
+Original observation (UTC): 2026-12-25T06:40:04.792Z
+Verified at (UTC): 2026-12-25T07:10:14.281Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: reactivated?
+Checked at (UTC): 2026-12-25T06:40:06.049Z
+Profile response SHA-256: 21d396fb7b7b0df16845a890a22915bbd596e1fc80b3b51a211341708672a538
+Latest visible post (UTC): 2024-06-12T18:04:18Z
+Post date derived from the most recent post ID returned by X.
+Possible reactivation only. No visible post in over 180 days does not establish reactivation.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 934
+GET https://api.twitter.com/2/users/2847221717/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-25T07:10:13.870Z to 2026-12-25T07:10:14.281Z, HTTP 200, SHA-256 a107ba3a6051400369b593fb1755fcf3f360aa0d568800a9772727bf00e9fc65
+Private snapshot SHA-256 (uncompressed): 16ae64933a606b66d910ba75884db4e4d59a661f9f9d2ce6410df597df7dd9c7
