@@ -1,0 +1,32 @@
+Platform Alerts | X following list observation
+Evidence ID: 180720307_FOLLOW_scaramucci_Porkrind123_2169e9d3e1b6
+Change: FOLLOW (inferred from account IDs)
+Source: @scaramucci (ID 24578794) https://x.com/scaramucci
+Target: @Porkrind123 (ID 2940897760) https://x.com/Porkrind123
+X account fields (JSON extract): {"id":"2940897760","name":"Johnny Walter","username":"Porkrind123"}
+Observed at (UTC): 2026-12-26T18:07:20.307Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 4191
+GET https://api.twitter.com/2/users/24578794/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-25T06:13:10.987Z to 2026-12-25T06:13:11.408Z, HTTP 200, SHA-256 9422b1bc086db1186e48ae04ee2048563310d47e3a7947dc996ceea1fca1211d
+Page 2: 2026-12-25T06:13:11.411Z to 2026-12-25T06:13:11.797Z, HTTP 200, SHA-256 fc28115cbe4a979c946c30df95b343a3f22ebef9df2f19ea8292b19043f8786b
+Page 3: 2026-12-25T06:13:11.800Z to 2026-12-25T06:13:12.249Z, HTTP 200, SHA-256 d5c1ce554e58382a15e1fff157b091fc57be9fadde62d5a7cc9fdddee32afe51
+Page 4: 2026-12-25T06:13:12.251Z to 2026-12-25T06:13:12.677Z, HTTP 200, SHA-256 992d98b1ed9be2d3698bb23f4fd8141d66f58036aceedacd609e199951f0324e
+Page 5: 2026-12-25T06:13:12.680Z to 2026-12-25T06:13:12.921Z, HTTP 200, SHA-256 3b4ae352b8866b30921d23a74607cfa5db5199b5cbc98a65efd83b5e56a2ac86
+Private snapshot SHA-256 (uncompressed): 77a5fa6041f7ae7503553bc3773c7abf19cc76db64d14b85baacb6f7652320cc
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 4194
+GET https://api.twitter.com/2/users/24578794/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-26T18:07:18.133Z to 2026-12-26T18:07:18.563Z, HTTP 200, SHA-256 1cd033c02248583cdf392c2a55b97e50d303023e77649d8eed12bb89679bf78b
+Page 2: 2026-12-26T18:07:18.568Z to 2026-12-26T18:07:19.123Z, HTTP 200, SHA-256 a4a2179095845293cef8f07852da6a3414d0ff121abc8b8406436219bcbd8153
+Page 3: 2026-12-26T18:07:19.129Z to 2026-12-26T18:07:19.519Z, HTTP 200, SHA-256 9005a8a140f667d7f60c8614a63d8f349e49a2908f2b08c2a00028a9fddf5ebf
+Page 4: 2026-12-26T18:07:19.523Z to 2026-12-26T18:07:20.023Z, HTTP 200, SHA-256 f4d75413fac751531743e46b59a06f9661b9128f9bff895390edb3053bd31cda
+Page 5: 2026-12-26T18:07:20.029Z to 2026-12-26T18:07:20.307Z, HTTP 200, SHA-256 ed04a5ec0002f2d34230886e40e171ef8e3ebc9920d9197f8d4d002b455167f5
+Private snapshot SHA-256 (uncompressed): fcbd85344124d114c34010c2e18771a194f3cdc7ee8abe3410073b0babb2dc1c
