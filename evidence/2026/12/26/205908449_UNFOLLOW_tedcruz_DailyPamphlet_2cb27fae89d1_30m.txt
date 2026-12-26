@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 205908449_UNFOLLOW_tedcruz_DailyPamphlet_2cb27fae89d1.txt
+Original SHA-256: e21a78bcf9c6dcd21b38cdd3c4b376159265567d88a9ca902113b163e7a9b035
+Change: UNFOLLOW @tedcruz (ID 23022687) -> @DailyPamphlet (ID 181292375)
+Original observation (UTC): 2026-12-26T20:59:08.449Z
+Verified at (UTC): 2026-12-26T21:29:13.307Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-26T20:59:21.377Z
+Profile response SHA-256: a690b791709d43b3acfca7987d42d6578d1cb02b7860f3c8671f134678ce9c00
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 5426
+GET https://api.twitter.com/2/users/23022687/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2026-12-26T21:29:10.865Z to 2026-12-26T21:29:11.232Z, HTTP 200, SHA-256 37390d9a693c56be6e36c75cd129e154a8a4582c322ba704c88c68c726b565d3
+Page 2: 2026-12-26T21:29:11.234Z to 2026-12-26T21:29:11.731Z, HTTP 200, SHA-256 5a189aed77a4763a90ef4e976bbb47372c87169ec4b4d9bcb0888ee09ebbae4d
+Page 3: 2026-12-26T21:29:11.737Z to 2026-12-26T21:29:12.169Z, HTTP 200, SHA-256 0f12b6eb8c0829a4fe084c17ad4c9d220d67dc0029af3eed4a924da82cb1ad20
+Page 4: 2026-12-26T21:29:12.172Z to 2026-12-26T21:29:12.533Z, HTTP 200, SHA-256 8542c183a504e8f5a6e1d9c1da2802a87e3e2cd64a9cd82a241930db8b30081e
+Page 5: 2026-12-26T21:29:12.536Z to 2026-12-26T21:29:12.995Z, HTTP 200, SHA-256 bd610ef8436e4582bdeadf75397d4457fd266ce9c30ec00e756154b18b367cb6
+Page 6: 2026-12-26T21:29:12.997Z to 2026-12-26T21:29:13.307Z, HTTP 200, SHA-256 f0d0ab4fe4786c6f14260e0b83ca49bb906e8c63d0f54545093b5b9abf3a3d06
+Private snapshot SHA-256 (uncompressed): bf35411da3e807dd996a8a441d1d2be22deb0de9633c10bde14f97dc6cd55176
