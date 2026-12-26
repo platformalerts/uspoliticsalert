@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 211126049_FOLLOW_jennyhegseth_christopherrufo_9f4dbc36ff84.txt
+Original SHA-256: de71c7e61c64dda65c3fbaec16f4dfa6e199018bf34c14a694dd159deb47f0c2
+Change: FOLLOW @jennyhegseth (ID 101721714) -> @christopherrufo (ID 3066800573)
+Original observation (UTC): 2026-12-26T21:11:26.049Z
+Verified at (UTC): 2026-12-26T21:41:31.320Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-26T21:11:34.765Z
+Profile response SHA-256: 3346fe67c2a7e0e2d4fad0a59353d47071061a5b20e609654fafd00965dbf090
+Latest visible post (UTC): 2026-12-25T20:06:07Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 140
+GET https://api.twitter.com/2/users/101721714/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-26T21:41:30.933Z to 2026-12-26T21:41:31.320Z, HTTP 200, SHA-256 0399afabb3ec325713171b3461a5f7ff62c7210a5e9067fec9a82b075a71b35f
+Private snapshot SHA-256 (uncompressed): 9c9b415f9859a1606e7a0b373ca23e48680087985b2f73147e7a698acf17e770
