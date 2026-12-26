@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 033149852_FOLLOW_katiezacharia_SJohn_1974_cf4f1daf9926.txt
+Original SHA-256: 4506781fc94e8e3711407161378be4071914f69f269ed97313c0c43a180f2839
+Change: FOLLOW @katiezacharia (ID 1589725007189458947) -> @SJohn_1974 (ID 2890579112)
+Original observation (UTC): 2026-12-26T03:31:49.852Z
+Verified at (UTC): 2026-12-26T04:01:52.231Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-26T03:31:54.113Z
+Profile response SHA-256: b27b3b543f7bba3c251ca705ec015eaadbb591a168a5a5fa2bd2da581e833d8d
+Latest visible post (UTC): 2026-11-28T01:36:59Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2640
+GET https://api.twitter.com/2/users/1589725007189458947/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-26T04:01:51.026Z to 2026-12-26T04:01:51.445Z, HTTP 200, SHA-256 969f7ddb90e1dd622f1d0fea8456a5bdfb937ff17960f3ddb30dd0fbc8420b8a
+Page 2: 2026-12-26T04:01:51.447Z to 2026-12-26T04:01:51.894Z, HTTP 200, SHA-256 d429ccb1b204dc98ef35ab773ed8c2288af8ae5da7f330b3bcb50e104232f594
+Page 3: 2026-12-26T04:01:51.900Z to 2026-12-26T04:01:52.231Z, HTTP 200, SHA-256 70f4f63dffae6bf3055337725f863bf04947bed3741c2748df2a21400a7524d4
+Private snapshot SHA-256 (uncompressed): 2dfd5f57989cdadc39a800d8854465c1e6254f3dce6506768ef47f118dca6c09
