@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 084706171_FOLLOW_jamesblairusa_ItsCuthulhu_4fb17a6db0d3.txt
+Original SHA-256: dfe03972a349374d917fdf10026d16d764f75bfffec4cffdd6b89c8202beba2e
+Change: FOLLOW @jamesblairusa (ID 1061762696) -> @ItsCuthulhu (ID 2036968884587180032)
+Original observation (UTC): 2026-12-26T08:47:06.171Z
+Verified at (UTC): 2026-12-26T09:17:17.888Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-26T08:47:13.279Z
+Profile response SHA-256: 7473009a6914d2cd760954bb18870d54bb274ceda77d5869fbdefd69726005a7
+Latest visible post (UTC): 2026-12-26T08:26:36Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2086
+GET https://api.twitter.com/2/users/1061762696/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-26T09:17:16.866Z to 2026-12-26T09:17:17.301Z, HTTP 200, SHA-256 d43df24e15874d8d29501865878614288b53cec4ca17f8f678005dc152f91721
+Page 2: 2026-12-26T09:17:17.304Z to 2026-12-26T09:17:17.640Z, HTTP 200, SHA-256 5a6524db68994fdc890a05aba49a00a159b383d03ac70b7a8a79229c31c2e4fb
+Page 3: 2026-12-26T09:17:17.643Z to 2026-12-26T09:17:17.888Z, HTTP 200, SHA-256 f047b5d44034879ab7d40a0138253f2ec751220390249614aeb25699cd0be747
+Private snapshot SHA-256 (uncompressed): 0e16615c85550da3104fd556524505e6f7f08187887de4201843482efa5c1ce6
