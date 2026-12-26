@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 140218844_UNFOLLOW_abdulelsayed_arin_champati_ab37720e6513.txt
+Original SHA-256: b4e79cc480d8b1826e884bb34606f693204888615f37ee6accda7b87b3b737be
+Change: UNFOLLOW @abdulelsayed (ID 35516339) -> @arin_champati (ID 3279930684)
+Original observation (UTC): 2026-12-26T14:02:18.844Z
+Verified at (UTC): 2026-12-26T14:32:25.463Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-26T14:02:25.051Z
+Profile response SHA-256: a43cb86fe478f563182ec877a2c3f34e143003f58835695ed01ea17ddea02fa4
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 5901
+GET https://api.twitter.com/2/users/35516339/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2026-12-26T14:32:22.872Z to 2026-12-26T14:32:23.313Z, HTTP 200, SHA-256 d78c214c2f5aad947280ca043e4a301b4222d47b3e429a863028acf3b09a5e71
+Page 2: 2026-12-26T14:32:23.315Z to 2026-12-26T14:32:23.746Z, HTTP 200, SHA-256 e40101b868a0688466cde9b81530257b0994aefc038203dc38233c6f8d8c00e7
+Page 3: 2026-12-26T14:32:23.749Z to 2026-12-26T14:32:24.118Z, HTTP 200, SHA-256 ad38be72720c0c278da59678d9fea46e3c816552865925d58f6ee3e2ff638d8c
+Page 4: 2026-12-26T14:32:24.119Z to 2026-12-26T14:32:24.492Z, HTTP 200, SHA-256 77e71abbf3c0e127c57a9fcebb64ccf9ea46d90f628c3f683e5401dcf6a37e3c
+Page 5: 2026-12-26T14:32:24.497Z to 2026-12-26T14:32:25.023Z, HTTP 200, SHA-256 b8374b94d47e8e7a7ac0276519d11b8d1c7f090711da8eb3ce53c424538b6703
+Page 6: 2026-12-26T14:32:25.027Z to 2026-12-26T14:32:25.463Z, HTTP 200, SHA-256 e2254641645f2a309cf70066127e6820a099289555ebcaa86af19f7ef8a35dbe
+Private snapshot SHA-256 (uncompressed): 58dd8a716ae28067da1ff4101ca2bc5349561abe6ebaac65b2b27bf9d1b2454e
