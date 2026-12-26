@@ -1,0 +1,30 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 081223591_FOLLOW_nickiminaj_DwtnGworl_dd5e6be1bc9e.txt
+Original SHA-256: 801aeb406698c15e5b5cfb82cbe6ebd69d17b7eb52e7fb4bb5c28b641efdc9d7
+Change: FOLLOW @nickiminaj (ID 35787166) -> @DwtnGworl (ID 1770162243231158272)
+Original observation (UTC): 2026-12-26T08:12:23.591Z
+Verified at (UTC): 2026-12-26T08:42:32.844Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-26T08:12:33.059Z
+Profile response SHA-256: c597fee2535bfd8b0af76d001c9454ce06dfa8618ffdbdb32a2fc66b11da6502
+Latest visible post (UTC): 2026-12-03T22:36:50Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 6913
+GET https://api.twitter.com/2/users/35787166/following?max_results=1000
+Pages: 7 (no further token)
+Page 1: 2026-12-26T08:42:29.874Z to 2026-12-26T08:42:30.274Z, HTTP 200, SHA-256 8c5962f620d1cf49a1151df710a317edce7fb954f8d69b53e19a952f1421f903
+Page 2: 2026-12-26T08:42:30.278Z to 2026-12-26T08:42:30.718Z, HTTP 200, SHA-256 ed6cfac9c04b34be766fbed443fc2004db3715b6d15001333af2bf4862ab4173
+Page 3: 2026-12-26T08:42:30.722Z to 2026-12-26T08:42:31.107Z, HTTP 200, SHA-256 3518b2d8d83b9a85b22cb4a1e9fdd206c82db1be32eb749cd5d06f3916169723
+Page 4: 2026-12-26T08:42:31.113Z to 2026-12-26T08:42:31.576Z, HTTP 200, SHA-256 4f1d9821f0e8b62fdff148562398dd21861574bf5a792c7335f1018c878829a2
+Page 5: 2026-12-26T08:42:31.582Z to 2026-12-26T08:42:31.973Z, HTTP 200, SHA-256 82ffa10cefb9632c9eff6970c0128b40ec39928ebc0f4d2ad6f281d7a62b44bf
+Page 6: 2026-12-26T08:42:31.975Z to 2026-12-26T08:42:32.474Z, HTTP 200, SHA-256 7a1df5081ded65b858711ae9a413e7ae7d74addf61207fcc98c4eff96b79b9e3
+Page 7: 2026-12-26T08:42:32.476Z to 2026-12-26T08:42:32.844Z, HTTP 200, SHA-256 dbfc24b2ff8e2b37e7731e889ecaa7a916db3eb0d6e6ed20c7ba923d8d6a8fcc
+Private snapshot SHA-256 (uncompressed): 58ed821b6401a2a7f5d6eae850d5012f00beec36c2805bf0028eb91b99b3ec49
