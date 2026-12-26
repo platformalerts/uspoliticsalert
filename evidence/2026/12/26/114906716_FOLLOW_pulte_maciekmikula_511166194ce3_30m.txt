@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 114906716_FOLLOW_pulte_maciekmikula_511166194ce3.txt
+Original SHA-256: d153fc77850be2bb1e78114344e44921aa137e4c7cacf134abc9d73355d7cc77
+Change: FOLLOW @pulte (ID 25029495) -> @maciekmikula (ID 1399043732205363204)
+Original observation (UTC): 2026-12-26T11:49:06.716Z
+Verified at (UTC): 2026-12-26T12:19:16.105Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-26T11:49:13.783Z
+Profile response SHA-256: 0c21829bd7e54641aa886ce192b640414a4289b72993104736ea5edbf329904e
+Latest visible post (UTC): 2026-12-25T21:52:37Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1381
+GET https://api.twitter.com/2/users/25029495/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-26T12:19:15.272Z to 2026-12-26T12:19:15.801Z, HTTP 200, SHA-256 e9197288b2241a857e86569d6046eb80527f7174235bf42c5f106a9287313a6e
+Page 2: 2026-12-26T12:19:15.804Z to 2026-12-26T12:19:16.105Z, HTTP 200, SHA-256 3e98537680b2518d0522dbdeba6a186b6b54fc9ee650c272ee264e9cd5fec97d
+Private snapshot SHA-256 (uncompressed): f77800a2dbafd52622b7541497861cc5c9ffa202ec97d3f0fd3e877febb4e062
