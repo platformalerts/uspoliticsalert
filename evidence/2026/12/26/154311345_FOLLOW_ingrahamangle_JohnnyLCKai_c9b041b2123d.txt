@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 154311345_FOLLOW_ingrahamangle_JohnnyLCKai_c9b041b2123d
+Change: FOLLOW (inferred from account IDs)
+Source: @ingrahamangle (ID 50769180) https://x.com/ingrahamangle
+Target: @JohnnyLCKai (ID 1488972156931391498) https://x.com/JohnnyLCKai
+X account fields (JSON extract): {"id":"1488972156931391498","name":"Sensei Johnny Lawrence","username":"JohnnyLCKai"}
+Observed at (UTC): 2026-12-26T15:43:11.345Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 905
+GET https://api.twitter.com/2/users/50769180/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-25T17:18:07.964Z to 2026-12-25T17:18:08.363Z, HTTP 200, SHA-256 1442b84a02a836b6d56c69af52b55b0c10245b37005d36cb0f0b6f1205e94fa2
+Private snapshot SHA-256 (uncompressed): 3137e130fc4aafa34da0a313eda98d8696d036580cc835fe3b7cd0258592e53c
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 906
+GET https://api.twitter.com/2/users/50769180/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-26T15:43:10.982Z to 2026-12-26T15:43:11.345Z, HTTP 200, SHA-256 31ca53ba92f669308f6adba659d8f85e8dcadabfdfae635ac364176a58ebd820
+Private snapshot SHA-256 (uncompressed): 3a54023a5587a0b11aeb2916d1961077765f2922ada29a6f4ff0137da8acbdc5
