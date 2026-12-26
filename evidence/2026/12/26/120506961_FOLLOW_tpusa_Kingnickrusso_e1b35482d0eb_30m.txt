@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 120506961_FOLLOW_tpusa_Kingnickrusso_e1b35482d0eb.txt
+Original SHA-256: dabf792646b8f615274fec954de30c495f222ec8c001af43752f5411faa6b374
+Change: FOLLOW @tpusa (ID 491719838) -> @Kingnickrusso (ID 156116115)
+Original observation (UTC): 2026-12-26T12:05:06.961Z
+Verified at (UTC): 2026-12-26T12:35:17.798Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: reactivated?
+Checked at (UTC): 2026-12-26T12:05:11.079Z
+Profile response SHA-256: b586a789b60336b513dce2c5454187f30d257016ea70699deac52b6431f326a5
+Latest visible post (UTC): 2026-02-22T02:18:14Z
+Post date derived from the most recent post ID returned by X.
+Possible reactivation only. No visible post in over 180 days does not establish reactivation.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1872
+GET https://api.twitter.com/2/users/491719838/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-26T12:35:16.859Z to 2026-12-26T12:35:17.438Z, HTTP 200, SHA-256 2f401b6774dd116717cca9a960a10a1826ecdd6a0d8d48fef8e96d6671c94320
+Page 2: 2026-12-26T12:35:17.440Z to 2026-12-26T12:35:17.798Z, HTTP 200, SHA-256 950cef5bbc8e45a498a18d8b9eb8ed74649d5043dff726d0e32be0e906f6cfc0
+Private snapshot SHA-256 (uncompressed): 146b709650b27ae488f6781a1c10b2189cad4f891c17cdab47adb6b8072d0ba9
