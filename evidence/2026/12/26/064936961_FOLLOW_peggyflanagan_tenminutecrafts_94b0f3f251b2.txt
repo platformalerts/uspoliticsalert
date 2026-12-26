@@ -1,0 +1,30 @@
+Platform Alerts | X following list observation
+Evidence ID: 064936961_FOLLOW_peggyflanagan_tenminutecrafts_94b0f3f251b2
+Change: FOLLOW (inferred from account IDs)
+Source: @peggyflanagan (ID 15059667) https://x.com/peggyflanagan
+Target: @tenminutecrafts (ID 1850004168036990976) https://x.com/tenminutecrafts
+X account fields (JSON extract): {"id":"1850004168036990976","name":"iris","username":"tenminutecrafts"}
+Observed at (UTC): 2026-12-26T06:49:36.961Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 3990
+GET https://api.twitter.com/2/users/15059667/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-25T20:23:18.530Z to 2026-12-25T20:23:18.872Z, HTTP 200, SHA-256 b2b0deb804d6dd14194094846c0d6a98df4535a45d2a56c2e4cde999a28d630f
+Page 2: 2026-12-25T20:23:18.874Z to 2026-12-25T20:23:19.266Z, HTTP 200, SHA-256 5c3e87c24b7ae11b7bcc43c09aee5c6250888aebd718a2aec66675d6ab9c60f1
+Page 3: 2026-12-25T20:23:19.268Z to 2026-12-25T20:23:19.848Z, HTTP 200, SHA-256 a269e5d741fbc89a515bf5dda1f6083c83b6dbb878b8db0291684eb657bc3143
+Page 4: 2026-12-25T20:23:19.850Z to 2026-12-25T20:23:20.268Z, HTTP 200, SHA-256 e9b2d31231907fd39bbb53142b4c378f6981df0858353e755c4627a3a75f8e30
+Private snapshot SHA-256 (uncompressed): 63498171c88de4fa225b43c57c10ee7d39ae0a48785243327509eec8d4255a46
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 3991
+GET https://api.twitter.com/2/users/15059667/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-26T06:49:35.444Z to 2026-12-26T06:49:35.801Z, HTTP 200, SHA-256 321f228f0d7c0e557caf68706c02690fb4877ec66c39efe5f7306b4a8633d46f
+Page 2: 2026-12-26T06:49:35.806Z to 2026-12-26T06:49:36.151Z, HTTP 200, SHA-256 9a3a4b86e496e32cf483b99120a70a8b2539517085dacdf9fb7257b1f2572752
+Page 3: 2026-12-26T06:49:36.154Z to 2026-12-26T06:49:36.571Z, HTTP 200, SHA-256 bc03ecd45d044cee111ef7b5f3f76b9ce5cc94d4ce5f7485201ff10bd1aef56d
+Page 4: 2026-12-26T06:49:36.572Z to 2026-12-26T06:49:36.961Z, HTTP 200, SHA-256 24304ed3a7d3396328dcf127652ba143af793461fb0bd70d15ffe2e6c71f53a4
+Private snapshot SHA-256 (uncompressed): 18d1e17d8584f59a8d0ee945865b71fc270a9fabb1be0e8a5af13d2111e5b318
