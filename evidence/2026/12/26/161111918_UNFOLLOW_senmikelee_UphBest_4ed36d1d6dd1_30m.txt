@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 161111918_UNFOLLOW_senmikelee_UphBest_4ed36d1d6dd1.txt
+Original SHA-256: 797a9d47367106a5dec0d22d1e2039f368763026d19bb74fb9ec66d5d9447b57
+Change: UNFOLLOW @senmikelee (ID 88784440) -> @UphBest (ID 28286278)
+Original observation (UTC): 2026-12-26T16:11:11.918Z
+Verified at (UTC): 2026-12-26T16:41:22.548Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: suspended
+Checked at (UTC): 2026-12-26T16:11:15.119Z
+Profile response SHA-256: f4c4a657aa646ae5619afbad1f77077f18b60a1263049768fceefdf42c9f39bf
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2063
+GET https://api.twitter.com/2/users/88784440/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-26T16:41:21.481Z to 2026-12-26T16:41:21.902Z, HTTP 200, SHA-256 57643be021074d2c95e03800d0b10d0b3841bf0ba066c4d379bf2f5b5372f8c4
+Page 2: 2026-12-26T16:41:21.906Z to 2026-12-26T16:41:22.308Z, HTTP 200, SHA-256 05a14fbe1935d01abc4791bcf17e737f594704010f07f4dc7be9974e9ebe5ac4
+Page 3: 2026-12-26T16:41:22.310Z to 2026-12-26T16:41:22.548Z, HTTP 200, SHA-256 f4f51a9d1b56c13bcfcde8e67e5f7aba41a8d396b3bf563d613d4d270eaeaec1
+Private snapshot SHA-256 (uncompressed): 99a8b7d32b31cae7f8c0d0845373ad2df5106dd7bf0456f2de325ae8a14974a4
