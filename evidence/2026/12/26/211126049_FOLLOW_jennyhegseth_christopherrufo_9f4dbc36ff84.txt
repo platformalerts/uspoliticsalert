@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 211126049_FOLLOW_jennyhegseth_christopherrufo_9f4dbc36ff84
+Change: FOLLOW (inferred from account IDs)
+Source: @jennyhegseth (ID 101721714) https://x.com/jennyhegseth
+Target: @christopherrufo (ID 3066800573) https://x.com/christopherrufo
+X account fields (JSON extract): {"id":"3066800573","name":"Christopher Rufo","username":"christopherrufo"}
+Observed at (UTC): 2026-12-26T21:11:26.049Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 139
+GET https://api.twitter.com/2/users/101721714/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-26T10:29:27.163Z to 2026-12-26T10:29:27.410Z, HTTP 200, SHA-256 cab7c6bde2eb86ce5c0b3c55935039fb0a9fe0700d76d05f5f74c7b30c52eaf0
+Private snapshot SHA-256 (uncompressed): d2d9dbcac2ecb3a6c24673cece8143e2f4e6959ed881187e1fd05f29332c3b33
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 140
+GET https://api.twitter.com/2/users/101721714/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-26T21:11:25.782Z to 2026-12-26T21:11:26.049Z, HTTP 200, SHA-256 0399afabb3ec325713171b3461a5f7ff62c7210a5e9067fec9a82b075a71b35f
+Private snapshot SHA-256 (uncompressed): 1557c104cd23bcf721e1adb6749d75e4131fb7864526581017dd6bd715222d35
