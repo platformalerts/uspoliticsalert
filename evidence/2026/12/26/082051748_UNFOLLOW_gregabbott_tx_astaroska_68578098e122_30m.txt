@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 082051748_UNFOLLOW_gregabbott_tx_astaroska_68578098e122.txt
+Original SHA-256: c4481a06ecddb09bf4c17b38848f690b1fb406e40b0d1cc0ba5bcf1874deeda1
+Change: UNFOLLOW @gregabbott_tx (ID 90651198) -> @astaroska (ID 216561239)
+Original observation (UTC): 2026-12-26T08:20:51.748Z
+Verified at (UTC): 2026-12-26T08:51:02.881Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-26T08:20:55.099Z
+Profile response SHA-256: d2262df890c72d002a8a68d186533195cdb290518f3739df067b8be724d7e29b
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2850
+GET https://api.twitter.com/2/users/90651198/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-26T08:51:00.997Z to 2026-12-26T08:51:01.593Z, HTTP 200, SHA-256 e8bd2daeb7836601fbd816201ed0cbaedf06ef7edf6c2c5389bd16df9cc13652
+Page 2: 2026-12-26T08:51:01.598Z to 2026-12-26T08:51:02.235Z, HTTP 200, SHA-256 8ebfff9bb435307e087bfb0d765a9275a7c2d03bab70a084677cd6b6c05d0441
+Page 3: 2026-12-26T08:51:02.237Z to 2026-12-26T08:51:02.881Z, HTTP 200, SHA-256 26fa98d97b7d2c8438c067217c6ad084239b0fbdbe3e165f12e50d13b2df67e3
+Private snapshot SHA-256 (uncompressed): 71660829b9bafa799c50553cbdcd4670ef39f89a310a15481865605b4e0f9a3b
