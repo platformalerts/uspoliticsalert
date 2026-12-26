@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 061610898_UNFOLLOW_petebuttigieg_Benioff_78fd3259e816
+Change: UNFOLLOW (inferred from account IDs)
+Source: @petebuttigieg (ID 226222147) https://x.com/petebuttigieg
+Target: @Benioff (ID 22330739) https://x.com/Benioff
+X account fields (JSON extract): {"id":"22330739","name":"Marc Benioff","username":"Benioff"}
+Observed at (UTC): 2026-12-26T06:16:10.898Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2655
+GET https://api.twitter.com/2/users/226222147/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-25T23:52:11.934Z to 2026-12-25T23:52:12.380Z, HTTP 200, SHA-256 1565a6a375db09fda53f4e52e4584d010c0038ec5a64fc27b7d3a34a2ecd4886
+Page 2: 2026-12-25T23:52:12.384Z to 2026-12-25T23:52:12.728Z, HTTP 200, SHA-256 1fe0186f29ca5b311edf9aa31a6cfeebd97f11ca906fe9ccbc4913da55bbeea8
+Page 3: 2026-12-25T23:52:12.734Z to 2026-12-25T23:52:13.063Z, HTTP 200, SHA-256 0b16df4ef3492dbfe96f2a49c8fe606bf73bea7f35ce2270a2ede293a9a0e5ca
+Private snapshot SHA-256 (uncompressed): 4cdc153faa566de8ab364d9a24e94dab2e1e4636c4e851ccccdf6fe0c30780c1
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2654
+GET https://api.twitter.com/2/users/226222147/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-26T06:16:09.759Z to 2026-12-26T06:16:10.139Z, HTTP 200, SHA-256 b2bba709fe67f88dadd05e87fa248bd71bd2a8ffc278af67bca92870f7f3ee98
+Page 2: 2026-12-26T06:16:10.142Z to 2026-12-26T06:16:10.503Z, HTTP 200, SHA-256 eb81f4e236405c44086603720a7a081ed7dafb2acfd2975ec528f6e77e75fa77
+Page 3: 2026-12-26T06:16:10.506Z to 2026-12-26T06:16:10.898Z, HTTP 200, SHA-256 0d8e0fc33c8d762c1021f77c8b5db58b7da5509b61a87bd72412317db9f96fde
+Private snapshot SHA-256 (uncompressed): d0b8b63e1aac38429951ba6fff3f7bd6c2c957601d6c4662009c744c886db60d
