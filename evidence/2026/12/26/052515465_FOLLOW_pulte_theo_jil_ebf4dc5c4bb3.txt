@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 052515465_FOLLOW_pulte_theo_jil_ebf4dc5c4bb3
+Change: FOLLOW (inferred from account IDs)
+Source: @pulte (ID 25029495) https://x.com/pulte
+Target: @theo_jil (ID 1480516472266964996) https://x.com/theo_jil
+X account fields (JSON extract): {"id":"1480516472266964996","name":"Jil Theo","username":"theo_jil"}
+Observed at (UTC): 2026-12-26T05:25:15.465Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1379
+GET https://api.twitter.com/2/users/25029495/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-26T00:53:20.830Z to 2026-12-26T00:53:21.348Z, HTTP 200, SHA-256 fb3b2e8e225bc417ad1b6d5cc7ab12ac3e4a75422b4fa68436c74bedfa96f28b
+Page 2: 2026-12-26T00:53:21.351Z to 2026-12-26T00:53:21.652Z, HTTP 200, SHA-256 d65a78d2bef807c074ec195e0e6d2dd0d6504b6e2a51400775b4a00690e254df
+Private snapshot SHA-256 (uncompressed): 2e41269921841398f184dbcbf3565e758a9babb67090c4b2a9b43ff533087947
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1380
+GET https://api.twitter.com/2/users/25029495/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-26T05:25:14.682Z to 2026-12-26T05:25:15.139Z, HTTP 200, SHA-256 0747338d2d390159a3f9201cef3f013c65409026833be1bcfd413c162f652ef5
+Page 2: 2026-12-26T05:25:15.144Z to 2026-12-26T05:25:15.465Z, HTTP 200, SHA-256 4218448d43e542010589861c2746a44f4441936a55c05693ac4119825b5dd7a9
+Private snapshot SHA-256 (uncompressed): 8b8579915fa03bc42fa316c4b79f236aa7a1c185a62fa8792c5125a708bbe0c0
