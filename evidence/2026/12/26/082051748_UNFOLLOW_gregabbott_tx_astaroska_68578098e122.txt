@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 082051748_UNFOLLOW_gregabbott_tx_astaroska_68578098e122
+Change: UNFOLLOW (inferred from account IDs)
+Source: @gregabbott_tx (ID 90651198) https://x.com/gregabbott_tx
+Target: @astaroska (ID 216561239) https://x.com/astaroska
+X account fields (JSON extract): {"id":"216561239","name":"Andrew Staroska","username":"astaroska"}
+Observed at (UTC): 2026-12-26T08:20:51.748Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2851
+GET https://api.twitter.com/2/users/90651198/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-25T17:48:11.061Z to 2026-12-25T17:48:11.486Z, HTTP 200, SHA-256 e0a2c47197a0442dbd1c1a7fa6f5001c4fce6a2dcbb09007921f95c566fb3e7c
+Page 2: 2026-12-25T17:48:11.490Z to 2026-12-25T17:48:11.847Z, HTTP 200, SHA-256 3894323f17ce3f33459efec06ef45c3f22bc895c317f8c95050648c0421c775f
+Page 3: 2026-12-25T17:48:11.849Z to 2026-12-25T17:48:12.348Z, HTTP 200, SHA-256 11d84b80aba77f2443834c7dc019adb3514a412b8b3dbd27dd532bc01d1c3aab
+Private snapshot SHA-256 (uncompressed): 8cbb7e8934ab47bad1151e192bb2844fe6e6b164f66d84acdddbc184ecf294b2
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2850
+GET https://api.twitter.com/2/users/90651198/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-26T08:20:50.564Z to 2026-12-26T08:20:51.017Z, HTTP 200, SHA-256 e8bd2daeb7836601fbd816201ed0cbaedf06ef7edf6c2c5389bd16df9cc13652
+Page 2: 2026-12-26T08:20:51.022Z to 2026-12-26T08:20:51.370Z, HTTP 200, SHA-256 8ebfff9bb435307e087bfb0d765a9275a7c2d03bab70a084677cd6b6c05d0441
+Page 3: 2026-12-26T08:20:51.373Z to 2026-12-26T08:20:51.748Z, HTTP 200, SHA-256 26fa98d97b7d2c8438c067217c6ad084239b0fbdbe3e165f12e50d13b2df67e3
+Private snapshot SHA-256 (uncompressed): 4e3d591d7324f1bf32e741fe6ea7a9a1a4ea0573f28774c68fd7e68b3885e793
