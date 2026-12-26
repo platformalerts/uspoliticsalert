@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 005321652_FOLLOW_pulte_Jerdman2005_f818f2f43f1d.txt
+Original SHA-256: 0d4ecae0e63588de58cdf41fa53b031e1bcbb58ba359c0596a2b51b3f9761dde
+Change: FOLLOW @pulte (ID 25029495) -> @Jerdman2005 (ID 305376070)
+Original observation (UTC): 2026-12-26T00:53:21.652Z
+Verified at (UTC): 2026-12-26T01:23:23.086Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-26T00:53:31.045Z
+Profile response SHA-256: be0e10a793079a722fd039b52333e0510b51674a3ea36cc4575ce694265c6e28
+Latest visible post (UTC): 2026-12-25T18:50:39Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1379
+GET https://api.twitter.com/2/users/25029495/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-26T01:23:22.331Z to 2026-12-26T01:23:22.828Z, HTTP 200, SHA-256 fb3b2e8e225bc417ad1b6d5cc7ab12ac3e4a75422b4fa68436c74bedfa96f28b
+Page 2: 2026-12-26T01:23:22.831Z to 2026-12-26T01:23:23.086Z, HTTP 200, SHA-256 d65a78d2bef807c074ec195e0e6d2dd0d6504b6e2a51400775b4a00690e254df
+Private snapshot SHA-256 (uncompressed): cde76744f5401b1214bfdb29a8c64f6afd6e5adac3428953f7bafa30472c4d31
