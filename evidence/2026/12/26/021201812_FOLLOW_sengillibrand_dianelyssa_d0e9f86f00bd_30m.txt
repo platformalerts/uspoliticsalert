@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 021201812_FOLLOW_sengillibrand_dianelyssa_d0e9f86f00bd.txt
+Original SHA-256: c98cb358db91f9e59bff9aee0a69e3072989307dd3759d0a298a7bc43ed0dd41
+Change: FOLLOW @sengillibrand (ID 72198806) -> @dianelyssa (ID 224494638)
+Original observation (UTC): 2026-12-26T02:12:01.812Z
+Verified at (UTC): 2026-12-26T02:42:04.481Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-26T02:12:05.041Z
+Profile response SHA-256: 67dec8995aa741aa636497c4a2a9b537d22d32e52c8564c524dd17c84a1309ea
+Latest visible post (UTC): 2026-12-26T01:49:40Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1003
+GET https://api.twitter.com/2/users/72198806/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-26T02:42:03.887Z to 2026-12-26T02:42:04.272Z, HTTP 200, SHA-256 b5e2a33331e81c3b5bdd5a448c385f435a04c23e6231523cc4c19d5855f86d3d
+Page 2: 2026-12-26T02:42:04.275Z to 2026-12-26T02:42:04.481Z, HTTP 200, SHA-256 a2e7bda73c573da23bcb53f56cc9ca7f9070f368bc512c37f2e0d3339f1642fc
+Private snapshot SHA-256 (uncompressed): e49783998df2894bfb32a6cab482b808d62b526e1f37463526f4ac1bb00a9a36
