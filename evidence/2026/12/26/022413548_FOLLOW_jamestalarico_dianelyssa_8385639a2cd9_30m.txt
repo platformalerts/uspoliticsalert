@@ -1,0 +1,30 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 022413548_FOLLOW_jamestalarico_dianelyssa_8385639a2cd9.txt
+Original SHA-256: 4be9ff2ca869d0afa6750f0f40482a0d2f7eda2b94613beb877e7338a42991ea
+Change: FOLLOW @jamestalarico (ID 77098233) -> @dianelyssa (ID 224494638)
+Original observation (UTC): 2026-12-26T02:24:13.548Z
+Verified at (UTC): 2026-12-26T02:54:26.286Z
+Elapsed seconds: 1813
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-26T02:24:22.226Z
+Profile response SHA-256: f9edb4b7df51b07fbfa10d46b73adedf5f0f5e624e8367496fa84af1564b02d4
+Latest visible post (UTC): 2026-12-26T02:17:40Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 6157
+GET https://api.twitter.com/2/users/77098233/following?max_results=1000
+Pages: 7 (no further token)
+Page 1: 2026-12-26T02:54:23.560Z to 2026-12-26T02:54:23.961Z, HTTP 200, SHA-256 c806a03ae4f4e894a226d7e05e5a997d8193694debef31848b8da126b219ba00
+Page 2: 2026-12-26T02:54:23.964Z to 2026-12-26T02:54:24.482Z, HTTP 200, SHA-256 e8607ecdd2c703a09e9bc2d8eced219e8f2cc91939f518396317c2ccad7cd0d7
+Page 3: 2026-12-26T02:54:24.487Z to 2026-12-26T02:54:24.866Z, HTTP 200, SHA-256 a53a8abb96a2ea02c29ed5172cb12392afa4b9fde2937bd0b244880968ac6da3
+Page 4: 2026-12-26T02:54:24.870Z to 2026-12-26T02:54:25.226Z, HTTP 200, SHA-256 7b08cc51bcf2fc0d4b83dadbcda4f265bbda2ba45bc1b9799c0bb53094594532
+Page 5: 2026-12-26T02:54:25.228Z to 2026-12-26T02:54:25.587Z, HTTP 200, SHA-256 1987b5d611b94bbf521d83a4d535c30c2bbc1587a37aa835895b5fe83ae96d91
+Page 6: 2026-12-26T02:54:25.590Z to 2026-12-26T02:54:26.020Z, HTTP 200, SHA-256 d8cac62a6e383d64d86dba9749703410f6002d2d4421ec0c0dee26189b4128dd
+Page 7: 2026-12-26T02:54:26.023Z to 2026-12-26T02:54:26.286Z, HTTP 200, SHA-256 fbf7a264436ae25dac431f7160a05b66a36a583ac0746d170fb0a92b70eed325
+Private snapshot SHA-256 (uncompressed): bd284b1e3b3b578dcb95f0e58fd6b9c7211695e4ed9e5573cffa4f845128c6d1
