@@ -1,0 +1,29 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 202019093_FOLLOW_nancymace_SomeSpicyGinger_5aef00b6359e.txt
+Original SHA-256: d2cbc1bc04ebd364a78fd1f52fb744ab3c07ba8526c4268fb2486de08786cb93
+Change: FOLLOW @nancymace (ID 914815520842616834) -> @SomeSpicyGinger (ID 1515337224270729218)
+Original observation (UTC): 2026-12-26T20:20:19.093Z
+Verified at (UTC): 2026-12-26T20:50:32.109Z
+Elapsed seconds: 1813
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-26T20:20:25.037Z
+Profile response SHA-256: 4b4c41de99a16cae8c9c3f344b825bb6636f01c252a230f77120b650b4e75101
+Latest visible post (UTC): 2026-12-11T19:33:43Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 5321
+GET https://api.twitter.com/2/users/914815520842616834/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2026-12-26T20:50:29.853Z to 2026-12-26T20:50:30.188Z, HTTP 200, SHA-256 8bd127b1fa49c5aaa453bc9bae20e7c1bbb9f786dc5daded9b5fa91968f338e2
+Page 2: 2026-12-26T20:50:30.191Z to 2026-12-26T20:50:30.559Z, HTTP 200, SHA-256 1837194d20173ff88c7df4d578c48b02ec7b98f9c51d15c5f90dbb276a6526c7
+Page 3: 2026-12-26T20:50:30.567Z to 2026-12-26T20:50:31.004Z, HTTP 200, SHA-256 08061a4cf203773534965eff7c601deb7e8d4bf72d138fcf186181c13a5ba545
+Page 4: 2026-12-26T20:50:31.010Z to 2026-12-26T20:50:31.443Z, HTTP 200, SHA-256 b8bd07374fb3a7787faf2f1357c42a8a1a8bfc4fc75afbb5ae01b15368152e45
+Page 5: 2026-12-26T20:50:31.450Z to 2026-12-26T20:50:31.855Z, HTTP 200, SHA-256 376e2d6c0833d4e6b7eb17e1b66797ee05ea7720935aa2383a65affcbf12ec75
+Page 6: 2026-12-26T20:50:31.857Z to 2026-12-26T20:50:32.109Z, HTTP 200, SHA-256 a17c1bb184e3bc4b75539ae0717f4192247d49a04e247f1153de40a25be4890e
+Private snapshot SHA-256 (uncompressed): 77dbb2df61d2462c78d0cb30f9e3cd3d9087bfcca59e6be696b295ab771c312c
