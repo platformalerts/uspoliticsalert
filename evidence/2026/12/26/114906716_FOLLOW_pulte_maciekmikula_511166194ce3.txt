@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 114906716_FOLLOW_pulte_maciekmikula_511166194ce3
+Change: FOLLOW (inferred from account IDs)
+Source: @pulte (ID 25029495) https://x.com/pulte
+Target: @maciekmikula (ID 1399043732205363204) https://x.com/maciekmikula
+X account fields (JSON extract): {"id":"1399043732205363204","name":"Maciej Mikuła","username":"maciekmikula"}
+Observed at (UTC): 2026-12-26T11:49:06.716Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1380
+GET https://api.twitter.com/2/users/25029495/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-26T05:25:14.682Z to 2026-12-26T05:25:15.139Z, HTTP 200, SHA-256 0747338d2d390159a3f9201cef3f013c65409026833be1bcfd413c162f652ef5
+Page 2: 2026-12-26T05:25:15.144Z to 2026-12-26T05:25:15.465Z, HTTP 200, SHA-256 4218448d43e542010589861c2746a44f4441936a55c05693ac4119825b5dd7a9
+Private snapshot SHA-256 (uncompressed): 8b8579915fa03bc42fa316c4b79f236aa7a1c185a62fa8792c5125a708bbe0c0
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1381
+GET https://api.twitter.com/2/users/25029495/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-26T11:49:05.996Z to 2026-12-26T11:49:06.432Z, HTTP 200, SHA-256 e9197288b2241a857e86569d6046eb80527f7174235bf42c5f106a9287313a6e
+Page 2: 2026-12-26T11:49:06.438Z to 2026-12-26T11:49:06.716Z, HTTP 200, SHA-256 3e98537680b2518d0522dbdeba6a186b6b54fc9ee650c272ee264e9cd5fec97d
+Private snapshot SHA-256 (uncompressed): 062f605c63e7e92ff6d8415007a6ecb8486f9874c0de5cac85a4bdb3fef07cfc
