@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 210909762_FOLLOW_laurenboebert_TulsiPotus_a1b0ca2ff7c3.txt
+Original SHA-256: 23465b71844a472754778801f7528f9feca7348a20e48f9538961a5d7979cb0c
+Change: FOLLOW @laurenboebert (ID 1201670995435646976) -> @TulsiPotus (ID 1039883795623800832)
+Original observation (UTC): 2026-12-26T21:09:09.762Z
+Verified at (UTC): 2026-12-26T21:39:10.839Z
+Elapsed seconds: 1801
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-26T21:09:20.281Z
+Profile response SHA-256: 4205ce2a6832da3870f2ee24a1484513f1d43096624d85d8ba5b0301d7afdb2c
+Latest visible post (UTC): 2026-12-26T18:32:09Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2044
+GET https://api.twitter.com/2/users/1201670995435646976/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-26T21:39:09.845Z to 2026-12-26T21:39:10.240Z, HTTP 200, SHA-256 154f210c7d40eda81bc567f6fda7217c2adcb58d57e1d9d1c60d7f2a41c3e000
+Page 2: 2026-12-26T21:39:10.242Z to 2026-12-26T21:39:10.622Z, HTTP 200, SHA-256 c40e6efb1d7c053d5b892511e4b77d9dd6c9024b03f57df6ae9d4d91c358dd9b
+Page 3: 2026-12-26T21:39:10.626Z to 2026-12-26T21:39:10.839Z, HTTP 200, SHA-256 439281dd0cc14b33ab48a6617e9ac051a968cc96943a83dac6ee0d846d1adacc
+Private snapshot SHA-256 (uncompressed): cc3fc96eb204bb345f1e8dec891af0ac036cc87a8d73d920a21a688a7b198272
