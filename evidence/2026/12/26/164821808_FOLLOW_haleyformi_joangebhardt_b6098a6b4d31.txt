@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 164821808_FOLLOW_haleyformi_joangebhardt_b6098a6b4d31
+Change: FOLLOW (inferred from account IDs)
+Source: @haleyformi (ID 391445643) https://x.com/haleyformi
+Target: @joangebhardt (ID 31034042) https://x.com/joangebhardt
+X account fields (JSON extract): {"id":"31034042","name":"joan gebhardt","username":"joangebhardt"}
+Observed at (UTC): 2026-12-26T16:48:21.808Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2669
+GET https://api.twitter.com/2/users/391445643/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-26T04:09:18.278Z to 2026-12-26T04:09:18.644Z, HTTP 200, SHA-256 d2ae4ffbf00581aac116538c2894b85e57a1563177749c8135e4dc60a4c68f5b
+Page 2: 2026-12-26T04:09:18.649Z to 2026-12-26T04:09:19.190Z, HTTP 200, SHA-256 47ad3233309a16aea533567a3363eca4d074ad6120df587b522a7dfd9bf1dc11
+Page 3: 2026-12-26T04:09:19.193Z to 2026-12-26T04:09:19.524Z, HTTP 200, SHA-256 e30d82b89b91fbf3a78e4660d65e53e87b988593b08bba37571b6db292d52b17
+Private snapshot SHA-256 (uncompressed): 1a41ee4d006b1fc849ea807d58889fe3cb17cc32f2e330345219108e78b701a9
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2670
+GET https://api.twitter.com/2/users/391445643/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-26T16:48:20.590Z to 2026-12-26T16:48:21.047Z, HTTP 200, SHA-256 12237977b18db3f5abad5e53ebc2a51a7c9dbd8bfd6d55c12e391e0dcfb5290d
+Page 2: 2026-12-26T16:48:21.050Z to 2026-12-26T16:48:21.493Z, HTTP 200, SHA-256 d5e76aee289e680d5efce4dc14ad08f4af0c70f2bb29f1489e42aa125e2fb93b
+Page 3: 2026-12-26T16:48:21.498Z to 2026-12-26T16:48:21.808Z, HTTP 200, SHA-256 eddb9bbcfb1b98a35d83ee69e7b937d69c9485739b883c568da203131cc3a577
+Private snapshot SHA-256 (uncompressed): 80b072fd5e59a6d2ec853c7eaa4534135ddab4297cfc33abbc0dec395c4c840d
