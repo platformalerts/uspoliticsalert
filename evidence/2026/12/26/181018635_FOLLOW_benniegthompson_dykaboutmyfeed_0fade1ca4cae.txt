@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 181018635_FOLLOW_benniegthompson_dykaboutmyfeed_0fade1ca4cae
+Change: FOLLOW (inferred from account IDs)
+Source: @benniegthompson (ID 82453460) https://x.com/benniegthompson
+Target: @dykaboutmyfeed (ID 1749798819578212353) https://x.com/dykaboutmyfeed
+X account fields (JSON extract): {"id":"1749798819578212353","name":"r\/dyk","username":"dykaboutmyfeed"}
+Observed at (UTC): 2026-12-26T18:10:18.635Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 597
+GET https://api.twitter.com/2/users/82453460/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-26T17:24:25.445Z to 2026-12-26T17:24:25.781Z, HTTP 200, SHA-256 c3529d657c3806a00385af53766f358ad4ea07db25031ffe034a0a18840a9d09
+Private snapshot SHA-256 (uncompressed): e4458d0b2e9ed0bf71db6564cf1453cf9de37d820a1fef24ce8e20fc578a416b
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 598
+GET https://api.twitter.com/2/users/82453460/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-26T18:10:18.332Z to 2026-12-26T18:10:18.635Z, HTTP 200, SHA-256 b8470f22b2921713b72036eee5c70293d243162bca1c2a433e20f3ee3e74417e
+Private snapshot SHA-256 (uncompressed): cae30f8e9765da87d25c387ef4e9d7a584a9aa0f596900b65fdc692deec79ad4
