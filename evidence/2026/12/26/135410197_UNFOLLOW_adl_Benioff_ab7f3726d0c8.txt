@@ -1,0 +1,30 @@
+Platform Alerts | X following list observation
+Evidence ID: 135410197_UNFOLLOW_adl_Benioff_ab7f3726d0c8
+Change: UNFOLLOW (inferred from account IDs)
+Source: @adl (ID 19670226) https://x.com/adl
+Target: @Benioff (ID 22330739) https://x.com/Benioff
+X account fields (JSON extract): {"id":"22330739","name":"Marc Benioff","username":"Benioff"}
+Observed at (UTC): 2026-12-26T13:54:10.197Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 3820
+GET https://api.twitter.com/2/users/19670226/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-25T22:01:05.765Z to 2026-12-25T22:01:06.181Z, HTTP 200, SHA-256 525961d6302e4ce21771dce3552443eca4575992b257ca737019ef9b92f534e5
+Page 2: 2026-12-25T22:01:06.186Z to 2026-12-25T22:01:06.640Z, HTTP 200, SHA-256 cfb312eeabdaf420e9db08d3b74ca655253085a46ce0cea436c48dd773b39a09
+Page 3: 2026-12-25T22:01:06.643Z to 2026-12-25T22:01:07.046Z, HTTP 200, SHA-256 b6e07f12e2c87c0b9fa9f203a716e48185212d637d1ba3042dbfaf138d873a86
+Page 4: 2026-12-25T22:01:07.049Z to 2026-12-25T22:01:07.415Z, HTTP 200, SHA-256 49f1a6f63b84656fdeff7915280a346e8f2ac289aae93a1a3cbe91bee6b1abe6
+Private snapshot SHA-256 (uncompressed): dc68d55da91f269b5369acd15b6bc57a987121600fcc4697b3f52692271c2d38
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 3819
+GET https://api.twitter.com/2/users/19670226/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-26T13:54:08.718Z to 2026-12-26T13:54:09.083Z, HTTP 200, SHA-256 83001130e27836d3e0f19ea48cb962392eeed74605ace4cbaa752d39cb43bb99
+Page 2: 2026-12-26T13:54:09.085Z to 2026-12-26T13:54:09.472Z, HTTP 200, SHA-256 833d67b5c12f65a1f42706cae3346df6801e257b864682e8ec12b961a3be0c74
+Page 3: 2026-12-26T13:54:09.480Z to 2026-12-26T13:54:09.852Z, HTTP 200, SHA-256 91a3704b4937e640553bdb31aba3da37c5156a3d840082ae76d8fb541166829a
+Page 4: 2026-12-26T13:54:09.855Z to 2026-12-26T13:54:10.197Z, HTTP 200, SHA-256 adf71da865a10a2c1ae0863a8a9dc9dd90fbd3925bcd2b8c42e120ebfc4bdd40
+Private snapshot SHA-256 (uncompressed): 99e3523a90579978a336947ba309cd718f7166daacd24f4f9ef9d47abfe1f33c
