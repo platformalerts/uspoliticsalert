@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 101509220_UNFOLLOW_tedcruz_astaroska_9538e7766ee0.txt
+Original SHA-256: 14e8fa005e5104e51ebe4162a15a453b6c661d2b53a655898f3b6820eb110d9a
+Change: UNFOLLOW @tedcruz (ID 23022687) -> @astaroska (ID 216561239)
+Original observation (UTC): 2026-12-26T10:15:09.220Z
+Verified at (UTC): 2026-12-26T10:45:20.347Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-26T10:15:10.243Z
+Profile response SHA-256: d2262df890c72d002a8a68d186533195cdb290518f3739df067b8be724d7e29b
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 5427
+GET https://api.twitter.com/2/users/23022687/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2026-12-26T10:45:17.845Z to 2026-12-26T10:45:18.264Z, HTTP 200, SHA-256 37390d9a693c56be6e36c75cd129e154a8a4582c322ba704c88c68c726b565d3
+Page 2: 2026-12-26T10:45:18.266Z to 2026-12-26T10:45:18.652Z, HTTP 200, SHA-256 5a189aed77a4763a90ef4e976bbb47372c87169ec4b4d9bcb0888ee09ebbae4d
+Page 3: 2026-12-26T10:45:18.656Z to 2026-12-26T10:45:19.031Z, HTTP 200, SHA-256 0f12b6eb8c0829a4fe084c17ad4c9d220d67dc0029af3eed4a924da82cb1ad20
+Page 4: 2026-12-26T10:45:19.035Z to 2026-12-26T10:45:19.549Z, HTTP 200, SHA-256 8542c183a504e8f5a6e1d9c1da2802a87e3e2cd64a9cd82a241930db8b30081e
+Page 5: 2026-12-26T10:45:19.551Z to 2026-12-26T10:45:20.032Z, HTTP 200, SHA-256 6d98bb2fab23e3e68598108a018c84577f6a453bee991771eca54de5f321133a
+Page 6: 2026-12-26T10:45:20.035Z to 2026-12-26T10:45:20.347Z, HTTP 200, SHA-256 a7e13b4fe967f87cebf57ac46d22ad69c0c1fa796b8a626e6ee76e1a9e275732
+Private snapshot SHA-256 (uncompressed): a35785f6d4d2223aef6412c6995d3b314daf669a89bb95fcda93189d764a5b17
