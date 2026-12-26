@@ -1,0 +1,29 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 004112559_FOLLOW_abdulelsayed_dianelyssa_97d070599ebb.txt
+Original SHA-256: ab5d6af9e13d99fbc4e60799e4d3016b8dbd5500e4549659411d3b37d49cc937
+Change: FOLLOW @abdulelsayed (ID 35516339) -> @dianelyssa (ID 224494638)
+Original observation (UTC): 2026-12-26T00:41:12.559Z
+Verified at (UTC): 2026-12-26T01:11:17.453Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-26T00:41:23.034Z
+Profile response SHA-256: 0420bfea79355a636df62fd26959d830eec93ae85c40022fb0a5997a759d0d78
+Latest visible post (UTC): 2026-12-25T21:37:47Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 5902
+GET https://api.twitter.com/2/users/35516339/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2026-12-26T01:11:14.998Z to 2026-12-26T01:11:15.408Z, HTTP 200, SHA-256 d78c214c2f5aad947280ca043e4a301b4222d47b3e429a863028acf3b09a5e71
+Page 2: 2026-12-26T01:11:15.411Z to 2026-12-26T01:11:15.856Z, HTTP 200, SHA-256 e40101b868a0688466cde9b81530257b0994aefc038203dc38233c6f8d8c00e7
+Page 3: 2026-12-26T01:11:15.862Z to 2026-12-26T01:11:16.284Z, HTTP 200, SHA-256 025f805ca4097097ee527ee2b191da33794b1384ef1c990ee3c1fdd9dbaaf50d
+Page 4: 2026-12-26T01:11:16.289Z to 2026-12-26T01:11:16.648Z, HTTP 200, SHA-256 53b97cb679706d2d6832708eccabb5563ce2bafcea1531cf1c40821ec0cf0ceb
+Page 5: 2026-12-26T01:11:16.652Z to 2026-12-26T01:11:17.094Z, HTTP 200, SHA-256 6a009155defcb30e7e734b2b8539276922b8c0df6e09460b481937905c1ea524
+Page 6: 2026-12-26T01:11:17.098Z to 2026-12-26T01:11:17.453Z, HTTP 200, SHA-256 7e8725c311b5903d7d69fdf2ee2ff8c25bb02df38c5e116d44a1c37a95eabd48
+Private snapshot SHA-256 (uncompressed): eb63d98f2e38d1ac2cca69dad275fb21e529738b4188cc4ef83796520457c445
