@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 070421949_FOLLOW_scgop_firemantommy_cdcbb899cf24.txt
+Original SHA-256: 93b350d902f2f4e0bfa6528a2061157fafaed235c36c88aa5502ad072f6fa176
+Change: FOLLOW @scgop (ID 17819471) -> @firemantommy (ID 108103306)
+Original observation (UTC): 2026-12-26T07:04:21.949Z
+Verified at (UTC): 2026-12-26T07:34:26.079Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-26T07:04:26.062Z
+Profile response SHA-256: c5242cc67e4a907f8fc03730286955a2a58abd86a5fffb1dc0a8828ef708ffce
+Latest visible post (UTC): 2026-12-24T00:44:11Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2338
+GET https://api.twitter.com/2/users/17819471/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-26T07:34:24.955Z to 2026-12-26T07:34:25.448Z, HTTP 200, SHA-256 265ade0033fa7625838c96bc77796b397cc1bf931c0a8f1fbffa6b9ff6f2a922
+Page 2: 2026-12-26T07:34:25.451Z to 2026-12-26T07:34:25.818Z, HTTP 200, SHA-256 92ea2040c2ee164e45108c192aa0322caf434d204a34418b74a913ce52c4918e
+Page 3: 2026-12-26T07:34:25.821Z to 2026-12-26T07:34:26.079Z, HTTP 200, SHA-256 f7713a0fac87cddf8b0187dc287c4a5df59f3d60f869732b73a2eb58b3bc393f
+Private snapshot SHA-256 (uncompressed): 6bf671d0bcf1defd4678264cf04d8696c91f8528df266fd930e435b84ec6929b
