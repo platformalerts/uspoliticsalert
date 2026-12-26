@@ -1,0 +1,31 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 211328371_UNFOLLOW_gopoversight_DailyPamphlet_27185a3d00ac.txt
+Original SHA-256: 6e5210ef26b9fd2e293246d65ebf2be28c882089c2130c8db21bcca9b868fedc
+Change: UNFOLLOW @gopoversight (ID 22508473) -> @DailyPamphlet (ID 181292375)
+Original observation (UTC): 2026-12-26T21:13:28.371Z
+Verified at (UTC): 2026-12-26T21:43:37.488Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-26T21:13:35.016Z
+Profile response SHA-256: a690b791709d43b3acfca7987d42d6578d1cb02b7860f3c8671f134678ce9c00
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 8567
+GET https://api.twitter.com/2/users/22508473/following?max_results=1000
+Pages: 9 (no further token)
+Page 1: 2026-12-26T21:43:33.931Z to 2026-12-26T21:43:34.323Z, HTTP 200, SHA-256 91902ff059ce315f9aa56b31ea2ce119cfca286d07bfbe5685800b2218851484
+Page 2: 2026-12-26T21:43:34.327Z to 2026-12-26T21:43:34.738Z, HTTP 200, SHA-256 5a299aa83d4888a5efb84fbe407a9505ec4e21767ddc678aac8576b03709aa88
+Page 3: 2026-12-26T21:43:34.741Z to 2026-12-26T21:43:35.091Z, HTTP 200, SHA-256 139f3866cf28fdc656e2342f5c90310aa5581ec67f8c6627fa39833894379d36
+Page 4: 2026-12-26T21:43:35.095Z to 2026-12-26T21:43:35.601Z, HTTP 200, SHA-256 c9bb2b1f7ba907043f160b886f0ce3dca767a4c0330f480d57fd5a9b6ddbb2b1
+Page 5: 2026-12-26T21:43:35.605Z to 2026-12-26T21:43:35.973Z, HTTP 200, SHA-256 d2acbdcf0dd1623da5d621e5c96bdd9873c388e578114a1217bee604abd64fee
+Page 6: 2026-12-26T21:43:35.975Z to 2026-12-26T21:43:36.400Z, HTTP 200, SHA-256 e00774c842f0a165d7ce4678d131770406761559b8d0bb827d0dac855a4ece5a
+Page 7: 2026-12-26T21:43:36.402Z to 2026-12-26T21:43:36.773Z, HTTP 200, SHA-256 7a6cb2b29943e2cfc0609b34d7b7ecd608ab13e56d6873b7d86622e5e47e1e4b
+Page 8: 2026-12-26T21:43:36.777Z to 2026-12-26T21:43:37.128Z, HTTP 200, SHA-256 f7f2990ee12f6c4100752563fc53ba4d8c6e9a87d9df696ede545e5c9a45e60b
+Page 9: 2026-12-26T21:43:37.131Z to 2026-12-26T21:43:37.488Z, HTTP 200, SHA-256 64acb8dd90f6741096810e1d5410eca5dbbca2d22a4aa966f69b8e00325d6787
+Private snapshot SHA-256 (uncompressed): 3cf06129a5c5778b494acf2efa31d0a0f9b82e859283e384a9af6fe9bfc53797
