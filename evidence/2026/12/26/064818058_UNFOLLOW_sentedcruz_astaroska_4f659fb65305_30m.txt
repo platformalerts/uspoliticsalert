@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 064818058_UNFOLLOW_sentedcruz_astaroska_4f659fb65305.txt
+Original SHA-256: 41fa1f3514b51b93574ae1efb22e798b5e682a5cb579646edbc014b7e8d11d74
+Change: UNFOLLOW @sentedcruz (ID 1074480192) -> @astaroska (ID 216561239)
+Original observation (UTC): 2026-12-26T06:48:18.058Z
+Verified at (UTC): 2026-12-26T07:18:28.935Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-26T06:48:22.559Z
+Profile response SHA-256: d2262df890c72d002a8a68d186533195cdb290518f3739df067b8be724d7e29b
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 5267
+GET https://api.twitter.com/2/users/1074480192/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2026-12-26T07:18:26.606Z to 2026-12-26T07:18:27.020Z, HTTP 200, SHA-256 3246411f159d8e1e7407adfb52c61b2869b7783c053c1b03f0755c4ad278d3d2
+Page 2: 2026-12-26T07:18:27.023Z to 2026-12-26T07:18:27.453Z, HTTP 200, SHA-256 b50edb5b0de6c57a2bd2844353a64537d6d36dc0083373d16586b0c392bf4963
+Page 3: 2026-12-26T07:18:27.456Z to 2026-12-26T07:18:27.790Z, HTTP 200, SHA-256 4b235b8986dcb921e25dbd606efb2b6da0a8cb50e177c540ae0f5ccd8885342d
+Page 4: 2026-12-26T07:18:27.794Z to 2026-12-26T07:18:28.254Z, HTTP 200, SHA-256 2a7529bf501c2edb6755473429012e16b39e75ca9206069dd73371838c797058
+Page 5: 2026-12-26T07:18:28.259Z to 2026-12-26T07:18:28.608Z, HTTP 200, SHA-256 3df07922b36c80a4d455c526346ce9e2cf39084167a6e09088b460d2192b1fbb
+Page 6: 2026-12-26T07:18:28.617Z to 2026-12-26T07:18:28.935Z, HTTP 200, SHA-256 6aa704b8883f50f9cd2c87b52872af0290717955a1a80007fe17bd1c7dd7f245
+Private snapshot SHA-256 (uncompressed): c56dc38cad18300e64e65402d4b597c3305a66469fc6d6fb7c8cb7b069aabbe1
