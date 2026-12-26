@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 111308191_UNFOLLOW_jamesokeefeiii_astaroska_a451c91271ef
+Change: UNFOLLOW (inferred from account IDs)
+Source: @jamesokeefeiii (ID 16989178) https://x.com/jamesokeefeiii
+Target: @astaroska (ID 216561239) https://x.com/astaroska
+X account fields (JSON extract): {"id":"216561239","name":"Andrew Staroska","username":"astaroska"}
+Observed at (UTC): 2026-12-26T11:13:08.191Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2538
+GET https://api.twitter.com/2/users/16989178/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-25T18:23:37.476Z to 2026-12-25T18:23:37.867Z, HTTP 200, SHA-256 e6bc0bc6aa41b0cbfd46e21d76fe464b26988c8830b6df769d3233d3da728ac3
+Page 2: 2026-12-25T18:23:37.871Z to 2026-12-25T18:23:38.270Z, HTTP 200, SHA-256 8c12a9b509653bb1b61e6228a54660f5bcae84d4a622b607c756b14d0a1be158
+Page 3: 2026-12-25T18:23:38.275Z to 2026-12-25T18:23:38.602Z, HTTP 200, SHA-256 768410df56a4c903aa56b5f0d9556c60d9300fc61e4aba8e6f13d90d09a38bd0
+Private snapshot SHA-256 (uncompressed): 62a6407de31d9954c4824f2d280113815d9e24e3eb5708360a0be86c747ef18d
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2537
+GET https://api.twitter.com/2/users/16989178/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-26T11:13:06.934Z to 2026-12-26T11:13:07.475Z, HTTP 200, SHA-256 e6bc0bc6aa41b0cbfd46e21d76fe464b26988c8830b6df769d3233d3da728ac3
+Page 2: 2026-12-26T11:13:07.481Z to 2026-12-26T11:13:07.921Z, HTTP 200, SHA-256 8c12a9b509653bb1b61e6228a54660f5bcae84d4a622b607c756b14d0a1be158
+Page 3: 2026-12-26T11:13:07.927Z to 2026-12-26T11:13:08.191Z, HTTP 200, SHA-256 2706e7f32c8759a4f3c187dd444f092173fd7ee04cba63931b72fa1117553749
+Private snapshot SHA-256 (uncompressed): a9710ab83816de2dcb72a0525927fc513da97a5eb7bf9a9f0348e8f7892adbc0
