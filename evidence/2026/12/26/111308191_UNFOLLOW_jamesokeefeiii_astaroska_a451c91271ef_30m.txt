@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 111308191_UNFOLLOW_jamesokeefeiii_astaroska_a451c91271ef.txt
+Original SHA-256: 3e8300dc2608cc3b6754725878be51edff7672ade6df33eed5544cd866738bc5
+Change: UNFOLLOW @jamesokeefeiii (ID 16989178) -> @astaroska (ID 216561239)
+Original observation (UTC): 2026-12-26T11:13:08.191Z
+Verified at (UTC): 2026-12-26T11:43:09.951Z
+Elapsed seconds: 1801
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-26T11:13:09.058Z
+Profile response SHA-256: d2262df890c72d002a8a68d186533195cdb290518f3739df067b8be724d7e29b
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2537
+GET https://api.twitter.com/2/users/16989178/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-26T11:43:08.857Z to 2026-12-26T11:43:09.205Z, HTTP 200, SHA-256 e6bc0bc6aa41b0cbfd46e21d76fe464b26988c8830b6df769d3233d3da728ac3
+Page 2: 2026-12-26T11:43:09.207Z to 2026-12-26T11:43:09.654Z, HTTP 200, SHA-256 8c12a9b509653bb1b61e6228a54660f5bcae84d4a622b607c756b14d0a1be158
+Page 3: 2026-12-26T11:43:09.661Z to 2026-12-26T11:43:09.951Z, HTTP 200, SHA-256 2706e7f32c8759a4f3c187dd444f092173fd7ee04cba63931b72fa1117553749
+Private snapshot SHA-256 (uncompressed): 142fe5b709abd7caefb3dfe3f577b2ec8f85f026f6bd0e43ee272c470c64ae90
