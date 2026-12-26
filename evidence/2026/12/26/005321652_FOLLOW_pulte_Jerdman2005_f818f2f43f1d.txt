@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 005321652_FOLLOW_pulte_Jerdman2005_f818f2f43f1d
+Change: FOLLOW (inferred from account IDs)
+Source: @pulte (ID 25029495) https://x.com/pulte
+Target: @Jerdman2005 (ID 305376070) https://x.com/Jerdman2005
+X account fields (JSON extract): {"id":"305376070","name":"James Erdman","username":"Jerdman2005"}
+Observed at (UTC): 2026-12-26T00:53:21.652Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1378
+GET https://api.twitter.com/2/users/25029495/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-24T18:29:25.617Z to 2026-12-24T18:29:25.983Z, HTTP 200, SHA-256 8be7ecaeac6d1f0bdce7dd1107c8f6c8990a3781caef0be3cb05728f9f06ad08
+Page 2: 2026-12-24T18:29:25.985Z to 2026-12-24T18:29:26.251Z, HTTP 200, SHA-256 9a24d7155a1a9db31a399de1e709a0d833111c9374fe52319f69a4565ae7d45b
+Private snapshot SHA-256 (uncompressed): 47907bc7c13481561dace87c636dc375c4f773e8f51daa6c7cd272d91188e5fc
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1379
+GET https://api.twitter.com/2/users/25029495/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-26T00:53:20.830Z to 2026-12-26T00:53:21.348Z, HTTP 200, SHA-256 fb3b2e8e225bc417ad1b6d5cc7ab12ac3e4a75422b4fa68436c74bedfa96f28b
+Page 2: 2026-12-26T00:53:21.351Z to 2026-12-26T00:53:21.652Z, HTTP 200, SHA-256 d65a78d2bef807c074ec195e0e6d2dd0d6504b6e2a51400775b4a00690e254df
+Private snapshot SHA-256 (uncompressed): 2e41269921841398f184dbcbf3565e758a9babb67090c4b2a9b43ff533087947
