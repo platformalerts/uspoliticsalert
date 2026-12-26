@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 033149852_FOLLOW_katiezacharia_SJohn_1974_cf4f1daf9926
+Change: FOLLOW (inferred from account IDs)
+Source: @katiezacharia (ID 1589725007189458947) https://x.com/katiezacharia
+Target: @SJohn_1974 (ID 2890579112) https://x.com/SJohn_1974
+X account fields (JSON extract): {"id":"2890579112","name":"Steve Johnson","username":"SJohn_1974"}
+Observed at (UTC): 2026-12-26T03:31:49.852Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2639
+GET https://api.twitter.com/2/users/1589725007189458947/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-25T20:55:14.172Z to 2026-12-25T20:55:14.597Z, HTTP 200, SHA-256 969f7ddb90e1dd622f1d0fea8456a5bdfb937ff17960f3ddb30dd0fbc8420b8a
+Page 2: 2026-12-25T20:55:14.598Z to 2026-12-25T20:55:14.975Z, HTTP 200, SHA-256 d429ccb1b204dc98ef35ab773ed8c2288af8ae5da7f330b3bcb50e104232f594
+Page 3: 2026-12-25T20:55:14.981Z to 2026-12-25T20:55:15.302Z, HTTP 200, SHA-256 126e12c6daf3efdd6fd3cc4d8b0e62762c57d8129895647ebda1c8be7667bee3
+Private snapshot SHA-256 (uncompressed): d404be84f2f417822033b10ab163df5138c938e8eec7c86ad165e1d5c212b783
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2640
+GET https://api.twitter.com/2/users/1589725007189458947/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-26T03:31:48.487Z to 2026-12-26T03:31:49.087Z, HTTP 200, SHA-256 969f7ddb90e1dd622f1d0fea8456a5bdfb937ff17960f3ddb30dd0fbc8420b8a
+Page 2: 2026-12-26T03:31:49.091Z to 2026-12-26T03:31:49.475Z, HTTP 200, SHA-256 d429ccb1b204dc98ef35ab773ed8c2288af8ae5da7f330b3bcb50e104232f594
+Page 3: 2026-12-26T03:31:49.483Z to 2026-12-26T03:31:49.852Z, HTTP 200, SHA-256 70f4f63dffae6bf3055337725f863bf04947bed3741c2748df2a21400a7524d4
+Private snapshot SHA-256 (uncompressed): 0991c1c3750a94dc7e62475ff400aefce527098335a77a5928bda552b91b1b35
