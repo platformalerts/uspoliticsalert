@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 175026498_UNFOLLOW_abdulelsayed_BeshearStan_faba8a4dd3d9.txt
+Original SHA-256: 6e143d2ffd13e7ed5478a8590f05f16c28d809b11464f20524722686eb55280a
+Change: UNFOLLOW @abdulelsayed (ID 35516339) -> @BeshearStan (ID 1172692858148741121)
+Original observation (UTC): 2026-12-26T17:50:26.498Z
+Verified at (UTC): 2026-12-26T18:20:32.628Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: suspended
+Checked at (UTC): 2026-12-26T17:50:27.046Z
+Profile response SHA-256: 9fa3093ec31c4464d8c861cb475a9c1685b474b4303a9ff39cab941cbede5b39
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 5900
+GET https://api.twitter.com/2/users/35516339/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2026-12-26T18:20:29.855Z to 2026-12-26T18:20:30.198Z, HTTP 200, SHA-256 e12510328df2776a9537447c6258678e427ed555743807fc4e295a5c3a9c853f
+Page 2: 2026-12-26T18:20:30.202Z to 2026-12-26T18:20:30.614Z, HTTP 200, SHA-256 e0dea8dc909d0cdbb9287dbc6fcc82aaf53fe3cf527b64b21115617508c94f27
+Page 3: 2026-12-26T18:20:30.616Z to 2026-12-26T18:20:31.076Z, HTTP 200, SHA-256 9c1300e4cc8d670bcd30fdbd8ea3d2c0d3c3b2297b3bf7e31d2f280311c9b81a
+Page 4: 2026-12-26T18:20:31.078Z to 2026-12-26T18:20:31.493Z, HTTP 200, SHA-256 f981f42c14e993ac4ec01e71cb2624caa3e87786f64c5ed99e3e8d28a3657f13
+Page 5: 2026-12-26T18:20:31.496Z to 2026-12-26T18:20:32.072Z, HTTP 200, SHA-256 c593eeea26afc80702ad1f3e04b8ef90399b550bd730511117fdd69b4d43a125
+Page 6: 2026-12-26T18:20:32.078Z to 2026-12-26T18:20:32.628Z, HTTP 200, SHA-256 6f02c12fc64e93bfa793e185a730b4f7b6826eb32e01d632b1766a6aac6022d3
+Private snapshot SHA-256 (uncompressed): 44042b1ab20dd2f1bbf011ccf9aae2e40a300ea8aac5380774018a471e8a0fbd
