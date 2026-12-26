@@ -1,0 +1,22 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 222111842_UNFOLLOW_senalexpadilla_BeshearStan_3e5f956ddeb4.txt
+Original SHA-256: 5e809a1055f18f95f71736538e15dc554c6aebdb90ab151b9e0a9e5bab258119
+Change: UNFOLLOW @senalexpadilla (ID 1351236267707654145) -> @BeshearStan (ID 1172692858148741121)
+Original observation (UTC): 2026-12-26T22:21:11.842Z
+Verified at (UTC): 2026-12-26T22:51:20.218Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: suspended
+Checked at (UTC): 2026-12-26T22:21:19.069Z
+Profile response SHA-256: 9fa3093ec31c4464d8c861cb475a9c1685b474b4303a9ff39cab941cbede5b39
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 390
+GET https://api.twitter.com/2/users/1351236267707654145/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-26T22:51:19.859Z to 2026-12-26T22:51:20.218Z, HTTP 200, SHA-256 9aac8a42fecb98114aff2798490c02930e74ab2fba050ceecf4fd718e8c7e9cb
+Private snapshot SHA-256 (uncompressed): 6dc5c6565053f368878a6ca3ba14efa239a62634b2b45a6cab962a27b4f85dc7
