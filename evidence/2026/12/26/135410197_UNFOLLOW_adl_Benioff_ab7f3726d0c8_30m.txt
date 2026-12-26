@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 135410197_UNFOLLOW_adl_Benioff_ab7f3726d0c8.txt
+Original SHA-256: 77f426c4b2228349747348414d10bfdefa5f3b8babade2cc95e4ff2d1ecf1d19
+Change: UNFOLLOW @adl (ID 19670226) -> @Benioff (ID 22330739)
+Original observation (UTC): 2026-12-26T13:54:10.197Z
+Verified at (UTC): 2026-12-26T14:24:13.507Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-26T13:54:20.585Z
+Profile response SHA-256: a5fa121c12b18e1f6ed22de0d709a5a39d0e658cf905ca05751119e6ffaa6620
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 3819
+GET https://api.twitter.com/2/users/19670226/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-26T14:24:11.860Z to 2026-12-26T14:24:12.241Z, HTTP 200, SHA-256 83001130e27836d3e0f19ea48cb962392eeed74605ace4cbaa752d39cb43bb99
+Page 2: 2026-12-26T14:24:12.243Z to 2026-12-26T14:24:12.755Z, HTTP 200, SHA-256 833d67b5c12f65a1f42706cae3346df6801e257b864682e8ec12b961a3be0c74
+Page 3: 2026-12-26T14:24:12.757Z to 2026-12-26T14:24:13.189Z, HTTP 200, SHA-256 91a3704b4937e640553bdb31aba3da37c5156a3d840082ae76d8fb541166829a
+Page 4: 2026-12-26T14:24:13.193Z to 2026-12-26T14:24:13.507Z, HTTP 200, SHA-256 adf71da865a10a2c1ae0863a8a9dc9dd90fbd3925bcd2b8c42e120ebfc4bdd40
+Private snapshot SHA-256 (uncompressed): 29bc1c6618fa8e6a986deedf0581cd28d4a41116604ecb1672c83034321fcd35
