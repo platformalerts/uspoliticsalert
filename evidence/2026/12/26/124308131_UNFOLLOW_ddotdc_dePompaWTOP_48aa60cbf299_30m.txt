@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 124308131_UNFOLLOW_ddotdc_dePompaWTOP_48aa60cbf299.txt
+Original SHA-256: 3797a0790bff14452436d9034d35f4b9e0e7ba2f73feab7ef08b2242a8db72ed
+Change: UNFOLLOW @ddotdc (ID 21789369) -> @dePompaWTOP (ID 2235942655)
+Original observation (UTC): 2026-12-26T12:43:08.131Z
+Verified at (UTC): 2026-12-26T13:13:17.680Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: suspended
+Checked at (UTC): 2026-12-26T12:43:15.209Z
+Profile response SHA-256: 12f34495867a7b1cdaacd45a3f83d8a540ad03631bc06636751574a7245e75f6
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1768
+GET https://api.twitter.com/2/users/21789369/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-26T13:13:16.846Z to 2026-12-26T13:13:17.303Z, HTTP 200, SHA-256 e6689a80668dc0fed6823eda84fa96a6e9571183bc4e87e61458d1ce0985fb38
+Page 2: 2026-12-26T13:13:17.306Z to 2026-12-26T13:13:17.680Z, HTTP 200, SHA-256 2bcfcae9612b9aed5c495786bc44bd93bdfb17345a4b62f92276eb684bbb5fc1
+Private snapshot SHA-256 (uncompressed): aa1dd0c11afac5b2800dad0a25fc03cbb92ef2b662285d79b231096634cfb431
