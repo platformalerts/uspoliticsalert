@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 181018635_FOLLOW_benniegthompson_dykaboutmyfeed_0fade1ca4cae.txt
+Original SHA-256: 5b45170de22d7a788f1324eae4d770dc49aaa1f2e4aec33051cae3c1484da90d
+Change: FOLLOW @benniegthompson (ID 82453460) -> @dykaboutmyfeed (ID 1749798819578212353)
+Original observation (UTC): 2026-12-26T18:10:18.635Z
+Verified at (UTC): 2026-12-26T18:40:26.139Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-26T18:10:19.083Z
+Profile response SHA-256: f912788febffa164c817b7f82267fcac18e644569e347c0acc4579f5767d4fe4
+Latest visible post (UTC): 2026-12-26T05:45:05Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 598
+GET https://api.twitter.com/2/users/82453460/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-26T18:40:25.839Z to 2026-12-26T18:40:26.139Z, HTTP 200, SHA-256 b8470f22b2921713b72036eee5c70293d243162bca1c2a433e20f3ee3e74417e
+Private snapshot SHA-256 (uncompressed): 3238b57277871b14bcc40f7a5c0344f9c51ba2d2241ad48285f9643945c817be
