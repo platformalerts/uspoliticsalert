@@ -1,0 +1,29 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 151722687_UNFOLLOW_lpnational_MIGO_Offiziell_980aefd295a7.txt
+Original SHA-256: 50d38a0f010385ed105990c7ad91cde25ce060414592c7518d84bb8f5d2b8f58
+Change: UNFOLLOW @lpnational (ID 31464977) -> @MIGO_Offiziell (ID 1474873039351427073)
+Original observation (UTC): 2026-12-26T15:17:22.687Z
+Verified at (UTC): 2026-12-26T15:47:33.879Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-26T15:17:29.025Z
+Profile response SHA-256: 481e01709ea75a848c1ec629285064a641301e9ef4f6a2edc5fa69d94a39db87
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 6673
+GET https://api.twitter.com/2/users/31464977/following?max_results=1000
+Pages: 7 (no further token)
+Page 1: 2026-12-26T15:47:30.870Z to 2026-12-26T15:47:31.221Z, HTTP 200, SHA-256 b178fefbf35fe2a2c9925f8ce3a506973c6235db3215252dc0d6b8878a60f948
+Page 2: 2026-12-26T15:47:31.224Z to 2026-12-26T15:47:31.652Z, HTTP 200, SHA-256 7271380660676a3c2681d7899b131cac9df52bb945ccdcc69faf5f8f98400a53
+Page 3: 2026-12-26T15:47:31.658Z to 2026-12-26T15:47:32.195Z, HTTP 200, SHA-256 61a8d626e9845e726062d7c22fbf47bd36735e25e22a6e993a94d3961f14ff58
+Page 4: 2026-12-26T15:47:32.199Z to 2026-12-26T15:47:32.561Z, HTTP 200, SHA-256 f196eeaf1ff434468c8e1e64ec10cd9ddbc416f3d4a17e7c129873e3823637ba
+Page 5: 2026-12-26T15:47:32.566Z to 2026-12-26T15:47:32.997Z, HTTP 200, SHA-256 5e29c467fda7e3b32fda8207c4597caf55d02db90b4e478a042b4d6542c9867d
+Page 6: 2026-12-26T15:47:33.001Z to 2026-12-26T15:47:33.511Z, HTTP 200, SHA-256 bb368f8397001fc88743a04a2aff4fe17ed0dbe5fc7db519fe818dd648addf64
+Page 7: 2026-12-26T15:47:33.520Z to 2026-12-26T15:47:33.879Z, HTTP 200, SHA-256 2f0d905117ac4c3a9bd6aebf056e75adbd2e3896bb4543de674b2a5db0d59620
+Private snapshot SHA-256 (uncompressed): 30940a5b947e109a8564148a11f5a3d4efeccb81d99f6f32cbfebe6ed335259d
