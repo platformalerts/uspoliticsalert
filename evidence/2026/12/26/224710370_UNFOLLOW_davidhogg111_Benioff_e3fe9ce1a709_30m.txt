@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 224710370_UNFOLLOW_davidhogg111_Benioff_e3fe9ce1a709.txt
+Original SHA-256: 8472cb4bb3b106173c7269f59886c514578a201e93d6ea1c106aebbed335ccfc
+Change: UNFOLLOW @davidhogg111 (ID 1915033663) -> @Benioff (ID 22330739)
+Original observation (UTC): 2026-12-26T22:47:10.370Z
+Verified at (UTC): 2026-12-26T23:17:22.307Z
+Elapsed seconds: 1812
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-26T22:47:11.797Z
+Profile response SHA-256: a5fa121c12b18e1f6ed22de0d709a5a39d0e658cf905ca05751119e6ffaa6620
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2814
+GET https://api.twitter.com/2/users/1915033663/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-26T23:17:21.073Z to 2026-12-26T23:17:21.478Z, HTTP 200, SHA-256 f587667eba44a425b8bbf422852f783fe2f8349687107906530040c17c3f53aa
+Page 2: 2026-12-26T23:17:21.480Z to 2026-12-26T23:17:21.811Z, HTTP 200, SHA-256 b477c342fdb81ff65e53dc6a88a6cab11503cde8592879296ce9a40a7ef9f423
+Page 3: 2026-12-26T23:17:21.817Z to 2026-12-26T23:17:22.307Z, HTTP 200, SHA-256 db244243c77eb7f8dcdf0d8156175d2dcab389f58492deac67b94221f28dbf27
+Private snapshot SHA-256 (uncompressed): c8fd25922330e2eea4696fa916dce858cde367097f623b1fd4380742daf00e4a
