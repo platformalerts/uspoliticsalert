@@ -1,0 +1,29 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 052819426_UNFOLLOW_jamestalarico_HOUmadeAstro_2a2450f867bf.txt
+Original SHA-256: 128df13632a5bea1f1df436105d21c41101d7d254d2c8adc1caace284728f242
+Change: UNFOLLOW @jamestalarico (ID 77098233) -> @HOUmadeAstro (ID 1240784373521227789)
+Original observation (UTC): 2026-12-26T05:28:19.426Z
+Verified at (UTC): 2026-12-26T05:58:32.296Z
+Elapsed seconds: 1813
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-26T05:28:20.280Z
+Profile response SHA-256: bad49f0eb4e002c63f6f8dba5aed8abebf3e61370297b9ad383ec0eea7956f43
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 6156
+GET https://api.twitter.com/2/users/77098233/following?max_results=1000
+Pages: 7 (no further token)
+Page 1: 2026-12-26T05:58:29.843Z to 2026-12-26T05:58:30.206Z, HTTP 200, SHA-256 c806a03ae4f4e894a226d7e05e5a997d8193694debef31848b8da126b219ba00
+Page 2: 2026-12-26T05:58:30.208Z to 2026-12-26T05:58:30.556Z, HTTP 200, SHA-256 e8607ecdd2c703a09e9bc2d8eced219e8f2cc91939f518396317c2ccad7cd0d7
+Page 3: 2026-12-26T05:58:30.559Z to 2026-12-26T05:58:30.912Z, HTTP 200, SHA-256 3070b1abbc36fb5eab34b6187b804395e393908b614d5fd45a56f2e3b4ee6d6c
+Page 4: 2026-12-26T05:58:30.914Z to 2026-12-26T05:58:31.265Z, HTTP 200, SHA-256 343888cd25239308703ae514c2864c1527b996183a9cc6017993f324406e8b0c
+Page 5: 2026-12-26T05:58:31.268Z to 2026-12-26T05:58:31.686Z, HTTP 200, SHA-256 d771f795e153dd4438a0fc90961fd54cd3ed36518649f66ad16351345dab6b53
+Page 6: 2026-12-26T05:58:31.690Z to 2026-12-26T05:58:32.039Z, HTTP 200, SHA-256 23a6f0910e1335f692c68ea4ee5401eb4f04cd5e8c2a10da66699feb3162ee86
+Page 7: 2026-12-26T05:58:32.042Z to 2026-12-26T05:58:32.296Z, HTTP 200, SHA-256 596487dd4fbaed04ad5165327b6ab02df752a033d829e8458b651f6b1dff5afb
+Private snapshot SHA-256 (uncompressed): 293b3485b6d8a2d03ee9d0e23ef83243e148cc77f8bb23474f82418a4bd4c2f4
