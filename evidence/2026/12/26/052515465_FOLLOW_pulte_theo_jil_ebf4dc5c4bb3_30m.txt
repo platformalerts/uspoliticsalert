@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 052515465_FOLLOW_pulte_theo_jil_ebf4dc5c4bb3.txt
+Original SHA-256: 5a8bdc028a946d3773ca26d7dc4695ca1d7b266dc6c557a88f00527a5347e124
+Change: FOLLOW @pulte (ID 25029495) -> @theo_jil (ID 1480516472266964996)
+Original observation (UTC): 2026-12-26T05:25:15.465Z
+Verified at (UTC): 2026-12-26T05:55:26.629Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-26T05:25:16.354Z
+Profile response SHA-256: 4d0b986c11660c095064936367491d3d430a2a04183237d5d50e01689987cfbc
+Latest visible post (UTC): 2026-12-26T04:00:07Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1380
+GET https://api.twitter.com/2/users/25029495/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-26T05:55:25.873Z to 2026-12-26T05:55:26.355Z, HTTP 200, SHA-256 0747338d2d390159a3f9201cef3f013c65409026833be1bcfd413c162f652ef5
+Page 2: 2026-12-26T05:55:26.358Z to 2026-12-26T05:55:26.629Z, HTTP 200, SHA-256 4218448d43e542010589861c2746a44f4441936a55c05693ac4119825b5dd7a9
+Private snapshot SHA-256 (uncompressed): fdaad0d229c508965def0c458136ebdaf5dcb75ef098749365e08a0695bc6aec
