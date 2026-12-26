@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 084706171_FOLLOW_jamesblairusa_ItsCuthulhu_4fb17a6db0d3
+Change: FOLLOW (inferred from account IDs)
+Source: @jamesblairusa (ID 1061762696) https://x.com/jamesblairusa
+Target: @ItsCuthulhu (ID 2036968884587180032) https://x.com/ItsCuthulhu
+X account fields (JSON extract): {"id":"2036968884587180032","name":"Cuth","username":"ItsCuthulhu"}
+Observed at (UTC): 2026-12-26T08:47:06.171Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2084
+GET https://api.twitter.com/2/users/1061762696/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-25T15:10:47.498Z to 2026-12-25T15:10:47.942Z, HTTP 200, SHA-256 19cd415aee0f995d170f649457d142911910d2b5e694c5b2b10104c606be02b2
+Page 2: 2026-12-25T15:10:47.946Z to 2026-12-25T15:10:48.365Z, HTTP 200, SHA-256 a504059d4d3e53b6fd82535a06f2356853f7b5769621803c90d7ff8e3bf570c9
+Page 3: 2026-12-25T15:10:48.368Z to 2026-12-25T15:10:48.608Z, HTTP 200, SHA-256 758fba9db25e308960b751b6f09e26f5d0ac9daa3e2e1687c9ee9304a1d30553
+Private snapshot SHA-256 (uncompressed): 37e9accabb4a4df9b3338542998358497e81f4d5bed9cafc146241f72e0715b8
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2086
+GET https://api.twitter.com/2/users/1061762696/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-26T08:47:05.110Z to 2026-12-26T08:47:05.513Z, HTTP 200, SHA-256 d43df24e15874d8d29501865878614288b53cec4ca17f8f678005dc152f91721
+Page 2: 2026-12-26T08:47:05.516Z to 2026-12-26T08:47:05.920Z, HTTP 200, SHA-256 5a6524db68994fdc890a05aba49a00a159b383d03ac70b7a8a79229c31c2e4fb
+Page 3: 2026-12-26T08:47:05.923Z to 2026-12-26T08:47:06.171Z, HTTP 200, SHA-256 f047b5d44034879ab7d40a0138253f2ec751220390249614aeb25699cd0be747
+Private snapshot SHA-256 (uncompressed): 171fb10dfaf570f2eafa9d4a7b2f02949cb874edf0685ec1135940fdd28ad3e5
