@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 224710370_UNFOLLOW_davidhogg111_Benioff_e3fe9ce1a709
+Change: UNFOLLOW (inferred from account IDs)
+Source: @davidhogg111 (ID 1915033663) https://x.com/davidhogg111
+Target: @Benioff (ID 22330739) https://x.com/Benioff
+X account fields (JSON extract): {"id":"22330739","name":"Marc Benioff","username":"Benioff"}
+Observed at (UTC): 2026-12-26T22:47:10.370Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2815
+GET https://api.twitter.com/2/users/1915033663/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-26T00:31:10.729Z to 2026-12-26T00:31:11.107Z, HTTP 200, SHA-256 5dae364354a93c372a5df91dfe2f1a0a0e73a283e89bd1c4e065f8a944f9ed3d
+Page 2: 2026-12-26T00:31:11.111Z to 2026-12-26T00:31:11.513Z, HTTP 200, SHA-256 b477c342fdb81ff65e53dc6a88a6cab11503cde8592879296ce9a40a7ef9f423
+Page 3: 2026-12-26T00:31:11.522Z to 2026-12-26T00:31:11.882Z, HTTP 200, SHA-256 5cc5990dedc303f70701dbabf1ca76b871aaebfecd75f7589e63a87b67e735bc
+Private snapshot SHA-256 (uncompressed): a6ce4e63597944f71a8eefca7c49fb18c31b084f376b04f9284f260517750fcd
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2814
+GET https://api.twitter.com/2/users/1915033663/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-26T22:47:09.149Z to 2026-12-26T22:47:09.566Z, HTTP 200, SHA-256 f587667eba44a425b8bbf422852f783fe2f8349687107906530040c17c3f53aa
+Page 2: 2026-12-26T22:47:09.570Z to 2026-12-26T22:47:10.011Z, HTTP 200, SHA-256 b477c342fdb81ff65e53dc6a88a6cab11503cde8592879296ce9a40a7ef9f423
+Page 3: 2026-12-26T22:47:10.017Z to 2026-12-26T22:47:10.370Z, HTTP 200, SHA-256 db244243c77eb7f8dcdf0d8156175d2dcab389f58492deac67b94221f28dbf27
+Private snapshot SHA-256 (uncompressed): 5f012ed41723008eedf33213d9656c1d9700eda50e6bfa4c23e1014b20166d85
