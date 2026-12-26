@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 085216024_FOLLOW_laurenboebert_Jazzzzaj55_0362b04cddfc.txt
+Original SHA-256: c7722ef567a1184a5be740ee11c7dc76b73b958187ae8e4af662462d603c1da0
+Change: FOLLOW @laurenboebert (ID 1201670995435646976) -> @Jazzzzaj55 (ID 1885326525295452164)
+Original observation (UTC): 2026-12-26T08:52:16.024Z
+Verified at (UTC): 2026-12-26T09:22:22.624Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-26T08:52:22.943Z
+Profile response SHA-256: 485e4fa943d76cadff63379c8f3bf3002b750fda08579737b7672bd7c4703b64
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2043
+GET https://api.twitter.com/2/users/1201670995435646976/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-26T09:22:21.570Z to 2026-12-26T09:22:21.962Z, HTTP 200, SHA-256 3de0a53a1a2e064fdaa62ddaea2d4f7dbfd3dc077dc7da2e4e698b417297ce33
+Page 2: 2026-12-26T09:22:21.965Z to 2026-12-26T09:22:22.392Z, HTTP 200, SHA-256 96772e411e37347a5b7812100a7ee93043c34aa5e5442e2144690de402655f9b
+Page 3: 2026-12-26T09:22:22.399Z to 2026-12-26T09:22:22.624Z, HTTP 200, SHA-256 394d5b700c65d25fdbe4426063994cc734ae66e12ccd727c4269b948761e016d
+Private snapshot SHA-256 (uncompressed): ab4c817150ea134e6188254a0a73e55f14f41b7f9f5f04ae2680d36d28323111
