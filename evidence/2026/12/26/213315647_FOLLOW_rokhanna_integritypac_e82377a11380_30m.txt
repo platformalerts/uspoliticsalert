@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 213315647_FOLLOW_rokhanna_integritypac_e82377a11380.txt
+Original SHA-256: e8cb1213bde63219f2e7a9decf4775e745fcfd87c7da5c41ea54d9de5d32fa85
+Change: FOLLOW @rokhanna (ID 771152516) -> @integritypac (ID 2001042271362539520)
+Original observation (UTC): 2026-12-26T21:33:15.647Z
+Verified at (UTC): 2026-12-26T22:03:20.535Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-26T21:33:21.594Z
+Profile response SHA-256: ee0fada28526077fb3c2e0be63890d4987743b1016b6dc809105a716e6958229
+Latest visible post (UTC): 2026-12-24T16:49:04Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 3216
+GET https://api.twitter.com/2/users/771152516/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-26T22:03:18.978Z to 2026-12-26T22:03:19.472Z, HTTP 200, SHA-256 258152fb84b195e65db09acf003284f77ef0ce0dc91612ce0ec4f14521c418e5
+Page 2: 2026-12-26T22:03:19.475Z to 2026-12-26T22:03:19.929Z, HTTP 200, SHA-256 4c67cdabc9446727703aaa2b299477455877dbb97b62b32eafa295fa192f7243
+Page 3: 2026-12-26T22:03:19.932Z to 2026-12-26T22:03:20.263Z, HTTP 200, SHA-256 c9d28e4599e0f571d37d0e1b2f0b40feea0e1b37645ab550b4923c58a7eb44e8
+Page 4: 2026-12-26T22:03:20.268Z to 2026-12-26T22:03:20.535Z, HTTP 200, SHA-256 3eb7b06acb2fc6433cc95b6c3bbe48bf3982604f26ed80b30cdaf3437badbaa0
+Private snapshot SHA-256 (uncompressed): 69c488f51fe3fd3c169c9ecf9a3f13676de3a1ce1cc26b5e666d329ed0e2b997
