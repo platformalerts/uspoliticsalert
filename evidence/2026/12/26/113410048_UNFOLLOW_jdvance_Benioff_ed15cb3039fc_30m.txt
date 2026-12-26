@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 113410048_UNFOLLOW_jdvance_Benioff_ed15cb3039fc.txt
+Original SHA-256: 621a3254c501ed4a2844835076041d76d76e7b159fd9e43dc03e71ee7218662c
+Change: UNFOLLOW @jdvance (ID 1542228578) -> @Benioff (ID 22330739)
+Original observation (UTC): 2026-12-26T11:34:10.048Z
+Verified at (UTC): 2026-12-26T12:04:17.583Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-26T11:34:15.026Z
+Profile response SHA-256: a5fa121c12b18e1f6ed22de0d709a5a39d0e658cf905ca05751119e6ffaa6620
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1139
+GET https://api.twitter.com/2/users/1542228578/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-26T12:04:16.946Z to 2026-12-26T12:04:17.313Z, HTTP 200, SHA-256 4112487d42f116d363ffe0b1e6f0c843f01436c1df149e83fae8e4ecbc19f1ac
+Page 2: 2026-12-26T12:04:17.316Z to 2026-12-26T12:04:17.583Z, HTTP 200, SHA-256 4f239702f4ffef9c5e4cda6120fd11f7bf87f96fa9c3a466470b57f780a479b4
+Private snapshot SHA-256 (uncompressed): af0e3d3872f4e6c6270ce2ef63b1fab9720760a4562899d346314553c1331e6d
