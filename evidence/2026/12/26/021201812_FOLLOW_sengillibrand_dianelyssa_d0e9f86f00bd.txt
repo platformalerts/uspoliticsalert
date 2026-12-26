@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 021201812_FOLLOW_sengillibrand_dianelyssa_d0e9f86f00bd
+Change: FOLLOW (inferred from account IDs)
+Source: @sengillibrand (ID 72198806) https://x.com/sengillibrand
+Target: @dianelyssa (ID 224494638) https://x.com/dianelyssa
+X account fields (JSON extract): {"id":"224494638","name":"maybe: diane","username":"dianelyssa"}
+Observed at (UTC): 2026-12-26T02:12:01.812Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1002
+GET https://api.twitter.com/2/users/72198806/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-25T16:04:11.778Z to 2026-12-25T16:04:12.207Z, HTTP 200, SHA-256 c3e9d2bb7d14a5f10a3f9e026214c63764cbfe5e13457000b8883c136f9f8c67
+Page 2: 2026-12-25T16:04:12.209Z to 2026-12-25T16:04:12.414Z, HTTP 200, SHA-256 e0ae357ae0918c93770630803a5b961980cd83a98b7b04908cedccc79e8a35a4
+Private snapshot SHA-256 (uncompressed): 56bd8cc823227751fd73bdb1cd8e62bcef00581124466467350588654702f826
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1003
+GET https://api.twitter.com/2/users/72198806/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-26T02:12:01.036Z to 2026-12-26T02:12:01.607Z, HTTP 200, SHA-256 b5e2a33331e81c3b5bdd5a448c385f435a04c23e6231523cc4c19d5855f86d3d
+Page 2: 2026-12-26T02:12:01.611Z to 2026-12-26T02:12:01.812Z, HTTP 200, SHA-256 a2e7bda73c573da23bcb53f56cc9ca7f9070f368bc512c37f2e0d3339f1642fc
+Private snapshot SHA-256 (uncompressed): c62a2b3d72719c63d2936bd888feb322995e330fdc14428e5b70ada17f4ab99f
