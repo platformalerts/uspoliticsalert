@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 085216024_FOLLOW_laurenboebert_skycutsforth_efb7276d45e1
+Change: FOLLOW (inferred from account IDs)
+Source: @laurenboebert (ID 1201670995435646976) https://x.com/laurenboebert
+Target: @skycutsforth (ID 954872727361372160) https://x.com/skycutsforth
+X account fields (JSON extract): {"id":"954872727361372160","name":"Sky","username":"skycutsforth"}
+Observed at (UTC): 2026-12-26T08:52:16.024Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2041
+GET https://api.twitter.com/2/users/1201670995435646976/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-25T21:17:34.296Z to 2026-12-25T21:17:34.660Z, HTTP 200, SHA-256 f6d35ec6e0328a6330fdb1859709cb9c7589bbe0cc0793432161b97be9362220
+Page 2: 2026-12-25T21:17:34.662Z to 2026-12-25T21:17:35.006Z, HTTP 200, SHA-256 a5f251a0bbb61b5853872427097bc07aa8fbe2ad370117a9a774433da7d367ae
+Page 3: 2026-12-25T21:17:35.009Z to 2026-12-25T21:17:35.237Z, HTTP 200, SHA-256 5c146ba8388b5fdd7ec8b67207d56cff75a0916e03221ea2a1809ac44cc6ed6c
+Private snapshot SHA-256 (uncompressed): c96785a03ed8648efc89a3c598942ffa2a081c3666ca735dde55d1bc2d48aba7
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2043
+GET https://api.twitter.com/2/users/1201670995435646976/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-26T08:52:15.040Z to 2026-12-26T08:52:15.423Z, HTTP 200, SHA-256 3de0a53a1a2e064fdaa62ddaea2d4f7dbfd3dc077dc7da2e4e698b417297ce33
+Page 2: 2026-12-26T08:52:15.426Z to 2026-12-26T08:52:15.793Z, HTTP 200, SHA-256 96772e411e37347a5b7812100a7ee93043c34aa5e5442e2144690de402655f9b
+Page 3: 2026-12-26T08:52:15.799Z to 2026-12-26T08:52:16.024Z, HTTP 200, SHA-256 394d5b700c65d25fdbe4426063994cc734ae66e12ccd727c4269b948761e016d
+Private snapshot SHA-256 (uncompressed): 4cb5f1ab4bea0d4bb6ff99cfb2fa0ae3f5b081a2e962efe847dfa939e0612eb3
