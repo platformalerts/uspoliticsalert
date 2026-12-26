@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 071811443_FOLLOW_senwhitehouse_steveahlquist_461b39e42786.txt
+Original SHA-256: 9c6ab60c16c72d67b012fc8b9b03b548c2265d35acdf4219a2b12bd5c33243d3
+Change: FOLLOW @senwhitehouse (ID 242555999) -> @steveahlquist (ID 18883155)
+Original observation (UTC): 2026-12-26T07:18:11.443Z
+Verified at (UTC): 2026-12-26T07:48:12.852Z
+Elapsed seconds: 1801
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-26T07:18:15.217Z
+Profile response SHA-256: 1d958be9bcda9fb2c99721bee75c039c03bd3be0a004c72f5d9a6c83eb2702aa
+Latest visible post (UTC): 2026-12-19T10:05:37Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1981
+GET https://api.twitter.com/2/users/242555999/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-26T07:48:11.850Z to 2026-12-26T07:48:12.225Z, HTTP 200, SHA-256 910ca42b456563ec743c2684e50ef851adaaa2de354f7241f68e1034e94c7dbe
+Page 2: 2026-12-26T07:48:12.226Z to 2026-12-26T07:48:12.852Z, HTTP 200, SHA-256 a9d7528f59e42dbd2c7015df64599c4ebe1c5221196b34e1f8ced2a53fc0b417
+Private snapshot SHA-256 (uncompressed): 10e718ab978cf7ac563e175c69dedd5533492422f7ef8c0f6c1261f14916acf6
