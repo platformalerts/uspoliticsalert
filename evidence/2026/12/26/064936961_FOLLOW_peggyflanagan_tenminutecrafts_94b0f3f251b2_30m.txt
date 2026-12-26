@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 064936961_FOLLOW_peggyflanagan_tenminutecrafts_94b0f3f251b2.txt
+Original SHA-256: a9fff69db4d273954baee2f299450d0df049df43cbd3f92df3d7325042ffe049
+Change: FOLLOW @peggyflanagan (ID 15059667) -> @tenminutecrafts (ID 1850004168036990976)
+Original observation (UTC): 2026-12-26T06:49:36.961Z
+Verified at (UTC): 2026-12-26T07:19:46.429Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-26T06:49:40.026Z
+Profile response SHA-256: 9e3bfb7765b3289e40103d594c970f9e16e98cf65e2e773b2d1573b596fffebb
+Latest visible post (UTC): 2026-12-26T02:25:45Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 3991
+GET https://api.twitter.com/2/users/15059667/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-26T07:19:44.842Z to 2026-12-26T07:19:45.298Z, HTTP 200, SHA-256 321f228f0d7c0e557caf68706c02690fb4877ec66c39efe5f7306b4a8633d46f
+Page 2: 2026-12-26T07:19:45.302Z to 2026-12-26T07:19:45.680Z, HTTP 200, SHA-256 9a3a4b86e496e32cf483b99120a70a8b2539517085dacdf9fb7257b1f2572752
+Page 3: 2026-12-26T07:19:45.683Z to 2026-12-26T07:19:46.069Z, HTTP 200, SHA-256 bc03ecd45d044cee111ef7b5f3f76b9ce5cc94d4ce5f7485201ff10bd1aef56d
+Page 4: 2026-12-26T07:19:46.071Z to 2026-12-26T07:19:46.429Z, HTTP 200, SHA-256 24304ed3a7d3396328dcf127652ba143af793461fb0bd70d15ffe2e6c71f53a4
+Private snapshot SHA-256 (uncompressed): a1aea29467a5e84cf07920ea09e3dc32b0a96d2ca45ec6e653bed4adbc8ca5ba
