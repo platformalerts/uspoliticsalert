@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 061610898_UNFOLLOW_petebuttigieg_Benioff_78fd3259e816.txt
+Original SHA-256: 787f6be101a66eb0771f232a1af2477119c4019e30897869e890eaa9956b752b
+Change: UNFOLLOW @petebuttigieg (ID 226222147) -> @Benioff (ID 22330739)
+Original observation (UTC): 2026-12-26T06:16:10.898Z
+Verified at (UTC): 2026-12-26T06:46:21.900Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-26T06:16:19.990Z
+Profile response SHA-256: a5fa121c12b18e1f6ed22de0d709a5a39d0e658cf905ca05751119e6ffaa6620
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2654
+GET https://api.twitter.com/2/users/226222147/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-26T06:46:20.841Z to 2026-12-26T06:46:21.205Z, HTTP 200, SHA-256 b2bba709fe67f88dadd05e87fa248bd71bd2a8ffc278af67bca92870f7f3ee98
+Page 2: 2026-12-26T06:46:21.213Z to 2026-12-26T06:46:21.566Z, HTTP 200, SHA-256 eb81f4e236405c44086603720a7a081ed7dafb2acfd2975ec528f6e77e75fa77
+Page 3: 2026-12-26T06:46:21.570Z to 2026-12-26T06:46:21.900Z, HTTP 200, SHA-256 0d8e0fc33c8d762c1021f77c8b5db58b7da5509b61a87bd72412317db9f96fde
+Private snapshot SHA-256 (uncompressed): d595b1fb283576efaac5a76b7e449ffc795e8dfac4fb1c2aebd38524b3648f7f
