@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 151115267_FOLLOW_endwokeness_RoofKorean7_c058445075ea
+Change: FOLLOW (inferred from account IDs)
+Source: @endwokeness (ID 1552795969959636992) https://x.com/endwokeness
+Target: @RoofKorean7 (ID 1324868681331957760) https://x.com/RoofKorean7
+X account fields (JSON extract): {"id":"1324868681331957760","name":"Tony Moon","username":"RoofKorean7"}
+Observed at (UTC): 2026-12-26T15:11:15.267Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1446
+GET https://api.twitter.com/2/users/1552795969959636992/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-25T00:46:05.408Z to 2026-12-25T00:46:05.898Z, HTTP 200, SHA-256 c3c842ea6218b4ebdf0fb9ba13c741548354be903951d9924c3aa514fac8964e
+Page 2: 2026-12-25T00:46:05.903Z to 2026-12-25T00:46:06.216Z, HTTP 200, SHA-256 8c48e4f13c37291342d28d9c9dbbffdf5b8d08ff096810e7a9c4cab95c7f92ec
+Private snapshot SHA-256 (uncompressed): bf4859f21106b1b56a947eeb8723b0cf400f2dc0d58680ca55e573d324d37151
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1447
+GET https://api.twitter.com/2/users/1552795969959636992/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-26T15:11:14.537Z to 2026-12-26T15:11:14.944Z, HTTP 200, SHA-256 4d090f6d3c8d14b31c49af7f996f456af7b3bb99a524d4b6401b1e10f80e7703
+Page 2: 2026-12-26T15:11:14.950Z to 2026-12-26T15:11:15.267Z, HTTP 200, SHA-256 7c8c490c8e3cb5c0525540ce54745fcdf41e4da7c31b057ab15831ec4bdb1904
+Private snapshot SHA-256 (uncompressed): 965b74aa2d42c56893d434d313452eebdb654325a2f5e0076ad6cc281f27518e
