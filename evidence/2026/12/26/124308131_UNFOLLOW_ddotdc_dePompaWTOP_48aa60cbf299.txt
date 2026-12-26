@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 124308131_UNFOLLOW_ddotdc_dePompaWTOP_48aa60cbf299
+Change: UNFOLLOW (inferred from account IDs)
+Source: @ddotdc (ID 21789369) https://x.com/ddotdc
+Target: @dePompaWTOP (ID 2235942655) https://x.com/dePompaWTOP
+X account fields (JSON extract): {"id":"2235942655","name":"E.R.M","username":"dePompaWTOP"}
+Observed at (UTC): 2026-12-26T12:43:08.131Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1769
+GET https://api.twitter.com/2/users/21789369/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-26T06:08:28.736Z to 2026-12-26T06:08:29.117Z, HTTP 200, SHA-256 65edc05356661b413a44b6dd31a4bb1f6b35bcef1c75a40b168d76eef6eb1733
+Page 2: 2026-12-26T06:08:29.121Z to 2026-12-26T06:08:29.458Z, HTTP 200, SHA-256 0e4d85a13a003ed7ecf9efe20962e456c1b5bb951b5cb9dff64025a1e02dd8f3
+Private snapshot SHA-256 (uncompressed): ade308917853ee1ca6da083785093179afdd95e6bee060a5be983ec222cae4cc
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1768
+GET https://api.twitter.com/2/users/21789369/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-26T12:43:07.385Z to 2026-12-26T12:43:07.803Z, HTTP 200, SHA-256 e6689a80668dc0fed6823eda84fa96a6e9571183bc4e87e61458d1ce0985fb38
+Page 2: 2026-12-26T12:43:07.805Z to 2026-12-26T12:43:08.131Z, HTTP 200, SHA-256 2bcfcae9612b9aed5c495786bc44bd93bdfb17345a4b62f92276eb684bbb5fc1
+Private snapshot SHA-256 (uncompressed): 5b317564011df07d17e4a6b0c95a7dd21753b05ad5afee040ce25ffddac47e7a
