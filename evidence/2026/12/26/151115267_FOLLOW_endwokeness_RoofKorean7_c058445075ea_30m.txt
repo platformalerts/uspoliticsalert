@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 151115267_FOLLOW_endwokeness_RoofKorean7_c058445075ea.txt
+Original SHA-256: 212444c18645c8ed2787f559fb6c7c6867083e9bee276f1a239f7ef7af1abad4
+Change: FOLLOW @endwokeness (ID 1552795969959636992) -> @RoofKorean7 (ID 1324868681331957760)
+Original observation (UTC): 2026-12-26T15:11:15.267Z
+Verified at (UTC): 2026-12-26T15:41:21.512Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-26T15:11:18.077Z
+Profile response SHA-256: 012ddedb4a9f15373c504328738eb8e1a8c096e48538840cc953af02622ec7a2
+Latest visible post (UTC): 2026-12-25T21:15:43Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1447
+GET https://api.twitter.com/2/users/1552795969959636992/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-26T15:41:20.858Z to 2026-12-26T15:41:21.229Z, HTTP 200, SHA-256 4d090f6d3c8d14b31c49af7f996f456af7b3bb99a524d4b6401b1e10f80e7703
+Page 2: 2026-12-26T15:41:21.231Z to 2026-12-26T15:41:21.512Z, HTTP 200, SHA-256 7c8c490c8e3cb5c0525540ce54745fcdf41e4da7c31b057ab15831ec4bdb1904
+Private snapshot SHA-256 (uncompressed): 0b15ef19fee0d9fed24d602b7bb9d5565e965bc1b636a7af46471e03481ba5db
