@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 164821808_FOLLOW_haleyformi_joangebhardt_b6098a6b4d31.txt
+Original SHA-256: 5f2f709877f62a7bd81d62d8af4a6e90b3b280512381a39ba78a73dca55f22bc
+Change: FOLLOW @haleyformi (ID 391445643) -> @joangebhardt (ID 31034042)
+Original observation (UTC): 2026-12-26T16:48:21.808Z
+Verified at (UTC): 2026-12-26T17:18:32.925Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: reactivated?
+Checked at (UTC): 2026-12-26T16:48:27.524Z
+Profile response SHA-256: 965d7dde04d1952018e8297eef7eca75b25ee1ec1224113e4131286baa7c0b81
+Latest visible post (UTC): 2022-11-20T12:26:44Z
+Post date derived from the most recent post ID returned by X.
+Possible reactivation only. No visible post in over 180 days does not establish reactivation.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2670
+GET https://api.twitter.com/2/users/391445643/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-26T17:18:31.842Z to 2026-12-26T17:18:32.195Z, HTTP 200, SHA-256 12237977b18db3f5abad5e53ebc2a51a7c9dbd8bfd6d55c12e391e0dcfb5290d
+Page 2: 2026-12-26T17:18:32.197Z to 2026-12-26T17:18:32.615Z, HTTP 200, SHA-256 d5e76aee289e680d5efce4dc14ad08f4af0c70f2bb29f1489e42aa125e2fb93b
+Page 3: 2026-12-26T17:18:32.620Z to 2026-12-26T17:18:32.925Z, HTTP 200, SHA-256 eddb9bbcfb1b98a35d83ee69e7b937d69c9485739b883c568da203131cc3a577
+Private snapshot SHA-256 (uncompressed): 05301972a0f2cfc69f7449f846795698282ad2542b4a20b616576dfa7214e8c7
