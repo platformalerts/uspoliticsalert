@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 070421949_FOLLOW_scgop_firemantommy_cdcbb899cf24
+Change: FOLLOW (inferred from account IDs)
+Source: @scgop (ID 17819471) https://x.com/scgop
+Target: @firemantommy (ID 108103306) https://x.com/firemantommy
+X account fields (JSON extract): {"id":"108103306","name":"Tommy Jones","username":"firemantommy"}
+Observed at (UTC): 2026-12-26T07:04:21.949Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2337
+GET https://api.twitter.com/2/users/17819471/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-25T11:12:00.679Z to 2026-12-25T11:12:01.109Z, HTTP 200, SHA-256 265ade0033fa7625838c96bc77796b397cc1bf931c0a8f1fbffa6b9ff6f2a922
+Page 2: 2026-12-25T11:12:01.126Z to 2026-12-25T11:12:01.611Z, HTTP 200, SHA-256 79c84cd4e2a2920546fbfb6b6f841d8d7eed06bf15991a0f1c428b7a8d5cd1b2
+Page 3: 2026-12-25T11:12:01.614Z to 2026-12-25T11:12:01.901Z, HTTP 200, SHA-256 c0eaaff7c8a299a72a99b50625d987860aa544ad976ed7c901e899ee6354e257
+Private snapshot SHA-256 (uncompressed): b8b32d1cf5fee9326586b8d54ad2244900a4648f29a30b655367fb5789a9b211
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2338
+GET https://api.twitter.com/2/users/17819471/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-26T07:04:20.906Z to 2026-12-26T07:04:21.273Z, HTTP 200, SHA-256 265ade0033fa7625838c96bc77796b397cc1bf931c0a8f1fbffa6b9ff6f2a922
+Page 2: 2026-12-26T07:04:21.276Z to 2026-12-26T07:04:21.650Z, HTTP 200, SHA-256 92ea2040c2ee164e45108c192aa0322caf434d204a34418b74a913ce52c4918e
+Page 3: 2026-12-26T07:04:21.652Z to 2026-12-26T07:04:21.949Z, HTTP 200, SHA-256 f7713a0fac87cddf8b0187dc287c4a5df59f3d60f869732b73a2eb58b3bc393f
+Private snapshot SHA-256 (uncompressed): 5bd7dd7cdc313c0cf53408fb6e3defc49fba17e5634b489bc00369cbacb1de67
