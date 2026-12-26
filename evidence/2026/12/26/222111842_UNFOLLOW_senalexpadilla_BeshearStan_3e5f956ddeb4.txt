@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 222111842_UNFOLLOW_senalexpadilla_BeshearStan_3e5f956ddeb4
+Change: UNFOLLOW (inferred from account IDs)
+Source: @senalexpadilla (ID 1351236267707654145) https://x.com/senalexpadilla
+Target: @BeshearStan (ID 1172692858148741121) https://x.com/BeshearStan
+X account fields (JSON extract): {"id":"1172692858148741121","name":"BeshearStan","username":"BeshearStan"}
+Observed at (UTC): 2026-12-26T22:21:11.842Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 391
+GET https://api.twitter.com/2/users/1351236267707654145/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-25T21:04:18.093Z to 2026-12-25T21:04:18.670Z, HTTP 200, SHA-256 6c96143cb5d2b1ec37bb7042cfd7510210cb2b19c05c842fd2ad02ce839a3467
+Private snapshot SHA-256 (uncompressed): ef67c0de6424f3a3e5c574f430b5cb5b41329c50e1959967686a3029bddb8f49
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 390
+GET https://api.twitter.com/2/users/1351236267707654145/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-26T22:21:11.502Z to 2026-12-26T22:21:11.842Z, HTTP 200, SHA-256 9aac8a42fecb98114aff2798490c02930e74ab2fba050ceecf4fd718e8c7e9cb
+Private snapshot SHA-256 (uncompressed): 7c78e3493df0c265838da2ff567b20f1e48aac0710fdef87d379454633f3e1d3
