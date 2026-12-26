@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 120506961_FOLLOW_tpusa_Kingnickrusso_e1b35482d0eb
+Change: FOLLOW (inferred from account IDs)
+Source: @tpusa (ID 491719838) https://x.com/tpusa
+Target: @Kingnickrusso (ID 156116115) https://x.com/Kingnickrusso
+X account fields (JSON extract): {"id":"156116115","name":"Nick Russo","username":"Kingnickrusso"}
+Observed at (UTC): 2026-12-26T12:05:06.961Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1871
+GET https://api.twitter.com/2/users/491719838/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-26T03:05:49.898Z to 2026-12-26T03:05:50.265Z, HTTP 200, SHA-256 2f401b6774dd116717cca9a960a10a1826ecdd6a0d8d48fef8e96d6671c94320
+Page 2: 2026-12-26T03:05:50.269Z to 2026-12-26T03:05:50.616Z, HTTP 200, SHA-256 a662429144d236a31eedec0715fdce280d6e18a9d4bd7672a5b6ecf7775994ec
+Private snapshot SHA-256 (uncompressed): cc9258f3ae36d3ef0b3c635c3f10b4a5871f42c6a4e11d9cab4b9d886bb67469
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1872
+GET https://api.twitter.com/2/users/491719838/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-26T12:05:06.025Z to 2026-12-26T12:05:06.549Z, HTTP 200, SHA-256 2f401b6774dd116717cca9a960a10a1826ecdd6a0d8d48fef8e96d6671c94320
+Page 2: 2026-12-26T12:05:06.551Z to 2026-12-26T12:05:06.961Z, HTTP 200, SHA-256 950cef5bbc8e45a498a18d8b9eb8ed74649d5043dff726d0e32be0e906f6cfc0
+Private snapshot SHA-256 (uncompressed): 55e08f05bbdd3a50ca4d2ba1f74307935888d596d39a25f3f984c14dbbffaab9
