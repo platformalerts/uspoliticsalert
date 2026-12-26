@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 095248349_UNFOLLOW_gop_astaroska_b431485ec175.txt
+Original SHA-256: 1ef3289e2805bec80ceb15e49e59f5de2ef76bb4f96b627700d1805879d30764
+Change: UNFOLLOW @gop (ID 11134252) -> @astaroska (ID 216561239)
+Original observation (UTC): 2026-12-26T09:52:48.349Z
+Verified at (UTC): 2026-12-26T10:22:57.266Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-26T09:52:55.414Z
+Profile response SHA-256: d2262df890c72d002a8a68d186533195cdb290518f3739df067b8be724d7e29b
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 996
+GET https://api.twitter.com/2/users/11134252/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-26T10:22:56.870Z to 2026-12-26T10:22:57.266Z, HTTP 200, SHA-256 ad4d8af1974329d569096362db340f7b0ae8880f3b8fd6f36688cf43dcc21290
+Private snapshot SHA-256 (uncompressed): 31ca2b6fd025d4533717d47a0fd63bab95ef4728185f9e6271b4d38681ffa60c
