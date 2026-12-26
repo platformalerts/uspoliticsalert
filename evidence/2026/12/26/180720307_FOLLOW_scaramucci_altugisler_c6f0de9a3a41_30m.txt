@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 180720307_FOLLOW_scaramucci_altugisler_c6f0de9a3a41.txt
+Original SHA-256: fd2eccfebc7ef6378e0c51506fd450bc5b8e5cc51efd04f56a586689aa827b8b
+Change: FOLLOW @scaramucci (ID 24578794) -> @altugisler (ID 265962255)
+Original observation (UTC): 2026-12-26T18:07:20.307Z
+Verified at (UTC): 2026-12-26T18:37:32.703Z
+Elapsed seconds: 1812
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-26T18:07:22.609Z
+Profile response SHA-256: 2ce1d152d617506542f500f8b2472f573f8c47c93806dfa13ec9ff30f2b1a91e
+Latest visible post (UTC): 2026-12-25T23:12:13Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4194
+GET https://api.twitter.com/2/users/24578794/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-26T18:37:30.904Z to 2026-12-26T18:37:31.246Z, HTTP 200, SHA-256 1cd033c02248583cdf392c2a55b97e50d303023e77649d8eed12bb89679bf78b
+Page 2: 2026-12-26T18:37:31.248Z to 2026-12-26T18:37:31.588Z, HTTP 200, SHA-256 a4a2179095845293cef8f07852da6a3414d0ff121abc8b8406436219bcbd8153
+Page 3: 2026-12-26T18:37:31.595Z to 2026-12-26T18:37:31.981Z, HTTP 200, SHA-256 9005a8a140f667d7f60c8614a63d8f349e49a2908f2b08c2a00028a9fddf5ebf
+Page 4: 2026-12-26T18:37:31.984Z to 2026-12-26T18:37:32.434Z, HTTP 200, SHA-256 f4d75413fac751531743e46b59a06f9661b9128f9bff895390edb3053bd31cda
+Page 5: 2026-12-26T18:37:32.439Z to 2026-12-26T18:37:32.703Z, HTTP 200, SHA-256 ed04a5ec0002f2d34230886e40e171ef8e3ebc9920d9197f8d4d002b455167f5
+Private snapshot SHA-256 (uncompressed): e51efeb0b8f2fa79b0a138ef8ef3734e9ec593a8646c03d61da60fdd3618f345
