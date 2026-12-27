@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 051007692_FOLLOW_mike_pence_WarClandestine_30c2cec7a960.txt
+Original SHA-256: cb5c8b9a541e1040489c51d666475535f580e724f9267585ad983f215a9ab722
+Change: FOLLOW @mike_pence (ID 22203756) -> @WarClandestine (ID 1313536464022646786)
+Original observation (UTC): 2026-12-27T05:10:07.692Z
+Verified at (UTC): 2026-12-27T05:40:09.080Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-27T05:10:11.256Z
+Profile response SHA-256: 25151b17208291ff2bb12740d9506d00c7df3c3bcc32bbc0c7ba573d6b49ab36
+Latest visible post (UTC): 2026-12-27T02:57:34Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 84
+GET https://api.twitter.com/2/users/22203756/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-27T05:40:08.838Z to 2026-12-27T05:40:09.080Z, HTTP 200, SHA-256 377b2674cb6698a6ee11895f52ccd5d8531772ad6661686db11858daa9822907
+Private snapshot SHA-256 (uncompressed): fa6de82c0ec07a0e47f749b57b67181ef438618ee984ee3a55bd10ae10ec5eeb
