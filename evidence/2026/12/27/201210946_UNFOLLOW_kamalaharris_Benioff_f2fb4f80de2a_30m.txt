@@ -1,0 +1,22 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 201210946_UNFOLLOW_kamalaharris_Benioff_f2fb4f80de2a.txt
+Original SHA-256: 6f506616c7ee3619b25c8f7a16fb400343fe3b5fd32c78a875d63aae84f0c19f
+Change: UNFOLLOW @kamalaharris (ID 30354991) -> @Benioff (ID 22330739)
+Original observation (UTC): 2026-12-27T20:12:10.946Z
+Verified at (UTC): 2026-12-27T20:42:19.276Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-27T20:12:12.672Z
+Profile response SHA-256: a5fa121c12b18e1f6ed22de0d709a5a39d0e658cf905ca05751119e6ffaa6620
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 698
+GET https://api.twitter.com/2/users/30354991/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-27T20:42:18.843Z to 2026-12-27T20:42:19.276Z, HTTP 200, SHA-256 7c95ae1bc28696ead6d4640effc4712a469bd17757a8c5326794ccd7f84e3b5b
+Private snapshot SHA-256 (uncompressed): 6de127fb8d7af8068c9c533fb6e09e1ca6cbc0947cb0098bcd541275f934ca17
