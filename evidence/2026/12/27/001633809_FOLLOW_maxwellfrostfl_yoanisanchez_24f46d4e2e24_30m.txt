@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 001633809_FOLLOW_maxwellfrostfl_yoanisanchez_24f46d4e2e24.txt
+Original SHA-256: b9a23ea1c7c75e83c18d88b4a2763099a5835a8da29730f74e21e2e328eb57bf
+Change: FOLLOW @maxwellfrostfl (ID 67309671) -> @yoanisanchez (ID 15973392)
+Original observation (UTC): 2026-12-27T00:16:33.809Z
+Verified at (UTC): 2026-12-27T00:46:44.913Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-27T00:16:40.430Z
+Profile response SHA-256: 0cd29f21fe6a5e17e67d650f6ab8607d8b6ccc17da3a0544c4bcf29fe00875b5
+Latest visible post (UTC): 2026-12-26T18:09:25Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2983
+GET https://api.twitter.com/2/users/67309671/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-27T00:46:43.841Z to 2026-12-27T00:46:44.195Z, HTTP 200, SHA-256 ad59906ce78cce5d1d68da8d4b7974ddb99ce5ba81e98497bc85f41da18bb6bf
+Page 2: 2026-12-27T00:46:44.197Z to 2026-12-27T00:46:44.510Z, HTTP 200, SHA-256 91586b40786d25bffbd2d7c3f6171dd76189ff2bc76cb7bd03065c24473b11f0
+Page 3: 2026-12-27T00:46:44.514Z to 2026-12-27T00:46:44.913Z, HTTP 200, SHA-256 a844d71cf50e1e624423c3bb9057c573805f739225f278a73aec92a36483b4ae
+Private snapshot SHA-256 (uncompressed): 160f7332f91260d6b13b60d8ac57e9ccd6b67ec465d7fe21b8ac793af37b9f04
