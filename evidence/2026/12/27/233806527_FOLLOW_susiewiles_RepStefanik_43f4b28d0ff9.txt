@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 233806527_FOLLOW_susiewiles_RepStefanik_43f4b28d0ff9
+Change: FOLLOW (inferred from account IDs)
+Source: @susiewiles (ID 18004872) https://x.com/susiewiles
+Target: @RepStefanik (ID 2962813893) https://x.com/RepStefanik
+X account fields (JSON extract): {"id":"2962813893","name":"Rep. Elise Stefanik","username":"RepStefanik"}
+Observed at (UTC): 2026-12-27T23:38:06.527Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 993
+GET https://api.twitter.com/2/users/18004872/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-27T15:33:25.364Z to 2026-12-27T15:33:25.806Z, HTTP 200, SHA-256 016f13eeaa7023082206a8f1a10fbbc74881d1ffc1d49d2c80ecfaa896f1dd08
+Private snapshot SHA-256 (uncompressed): 0e4691fd31e9ea6e660e027a63670bb0d5db48ef39d29af4787a400984b1f535
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 994
+GET https://api.twitter.com/2/users/18004872/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-27T23:38:06.113Z to 2026-12-27T23:38:06.527Z, HTTP 200, SHA-256 fc787a4ed280a35032a9e0e6e691937dde9b5bd522873f278d85797677e9f6f7
+Private snapshot SHA-256 (uncompressed): 1494eb10b842c6aa251954a8885d6ce4ce01a01b7e4883bfd37276de1ed9ede9
