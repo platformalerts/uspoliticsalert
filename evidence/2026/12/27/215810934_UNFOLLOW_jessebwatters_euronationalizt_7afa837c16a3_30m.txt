@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 215810934_UNFOLLOW_jessebwatters_euronationalizt_7afa837c16a3.txt
+Original SHA-256: 945d5c34a2f7da3a578f191ac4dfc7d249ea630afceb7dfafc7f10b5bbef3345
+Change: UNFOLLOW @jessebwatters (ID 56561449) -> @euronationalizt (ID 1686507303472705537)
+Original observation (UTC): 2026-12-27T21:58:10.934Z
+Verified at (UTC): 2026-12-27T22:28:20.695Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-27T21:58:20.040Z
+Profile response SHA-256: fdb2fb41c5314426868eb5413c97eb877897fe8b957efe28f93575b7aed892a6
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1904
+GET https://api.twitter.com/2/users/56561449/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-27T22:28:19.881Z to 2026-12-27T22:28:20.222Z, HTTP 200, SHA-256 5945f7878be2b04b26d78b9c6be671f9b0aedc950b61403dae481edb67fd772b
+Page 2: 2026-12-27T22:28:20.224Z to 2026-12-27T22:28:20.695Z, HTTP 200, SHA-256 2368b799f95cf252fda61e8e49c3724fabce2577907573b2fb64e4c843261526
+Private snapshot SHA-256 (uncompressed): 62821dc34e7f2fd6ea8ceba75cf327be268beb3952c1447d3bc8879d0aaf6a30
