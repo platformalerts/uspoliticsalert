@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 220823686_FOLLOW_marcorubio_RepStefanik_f38ddf16d2f8
+Change: FOLLOW (inferred from account IDs)
+Source: @marcorubio (ID 15745368) https://x.com/marcorubio
+Target: @RepStefanik (ID 2962813893) https://x.com/RepStefanik
+X account fields (JSON extract): {"id":"2962813893","name":"Rep. Elise Stefanik","username":"RepStefanik"}
+Observed at (UTC): 2026-12-27T22:08:23.686Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2599
+GET https://api.twitter.com/2/users/15745368/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-27T13:57:27.256Z to 2026-12-27T13:57:27.643Z, HTTP 200, SHA-256 1d8170df063c070b93ef4d021bebccc1ee2b4556f2a7645f45470ce85010709b
+Page 2: 2026-12-27T13:57:27.646Z to 2026-12-27T13:57:28.000Z, HTTP 200, SHA-256 ba75f0ec7c662024b2fdbd8f49445da704e123c78dfc3244bf40c7e8a23fe7d1
+Page 3: 2026-12-27T13:57:28.001Z to 2026-12-27T13:57:28.351Z, HTTP 200, SHA-256 0d45f2fd72bb9b54860cbcdc12e92910cedc689092b774104a83822771dba426
+Private snapshot SHA-256 (uncompressed): a80cb58ebf3245fa6fc98aa26bd8e9b0f7d590915b80c77fc3752015a5793700
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2600
+GET https://api.twitter.com/2/users/15745368/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-27T22:08:22.495Z to 2026-12-27T22:08:22.875Z, HTTP 200, SHA-256 3685f935f4fe68b478655b76bce429d5036dd54580be698cbb5ce6fdc9c2c62c
+Page 2: 2026-12-27T22:08:22.880Z to 2026-12-27T22:08:23.281Z, HTTP 200, SHA-256 b98936fa836ac023a3a528ecbf49c8edc4a1017deccfea78a95e03162ebd51da
+Page 3: 2026-12-27T22:08:23.289Z to 2026-12-27T22:08:23.686Z, HTTP 200, SHA-256 d176461d11ac979eee6d764a0ee1a22f7dc2cbc820927ddd00f9fe1b981dd98d
+Private snapshot SHA-256 (uncompressed): 1195e47bdfa1d47fbe8aad08e5b67c3f4ca301f2b89a01ce622bd610894231a0
