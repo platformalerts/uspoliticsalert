@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 175526204_FOLLOW_pulte_P2Pwriter_4dbd02288d7f.txt
+Original SHA-256: ee37f57c1093adcca916d2998341804bc8847171242ef2fd005e0f92bc505e98
+Change: FOLLOW @pulte (ID 25029495) -> @P2Pwriter (ID 1513849842636038148)
+Original observation (UTC): 2026-12-27T17:55:26.204Z
+Verified at (UTC): 2026-12-27T18:25:33.802Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-27T17:55:33.805Z
+Profile response SHA-256: e35a4b229d0b810827ce4091912309cbf72877f7633cb0d6d88092e38bf3a2c9
+Latest visible post (UTC): 2026-12-27T17:24:21Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1383
+GET https://api.twitter.com/2/users/25029495/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-27T18:25:32.847Z to 2026-12-27T18:25:33.262Z, HTTP 200, SHA-256 5bd24ce87eb1e2be9800d2d50938de467e56dfa39cf06e84a0507d80535b775d
+Page 2: 2026-12-27T18:25:33.265Z to 2026-12-27T18:25:33.802Z, HTTP 200, SHA-256 7b9df2ec40a5cf778a2c7262a77404382fa7020ba3821f2c5be3a78f2e8bb1e6
+Private snapshot SHA-256 (uncompressed): a606c1d1cff06823640dbca6a759dfdc32ba757d832d7b861f1d1638e75709ae
