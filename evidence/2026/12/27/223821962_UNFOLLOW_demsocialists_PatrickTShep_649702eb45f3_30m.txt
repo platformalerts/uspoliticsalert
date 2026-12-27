@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 223821962_UNFOLLOW_demsocialists_PatrickTShep_649702eb45f3.txt
+Original SHA-256: 1c812d546c7c9105b8a5b63f046f1c4b4f52e5734a92a2d4dc682c7f070207c6
+Change: UNFOLLOW @demsocialists (ID 355591226) -> @PatrickTShep (ID 277108384)
+Original observation (UTC): 2026-12-27T22:38:21.962Z
+Verified at (UTC): 2026-12-27T23:08:27.006Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-27T22:38:28.176Z
+Profile response SHA-256: ebf4ba4319598eb0527d5cb632a4f8bb4d59e86fd0f6947525b21f77614e0e8d
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 4636
+GET https://api.twitter.com/2/users/355591226/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-27T23:08:24.860Z to 2026-12-27T23:08:25.307Z, HTTP 200, SHA-256 2fb0039f7b8882df54863ae6ffed612f6cf7c5c16bc81738a5a7cf55db9b9d2f
+Page 2: 2026-12-27T23:08:25.311Z to 2026-12-27T23:08:25.676Z, HTTP 200, SHA-256 d358156a604d04a6882594833e5f26848feca9aa68c93da29b187592a15ba2ef
+Page 3: 2026-12-27T23:08:25.679Z to 2026-12-27T23:08:26.296Z, HTTP 200, SHA-256 debd63bc8289118694ab2f0a922d4cc2c171c0340c80de78a72570f7e428c33f
+Page 4: 2026-12-27T23:08:26.301Z to 2026-12-27T23:08:26.675Z, HTTP 200, SHA-256 7bedac775316f7d9bb54494f43b83f13e9404dbeaee9f5264071aa7d31682cc9
+Page 5: 2026-12-27T23:08:26.681Z to 2026-12-27T23:08:27.006Z, HTTP 200, SHA-256 71f39149177ad39d6683dac0a81d4b9f83a30d8f7a253ae60368ad82c548a0bc
+Private snapshot SHA-256 (uncompressed): f505d48905b32caf85ed9d354ec3ed16f4be9508346c5166d83c8b2f9c45c8e1
