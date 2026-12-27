@@ -1,0 +1,29 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 210812877_FOLLOW_ronaldreagan_RepStefanik_207b2668db88.txt
+Original SHA-256: 37e7b7fbc28fb566569337231127dab827ba026644130d662d2f9487f67868c1
+Change: FOLLOW @ronaldreagan (ID 26548841) -> @RepStefanik (ID 2962813893)
+Original observation (UTC): 2026-12-27T21:08:12.877Z
+Verified at (UTC): 2026-12-27T21:38:23.876Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: reactivated?
+Checked at (UTC): 2026-12-27T21:08:20.095Z
+Profile response SHA-256: c15f1dba5f7752b15e623d69e3e0bb0be505f63f76c7d2b99cf9b7b07562728d
+Latest visible post (UTC): 2026-05-20T17:37:44Z
+Post date derived from the most recent post ID returned by X.
+Possible reactivation only. No visible post in over 180 days does not establish reactivation.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4668
+GET https://api.twitter.com/2/users/26548841/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-27T21:38:21.854Z to 2026-12-27T21:38:22.259Z, HTTP 200, SHA-256 eca8056f6b2104ca3f9b3e9b106810cf440aef8a75626f06ac254b88488e8cf9
+Page 2: 2026-12-27T21:38:22.261Z to 2026-12-27T21:38:22.701Z, HTTP 200, SHA-256 c8b6b787557c3fffef9b0b6091568aba3f2c52c8c5d11e35652bc05c4c190cd6
+Page 3: 2026-12-27T21:38:22.705Z to 2026-12-27T21:38:23.086Z, HTTP 200, SHA-256 13a30aeeaeed5292d0118058373d1b98a75ccff698844c486979c4fd5d9ff28c
+Page 4: 2026-12-27T21:38:23.091Z to 2026-12-27T21:38:23.532Z, HTTP 200, SHA-256 96df9e85bbf9bea4ca5e9b6ef40929a6620fc2b46cb67445f7beb73198990fd1
+Page 5: 2026-12-27T21:38:23.535Z to 2026-12-27T21:38:23.876Z, HTTP 200, SHA-256 02a02bc477d0c5249695f2522972708b336c8f942b5832fcc91aafbc9135ad7f
+Private snapshot SHA-256 (uncompressed): 4df7e4fc61db6f63bf13f6b7c8b76788133a35db0f3c1f9c8e1f0caea8a75aef
