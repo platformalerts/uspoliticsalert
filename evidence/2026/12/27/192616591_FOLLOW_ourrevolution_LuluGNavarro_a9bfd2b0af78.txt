@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 192616591_FOLLOW_ourrevolution_LuluGNavarro_a9bfd2b0af78
+Change: FOLLOW (inferred from account IDs)
+Source: @ourrevolution (ID 753623149929869312) https://x.com/ourrevolution
+Target: @LuluGNavarro (ID 250211424) https://x.com/LuluGNavarro
+X account fields (JSON extract): {"id":"250211424","name":"Lulu Garcia-Navarro","username":"LuluGNavarro"}
+Observed at (UTC): 2026-12-27T19:26:16.591Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2778
+GET https://api.twitter.com/2/users/753623149929869312/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-27T14:43:09.851Z to 2026-12-27T14:43:10.338Z, HTTP 200, SHA-256 e912726beb905c52ce93121b3b08e8a11dcc09aec748cb71aabb975f5415529d
+Page 2: 2026-12-27T14:43:10.341Z to 2026-12-27T14:43:10.773Z, HTTP 200, SHA-256 a15780a0055451b421b4332b4367955e04a106f51c3bdea46c7e0b4b7c3ad4f4
+Page 3: 2026-12-27T14:43:10.777Z to 2026-12-27T14:43:11.130Z, HTTP 200, SHA-256 2b5cced1ad74837a69ef77877906d3338ea3989c3708cc04119128428e75aae5
+Private snapshot SHA-256 (uncompressed): e9519f1dc63c64f211fe3bae80c298089cd790f49e6757ae65b9fce42dcadfd0
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2780
+GET https://api.twitter.com/2/users/753623149929869312/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-27T19:26:15.378Z to 2026-12-27T19:26:15.764Z, HTTP 200, SHA-256 fbffd86ef02a6d80f32ebe294359f0971cff51aa2e0cda126ee9943dd4f0463e
+Page 2: 2026-12-27T19:26:15.767Z to 2026-12-27T19:26:16.252Z, HTTP 200, SHA-256 241b3cc681c8b1ff4ccb8cbb99db1b2e5225599fcb50e731de1bc6cb0db807da
+Page 3: 2026-12-27T19:26:16.256Z to 2026-12-27T19:26:16.591Z, HTTP 200, SHA-256 5eb450281e2fa2c92184cecb7705ccf4b9fa525b57214f93a390e061b0eeed73
+Private snapshot SHA-256 (uncompressed): ed773997dfa578d707a8a19898c743f54a3d24dd32fc6b365cacccf1c8efdb2b
