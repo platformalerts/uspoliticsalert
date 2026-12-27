@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 063112120_FOLLOW_jamesblairusa_Leektrades__09b89cf6052e.txt
+Original SHA-256: 7919fc97e1e4e3a333ab3424f6f636eada17c434031a0b0abfa6309588529ad7
+Change: FOLLOW @jamesblairusa (ID 1061762696) -> @Leektrades_ (ID 1326309675915210752)
+Original observation (UTC): 2026-12-27T06:31:12.120Z
+Verified at (UTC): 2026-12-27T07:01:17.568Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-27T06:31:18.079Z
+Profile response SHA-256: 58dd288fca2f30eb5f44402841d70ddb20c19f1eac7803e7ce6653bb14ffc3db
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2087
+GET https://api.twitter.com/2/users/1061762696/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-27T07:01:16.502Z to 2026-12-27T07:01:16.905Z, HTTP 200, SHA-256 956b5dbe317c21c06202bc54288dd284de2aa6de779745cba0674f754d76d31e
+Page 2: 2026-12-27T07:01:16.907Z to 2026-12-27T07:01:17.325Z, HTTP 200, SHA-256 c5a2ffffc1f6b8b763b47f0e03e5800e3313d4924393c83a94f805e6c4bbeb0f
+Page 3: 2026-12-27T07:01:17.326Z to 2026-12-27T07:01:17.568Z, HTTP 200, SHA-256 79ba7f85d261f8badbe9d605c6a256d8f33c823752908bee9b30fb4e133a2d41
+Private snapshot SHA-256 (uncompressed): 59b9321243b4d36a075d83d7dc7f2d81852d23c434205b225eccd4356c1387fa
