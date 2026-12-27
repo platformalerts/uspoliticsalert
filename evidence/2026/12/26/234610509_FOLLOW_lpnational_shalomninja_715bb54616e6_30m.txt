@@ -1,0 +1,30 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 234610509_FOLLOW_lpnational_shalomninja_715bb54616e6.txt
+Original SHA-256: 99590cd8e0e6ce86b40e842c8c8e1077ec4587d86bbd6dd8bd8cd35a7387344a
+Change: FOLLOW @lpnational (ID 31464977) -> @shalomninja (ID 1742365774830874624)
+Original observation (UTC): 2026-12-26T23:46:10.509Z
+Verified at (UTC): 2026-12-27T00:16:18.619Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-26T23:46:14.305Z
+Profile response SHA-256: 6cd4633cf5631a75c5d6dd40dc1da4238ba20a5ae4d495894a12f46ecc1a66fb
+Latest visible post (UTC): 2026-12-26T21:21:22Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 6675
+GET https://api.twitter.com/2/users/31464977/following?max_results=1000
+Pages: 7 (no further token)
+Page 1: 2026-12-27T00:16:15.829Z to 2026-12-27T00:16:16.150Z, HTTP 200, SHA-256 b178fefbf35fe2a2c9925f8ce3a506973c6235db3215252dc0d6b8878a60f948
+Page 2: 2026-12-27T00:16:16.155Z to 2026-12-27T00:16:16.589Z, HTTP 200, SHA-256 d040c086935212db88dcbc8dc7a4a8693d7c1547c53e7071bbac373b16fab110
+Page 3: 2026-12-27T00:16:16.594Z to 2026-12-27T00:16:16.956Z, HTTP 200, SHA-256 bf7f98a622c23bf2a1bf44281d3aa59092dc9c796891a3e97e69aa3b4203d109
+Page 4: 2026-12-27T00:16:16.961Z to 2026-12-27T00:16:17.310Z, HTTP 200, SHA-256 290a609e31cfbf68bc8e90f79027fcebf98a478c42efc59da5ed9bc53b75742d
+Page 5: 2026-12-27T00:16:17.315Z to 2026-12-27T00:16:17.749Z, HTTP 200, SHA-256 723f06accfb64332d06839be600177abbdf8b43ecffce6f64357a4742bc0cc3c
+Page 6: 2026-12-27T00:16:17.754Z to 2026-12-27T00:16:18.305Z, HTTP 200, SHA-256 104f279f9fbc7fba0f73c54bce2e4580d93a65521167339d0c135561721afb0d
+Page 7: 2026-12-27T00:16:18.310Z to 2026-12-27T00:16:18.619Z, HTTP 200, SHA-256 79c0bdba2c6678ff2f0ab6ae636545b1e9e025e9c3c8a82fe13e9eeacd0ac216
+Private snapshot SHA-256 (uncompressed): 09b341e0b84beef3f987f5c23d31778aa24ddccd06f87f9c8f241de39e970a6b
