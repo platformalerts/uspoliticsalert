@@ -1,0 +1,29 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 204313625_UNFOLLOW_nickiminaj_FendixMinaj_b47b87954944.txt
+Original SHA-256: 2f875ddc1e24e13af1022faace538fbdec9fb4bc924dbb60ebcc737d6f9c6225
+Change: UNFOLLOW @nickiminaj (ID 35787166) -> @FendixMinaj (ID 1228004145887621120)
+Original observation (UTC): 2026-12-27T20:43:13.625Z
+Verified at (UTC): 2026-12-27T21:13:27.121Z
+Elapsed seconds: 1814
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-27T20:43:23.551Z
+Profile response SHA-256: db297130aeb49720f14ced07d939060246c8be88e3464045f8e8ba6a1cea1a1b
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 6913
+GET https://api.twitter.com/2/users/35787166/following?max_results=1000
+Pages: 7 (no further token)
+Page 1: 2026-12-27T21:13:23.852Z to 2026-12-27T21:13:24.397Z, HTTP 200, SHA-256 6f2db0970e577ff1201d987c4b2921b50170b1226cd922ddb461eb35f087f67e
+Page 2: 2026-12-27T21:13:24.401Z to 2026-12-27T21:13:24.959Z, HTTP 200, SHA-256 f6bf4726548920a15a523ed375f989a12365ef192282310e8ffe74d28b36dfcc
+Page 3: 2026-12-27T21:13:24.967Z to 2026-12-27T21:13:25.321Z, HTTP 200, SHA-256 c5792ee9442afe7977afb539854586724f4ef099b48ef2d13089763a380559e3
+Page 4: 2026-12-27T21:13:25.335Z to 2026-12-27T21:13:25.731Z, HTTP 200, SHA-256 6a1f2b21f12304a6277d7bd9da868307afd3478a8e3a75cabf81e3389d1c560b
+Page 5: 2026-12-27T21:13:25.737Z to 2026-12-27T21:13:26.132Z, HTTP 200, SHA-256 8393627cf82d50e6bbb00889349df9c68f0148602daabc0d6f9e5dafb7a5a3aa
+Page 6: 2026-12-27T21:13:26.139Z to 2026-12-27T21:13:26.688Z, HTTP 200, SHA-256 7f90ac6db78364f7287039fdd08ab8c4045db86a860ad1c48b1e7adb05ca8057
+Page 7: 2026-12-27T21:13:26.690Z to 2026-12-27T21:13:27.121Z, HTTP 200, SHA-256 dbfc24b2ff8e2b37e7731e889ecaa7a916db3eb0d6e6ed20c7ba923d8d6a8fcc
+Private snapshot SHA-256 (uncompressed): 147e8759a73cc48402ec25183ca1c49493ef2e8b3d176faf8e6c83c38e2be12a
