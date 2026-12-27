@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 141105502_FOLLOW_ingrahamangle_ReclaimD1_8d070f47a7e9
+Change: FOLLOW (inferred from account IDs)
+Source: @ingrahamangle (ID 50769180) https://x.com/ingrahamangle
+Target: @ReclaimD1 (ID 221482399) https://x.com/ReclaimD1
+X account fields (JSON extract): {"id":"221482399","name":"#ReclaimD1","username":"ReclaimD1"}
+Observed at (UTC): 2026-12-27T14:11:05.502Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 906
+GET https://api.twitter.com/2/users/50769180/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-27T09:26:11.925Z to 2026-12-27T09:26:12.304Z, HTTP 200, SHA-256 31ca53ba92f669308f6adba659d8f85e8dcadabfdfae635ac364176a58ebd820
+Private snapshot SHA-256 (uncompressed): f2756af4b8a989fdd1fa5cccdd9a64541a151bb8e0c6bdcd50c09471be4b7790
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 907
+GET https://api.twitter.com/2/users/50769180/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-27T14:11:05.103Z to 2026-12-27T14:11:05.502Z, HTTP 200, SHA-256 79c6769d1e67c9cb9a26ea9d1c8e8a762a905ae3c6394f5689ca7a402efc152d
+Private snapshot SHA-256 (uncompressed): 4fc584b6c63e6a91340c7a150a0a2c9145be62d307ae74de00fc94327b201c49
