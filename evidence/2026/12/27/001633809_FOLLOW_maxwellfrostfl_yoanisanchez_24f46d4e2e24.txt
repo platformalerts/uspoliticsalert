@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 001633809_FOLLOW_maxwellfrostfl_yoanisanchez_24f46d4e2e24
+Change: FOLLOW (inferred from account IDs)
+Source: @maxwellfrostfl (ID 67309671) https://x.com/maxwellfrostfl
+Target: @yoanisanchez (ID 15973392) https://x.com/yoanisanchez
+X account fields (JSON extract): {"id":"15973392","name":"Yoani Sánchez","username":"yoanisanchez"}
+Observed at (UTC): 2026-12-27T00:16:33.809Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2982
+GET https://api.twitter.com/2/users/67309671/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-26T16:59:09.597Z to 2026-12-26T16:59:10.001Z, HTTP 200, SHA-256 c0b25d539204ec528b15e900f20f241fb25825a58282fb7fb63fce5e1a3b4fba
+Page 2: 2026-12-26T16:59:10.003Z to 2026-12-26T16:59:10.534Z, HTTP 200, SHA-256 555bcfd83856fb69a4fa57f857b8dd0f9084f5222f6b89cfa8b35b71c4c0d6e8
+Page 3: 2026-12-26T16:59:10.544Z to 2026-12-26T16:59:11.143Z, HTTP 200, SHA-256 8dd6082d54c28ee8b6a67cac3b8429fb8fc68be879b05778615889cd1b9c779b
+Private snapshot SHA-256 (uncompressed): bef849babe1c19d1583a919349cfff62d7c4941873f0572027aa3f22131ecbc5
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2983
+GET https://api.twitter.com/2/users/67309671/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-27T00:16:32.442Z to 2026-12-27T00:16:32.860Z, HTTP 200, SHA-256 ad59906ce78cce5d1d68da8d4b7974ddb99ce5ba81e98497bc85f41da18bb6bf
+Page 2: 2026-12-27T00:16:32.863Z to 2026-12-27T00:16:33.255Z, HTTP 200, SHA-256 107375cdc764839638e6dcd7c400d6ca00b61d37958f3845a589fc260732ef92
+Page 3: 2026-12-27T00:16:33.258Z to 2026-12-27T00:16:33.809Z, HTTP 200, SHA-256 a844d71cf50e1e624423c3bb9057c573805f739225f278a73aec92a36483b4ae
+Private snapshot SHA-256 (uncompressed): 39cd55a2888535bedb0973d6ca9ed2167551bef7d6ec1c92eab8a2a658713fa8
