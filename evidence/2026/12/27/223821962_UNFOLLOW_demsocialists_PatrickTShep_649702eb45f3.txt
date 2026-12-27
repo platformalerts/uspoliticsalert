@@ -1,0 +1,32 @@
+Platform Alerts | X following list observation
+Evidence ID: 223821962_UNFOLLOW_demsocialists_PatrickTShep_649702eb45f3
+Change: UNFOLLOW (inferred from account IDs)
+Source: @demsocialists (ID 355591226) https://x.com/demsocialists
+Target: @PatrickTShep (ID 277108384) https://x.com/PatrickTShep
+X account fields (JSON extract): {"id":"277108384","name":"Patrick T Shepherd","username":"PatrickTShep"}
+Observed at (UTC): 2026-12-27T22:38:21.962Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 4637
+GET https://api.twitter.com/2/users/355591226/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-27T06:38:26.391Z to 2026-12-27T06:38:26.894Z, HTTP 200, SHA-256 29c9ed3956699ee4d2498fbbd73bb3b05be93c33d6730870490dab61d6524324
+Page 2: 2026-12-27T06:38:26.896Z to 2026-12-27T06:38:27.247Z, HTTP 200, SHA-256 849b265b0c0f2dd972a8f939184b1c4ba6463429a922ec1a7486a31343cd558b
+Page 3: 2026-12-27T06:38:27.254Z to 2026-12-27T06:38:27.618Z, HTTP 200, SHA-256 7bb6237c9c3e4ce598bb2ca09d13f4ab9925fce7ce6b05c0c77af73253d3a2a1
+Page 4: 2026-12-27T06:38:27.623Z to 2026-12-27T06:38:28.015Z, HTTP 200, SHA-256 8a4ccdc5e3f695002fa2f89daf6d9db79f70418fe63726d29fa0c2c0f14f6efc
+Page 5: 2026-12-27T06:38:28.019Z to 2026-12-27T06:38:28.317Z, HTTP 200, SHA-256 125423e75fcc55c0f01cd086b0c3349e5f82f5684acaa09c49071e11687f520c
+Private snapshot SHA-256 (uncompressed): 6587c0f7ac69b9c46e49dee8ee454f918f01cc51dccbf09d2b05f157455bf69d
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 4636
+GET https://api.twitter.com/2/users/355591226/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-27T22:38:19.827Z to 2026-12-27T22:38:20.258Z, HTTP 200, SHA-256 2fb0039f7b8882df54863ae6ffed612f6cf7c5c16bc81738a5a7cf55db9b9d2f
+Page 2: 2026-12-27T22:38:20.262Z to 2026-12-27T22:38:20.697Z, HTTP 200, SHA-256 d358156a604d04a6882594833e5f26848feca9aa68c93da29b187592a15ba2ef
+Page 3: 2026-12-27T22:38:20.700Z to 2026-12-27T22:38:21.097Z, HTTP 200, SHA-256 debd63bc8289118694ab2f0a922d4cc2c171c0340c80de78a72570f7e428c33f
+Page 4: 2026-12-27T22:38:21.101Z to 2026-12-27T22:38:21.620Z, HTTP 200, SHA-256 7bedac775316f7d9bb54494f43b83f13e9404dbeaee9f5264071aa7d31682cc9
+Page 5: 2026-12-27T22:38:21.623Z to 2026-12-27T22:38:21.962Z, HTTP 200, SHA-256 71f39149177ad39d6683dac0a81d4b9f83a30d8f7a253ae60368ad82c548a0bc
+Private snapshot SHA-256 (uncompressed): dc8cebcd92760bc52c0463c610a43f2f5fbcb5c4916e9dccbcff8d7a56aaa076
