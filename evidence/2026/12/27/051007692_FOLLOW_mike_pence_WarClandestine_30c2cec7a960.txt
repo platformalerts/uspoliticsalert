@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 051007692_FOLLOW_mike_pence_WarClandestine_30c2cec7a960
+Change: FOLLOW (inferred from account IDs)
+Source: @mike_pence (ID 22203756) https://x.com/mike_pence
+Target: @WarClandestine (ID 1313536464022646786) https://x.com/WarClandestine
+X account fields (JSON extract): {"id":"1313536464022646786","name":"Clandestine","username":"WarClandestine"}
+Observed at (UTC): 2026-12-27T05:10:07.692Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 83
+GET https://api.twitter.com/2/users/22203756/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-27T02:49:07.468Z to 2026-12-27T02:49:07.712Z, HTTP 200, SHA-256 4ed15cf0a5d0d0a08d494833feec91136a31d8f5af95ecd7a6952d8535b2469b
+Private snapshot SHA-256 (uncompressed): 856cd634edf285f8716daa8fdfc107d0df49909a80dbd7dee0beefc7bf8ce08b
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 84
+GET https://api.twitter.com/2/users/22203756/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-27T05:10:07.404Z to 2026-12-27T05:10:07.692Z, HTTP 200, SHA-256 377b2674cb6698a6ee11895f52ccd5d8531772ad6661686db11858daa9822907
+Private snapshot SHA-256 (uncompressed): 85c0cf07bfc5891faaa7327a8fa8dedba3bba5c83490a3e51413f8953d8edfdd
