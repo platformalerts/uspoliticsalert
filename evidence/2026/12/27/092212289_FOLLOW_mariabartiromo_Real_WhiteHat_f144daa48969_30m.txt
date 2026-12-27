@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 092212289_FOLLOW_mariabartiromo_Real_WhiteHat_f144daa48969.txt
+Original SHA-256: f2a3c96621e096a167f03ce4c517f1f7e301fc05eb8b005ad33488d33a7dd8c8
+Change: FOLLOW @mariabartiromo (ID 208155240) -> @Real_WhiteHat (ID 2128600566372724736)
+Original observation (UTC): 2026-12-27T09:22:12.289Z
+Verified at (UTC): 2026-12-27T09:52:18.942Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-27T09:22:23.049Z
+Profile response SHA-256: 4e94a3e1bec2003f129b5c9d5a92faa3a662204067458bb66dacf25938429f19
+Latest visible post (UTC): 2026-12-26T17:36:14Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2292
+GET https://api.twitter.com/2/users/208155240/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-27T09:52:17.877Z to 2026-12-27T09:52:18.304Z, HTTP 200, SHA-256 b053af0860bca979b5c519ff75f42c330df01585dd780ef14bb04d119aa01fd2
+Page 2: 2026-12-27T09:52:18.306Z to 2026-12-27T09:52:18.654Z, HTTP 200, SHA-256 63e0113cff80351c6f171b858b5169bbe2af29393d4feb47076f0758c05f9155
+Page 3: 2026-12-27T09:52:18.659Z to 2026-12-27T09:52:18.942Z, HTTP 200, SHA-256 9e5afec3e7f2d0925fa49976c991069f3025f84412e37ca51f807a5940a8c510
+Private snapshot SHA-256 (uncompressed): 6eb94c530940359257e7f4918a7680d85e9735de5e85ef9b59346ac40d996d7b
