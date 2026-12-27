@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 213110028_FOLLOW_margomartin47_WHFraudTF_bf778864c78c.txt
+Original SHA-256: 6edc6feefa5b51900007c95a2600e21a99c05bea08391e5f1a2eacb9a1193831
+Change: FOLLOW @margomartin47 (ID 1881524001412943872) -> @WHFraudTF (ID 2051754537367588872)
+Original observation (UTC): 2026-12-27T21:31:10.028Z
+Verified at (UTC): 2026-12-27T22:01:11.113Z
+Elapsed seconds: 1801
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-27T21:31:17.572Z
+Profile response SHA-256: 0cbc5b79522165764bd7a3c0b26328ad71f4a44e3b66c97c96e0f6f4159c413b
+Latest visible post (UTC): 2026-12-27T21:23:48Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 148
+GET https://api.twitter.com/2/users/1881524001412943872/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-27T22:01:10.847Z to 2026-12-27T22:01:11.113Z, HTTP 200, SHA-256 0c0c5dbfa29168738c9113752c509bab9e900fddd07b3df4ca31509527d13b94
+Private snapshot SHA-256 (uncompressed): 7fcb4849d83a2560ebe7e81d5d1b28576b0f7b1494dd9c2b985d832df943c238
