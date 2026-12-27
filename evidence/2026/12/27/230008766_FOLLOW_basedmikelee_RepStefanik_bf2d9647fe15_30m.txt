@@ -1,0 +1,29 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 230008766_FOLLOW_basedmikelee_RepStefanik_bf2d9647fe15.txt
+Original SHA-256: 3755778952d3ad0e78db3419daf288598150802a51ed87388eaa87192c0b548e
+Change: FOLLOW @basedmikelee (ID 1551266822460162051) -> @RepStefanik (ID 2962813893)
+Original observation (UTC): 2026-12-27T23:00:08.766Z
+Verified at (UTC): 2026-12-27T23:30:17.663Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: reactivated?
+Checked at (UTC): 2026-12-27T23:00:18.042Z
+Profile response SHA-256: c15f1dba5f7752b15e623d69e3e0bb0be505f63f76c7d2b99cf9b7b07562728d
+Latest visible post (UTC): 2026-05-20T17:37:44Z
+Post date derived from the most recent post ID returned by X.
+Possible reactivation only. No visible post in over 180 days does not establish reactivation.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4104
+GET https://api.twitter.com/2/users/1551266822460162051/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-27T23:30:15.840Z to 2026-12-27T23:30:16.199Z, HTTP 200, SHA-256 3c1dd73f6421e434eb525544360bde30935947ddb43db32333e6e95e1fa9724b
+Page 2: 2026-12-27T23:30:16.204Z to 2026-12-27T23:30:16.548Z, HTTP 200, SHA-256 825e485cfccaffffafd3a7aa230a55f4b3cc66584af8e4e9bbe676b343bad8cc
+Page 3: 2026-12-27T23:30:16.551Z to 2026-12-27T23:30:17.041Z, HTTP 200, SHA-256 730b4c3012d196d71f0b53b8f352dbe10c32f8aa49d34929ee13b6362d10701c
+Page 4: 2026-12-27T23:30:17.045Z to 2026-12-27T23:30:17.426Z, HTTP 200, SHA-256 bf52da14348edf0382f9f77798872fa174105d802038a8650ac5b38571721f22
+Page 5: 2026-12-27T23:30:17.433Z to 2026-12-27T23:30:17.663Z, HTTP 200, SHA-256 2e5fd61acbd772fa73ff81d69bd2f3bd23fd7b63d6c3b73240987cee9f06424a
+Private snapshot SHA-256 (uncompressed): 5e70cb73cac083d24b27c0e7e569bec30614f685fc1812527a547ba3ad64b66d
