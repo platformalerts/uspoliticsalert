@@ -1,0 +1,30 @@
+Platform Alerts | X following list observation
+Evidence ID: 153011442_UNFOLLOW_karolineleavitt_jessmachadoshow_0645d1786033
+Change: UNFOLLOW (inferred from account IDs)
+Source: @karolineleavitt (ID 844732519966801921) https://x.com/karolineleavitt
+Target: @jessmachadoshow (ID 33238569) https://x.com/jessmachadoshow
+X account fields (JSON extract): {"id":"33238569","name":"Jessica Machado","username":"jessmachadoshow"}
+Observed at (UTC): 2026-12-27T15:30:11.442Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 3017
+GET https://api.twitter.com/2/users/844732519966801921/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-26T15:23:21.091Z to 2026-12-26T15:23:21.498Z, HTTP 200, SHA-256 faaef6d4893166bfc366e3784339945e0dd229fa50a379a6be7fa1f8dabbf92b
+Page 2: 2026-12-26T15:23:21.500Z to 2026-12-26T15:23:21.904Z, HTTP 200, SHA-256 e64937cfd6bfeb6e958f49c37f28baee90e57eb79fc322b22e7caba2bc0eff1c
+Page 3: 2026-12-26T15:23:21.909Z to 2026-12-26T15:23:22.268Z, HTTP 200, SHA-256 d65f156a257bb2ea67eeaa8ef7ebf72b4ecf1d790185045ef58ba4957b7c3ee7
+Page 4: 2026-12-26T15:23:22.275Z to 2026-12-26T15:23:22.480Z, HTTP 200, SHA-256 855d31b8fdc34de60baf8a8918ba55e2d4125815218ce9d18e4d83c40f8ec166
+Private snapshot SHA-256 (uncompressed): d84749c71e022fbdefc7f1510d466a130f2e6836086ca8bce9fe9ad273f5c55f
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 3016
+GET https://api.twitter.com/2/users/844732519966801921/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-27T15:30:09.930Z to 2026-12-27T15:30:10.343Z, HTTP 200, SHA-256 4c3141d345124651877a96a1e55bd9d791a84d9d37cb1140e8b5c226fe4b8924
+Page 2: 2026-12-27T15:30:10.347Z to 2026-12-27T15:30:10.745Z, HTTP 200, SHA-256 badaee60c3707561857cae3a33e979dd4d2ab929f500f462ad459b20934127e7
+Page 3: 2026-12-27T15:30:10.749Z to 2026-12-27T15:30:11.232Z, HTTP 200, SHA-256 37fbe0bf324e2711b06a2d0a1c7777c687c0a8eda79a2b63169f961419e9c717
+Page 4: 2026-12-27T15:30:11.238Z to 2026-12-27T15:30:11.442Z, HTTP 200, SHA-256 157eaa2ef72e3efbc8a9f641a7cb4655caed84612f11857194046b3cb3789df3
+Private snapshot SHA-256 (uncompressed): 6b3618e31e3beeaa3d69318bd5fcd4d37b39ea8964270f289577e8708f19694e
