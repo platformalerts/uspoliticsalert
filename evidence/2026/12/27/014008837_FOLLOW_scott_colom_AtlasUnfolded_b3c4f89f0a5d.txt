@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 014008837_FOLLOW_scott_colom_AtlasUnfolded_b3c4f89f0a5d
+Change: FOLLOW (inferred from account IDs)
+Source: @scott_colom (ID 1958903510847954947) https://x.com/scott_colom
+Target: @AtlasUnfolded (ID 2011515909945569280) https://x.com/AtlasUnfolded
+X account fields (JSON extract): {"id":"2011515909945569280","name":"Atlas Unfolded","username":"AtlasUnfolded"}
+Observed at (UTC): 2026-12-27T01:40:08.837Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 173
+GET https://api.twitter.com/2/users/1958903510847954947/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-25T22:00:20.276Z to 2026-12-25T22:00:20.624Z, HTTP 200, SHA-256 d2fff4c8a5a74ec032b18080689cb945b9f45b8ab3c05a361446b235f868997e
+Private snapshot SHA-256 (uncompressed): e5a8a127b05d3383cbf441bf59189bb2546a00864eb29471341e237759962cad
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 174
+GET https://api.twitter.com/2/users/1958903510847954947/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-27T01:40:08.581Z to 2026-12-27T01:40:08.837Z, HTTP 200, SHA-256 3d9fa733294934b1c33e2dbdb311cdaf08b3640509f241370fb15c5bdb594d8b
+Private snapshot SHA-256 (uncompressed): a196efdaaabd6df5c1866b1dc0799ef09577f33d86a993606e7033ea8531da6f
