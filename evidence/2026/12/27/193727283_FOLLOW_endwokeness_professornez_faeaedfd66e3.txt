@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 193727283_FOLLOW_endwokeness_professornez_faeaedfd66e3
+Change: FOLLOW (inferred from account IDs)
+Source: @endwokeness (ID 1552795969959636992) https://x.com/endwokeness
+Target: @professornez (ID 4804223635) https://x.com/professornez
+X account fields (JSON extract): {"id":"4804223635","name":"Professor Nez","username":"professornez"}
+Observed at (UTC): 2026-12-27T19:37:27.283Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1448
+GET https://api.twitter.com/2/users/1552795969959636992/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-27T08:59:19.260Z to 2026-12-27T08:59:19.667Z, HTTP 200, SHA-256 158bee38b883d71e3e53486ff578d7cf88b32a8e9c09b27f11672773d52bdc0e
+Page 2: 2026-12-27T08:59:19.669Z to 2026-12-27T08:59:19.965Z, HTTP 200, SHA-256 8368f385b43790adc1107521b11770cf48a1790d2a5161a40f97be8732738f36
+Private snapshot SHA-256 (uncompressed): 47d7b00fce8f9e42ea982d3ec768c7b8b837ea92ddb927981613a461283822ac
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1450
+GET https://api.twitter.com/2/users/1552795969959636992/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-27T19:37:26.581Z to 2026-12-27T19:37:26.997Z, HTTP 200, SHA-256 35949ddd691eebb57c8c53afca37b3b65cfcd997712c1874706343d609a0be4d
+Page 2: 2026-12-27T19:37:26.999Z to 2026-12-27T19:37:27.283Z, HTTP 200, SHA-256 61e69d5cb4f5f663f55cdc3b747ce82f38c7a579031248d3663756c0bd8dcbc1
+Private snapshot SHA-256 (uncompressed): 8175992d8726ef00e7408a8821fa511de014d8d31a5822cfe27cd16098c419cd
