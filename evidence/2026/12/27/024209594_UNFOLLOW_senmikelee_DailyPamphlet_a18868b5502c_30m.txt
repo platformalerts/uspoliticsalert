@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 024209594_UNFOLLOW_senmikelee_DailyPamphlet_a18868b5502c.txt
+Original SHA-256: d200224dd2d567538dd8765e08e297b33e784144aa7df76f217bba2d79c5511e
+Change: UNFOLLOW @senmikelee (ID 88784440) -> @DailyPamphlet (ID 181292375)
+Original observation (UTC): 2026-12-27T02:42:09.594Z
+Verified at (UTC): 2026-12-27T03:12:13.800Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-27T02:42:15.277Z
+Profile response SHA-256: a690b791709d43b3acfca7987d42d6578d1cb02b7860f3c8671f134678ce9c00
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2062
+GET https://api.twitter.com/2/users/88784440/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-27T03:12:12.851Z to 2026-12-27T03:12:13.188Z, HTTP 200, SHA-256 a1401b18235dac6d177053ac5c50690aa0f8e4cfd75098435464f4af554de501
+Page 2: 2026-12-27T03:12:13.190Z to 2026-12-27T03:12:13.564Z, HTTP 200, SHA-256 fc1b61af8e6b48272d1e2d752458de0585a657149fe7f8dea149fd952802d9c5
+Page 3: 2026-12-27T03:12:13.567Z to 2026-12-27T03:12:13.800Z, HTTP 200, SHA-256 449e8c5c63fa5f248bef1c7a2c53e39c070a620feb248998f730b331f32e49a9
+Private snapshot SHA-256 (uncompressed): 724b9d900c615db133655acbeaf628e1f08bf0abbae1fc7630ae6670e5d83372
