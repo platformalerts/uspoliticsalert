@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 153408685_FOLLOW_sarahemcbride_altugisler_9e7aa807fb96.txt
+Original SHA-256: aa0cdb1c5894351d2785b6654999387e652a51c840db5b461d386407061e4487
+Change: FOLLOW @sarahemcbride (ID 272191896) -> @altugisler (ID 265962255)
+Original observation (UTC): 2026-12-27T15:34:08.685Z
+Verified at (UTC): 2026-12-27T16:04:14.512Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-27T15:34:11.737Z
+Profile response SHA-256: 4a70323936386e6efa74d42ca537ed5cd046362ebf267da190992780f5c6394e
+Latest visible post (UTC): 2026-12-27T13:43:52Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 3923
+GET https://api.twitter.com/2/users/272191896/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-27T16:04:12.962Z to 2026-12-27T16:04:13.373Z, HTTP 200, SHA-256 7a1962308033a0ca1a095474ed9db927189f0a5dd7e89872f31ea9cb42d2a498
+Page 2: 2026-12-27T16:04:13.375Z to 2026-12-27T16:04:13.787Z, HTTP 200, SHA-256 709f056195cbb476567aee90d6a332a5cb6b9b24a220faec42ee3b08754b79d9
+Page 3: 2026-12-27T16:04:13.790Z to 2026-12-27T16:04:14.140Z, HTTP 200, SHA-256 7faca96aecf4d4a712d7901808acea716586a38d7f29f235571faa5dab089e54
+Page 4: 2026-12-27T16:04:14.143Z to 2026-12-27T16:04:14.512Z, HTTP 200, SHA-256 e4819054a43fa604d0a9f6031470770016e260051510c188b2a330f3b9acffdb
+Private snapshot SHA-256 (uncompressed): cb7524452162df07d57da56a2fae93b7d37326619e95fd84f2014dbdd5160dfe
