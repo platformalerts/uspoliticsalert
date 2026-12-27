@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 042513865_UNFOLLOW_ronaldreagan_astaroska_d99305faff21.txt
+Original SHA-256: 6a621a70b3908d2d025a9c91d6c66e10bbb7d673a615e9a41f9972ea7c20d816
+Change: UNFOLLOW @ronaldreagan (ID 26548841) -> @astaroska (ID 216561239)
+Original observation (UTC): 2026-12-27T04:25:13.865Z
+Verified at (UTC): 2026-12-27T04:55:21.855Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-27T04:25:21.543Z
+Profile response SHA-256: d2262df890c72d002a8a68d186533195cdb290518f3739df067b8be724d7e29b
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 4667
+GET https://api.twitter.com/2/users/26548841/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-27T04:55:19.842Z to 2026-12-27T04:55:20.295Z, HTTP 200, SHA-256 eca8056f6b2104ca3f9b3e9b106810cf440aef8a75626f06ac254b88488e8cf9
+Page 2: 2026-12-27T04:55:20.297Z to 2026-12-27T04:55:20.721Z, HTTP 200, SHA-256 c8b6b787557c3fffef9b0b6091568aba3f2c52c8c5d11e35652bc05c4c190cd6
+Page 3: 2026-12-27T04:55:20.728Z to 2026-12-27T04:55:21.131Z, HTTP 200, SHA-256 555c3cb0167e52cf6cd0387bb641156f2c36690f3993c685a0f211e689b01b1b
+Page 4: 2026-12-27T04:55:21.135Z to 2026-12-27T04:55:21.550Z, HTTP 200, SHA-256 368df9431a34e524d6fb510c2ac036a2c06e5e98d85a76827639aa5ec5811193
+Page 5: 2026-12-27T04:55:21.555Z to 2026-12-27T04:55:21.855Z, HTTP 200, SHA-256 002e4fe0680595236e6dd44b9f4929512de5533fc027c57040307305f46a907c
+Private snapshot SHA-256 (uncompressed): 1d219dfa78750cdb32aa8981d4dd9a15c74d0e1805486ccd82d4c1610d77d1be
