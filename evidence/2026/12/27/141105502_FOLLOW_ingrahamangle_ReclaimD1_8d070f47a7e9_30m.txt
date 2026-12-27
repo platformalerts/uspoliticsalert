@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 141105502_FOLLOW_ingrahamangle_ReclaimD1_8d070f47a7e9.txt
+Original SHA-256: 78686a14cb0a346c26c91d7728cc73e84e9228751c032dd2e2be777346b81e88
+Change: FOLLOW @ingrahamangle (ID 50769180) -> @ReclaimD1 (ID 221482399)
+Original observation (UTC): 2026-12-27T14:11:05.502Z
+Verified at (UTC): 2026-12-27T14:41:13.185Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-27T14:11:08.906Z
+Profile response SHA-256: 74baccd451f99d65df0974b042d3edabc074c4219d5f7e7ad0cb7a2d0ff3f1d0
+Latest visible post (UTC): 2026-12-27T08:17:03Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 907
+GET https://api.twitter.com/2/users/50769180/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-27T14:41:12.841Z to 2026-12-27T14:41:13.185Z, HTTP 200, SHA-256 79c6769d1e67c9cb9a26ea9d1c8e8a762a905ae3c6394f5689ca7a402efc152d
+Private snapshot SHA-256 (uncompressed): 75f32df114134ac76f060d9383c03256b7ed3e0a343b757f4af43a069cee63a4
