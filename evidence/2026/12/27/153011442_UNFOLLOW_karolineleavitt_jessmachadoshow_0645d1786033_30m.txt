@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 153011442_UNFOLLOW_karolineleavitt_jessmachadoshow_0645d1786033.txt
+Original SHA-256: d1b2d2370fa6de29552a76464b7aa9976022c64fa44105609590f8ce53c0d7c6
+Change: UNFOLLOW @karolineleavitt (ID 844732519966801921) -> @jessmachadoshow (ID 33238569)
+Original observation (UTC): 2026-12-27T15:30:11.442Z
+Verified at (UTC): 2026-12-27T16:00:15.762Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-27T15:30:12.728Z
+Profile response SHA-256: 0898aa60b8715bd3355464f14502025351b6646e291c224c96b311b6493d531a
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 3016
+GET https://api.twitter.com/2/users/844732519966801921/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-27T16:00:14.373Z to 2026-12-27T16:00:14.776Z, HTTP 200, SHA-256 4c3141d345124651877a96a1e55bd9d791a84d9d37cb1140e8b5c226fe4b8924
+Page 2: 2026-12-27T16:00:14.781Z to 2026-12-27T16:00:15.156Z, HTTP 200, SHA-256 badaee60c3707561857cae3a33e979dd4d2ab929f500f462ad459b20934127e7
+Page 3: 2026-12-27T16:00:15.158Z to 2026-12-27T16:00:15.537Z, HTTP 200, SHA-256 37fbe0bf324e2711b06a2d0a1c7777c687c0a8eda79a2b63169f961419e9c717
+Page 4: 2026-12-27T16:00:15.543Z to 2026-12-27T16:00:15.762Z, HTTP 200, SHA-256 157eaa2ef72e3efbc8a9f641a7cb4655caed84612f11857194046b3cb3789df3
+Private snapshot SHA-256 (uncompressed): 1dbbf5823d7485201424af5f53db9729296f806ed5db8b2c0516dcee2ee14fc7
