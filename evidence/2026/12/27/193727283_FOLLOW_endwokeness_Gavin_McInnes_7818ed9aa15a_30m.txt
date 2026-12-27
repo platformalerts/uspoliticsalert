@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 193727283_FOLLOW_endwokeness_Gavin_McInnes_7818ed9aa15a.txt
+Original SHA-256: 93978659a8630696a40e26654fe0605c2679409339b552b59343419567c9ad45
+Change: FOLLOW @endwokeness (ID 1552795969959636992) -> @Gavin_McInnes (ID 147580943)
+Original observation (UTC): 2026-12-27T19:37:27.283Z
+Verified at (UTC): 2026-12-27T20:07:33.010Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-27T19:37:32.741Z
+Profile response SHA-256: 0d52aec0e6b2da59bb6afd91b9c0864e1350bf829a9af831f529f9290f71d035
+Latest visible post (UTC): 2026-12-27T16:24:05Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1450
+GET https://api.twitter.com/2/users/1552795969959636992/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-27T20:07:32.313Z to 2026-12-27T20:07:32.644Z, HTTP 200, SHA-256 35949ddd691eebb57c8c53afca37b3b65cfcd997712c1874706343d609a0be4d
+Page 2: 2026-12-27T20:07:32.647Z to 2026-12-27T20:07:33.010Z, HTTP 200, SHA-256 61e69d5cb4f5f663f55cdc3b747ce82f38c7a579031248d3663756c0bd8dcbc1
+Private snapshot SHA-256 (uncompressed): 043069dfb5a64563327b6d6697705899e04736cf282717d15d07eca6356ab394
