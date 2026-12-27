@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 161127393_FOLLOW_grimezsz_fairy_shampoo___719d5f2be882.txt
+Original SHA-256: db8e450aa02f5104f0bf1c22bfe6bba1a8e9f71082601aafc15abcc7eb22a0c8
+Change: FOLLOW @grimezsz (ID 276540738) -> @fairy_shampoo__ (ID 1214763476586881025)
+Original observation (UTC): 2026-12-27T16:11:27.393Z
+Verified at (UTC): 2026-12-27T16:41:38.545Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-27T16:11:28.084Z
+Profile response SHA-256: c673d948c9e0695dd2b2f0b4d417d297f5b62f8dcb28b690efb14cb203ad8369
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 3900
+GET https://api.twitter.com/2/users/276540738/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-27T16:41:36.848Z to 2026-12-27T16:41:37.245Z, HTTP 200, SHA-256 86079bab960c61fef717150f97e72efeb27bd5159cd6a1358a32de3bf4c4d3ed
+Page 2: 2026-12-27T16:41:37.251Z to 2026-12-27T16:41:37.643Z, HTTP 200, SHA-256 3297a41d02e74b62e61131033b3a524ba5a15bfc1f5974b240257953b74fcd69
+Page 3: 2026-12-27T16:41:37.648Z to 2026-12-27T16:41:38.077Z, HTTP 200, SHA-256 58fffee7abfdb7e03a713c4691a67c90733db7bd82878219545efddb6ee478df
+Page 4: 2026-12-27T16:41:38.082Z to 2026-12-27T16:41:38.545Z, HTTP 200, SHA-256 63c2bd7de59c524acccfaf2452f9880425756e45bfc79eb806ffd19027b226a9
+Private snapshot SHA-256 (uncompressed): 03bfb5df116d74daec12a77806e646b13a58a9729333419cc817cee395fcc518
