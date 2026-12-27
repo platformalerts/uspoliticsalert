@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 065918477_FOLLOW_natemorris_XXL_1a8222c1e07a
+Change: FOLLOW (inferred from account IDs)
+Source: @natemorris (ID 18659230) https://x.com/natemorris
+Target: @XXL (ID 14629315) https://x.com/XXL
+X account fields (JSON extract): {"id":"14629315","name":"XXL Magazine","username":"XXL"}
+Observed at (UTC): 2026-12-27T06:59:18.477Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1135
+GET https://api.twitter.com/2/users/18659230/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-27T01:02:14.573Z to 2026-12-27T01:02:14.956Z, HTTP 200, SHA-256 484378bcc3450a60ec9c83261b8dc7da5f48b618b94148645b5e5c5fec997516
+Page 2: 2026-12-27T01:02:14.961Z to 2026-12-27T01:02:15.189Z, HTTP 200, SHA-256 4432e63f65c4721e61c1da6ef1d9923499d78dc351582da978d453da960c7d98
+Private snapshot SHA-256 (uncompressed): 03b124ba5e24211079014894ba73d4267a907ea4e1aef615d9f8e342fb0ea0cd
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1136
+GET https://api.twitter.com/2/users/18659230/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-27T06:59:17.857Z to 2026-12-27T06:59:18.227Z, HTTP 200, SHA-256 59acb5e1e274c7df7c45e0ac0bf77c3a4090fdf019f2c5dc9d5c2a866117ac5d
+Page 2: 2026-12-27T06:59:18.232Z to 2026-12-27T06:59:18.477Z, HTTP 200, SHA-256 7ab3537855dc17b13c19cdaeed26735984d9f89be633fded179fb6267f1899b8
+Private snapshot SHA-256 (uncompressed): b017b8a18bf1f3de7122ed8937554f2a4c3b299418fdf7dcb9a15527669a705a
