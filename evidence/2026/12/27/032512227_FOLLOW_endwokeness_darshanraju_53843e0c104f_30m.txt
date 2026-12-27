@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 032512227_FOLLOW_endwokeness_darshanraju_53843e0c104f.txt
+Original SHA-256: 5ebf4c9d2b9cf3cd89dd66e5d31522eaa1ce08a6c077e4b1bb232ae403e9a862
+Change: FOLLOW @endwokeness (ID 1552795969959636992) -> @darshanraju (ID 2003918856621117442)
+Original observation (UTC): 2026-12-27T03:25:12.227Z
+Verified at (UTC): 2026-12-27T03:55:20.557Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-27T03:25:16.066Z
+Profile response SHA-256: 02cb9fb50d39b39a034ce03c9cc81c77424e97bcdf1aa20b1e92f2e1b3eb6ae5
+Latest visible post (UTC): 2026-12-26T22:52:28Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1448
+GET https://api.twitter.com/2/users/1552795969959636992/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-27T03:55:19.851Z to 2026-12-27T03:55:20.250Z, HTTP 200, SHA-256 158bee38b883d71e3e53486ff578d7cf88b32a8e9c09b27f11672773d52bdc0e
+Page 2: 2026-12-27T03:55:20.253Z to 2026-12-27T03:55:20.557Z, HTTP 200, SHA-256 8368f385b43790adc1107521b11770cf48a1790d2a5161a40f97be8732738f36
+Private snapshot SHA-256 (uncompressed): 13d00cfeee2e3ff34ad19f6cecdaa84213051d42030b808ecc9e768872b1a310
