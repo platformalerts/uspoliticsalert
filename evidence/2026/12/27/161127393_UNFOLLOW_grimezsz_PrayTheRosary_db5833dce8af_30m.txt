@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 161127393_UNFOLLOW_grimezsz_PrayTheRosary_db5833dce8af.txt
+Original SHA-256: 104bfd19a2408f74fa412a5e792746992a0c870bc59ecb0d3b4dd3fe5d493c3f
+Change: UNFOLLOW @grimezsz (ID 276540738) -> @PrayTheRosary (ID 1457480515477442568)
+Original observation (UTC): 2026-12-27T16:11:27.393Z
+Verified at (UTC): 2026-12-27T16:41:38.545Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-27T16:11:28.498Z
+Profile response SHA-256: 6768e314dd8904a5146a45483b8c7c70a0520b24f22b67315aeb74de7534ea75
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 3900
+GET https://api.twitter.com/2/users/276540738/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-27T16:41:36.848Z to 2026-12-27T16:41:37.245Z, HTTP 200, SHA-256 86079bab960c61fef717150f97e72efeb27bd5159cd6a1358a32de3bf4c4d3ed
+Page 2: 2026-12-27T16:41:37.251Z to 2026-12-27T16:41:37.643Z, HTTP 200, SHA-256 3297a41d02e74b62e61131033b3a524ba5a15bfc1f5974b240257953b74fcd69
+Page 3: 2026-12-27T16:41:37.648Z to 2026-12-27T16:41:38.077Z, HTTP 200, SHA-256 58fffee7abfdb7e03a713c4691a67c90733db7bd82878219545efddb6ee478df
+Page 4: 2026-12-27T16:41:38.082Z to 2026-12-27T16:41:38.545Z, HTTP 200, SHA-256 63c2bd7de59c524acccfaf2452f9880425756e45bfc79eb806ffd19027b226a9
+Private snapshot SHA-256 (uncompressed): 03bfb5df116d74daec12a77806e646b13a58a9729333419cc817cee395fcc518
