@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 215810934_UNFOLLOW_jessebwatters_euronationalizt_7afa837c16a3
+Change: UNFOLLOW (inferred from account IDs)
+Source: @jessebwatters (ID 56561449) https://x.com/jessebwatters
+Target: @euronationalizt (ID 1686507303472705537) https://x.com/euronationalizt
+X account fields (JSON extract): {"id":"1686507303472705537","name":"Nationalist","username":"euronationalizt"}
+Observed at (UTC): 2026-12-27T21:58:10.934Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1905
+GET https://api.twitter.com/2/users/56561449/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-27T11:28:19.910Z to 2026-12-27T11:28:20.315Z, HTTP 200, SHA-256 5b278f93f1f90b20e86bc2f1250ac8b57cf4ed75fb7ddce21437079258dc6605
+Page 2: 2026-12-27T11:28:20.321Z to 2026-12-27T11:28:20.793Z, HTTP 200, SHA-256 5596067fc5840c619eca9629370d57eb044221bfbf6648b48d59ade650466e36
+Private snapshot SHA-256 (uncompressed): 7b06c41151471cedd249fa8ba388ec89cc761cb93bbd60ea74c063c2183ad6d7
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1904
+GET https://api.twitter.com/2/users/56561449/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-27T21:58:10.212Z to 2026-12-27T21:58:10.553Z, HTTP 200, SHA-256 5945f7878be2b04b26d78b9c6be671f9b0aedc950b61403dae481edb67fd772b
+Page 2: 2026-12-27T21:58:10.555Z to 2026-12-27T21:58:10.934Z, HTTP 200, SHA-256 2368b799f95cf252fda61e8e49c3724fabce2577907573b2fb64e4c843261526
+Private snapshot SHA-256 (uncompressed): 489d694206b583d3dbcc4979c333d8bd22853ad06688fc1636f196c185a67ca4
