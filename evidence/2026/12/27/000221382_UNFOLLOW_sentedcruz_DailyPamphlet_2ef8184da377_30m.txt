@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 000221382_UNFOLLOW_sentedcruz_DailyPamphlet_2ef8184da377.txt
+Original SHA-256: 418aa94bd921c98b5a43390edd0f6c66a58a7bb9d365824053f5395dafcbeb81
+Change: UNFOLLOW @sentedcruz (ID 1074480192) -> @DailyPamphlet (ID 181292375)
+Original observation (UTC): 2026-12-27T00:02:21.382Z
+Verified at (UTC): 2026-12-27T00:32:24.119Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-27T00:02:26.546Z
+Profile response SHA-256: a690b791709d43b3acfca7987d42d6578d1cb02b7860f3c8671f134678ce9c00
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 5266
+GET https://api.twitter.com/2/users/1074480192/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2026-12-27T00:32:21.866Z to 2026-12-27T00:32:22.332Z, HTTP 200, SHA-256 3246411f159d8e1e7407adfb52c61b2869b7783c053c1b03f0755c4ad278d3d2
+Page 2: 2026-12-27T00:32:22.335Z to 2026-12-27T00:32:22.723Z, HTTP 200, SHA-256 b50edb5b0de6c57a2bd2844353a64537d6d36dc0083373d16586b0c392bf4963
+Page 3: 2026-12-27T00:32:22.727Z to 2026-12-27T00:32:23.101Z, HTTP 200, SHA-256 aec1af2dc36ea4fca55ec7d6e7ea4945e022080b93d5b3b28d69fe1e22516836
+Page 4: 2026-12-27T00:32:23.107Z to 2026-12-27T00:32:23.491Z, HTTP 200, SHA-256 744719d8b003a8e090afe3998835f4cb2f66d63ddbb29580555020f11eae7be5
+Page 5: 2026-12-27T00:32:23.494Z to 2026-12-27T00:32:23.862Z, HTTP 200, SHA-256 764edaa1ec4ddd20fbf45b5ac2e6ffcbd4868c30fdc324cb614beb6b7307b1cb
+Page 6: 2026-12-27T00:32:23.866Z to 2026-12-27T00:32:24.119Z, HTTP 200, SHA-256 872c813000fb791be4fbdc8975270607e3fb79e12afa6243a1d1b3a2e6b24d7d
+Private snapshot SHA-256 (uncompressed): 219282a54d97730c0ec58e3672a5dddceba4415977e64d0ba8882c392a26d59c
