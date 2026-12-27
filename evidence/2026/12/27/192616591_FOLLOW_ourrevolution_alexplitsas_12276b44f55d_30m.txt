@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 192616591_FOLLOW_ourrevolution_alexplitsas_12276b44f55d.txt
+Original SHA-256: 2e8ca1bae536995339b13f0c45d33da6765f90dc01001d3eccefa4bb0153f1ec
+Change: FOLLOW @ourrevolution (ID 753623149929869312) -> @alexplitsas (ID 471547670)
+Original observation (UTC): 2026-12-27T19:26:16.591Z
+Verified at (UTC): 2026-12-27T19:56:22.061Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-27T19:26:19.235Z
+Profile response SHA-256: caa7d219c2eb347011b5732ddd684ae652f5497fcd59f2903d38481696cae6ce
+Latest visible post (UTC): 2026-12-27T19:15:57Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2780
+GET https://api.twitter.com/2/users/753623149929869312/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-27T19:56:20.879Z to 2026-12-27T19:56:21.283Z, HTTP 200, SHA-256 fbffd86ef02a6d80f32ebe294359f0971cff51aa2e0cda126ee9943dd4f0463e
+Page 2: 2026-12-27T19:56:21.285Z to 2026-12-27T19:56:21.712Z, HTTP 200, SHA-256 241b3cc681c8b1ff4ccb8cbb99db1b2e5225599fcb50e731de1bc6cb0db807da
+Page 3: 2026-12-27T19:56:21.714Z to 2026-12-27T19:56:22.061Z, HTTP 200, SHA-256 5eb450281e2fa2c92184cecb7705ccf4b9fa525b57214f93a390e061b0eeed73
+Private snapshot SHA-256 (uncompressed): b3277f37299bdeea7e826e7baed78e803272eabb2e9c49e2330678f2c26ff0c1
