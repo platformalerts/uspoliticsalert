@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 025232530_UNFOLLOW_ivankatrump_Benioff_c49f55aa77f8
+Change: UNFOLLOW (inferred from account IDs)
+Source: @ivankatrump (ID 52544275) https://x.com/ivankatrump
+Target: @Benioff (ID 22330739) https://x.com/Benioff
+X account fields (JSON extract): {"id":"22330739","name":"Marc Benioff","username":"Benioff"}
+Observed at (UTC): 2026-12-27T02:52:32.530Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1832
+GET https://api.twitter.com/2/users/52544275/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-26T20:26:11.497Z to 2026-12-26T20:26:11.896Z, HTTP 200, SHA-256 4c34f13a2cecd78eb71bd11e9380a88337eb390472d599ccd3037d3e4d12f574
+Page 2: 2026-12-26T20:26:11.899Z to 2026-12-26T20:26:12.270Z, HTTP 200, SHA-256 64ec40762b3ea674680d338ca0f2c8adfdf9e42515e4acad8edf95911d95e86e
+Private snapshot SHA-256 (uncompressed): 64ae0676b5ce215f223d1f71a76e5e3bf0e6a00cb0e62e4a14f67839992f6a36
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1831
+GET https://api.twitter.com/2/users/52544275/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-27T02:52:31.467Z to 2026-12-27T02:52:32.195Z, HTTP 200, SHA-256 4c34f13a2cecd78eb71bd11e9380a88337eb390472d599ccd3037d3e4d12f574
+Page 2: 2026-12-27T02:52:32.199Z to 2026-12-27T02:52:32.530Z, HTTP 200, SHA-256 d85b9a21877d2489300d1cb5e9d4bb82db6061ceb484bc7625f882e88759df59
+Private snapshot SHA-256 (uncompressed): 08844ac34ac4f2673f46678ae01f38174bee64b7da3386fb55fdad16e9298ef1
