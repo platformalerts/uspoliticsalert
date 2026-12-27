@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 000006961_FOLLOW_gregabbott_tx_usabreakingnews_802f8348c687.txt
+Original SHA-256: 8aa86943103ecda73149fb83815dbbde1024c4002a4923dc128f7b1013cbdf92
+Change: FOLLOW @gregabbott_tx (ID 90651198) -> @usabreakingnews (ID 15716039)
+Original observation (UTC): 2026-12-27T00:00:06.961Z
+Verified at (UTC): 2026-12-27T00:30:11.909Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-27T00:00:16.050Z
+Profile response SHA-256: 3e7a023a30bced05e83872005c3a6dc3e7af4ee8c5436dc2e7f1bb1aa7a36c8f
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2851
+GET https://api.twitter.com/2/users/90651198/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-27T00:30:10.768Z to 2026-12-27T00:30:11.149Z, HTTP 200, SHA-256 e8bd2daeb7836601fbd816201ed0cbaedf06ef7edf6c2c5389bd16df9cc13652
+Page 2: 2026-12-27T00:30:11.152Z to 2026-12-27T00:30:11.505Z, HTTP 200, SHA-256 8ebfff9bb435307e087bfb0d765a9275a7c2d03bab70a084677cd6b6c05d0441
+Page 3: 2026-12-27T00:30:11.508Z to 2026-12-27T00:30:11.909Z, HTTP 200, SHA-256 9405e95569adcc8fbb0348d339f0d5278450742cdb5b08e159f53db8a1ba5b85
+Private snapshot SHA-256 (uncompressed): 6506883548c9742661d2c7a03e73c6884ae6d1749d1a54e6abbd43e4f924217c
