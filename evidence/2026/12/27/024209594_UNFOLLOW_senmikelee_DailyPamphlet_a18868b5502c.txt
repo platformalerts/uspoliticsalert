@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 024209594_UNFOLLOW_senmikelee_DailyPamphlet_a18868b5502c
+Change: UNFOLLOW (inferred from account IDs)
+Source: @senmikelee (ID 88784440) https://x.com/senmikelee
+Target: @DailyPamphlet (ID 181292375) https://x.com/DailyPamphlet
+X account fields (JSON extract): {"id":"181292375","name":"Mayor McSnark 🇺🇸","username":"DailyPamphlet"}
+Observed at (UTC): 2026-12-27T02:42:09.594Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2063
+GET https://api.twitter.com/2/users/88784440/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-26T16:11:10.723Z to 2026-12-26T16:11:11.356Z, HTTP 200, SHA-256 57643be021074d2c95e03800d0b10d0b3841bf0ba066c4d379bf2f5b5372f8c4
+Page 2: 2026-12-26T16:11:11.360Z to 2026-12-26T16:11:11.694Z, HTTP 200, SHA-256 05a14fbe1935d01abc4791bcf17e737f594704010f07f4dc7be9974e9ebe5ac4
+Page 3: 2026-12-26T16:11:11.701Z to 2026-12-26T16:11:11.918Z, HTTP 200, SHA-256 f4f51a9d1b56c13bcfcde8e67e5f7aba41a8d396b3bf563d613d4d270eaeaec1
+Private snapshot SHA-256 (uncompressed): 3aa3edd190f5812c9e62c9bf7af69674944dd376e3cc1deb6d0f5006dbf0d9fe
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2062
+GET https://api.twitter.com/2/users/88784440/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-27T02:42:08.460Z to 2026-12-27T02:42:08.973Z, HTTP 200, SHA-256 a1401b18235dac6d177053ac5c50690aa0f8e4cfd75098435464f4af554de501
+Page 2: 2026-12-27T02:42:08.978Z to 2026-12-27T02:42:09.360Z, HTTP 200, SHA-256 fc1b61af8e6b48272d1e2d752458de0585a657149fe7f8dea149fd952802d9c5
+Page 3: 2026-12-27T02:42:09.361Z to 2026-12-27T02:42:09.594Z, HTTP 200, SHA-256 449e8c5c63fa5f248bef1c7a2c53e39c070a620feb248998f730b331f32e49a9
+Private snapshot SHA-256 (uncompressed): 40ad610cfacd4967f1b6820743c173e6b8aa40a966afe016a7820f31d7b41472
