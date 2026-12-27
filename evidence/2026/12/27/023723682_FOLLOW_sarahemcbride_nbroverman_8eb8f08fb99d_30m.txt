@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 023723682_FOLLOW_sarahemcbride_nbroverman_8eb8f08fb99d.txt
+Original SHA-256: 741c01812a4431f6e47eb495e7f00fb22abb0fa3505a6d5707a3ec2835687300
+Change: FOLLOW @sarahemcbride (ID 272191896) -> @nbroverman (ID 56207634)
+Original observation (UTC): 2026-12-27T02:37:23.682Z
+Verified at (UTC): 2026-12-27T03:07:29.418Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-27T02:37:31.582Z
+Profile response SHA-256: 8d2816e510e964574e2140dc1d5a1f47cf037409a9f75b4618da7e43aef740ae
+Latest visible post (UTC): 2026-12-25T16:35:51Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 3922
+GET https://api.twitter.com/2/users/272191896/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-27T03:07:27.860Z to 2026-12-27T03:07:28.288Z, HTTP 200, SHA-256 17bfab8a0a2deb536d2e1f90134449b0afadbca791c85e9f4b8281d3f2a61cb9
+Page 2: 2026-12-27T03:07:28.291Z to 2026-12-27T03:07:28.631Z, HTTP 200, SHA-256 4683f06978a42517152a52cc7ddbe8c124317f25e661ec40ee70586996260694
+Page 3: 2026-12-27T03:07:28.641Z to 2026-12-27T03:07:29.053Z, HTTP 200, SHA-256 4bbc7ef893673aa705f9dabbc084496de11cc39b7a89aa0dafbb06ccddb70829
+Page 4: 2026-12-27T03:07:29.057Z to 2026-12-27T03:07:29.418Z, HTTP 200, SHA-256 4179fe99ae9366fc24b27bdc137c3d475afc8a4df47fa189424daab75ae2f0e4
+Private snapshot SHA-256 (uncompressed): e7e7b6107a07addb51ce8dfdd551da958003fcb8e425f0ee6dea57c9e6aef938
