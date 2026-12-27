@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 231119042_UNFOLLOW_grimezsz_sashachapin_830246c3b36b.txt
+Original SHA-256: 08e30fe34c5cdf7d523cdddd671bcd8f2dc03f1b7cc7e31489294238aa17efe4
+Change: UNFOLLOW @grimezsz (ID 276540738) -> @sashachapin (ID 2568851817)
+Original observation (UTC): 2026-12-27T23:11:19.042Z
+Verified at (UTC): 2026-12-27T23:41:21.365Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-27T23:11:20.337Z
+Profile response SHA-256: 58085b8e948cd0c226476193818c1b48ec63d132d53bc04cfb4c0caba98c01f2
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 3900
+GET https://api.twitter.com/2/users/276540738/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-27T23:41:19.869Z to 2026-12-27T23:41:20.217Z, HTTP 200, SHA-256 86079bab960c61fef717150f97e72efeb27bd5159cd6a1358a32de3bf4c4d3ed
+Page 2: 2026-12-27T23:41:20.220Z to 2026-12-27T23:41:20.644Z, HTTP 200, SHA-256 52714d50ff0850758de1d32eadef0f0a8e80b01a6f489717471abc132377aa49
+Page 3: 2026-12-27T23:41:20.648Z to 2026-12-27T23:41:21.013Z, HTTP 200, SHA-256 58fffee7abfdb7e03a713c4691a67c90733db7bd82878219545efddb6ee478df
+Page 4: 2026-12-27T23:41:21.019Z to 2026-12-27T23:41:21.365Z, HTTP 200, SHA-256 b84e6da28a186db68d19b98249879aa35d1bd2176e28fde4004a6e72c2f91663
+Private snapshot SHA-256 (uncompressed): 5f7ff701dcd8c8d4a31498df2a5ad9b785eff71a949e456de2cae737927c151a
