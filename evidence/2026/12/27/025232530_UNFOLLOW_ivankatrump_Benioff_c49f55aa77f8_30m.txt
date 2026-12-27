@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 025232530_UNFOLLOW_ivankatrump_Benioff_c49f55aa77f8.txt
+Original SHA-256: bcb2f6e38d807a213042b2e079fd9828406d39e0f264c1e34c4d98adc47fdd21
+Change: UNFOLLOW @ivankatrump (ID 52544275) -> @Benioff (ID 22330739)
+Original observation (UTC): 2026-12-27T02:52:32.530Z
+Verified at (UTC): 2026-12-27T03:22:33.804Z
+Elapsed seconds: 1801
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-27T02:52:35.034Z
+Profile response SHA-256: a5fa121c12b18e1f6ed22de0d709a5a39d0e658cf905ca05751119e6ffaa6620
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1831
+GET https://api.twitter.com/2/users/52544275/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-27T03:22:32.850Z to 2026-12-27T03:22:33.324Z, HTTP 200, SHA-256 4c34f13a2cecd78eb71bd11e9380a88337eb390472d599ccd3037d3e4d12f574
+Page 2: 2026-12-27T03:22:33.327Z to 2026-12-27T03:22:33.804Z, HTTP 200, SHA-256 d85b9a21877d2489300d1cb5e9d4bb82db6061ceb484bc7625f882e88759df59
+Private snapshot SHA-256 (uncompressed): 9e77fd2907c0473cdf6d9dcf79a207e53fdbf1a4b5e80026dae292022a2c2608
