@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 193727283_FOLLOW_endwokeness_professornez_faeaedfd66e3.txt
+Original SHA-256: e7621476aff4ca7d40a150b8b2b5bd9a676e35ac8df23f8746e7b6c7ad9775fb
+Change: FOLLOW @endwokeness (ID 1552795969959636992) -> @professornez (ID 4804223635)
+Original observation (UTC): 2026-12-27T19:37:27.283Z
+Verified at (UTC): 2026-12-27T20:07:33.010Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-27T19:37:32.946Z
+Profile response SHA-256: 4aaba79f656280fa5265162b6a6b697b4f46d2c905e9671bd6e9b87a02aecb9f
+Latest visible post (UTC): 2026-12-27T18:56:00Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1450
+GET https://api.twitter.com/2/users/1552795969959636992/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-27T20:07:32.313Z to 2026-12-27T20:07:32.644Z, HTTP 200, SHA-256 35949ddd691eebb57c8c53afca37b3b65cfcd997712c1874706343d609a0be4d
+Page 2: 2026-12-27T20:07:32.647Z to 2026-12-27T20:07:33.010Z, HTTP 200, SHA-256 61e69d5cb4f5f663f55cdc3b747ce82f38c7a579031248d3663756c0bd8dcbc1
+Private snapshot SHA-256 (uncompressed): 043069dfb5a64563327b6d6697705899e04736cf282717d15d07eca6356ab394
