@@ -1,0 +1,22 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 122535445_UNFOLLOW_londonbreed_Benioff_a7e1f14dc42c.txt
+Original SHA-256: 09345aeb83cb1acd45c74f387a42217b78f34a8d95422072112838a91ae01af3
+Change: UNFOLLOW @londonbreed (ID 2927379996) -> @Benioff (ID 22330739)
+Original observation (UTC): 2026-12-27T12:25:35.445Z
+Verified at (UTC): 2026-12-27T12:55:42.095Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-27T12:25:44.024Z
+Profile response SHA-256: a5fa121c12b18e1f6ed22de0d709a5a39d0e658cf905ca05751119e6ffaa6620
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 315
+GET https://api.twitter.com/2/users/2927379996/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-27T12:55:41.842Z to 2026-12-27T12:55:42.095Z, HTTP 200, SHA-256 ea0a961be2036b93bce99ee5d01c057b899c78572729131719122a1fe3895449
+Private snapshot SHA-256 (uncompressed): 85b547fe2ed3fa5dde88aad48ac4f82512336a10b16887cd70459198fe8cbf0a
