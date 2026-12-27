@@ -1,0 +1,29 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 010821174_FOLLOW_abdulelsayed_herAftergloww_5cb1610285e9.txt
+Original SHA-256: c861c2aed4644cf1a9e4c76482c4ce09b64719531844c84ffb99722f9059fd8e
+Change: FOLLOW @abdulelsayed (ID 35516339) -> @herAftergloww (ID 1499550861256642561)
+Original observation (UTC): 2026-12-27T01:08:21.174Z
+Verified at (UTC): 2026-12-27T01:38:25.357Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-27T01:08:27.254Z
+Profile response SHA-256: 94da0cff6c134b9ac370b9ab27b07e625f3fb84b801e10ef83d09af1f881eefb
+Latest visible post (UTC): 2026-12-26T14:40:09Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 5901
+GET https://api.twitter.com/2/users/35516339/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2026-12-27T01:38:22.872Z to 2026-12-27T01:38:23.237Z, HTTP 200, SHA-256 2769c91f7dc3f1db9a55c194f8a83f74b09ace37fc67e1d04af4ac365abb71f3
+Page 2: 2026-12-27T01:38:23.240Z to 2026-12-27T01:38:23.657Z, HTTP 200, SHA-256 e40101b868a0688466cde9b81530257b0994aefc038203dc38233c6f8d8c00e7
+Page 3: 2026-12-27T01:38:23.662Z to 2026-12-27T01:38:24.032Z, HTTP 200, SHA-256 ad38be72720c0c278da59678d9fea46e3c816552865925d58f6ee3e2ff638d8c
+Page 4: 2026-12-27T01:38:24.037Z to 2026-12-27T01:38:24.549Z, HTTP 200, SHA-256 77e71abbf3c0e127c57a9fcebb64ccf9ea46d90f628c3f683e5401dcf6a37e3c
+Page 5: 2026-12-27T01:38:24.554Z to 2026-12-27T01:38:24.960Z, HTTP 200, SHA-256 4906a7d8e55f50be713247e349c8141f7b75b1f51973571ba117ea9e5c78be17
+Page 6: 2026-12-27T01:38:24.964Z to 2026-12-27T01:38:25.357Z, HTTP 200, SHA-256 e2254641645f2a309cf70066127e6820a099289555ebcaa86af19f7ef8a35dbe
+Private snapshot SHA-256 (uncompressed): db7da6945714a7e480020c63b82d1d6af298348793597efa4f968a27c6989137
