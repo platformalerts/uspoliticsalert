@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 133505486_FOLLOW_pambondi_GiannoCaldwell_71f204d6feeb.txt
+Original SHA-256: e9a8acf25e712920616db740b852b805cf7bf6162b2bb974dfcf45f265ce8f2a
+Change: FOLLOW @pambondi (ID 93755660) -> @GiannoCaldwell (ID 2283960169)
+Original observation (UTC): 2026-12-27T13:35:05.486Z
+Verified at (UTC): 2026-12-27T14:05:14.179Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-27T13:35:06.049Z
+Profile response SHA-256: f099122804d19c6953fd0453de8fa3b11c4296b867f64231d19e694c0ba9d856
+Latest visible post (UTC): 2026-12-25T15:16:56Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 524
+GET https://api.twitter.com/2/users/93755660/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-27T14:05:13.851Z to 2026-12-27T14:05:14.179Z, HTTP 200, SHA-256 e2370e313633fe32a05fe9fd81dd3aecc2a574d1554db3c1b4092baa7c4dfc80
+Private snapshot SHA-256 (uncompressed): 8e854ba0c66eca536d1e818788d460dcd9c26e4d61460f7352e8fb4a803cff9b
