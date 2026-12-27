@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 122535445_UNFOLLOW_londonbreed_Benioff_a7e1f14dc42c
+Change: UNFOLLOW (inferred from account IDs)
+Source: @londonbreed (ID 2927379996) https://x.com/londonbreed
+Target: @Benioff (ID 22330739) https://x.com/Benioff
+X account fields (JSON extract): {"id":"22330739","name":"Marc Benioff","username":"Benioff"}
+Observed at (UTC): 2026-12-27T12:25:35.445Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 316
+GET https://api.twitter.com/2/users/2927379996/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-26T11:25:06.386Z to 2026-12-26T11:25:06.657Z, HTTP 200, SHA-256 4e02df4f662dea530e53c90653fe86f2cea2f7625518409c035cbe27ef8ade3e
+Private snapshot SHA-256 (uncompressed): 34fe69421ba0393f9d64b807cf51441df80ab973ac0a6b809072376fc588c122
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 315
+GET https://api.twitter.com/2/users/2927379996/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-27T12:25:35.191Z to 2026-12-27T12:25:35.445Z, HTTP 200, SHA-256 ea0a961be2036b93bce99ee5d01c057b899c78572729131719122a1fe3895449
+Private snapshot SHA-256 (uncompressed): a91b2f7f30c18c1f6e0309addf8d8601d25e31a3a17ca18c298944aded9641de
