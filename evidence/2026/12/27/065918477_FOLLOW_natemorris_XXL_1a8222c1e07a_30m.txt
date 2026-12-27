@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 065918477_FOLLOW_natemorris_XXL_1a8222c1e07a.txt
+Original SHA-256: 0a0096a7730a0848ee43febe8280c58aab50bbef4bb02d239977df55bceb133a
+Change: FOLLOW @natemorris (ID 18659230) -> @XXL (ID 14629315)
+Original observation (UTC): 2026-12-27T06:59:18.477Z
+Verified at (UTC): 2026-12-27T07:29:28.472Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-27T06:59:28.099Z
+Profile response SHA-256: a3c07f6e288fda817d092ccec38700c47d64e1e8954132b4762b0cec86d7c3e2
+Latest visible post (UTC): 2026-12-26T23:00:04Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1136
+GET https://api.twitter.com/2/users/18659230/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-27T07:29:27.851Z to 2026-12-27T07:29:28.216Z, HTTP 200, SHA-256 59acb5e1e274c7df7c45e0ac0bf77c3a4090fdf019f2c5dc9d5c2a866117ac5d
+Page 2: 2026-12-27T07:29:28.219Z to 2026-12-27T07:29:28.472Z, HTTP 200, SHA-256 7ab3537855dc17b13c19cdaeed26735984d9f89be633fded179fb6267f1899b8
+Private snapshot SHA-256 (uncompressed): 1ecb1ff7b353cacac49ffd599184caa949c8a662c7758dcc3d2a9ec22ac46f6a
