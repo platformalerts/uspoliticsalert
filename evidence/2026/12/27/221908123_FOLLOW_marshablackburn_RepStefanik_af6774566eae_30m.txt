@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 221908123_FOLLOW_marshablackburn_RepStefanik_af6774566eae.txt
+Original SHA-256: 9f2a7d6a6f9d0cd8cf5da7088c61584da6f723964e1d06c132904269c755c807
+Change: FOLLOW @marshablackburn (ID 278145569) -> @RepStefanik (ID 2962813893)
+Original observation (UTC): 2026-12-27T22:19:08.123Z
+Verified at (UTC): 2026-12-27T22:49:15.856Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: reactivated?
+Checked at (UTC): 2026-12-27T22:19:18.492Z
+Profile response SHA-256: c15f1dba5f7752b15e623d69e3e0bb0be505f63f76c7d2b99cf9b7b07562728d
+Latest visible post (UTC): 2026-05-20T17:37:44Z
+Post date derived from the most recent post ID returned by X.
+Possible reactivation only. No visible post in over 180 days does not establish reactivation.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2043
+GET https://api.twitter.com/2/users/278145569/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-27T22:49:14.842Z to 2026-12-27T22:49:15.213Z, HTTP 200, SHA-256 3f1b19bb12a3072caa9e7f1a99898ffbf1968cb71dbce1e683f6ee83b6571942
+Page 2: 2026-12-27T22:49:15.215Z to 2026-12-27T22:49:15.615Z, HTTP 200, SHA-256 6fe217990d49df5f6ad1ddaac2fc8101d4b23d10d7fd7ada19d715718ab0fef9
+Page 3: 2026-12-27T22:49:15.619Z to 2026-12-27T22:49:15.856Z, HTTP 200, SHA-256 ff3b4d1efbc6a1f5d41b473af16d5c2f1f921d8945e8eb9cf0832e3c2da325df
+Private snapshot SHA-256 (uncompressed): 0765e17d1486e5aa7fc41231ba88256afb938a15e584bbeef566e935ca98e4a3
