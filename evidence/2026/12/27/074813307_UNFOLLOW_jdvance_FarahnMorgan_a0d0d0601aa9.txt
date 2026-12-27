@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 074813307_UNFOLLOW_jdvance_FarahnMorgan_a0d0d0601aa9
+Change: UNFOLLOW (inferred from account IDs)
+Source: @jdvance (ID 1542228578) https://x.com/jdvance
+Target: @FarahnMorgan (ID 1042094729465409536) https://x.com/FarahnMorgan
+X account fields (JSON extract): {"id":"1042094729465409536","name":"Farahn Morgan","username":"FarahnMorgan"}
+Observed at (UTC): 2026-12-27T07:48:13.307Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1139
+GET https://api.twitter.com/2/users/1542228578/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-27T00:48:54.971Z to 2026-12-27T00:48:55.477Z, HTTP 200, SHA-256 4112487d42f116d363ffe0b1e6f0c843f01436c1df149e83fae8e4ecbc19f1ac
+Page 2: 2026-12-27T00:48:55.479Z to 2026-12-27T00:48:55.732Z, HTTP 200, SHA-256 4f239702f4ffef9c5e4cda6120fd11f7bf87f96fa9c3a466470b57f780a479b4
+Private snapshot SHA-256 (uncompressed): b2f99dda7243b812cab6fee40f8dbfda16c0e2d597bc09b422c97d21e1712b0b
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1138
+GET https://api.twitter.com/2/users/1542228578/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-27T07:48:12.723Z to 2026-12-27T07:48:13.038Z, HTTP 200, SHA-256 d9d5da45eeb0e4fa6ad01b4cf1e708d1f62da811b4258d997f9392b869fec041
+Page 2: 2026-12-27T07:48:13.042Z to 2026-12-27T07:48:13.307Z, HTTP 200, SHA-256 2ad994df4aec4bb5697e1b7df5878eb4467ca62f4b1953a99f192017208a2877
+Private snapshot SHA-256 (uncompressed): e3212c0126f5654f9ab9c1d96578e639f503c01deff28f9f2efa0b3e22fb580e
