@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 092212289_FOLLOW_mariabartiromo_Real_WhiteHat_f144daa48969
+Change: FOLLOW (inferred from account IDs)
+Source: @mariabartiromo (ID 208155240) https://x.com/mariabartiromo
+Target: @Real_WhiteHat (ID 2128600566372724736) https://x.com/Real_WhiteHat
+X account fields (JSON extract): {"id":"2128600566372724736","name":"WhiteHats","username":"Real_WhiteHat"}
+Observed at (UTC): 2026-12-27T09:22:12.289Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2291
+GET https://api.twitter.com/2/users/208155240/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-26T13:01:25.567Z to 2026-12-26T13:01:25.988Z, HTTP 200, SHA-256 e5db37bba4d429e2861f66b60b94155600b9fd9f34352b07802c57bca7cb97bd
+Page 2: 2026-12-26T13:01:25.996Z to 2026-12-26T13:01:26.428Z, HTTP 200, SHA-256 c9b476a26c42de8cea15785aa2c05b58c64ae4751f66a89020c8ae259b2a4231
+Page 3: 2026-12-26T13:01:26.435Z to 2026-12-26T13:01:26.681Z, HTTP 200, SHA-256 b94e9293f6f68410683ffd72aa7ff6fad613922933b5be44561a0b35d35fb002
+Private snapshot SHA-256 (uncompressed): 77feb19d281104e7bc6ac2976dea6817e1b8c471752d897c90c23fa9f12a1ed8
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2292
+GET https://api.twitter.com/2/users/208155240/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-27T09:22:11.143Z to 2026-12-27T09:22:11.627Z, HTTP 200, SHA-256 b053af0860bca979b5c519ff75f42c330df01585dd780ef14bb04d119aa01fd2
+Page 2: 2026-12-27T09:22:11.636Z to 2026-12-27T09:22:12.014Z, HTTP 200, SHA-256 63e0113cff80351c6f171b858b5169bbe2af29393d4feb47076f0758c05f9155
+Page 3: 2026-12-27T09:22:12.017Z to 2026-12-27T09:22:12.289Z, HTTP 200, SHA-256 9e5afec3e7f2d0925fa49976c991069f3025f84412e37ca51f807a5940a8c510
+Private snapshot SHA-256 (uncompressed): cc5c235e03e6ac0cc4e79880c7b4ce1f417406dbfbfb5e6faf099672e3ba2f35
