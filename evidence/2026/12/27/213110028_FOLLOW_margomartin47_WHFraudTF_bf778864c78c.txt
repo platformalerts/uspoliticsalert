@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 213110028_FOLLOW_margomartin47_WHFraudTF_bf778864c78c
+Change: FOLLOW (inferred from account IDs)
+Source: @margomartin47 (ID 1881524001412943872) https://x.com/margomartin47
+Target: @WHFraudTF (ID 2051754537367588872) https://x.com/WHFraudTF
+X account fields (JSON extract): {"id":"2051754537367588872","name":"White House Task Force to Eliminate Fraud","username":"WHFraudTF"}
+Observed at (UTC): 2026-12-27T21:31:10.028Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 147
+GET https://api.twitter.com/2/users/1881524001412943872/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-26T19:54:07.925Z to 2026-12-26T19:54:08.169Z, HTTP 200, SHA-256 c1c23973c2dbc58c22925bdbc0ea68bfca3869345f6a1fca991e0f079e352dac
+Private snapshot SHA-256 (uncompressed): abd766fc22aa7bd89b604e5d2da909722d7fdb29993287730f8787abb98a4897
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 148
+GET https://api.twitter.com/2/users/1881524001412943872/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-27T21:31:09.750Z to 2026-12-27T21:31:10.028Z, HTTP 200, SHA-256 0c0c5dbfa29168738c9113752c509bab9e900fddd07b3df4ca31509527d13b94
+Private snapshot SHA-256 (uncompressed): 237107930e542f7910d8a230d5ad2dadc46a40f70498a1fc21654839d15ffecd
