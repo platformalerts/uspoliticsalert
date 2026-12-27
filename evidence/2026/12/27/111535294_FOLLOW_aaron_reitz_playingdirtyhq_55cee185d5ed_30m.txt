@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 111535294_FOLLOW_aaron_reitz_playingdirtyhq_55cee185d5ed.txt
+Original SHA-256: e858ea3e1b2a2667d477e3e551907dbb7edd6b6aa0fe2d82d6c1c75ed01c7127
+Change: FOLLOW @aaron_reitz (ID 2697193014) -> @playingdirtyhq (ID 2110920253693734912)
+Original observation (UTC): 2026-12-27T11:15:35.294Z
+Verified at (UTC): 2026-12-27T11:45:41.186Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-27T11:15:40.301Z
+Profile response SHA-256: 785a60e5a52b2ed31cb921b426a109ed5d098f078a87b79408f539f276c08a81
+Latest visible post (UTC): 2026-12-27T07:04:17Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2993
+GET https://api.twitter.com/2/users/2697193014/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-27T11:45:39.895Z to 2026-12-27T11:45:40.360Z, HTTP 200, SHA-256 b2f481045aad1ad63a07b87636d5be23e9d1148a6f4fb8855ed7c9b02ec93d41
+Page 2: 2026-12-27T11:45:40.364Z to 2026-12-27T11:45:40.831Z, HTTP 200, SHA-256 8e249ce4550e055b2f892df6be44f4fb1ae4c59c3a5d4501d9fc87a729fc23c4
+Page 3: 2026-12-27T11:45:40.837Z to 2026-12-27T11:45:41.186Z, HTTP 200, SHA-256 a530df4f485e62a629c67ac66f1598916149b1856d5c456e19ca981efa1f98e7
+Private snapshot SHA-256 (uncompressed): d26eaea41790f66d498c4663236c09be24958ebcd2fa09aa9f76039a7af66582
