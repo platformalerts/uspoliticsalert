@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 014008837_FOLLOW_scott_colom_AtlasUnfolded_b3c4f89f0a5d.txt
+Original SHA-256: 69475c021ffd0df35d1126a5d99039ed4979dc9b654e4a3538a2dd9b0767bcff
+Change: FOLLOW @scott_colom (ID 1958903510847954947) -> @AtlasUnfolded (ID 2011515909945569280)
+Original observation (UTC): 2026-12-27T01:40:08.837Z
+Verified at (UTC): 2026-12-27T02:10:13.341Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-27T01:40:16.383Z
+Profile response SHA-256: 0ef57c3a7b79d03b06c66ae18a54578755f984aa9d367dbe2846b3fded7b7491
+Latest visible post (UTC): 2026-12-27T01:10:00Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 174
+GET https://api.twitter.com/2/users/1958903510847954947/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-27T02:10:13.079Z to 2026-12-27T02:10:13.341Z, HTTP 200, SHA-256 3d9fa733294934b1c33e2dbdb311cdaf08b3640509f241370fb15c5bdb594d8b
+Private snapshot SHA-256 (uncompressed): d51004c9040b8557d4ad9fd58eddcdfc852e241a7880c0f6a6fb53edadee72ad
