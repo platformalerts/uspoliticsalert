@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 080008588_UNFOLLOW_jacobkschneider_ReaganBattalion_305f80faa8fd.txt
+Original SHA-256: 0cba1b821fc3f2302016bdb069dacd796d948546bdecc5d676dbf1b668725a6a
+Change: UNFOLLOW @jacobkschneider (ID 18501983) -> @ReaganBattalion (ID 4429709805)
+Original observation (UTC): 2026-12-27T08:00:08.588Z
+Verified at (UTC): 2026-12-27T08:30:10.747Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-27T08:00:16.574Z
+Profile response SHA-256: 4742b74f8699b2950ec47bab3ff82366fb829dd610850aa9f96f669b850a2371
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 4061
+GET https://api.twitter.com/2/users/18501983/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-27T08:30:08.784Z to 2026-12-27T08:30:09.178Z, HTTP 200, SHA-256 8506ec999256025be36ad13b672b9ec8f08f475c5058ec56af2a31f47b28c193
+Page 2: 2026-12-27T08:30:09.182Z to 2026-12-27T08:30:09.593Z, HTTP 200, SHA-256 826352fd8bc1a66b7689fbdc17baf7699d81f778ec55044051226182aa852a65
+Page 3: 2026-12-27T08:30:09.595Z to 2026-12-27T08:30:10.038Z, HTTP 200, SHA-256 7b72fc34db174dd0659d37df5690b8160dd112a54db00a1e8bc93e95d835832a
+Page 4: 2026-12-27T08:30:10.044Z to 2026-12-27T08:30:10.529Z, HTTP 200, SHA-256 ec01c332035639210e6bd279e7cc489e1bb89d1b65e70b75bd4cd029e968930c
+Page 5: 2026-12-27T08:30:10.531Z to 2026-12-27T08:30:10.747Z, HTTP 200, SHA-256 0f1c936138566bb5fbaca86f25302dae4133a018355ad1ebbc66d5fea3aca5b3
+Private snapshot SHA-256 (uncompressed): c6fc4d162824171065cf85470420e79f8ee0fbbd47782ff3c084bace000f18c8
