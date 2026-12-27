@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 200516555_FOLLOW_jaredkushner_RepStefanik_6f5bb58d98e8.txt
+Original SHA-256: 10156b4a66873a6d8cf8cceec7e8de541153a1aa0c48e688b7e81a6e15fd5e0d
+Change: FOLLOW @jaredkushner (ID 29547260) -> @RepStefanik (ID 2962813893)
+Original observation (UTC): 2026-12-27T20:05:16.555Z
+Verified at (UTC): 2026-12-27T20:35:26.514Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: reactivated?
+Checked at (UTC): 2026-12-27T20:05:23.024Z
+Profile response SHA-256: c15f1dba5f7752b15e623d69e3e0bb0be505f63f76c7d2b99cf9b7b07562728d
+Latest visible post (UTC): 2026-05-20T17:37:44Z
+Post date derived from the most recent post ID returned by X.
+Possible reactivation only. No visible post in over 180 days does not establish reactivation.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 3286
+GET https://api.twitter.com/2/users/29547260/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-27T20:35:24.859Z to 2026-12-27T20:35:25.223Z, HTTP 200, SHA-256 e4966366fc9522ae5e6e6fffbab96cfee6ff81731ea07867ed7bcc3dcb05bd99
+Page 2: 2026-12-27T20:35:25.226Z to 2026-12-27T20:35:25.614Z, HTTP 200, SHA-256 be6e54127f1a3f3ee113f7694b286d99c6d757e9b7fc589f931ede58c81c6ab3
+Page 3: 2026-12-27T20:35:25.617Z to 2026-12-27T20:35:26.207Z, HTTP 200, SHA-256 52ce15fe22b3831673b4050528945bebc1234d0bebf1c3208135de64e68ca8d3
+Page 4: 2026-12-27T20:35:26.213Z to 2026-12-27T20:35:26.514Z, HTTP 200, SHA-256 bea1ae698454b8dd0a2b5455a2d7f0cafcbc86523500d59771bc55a8201da42c
+Private snapshot SHA-256 (uncompressed): 29fae63395884836d60946ef4d992edb670c5b31a6a81efa3d1cf4dcec24f14f
