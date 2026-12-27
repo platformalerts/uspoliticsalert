@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 203528970_FOLLOW_margomartin_RepStefanik_7ea77bcea6ad.txt
+Original SHA-256: 2384cf977a3e90216fca01e8d8af0ea6d20705b8e52f92c5f571c55a5011f13a
+Change: FOLLOW @margomartin (ID 214677606) -> @RepStefanik (ID 2962813893)
+Original observation (UTC): 2026-12-27T20:35:28.970Z
+Verified at (UTC): 2026-12-27T21:05:37.221Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: reactivated?
+Checked at (UTC): 2026-12-27T20:35:37.047Z
+Profile response SHA-256: c15f1dba5f7752b15e623d69e3e0bb0be505f63f76c7d2b99cf9b7b07562728d
+Latest visible post (UTC): 2026-05-20T17:37:44Z
+Post date derived from the most recent post ID returned by X.
+Possible reactivation only. No visible post in over 180 days does not establish reactivation.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 820
+GET https://api.twitter.com/2/users/214677606/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-27T21:05:36.838Z to 2026-12-27T21:05:37.221Z, HTTP 200, SHA-256 f67e16cfa55656f790d2c660533837c538062e43e8f59cd31be1e286db90e27b
+Private snapshot SHA-256 (uncompressed): 558666f74668d886eb9e60997278ce038c9de813b37d1fd15a7153af2943cd0e
