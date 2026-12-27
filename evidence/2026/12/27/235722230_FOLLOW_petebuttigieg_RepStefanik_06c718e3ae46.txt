@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 235722230_FOLLOW_petebuttigieg_RepStefanik_06c718e3ae46
+Change: FOLLOW (inferred from account IDs)
+Source: @petebuttigieg (ID 226222147) https://x.com/petebuttigieg
+Target: @RepStefanik (ID 2962813893) https://x.com/RepStefanik
+X account fields (JSON extract): {"id":"2962813893","name":"Rep. Elise Stefanik","username":"RepStefanik"}
+Observed at (UTC): 2026-12-27T23:57:22.230Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2654
+GET https://api.twitter.com/2/users/226222147/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-27T18:59:22.463Z to 2026-12-27T18:59:22.977Z, HTTP 200, SHA-256 351d8a8874b1a558083b075fa1d82af26ad6d07e970ceaf21767bd86ad2e8a31
+Page 2: 2026-12-27T18:59:22.978Z to 2026-12-27T18:59:23.389Z, HTTP 200, SHA-256 eb81f4e236405c44086603720a7a081ed7dafb2acfd2975ec528f6e77e75fa77
+Page 3: 2026-12-27T18:59:23.392Z to 2026-12-27T18:59:23.713Z, HTTP 200, SHA-256 0d8e0fc33c8d762c1021f77c8b5db58b7da5509b61a87bd72412317db9f96fde
+Private snapshot SHA-256 (uncompressed): 527ea417842141c73aa09e55ffbf03ec4e7e6da482e94a0379437f46d8b8a119
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2655
+GET https://api.twitter.com/2/users/226222147/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-27T23:57:20.945Z to 2026-12-27T23:57:21.314Z, HTTP 200, SHA-256 351d8a8874b1a558083b075fa1d82af26ad6d07e970ceaf21767bd86ad2e8a31
+Page 2: 2026-12-27T23:57:21.317Z to 2026-12-27T23:57:21.888Z, HTTP 200, SHA-256 837b69da3235e2827290fdf07eaab9001180b23c018a2009fe5dffa6252e0c28
+Page 3: 2026-12-27T23:57:21.893Z to 2026-12-27T23:57:22.230Z, HTTP 200, SHA-256 0b16df4ef3492dbfe96f2a49c8fe606bf73bea7f35ce2270a2ede293a9a0e5ca
+Private snapshot SHA-256 (uncompressed): 38e0ba0fbc1e04c702159ba5886c795ad20f990550aa63e775530312232ba82d
