@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 020708485_FOLLOW_dbongino_hpmcd1_47929054c785.txt
+Original SHA-256: c1916e516307201749c01744e7e23d63e1517d6548e3846a216b7ae6862b31d7
+Change: FOLLOW @dbongino (ID 232901331) -> @hpmcd1 (ID 1703786415845257216)
+Original observation (UTC): 2026-12-27T02:07:08.485Z
+Verified at (UTC): 2026-12-27T02:37:19.953Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-27T02:07:17.896Z
+Profile response SHA-256: d74549af572f20d3c61dbf5d969d88b41104a5ec1c24e10e03b6259a99c12c1b
+Latest visible post (UTC): 2026-12-27T01:34:43Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2752
+GET https://api.twitter.com/2/users/232901331/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-27T02:37:18.854Z to 2026-12-27T02:37:19.219Z, HTTP 200, SHA-256 e93e8d1151cb124d49d3fd5e61d73b3481fb3d42e820c55873ac5ac16941c3ba
+Page 2: 2026-12-27T02:37:19.221Z to 2026-12-27T02:37:19.563Z, HTTP 200, SHA-256 cb05b90750c561585ac1eb4dab54c97e511e3be19cc778e291ad10387271d376
+Page 3: 2026-12-27T02:37:19.567Z to 2026-12-27T02:37:19.953Z, HTTP 200, SHA-256 6de2b024111a102cb5f1f63dd06524af9163f877358219058a0cde3a694033d3
+Private snapshot SHA-256 (uncompressed): f28449818520cdc4e2a0b7e60716a741b06804ac6c47dda357e977ead4d9c2ac
