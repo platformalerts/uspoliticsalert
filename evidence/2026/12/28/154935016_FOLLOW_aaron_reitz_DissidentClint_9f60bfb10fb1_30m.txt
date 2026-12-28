@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 154935016_FOLLOW_aaron_reitz_DissidentClint_9f60bfb10fb1.txt
+Original SHA-256: b26b3d6c0fae47ba4c6281c41a77e75036d6b129fc068fa6e96d86da98b15c1d
+Change: FOLLOW @aaron_reitz (ID 2697193014) -> @DissidentClint (ID 844911451101908993)
+Original observation (UTC): 2026-12-28T15:49:35.016Z
+Verified at (UTC): 2026-12-28T16:19:44.154Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-28T15:49:44.117Z
+Profile response SHA-256: ea8c54b5d55048419fd1f68089cf89e07304283b0ea46762bde5798d6ffa59e6
+Latest visible post (UTC): 2026-12-28T15:17:37Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2992
+GET https://api.twitter.com/2/users/2697193014/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-28T16:19:42.880Z to 2026-12-28T16:19:43.312Z, HTTP 200, SHA-256 f9a9d8dd97c77d55e1c07f18ae3511f81fa8a366f6a35462d5a6acbef306d4c5
+Page 2: 2026-12-28T16:19:43.316Z to 2026-12-28T16:19:43.672Z, HTTP 200, SHA-256 302776b7b7c2cf745aad8f01e72fe718f50d24686235e44388e1b339cf52f0a5
+Page 3: 2026-12-28T16:19:43.678Z to 2026-12-28T16:19:44.154Z, HTTP 200, SHA-256 88ef8d2e29193a9001c2b4077c28cb7e0e658b7fb5a1090328ae3fb53f06b5b0
+Private snapshot SHA-256 (uncompressed): 0a92b600896c2e858be9a2e491085ddbe0b666a39a52993843a936edb5676927
