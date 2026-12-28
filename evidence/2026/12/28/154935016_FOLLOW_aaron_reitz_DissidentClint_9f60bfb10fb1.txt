@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 154935016_FOLLOW_aaron_reitz_DissidentClint_9f60bfb10fb1
+Change: FOLLOW (inferred from account IDs)
+Source: @aaron_reitz (ID 2697193014) https://x.com/aaron_reitz
+Target: @DissidentClint (ID 844911451101908993) https://x.com/DissidentClint
+X account fields (JSON extract): {"id":"844911451101908993","name":"Clint Brown","username":"DissidentClint"}
+Observed at (UTC): 2026-12-28T15:49:35.016Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2991
+GET https://api.twitter.com/2/users/2697193014/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-28T14:30:23.688Z to 2026-12-28T14:30:24.154Z, HTTP 200, SHA-256 8dbe59e42c2d31f4385de4e88b254775f76e3188d7a5076683eeff2ce32881ce
+Page 2: 2026-12-28T14:30:24.156Z to 2026-12-28T14:30:24.621Z, HTTP 200, SHA-256 25c0e549cc9c56b8d9a236b528583908b10ab9a61d9222fe417f0ba5f7796372
+Page 3: 2026-12-28T14:30:24.626Z to 2026-12-28T14:30:25.059Z, HTTP 200, SHA-256 c335a24b8ebbe1da7a1059e27f9b8c0e2dd604a0ffcdcb79410e3fc24f3cb6da
+Private snapshot SHA-256 (uncompressed): d9a0cd4d4134576f5c0bc72b603ae2e1666c3b8fcd155e3b0dc9b9c2fc00f7a6
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2992
+GET https://api.twitter.com/2/users/2697193014/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-28T15:49:33.790Z to 2026-12-28T15:49:34.168Z, HTTP 200, SHA-256 f9a9d8dd97c77d55e1c07f18ae3511f81fa8a366f6a35462d5a6acbef306d4c5
+Page 2: 2026-12-28T15:49:34.178Z to 2026-12-28T15:49:34.607Z, HTTP 200, SHA-256 302776b7b7c2cf745aad8f01e72fe718f50d24686235e44388e1b339cf52f0a5
+Page 3: 2026-12-28T15:49:34.612Z to 2026-12-28T15:49:35.016Z, HTTP 200, SHA-256 88ef8d2e29193a9001c2b4077c28cb7e0e658b7fb5a1090328ae3fb53f06b5b0
+Private snapshot SHA-256 (uncompressed): 4da590495d09f47a2498547ccc91bdba6ad9fbc9d616136c2ab89dc6c238a6e7
