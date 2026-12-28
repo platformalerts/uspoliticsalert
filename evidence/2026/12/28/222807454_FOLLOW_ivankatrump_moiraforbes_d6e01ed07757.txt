@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 222807454_FOLLOW_ivankatrump_moiraforbes_d6e01ed07757
+Change: FOLLOW (inferred from account IDs)
+Source: @ivankatrump (ID 52544275) https://x.com/ivankatrump
+Target: @moiraforbes (ID 42212356) https://x.com/moiraforbes
+X account fields (JSON extract): {"id":"42212356","name":"Moira Forbes","username":"moiraforbes"}
+Observed at (UTC): 2026-12-28T22:28:07.454Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1832
+GET https://api.twitter.com/2/users/52544275/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-28T13:41:06.920Z to 2026-12-28T13:41:07.328Z, HTTP 200, SHA-256 a0711ecf38523d2fa56fab6270e7002a67ae41e2c3e3259e455729f934b42ad7
+Page 2: 2026-12-28T13:41:07.331Z to 2026-12-28T13:41:07.690Z, HTTP 200, SHA-256 7f8978338ec2c3eab20331ec4d652c3d411d9e6ae95524b9e0810a7a6795bace
+Private snapshot SHA-256 (uncompressed): 2e61295fd067249f6b1d3ba3bd7499d1343e30f6385883a280ac39f3cb179d61
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1833
+GET https://api.twitter.com/2/users/52544275/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-28T22:28:06.639Z to 2026-12-28T22:28:07.000Z, HTTP 200, SHA-256 a0711ecf38523d2fa56fab6270e7002a67ae41e2c3e3259e455729f934b42ad7
+Page 2: 2026-12-28T22:28:07.006Z to 2026-12-28T22:28:07.454Z, HTTP 200, SHA-256 98df641e38f1975e87023290208456ac1e421b6f6bff3445bf06a007b182c8f2
+Private snapshot SHA-256 (uncompressed): b9921de330ad3c5ad5f67a45ca43ca2d2b5b8a9cc64aaef43e90b8495c2d554a
