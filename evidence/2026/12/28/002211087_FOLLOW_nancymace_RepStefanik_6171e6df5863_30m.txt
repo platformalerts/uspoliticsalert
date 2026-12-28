@@ -1,0 +1,30 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 002211087_FOLLOW_nancymace_RepStefanik_6171e6df5863.txt
+Original SHA-256: e5c213bcb630714b861f508017a27506777febf925c08ea61462b9487c9e56ec
+Change: FOLLOW @nancymace (ID 914815520842616834) -> @RepStefanik (ID 2962813893)
+Original observation (UTC): 2026-12-28T00:22:11.087Z
+Verified at (UTC): 2026-12-28T00:52:17.295Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: reactivated?
+Checked at (UTC): 2026-12-28T00:22:16.079Z
+Profile response SHA-256: c15f1dba5f7752b15e623d69e3e0bb0be505f63f76c7d2b99cf9b7b07562728d
+Latest visible post (UTC): 2026-05-20T17:37:44Z
+Post date derived from the most recent post ID returned by X.
+Possible reactivation only. No visible post in over 180 days does not establish reactivation.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 5322
+GET https://api.twitter.com/2/users/914815520842616834/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2026-12-28T00:52:15.155Z to 2026-12-28T00:52:15.535Z, HTTP 200, SHA-256 170ed1964018feb06ab7ff434fd5197c2b103e06230692f9779bdfd3efa91b7f
+Page 2: 2026-12-28T00:52:15.538Z to 2026-12-28T00:52:15.898Z, HTTP 200, SHA-256 1c0d3d724e25a4e02f9eb6caefd5819fd8f694af94e5a6d16f27a94f5f9ecb6c
+Page 3: 2026-12-28T00:52:15.903Z to 2026-12-28T00:52:16.271Z, HTTP 200, SHA-256 08061a4cf203773534965eff7c601deb7e8d4bf72d138fcf186181c13a5ba545
+Page 4: 2026-12-28T00:52:16.277Z to 2026-12-28T00:52:16.630Z, HTTP 200, SHA-256 b8bd07374fb3a7787faf2f1357c42a8a1a8bfc4fc75afbb5ae01b15368152e45
+Page 5: 2026-12-28T00:52:16.635Z to 2026-12-28T00:52:17.010Z, HTTP 200, SHA-256 bdacfebb1890d5a8c14c94483deb22d2f7da0186d1e6047a7c3e08fc8c7592a4
+Page 6: 2026-12-28T00:52:17.017Z to 2026-12-28T00:52:17.295Z, HTTP 200, SHA-256 4d9ebb8f809063db98e198c5d92c47159eb3407d2d8df3f8510fcba17aec1004
+Private snapshot SHA-256 (uncompressed): 395469f3f479fab96c2ba22e319f82047c8d66dfc310157300b17d9df81743e2
