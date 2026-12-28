@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 044455364_FOLLOW_hasanthehun_LuluGNavarro_3b8caf6c437e.txt
+Original SHA-256: 19aa19052c11ab779bbb98d72b495e6254958d59ebb02fcc95dea48ac985cedd
+Change: FOLLOW @hasanthehun (ID 326756275) -> @LuluGNavarro (ID 250211424)
+Original observation (UTC): 2026-12-28T04:44:55.364Z
+Verified at (UTC): 2026-12-28T05:15:05.971Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-28T04:44:56.485Z
+Profile response SHA-256: 4e0030bed1da31fc02c2389283bfc95c8114721200d2335d47ec38114e2e2fee
+Latest visible post (UTC): 2026-12-27T16:50:58Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2678
+GET https://api.twitter.com/2/users/326756275/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-28T05:15:04.865Z to 2026-12-28T05:15:05.261Z, HTTP 200, SHA-256 0a1a162c70276304efcbc6c519f6b7b87ac1bc977a46d946b22e74afe74e434d
+Page 2: 2026-12-28T05:15:05.264Z to 2026-12-28T05:15:05.611Z, HTTP 200, SHA-256 8bec2fc4a836cf632e6c4cddc49b1be381126b6e8daae9e4b0a43549f9d0e11b
+Page 3: 2026-12-28T05:15:05.615Z to 2026-12-28T05:15:05.971Z, HTTP 200, SHA-256 9b76694840acf516b70dd02885dde61c51ffa4e3c41b6070b73a6ebba4cda4a6
+Private snapshot SHA-256 (uncompressed): 793f7f62389872b9c21c00d22541f11ffb6f28af5e1124260b16c7a4a6842e0f
