@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 195019818_FOLLOW_repboebert_Tommy_USA_be6eb316da91.txt
+Original SHA-256: e1c78d0a2dd1f4347fa98829a6bd0587e5702ff32c68ce337e8ce6c86556855d
+Change: FOLLOW @repboebert (ID 1342989756611907584) -> @Tommy_USA (ID 55348094)
+Original observation (UTC): 2026-12-28T19:50:19.818Z
+Verified at (UTC): 2026-12-28T20:20:24.256Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-28T19:50:28.854Z
+Profile response SHA-256: e99f36a07533c4a4b875497d4f87a263661813177d919035ae63403d495e38f3
+Latest visible post (UTC): 2026-12-28T19:00:58Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 578
+GET https://api.twitter.com/2/users/1342989756611907584/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-28T20:20:23.864Z to 2026-12-28T20:20:24.256Z, HTTP 200, SHA-256 ac6618ac1b6d590477e9c343c9f3ee5f3a6242508d7fce1313fbbc9e74983a13
+Private snapshot SHA-256 (uncompressed): 5589df5aec639ef6980141bd12366c4a67b796993e4e1337ebef0d63e4192d9c
