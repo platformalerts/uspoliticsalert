@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 131849772_UNFOLLOW_tedcruz_AndyBran_4a0bdcbad9fd.txt
+Original SHA-256: b254dcdfaad6b83cc5c2250cf9aa2f1d21eb23eaa1637f6672aee1d8cdf5b5db
+Change: UNFOLLOW @tedcruz (ID 23022687) -> @AndyBran (ID 17363928)
+Original observation (UTC): 2026-12-28T13:18:49.772Z
+Verified at (UTC): 2026-12-28T13:48:59.311Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: suspended
+Checked at (UTC): 2026-12-28T13:19:02.075Z
+Profile response SHA-256: a8331d8fca7f972711d98ea88d8ca4cb0cf6af6ea37c5d399c6ba8121d6457ef
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 5425
+GET https://api.twitter.com/2/users/23022687/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2026-12-28T13:48:56.852Z to 2026-12-28T13:48:57.345Z, HTTP 200, SHA-256 37390d9a693c56be6e36c75cd129e154a8a4582c322ba704c88c68c726b565d3
+Page 2: 2026-12-28T13:48:57.347Z to 2026-12-28T13:48:57.702Z, HTTP 200, SHA-256 5a189aed77a4763a90ef4e976bbb47372c87169ec4b4d9bcb0888ee09ebbae4d
+Page 3: 2026-12-28T13:48:57.705Z to 2026-12-28T13:48:58.134Z, HTTP 200, SHA-256 0f12b6eb8c0829a4fe084c17ad4c9d220d67dc0029af3eed4a924da82cb1ad20
+Page 4: 2026-12-28T13:48:58.137Z to 2026-12-28T13:48:58.504Z, HTTP 200, SHA-256 8542c183a504e8f5a6e1d9c1da2802a87e3e2cd64a9cd82a241930db8b30081e
+Page 5: 2026-12-28T13:48:58.505Z to 2026-12-28T13:48:58.949Z, HTTP 200, SHA-256 5e162ac1ff37220b027f325bb3e5e3df80749befcd2859631e5aab7015bd48f4
+Page 6: 2026-12-28T13:48:58.952Z to 2026-12-28T13:48:59.311Z, HTTP 200, SHA-256 b8ca6e583d1eedea18b8ae7cad9a982fdd6ed856721dea7fb74cfb4175e2c8af
+Private snapshot SHA-256 (uncompressed): 31daceec42801494ec643aed24bf77051b23e13dd07315b058a080dd98d43abc
