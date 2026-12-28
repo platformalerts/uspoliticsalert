@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 055310650_FOLLOW_jamesblairusa_mamamag_210fa0b97322.txt
+Original SHA-256: 2102005ccb922b64d1c7181d15013229e740a5946367134224c3a320eefacac5
+Change: FOLLOW @jamesblairusa (ID 1061762696) -> @mamamag (ID 2037511154159722496)
+Original observation (UTC): 2026-12-28T05:53:10.650Z
+Verified at (UTC): 2026-12-28T06:23:14.129Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-28T05:53:20.128Z
+Profile response SHA-256: f098954075fb4fb04a3f40476827dc718e425ecf82aaede473bb8815bd2ff58b
+Latest visible post (UTC): 2026-12-28T05:48:48Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2089
+GET https://api.twitter.com/2/users/1061762696/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-28T06:23:13.028Z to 2026-12-28T06:23:13.463Z, HTTP 200, SHA-256 2a660580c345ff3e06728452958e78f3c5ced259a3dd0d779dac235ea322a0de
+Page 2: 2026-12-28T06:23:13.465Z to 2026-12-28T06:23:13.874Z, HTTP 200, SHA-256 7bae8ab2d3d7df4b6d41bb071e6ec00e051e93a7384a897de2627170995e829e
+Page 3: 2026-12-28T06:23:13.878Z to 2026-12-28T06:23:14.129Z, HTTP 200, SHA-256 77355e9ddc0c99c3fa49a4c8d46e6ac048500c5b34ffd129edab5e49b01f5c72
+Private snapshot SHA-256 (uncompressed): d4f971ac9c34450fb230d956d39af5ee0c799536adf84f03fc101d92f4e73843
