@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 190818842_FOLLOW_aaron_reitz_shagbark_hick_cadb8219dde0
+Change: FOLLOW (inferred from account IDs)
+Source: @aaron_reitz (ID 2697193014) https://x.com/aaron_reitz
+Target: @shagbark_hick (ID 1392919510550663171) https://x.com/shagbark_hick
+X account fields (JSON extract): {"id":"1392919510550663171","name":"𝙷𝚒𝚌𝚔𝚖𝚊𝚗","username":"shagbark_hick"}
+Observed at (UTC): 2026-12-28T19:08:18.842Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2992
+GET https://api.twitter.com/2/users/2697193014/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-28T15:49:33.790Z to 2026-12-28T15:49:34.168Z, HTTP 200, SHA-256 f9a9d8dd97c77d55e1c07f18ae3511f81fa8a366f6a35462d5a6acbef306d4c5
+Page 2: 2026-12-28T15:49:34.178Z to 2026-12-28T15:49:34.607Z, HTTP 200, SHA-256 302776b7b7c2cf745aad8f01e72fe718f50d24686235e44388e1b339cf52f0a5
+Page 3: 2026-12-28T15:49:34.612Z to 2026-12-28T15:49:35.016Z, HTTP 200, SHA-256 88ef8d2e29193a9001c2b4077c28cb7e0e658b7fb5a1090328ae3fb53f06b5b0
+Private snapshot SHA-256 (uncompressed): 4da590495d09f47a2498547ccc91bdba6ad9fbc9d616136c2ab89dc6c238a6e7
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2995
+GET https://api.twitter.com/2/users/2697193014/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-28T19:08:17.588Z to 2026-12-28T19:08:18.031Z, HTTP 200, SHA-256 e8ee4c0b56511c6ca608f0b1022e2d7e073525a0ecbc39d0bc62a0cfa210fd9c
+Page 2: 2026-12-28T19:08:18.035Z to 2026-12-28T19:08:18.384Z, HTTP 200, SHA-256 c1b99627c4e480664b9b627a637680821215274ed862d41e1afb785441c8eab0
+Page 3: 2026-12-28T19:08:18.393Z to 2026-12-28T19:08:18.842Z, HTTP 200, SHA-256 c8ae654e1fde9b3c301f3e922467e1d0689bdb960abf8da83d2ac8213ceff8be
+Private snapshot SHA-256 (uncompressed): 9adaa600eee55c83d0baf3e1a7c9819fd6fa282d39895a1f839141482cd0b2b7
