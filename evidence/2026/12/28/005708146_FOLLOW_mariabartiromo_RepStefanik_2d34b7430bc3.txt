@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 005708146_FOLLOW_mariabartiromo_RepStefanik_2d34b7430bc3
+Change: FOLLOW (inferred from account IDs)
+Source: @mariabartiromo (ID 208155240) https://x.com/mariabartiromo
+Target: @RepStefanik (ID 2962813893) https://x.com/RepStefanik
+X account fields (JSON extract): {"id":"2962813893","name":"Rep. Elise Stefanik","username":"RepStefanik"}
+Observed at (UTC): 2026-12-28T00:57:08.146Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2292
+GET https://api.twitter.com/2/users/208155240/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-27T10:43:07.351Z to 2026-12-27T10:43:07.884Z, HTTP 200, SHA-256 b053af0860bca979b5c519ff75f42c330df01585dd780ef14bb04d119aa01fd2
+Page 2: 2026-12-27T10:43:07.886Z to 2026-12-27T10:43:08.238Z, HTTP 200, SHA-256 63e0113cff80351c6f171b858b5169bbe2af29393d4feb47076f0758c05f9155
+Page 3: 2026-12-27T10:43:08.241Z to 2026-12-27T10:43:08.503Z, HTTP 200, SHA-256 9e5afec3e7f2d0925fa49976c991069f3025f84412e37ca51f807a5940a8c510
+Private snapshot SHA-256 (uncompressed): a2e129b19112cae629d78a3577cf01c29fe9c586b8533444578879ad4bdd476b
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2293
+GET https://api.twitter.com/2/users/208155240/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-28T00:57:07.148Z to 2026-12-28T00:57:07.521Z, HTTP 200, SHA-256 7623467dc2fa6ab6a46bff27f6b1245cab692e22bf8ef5249a87afc17b42fea1
+Page 2: 2026-12-28T00:57:07.524Z to 2026-12-28T00:57:07.876Z, HTTP 200, SHA-256 e8baa144ac3fa5bbd797cb24f33edd5be17c1fc2efc2db506e58f9b801f15142
+Page 3: 2026-12-28T00:57:07.882Z to 2026-12-28T00:57:08.146Z, HTTP 200, SHA-256 3eda5c6c2c1f404a723e649479426aaee2342a1a1fd616ed51957ffad245b04b
+Private snapshot SHA-256 (uncompressed): b2cfed2c5759cdcce1e96f8d22f249c82f4f355fcc42d49e3efba61e9a9a3162
