@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 191724037_FOLLOW_faanews_whwire_73cad17d925f
+Change: FOLLOW (inferred from account IDs)
+Source: @faanews (ID 160946337) https://x.com/faanews
+Target: @whwire (ID 1917835860935946240) https://x.com/whwire
+X account fields (JSON extract): {"id":"1917835860935946240","name":"White House Wire","username":"whwire"}
+Observed at (UTC): 2026-12-28T19:17:24.037Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1663
+GET https://api.twitter.com/2/users/160946337/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-28T12:00:27.993Z to 2026-12-28T12:00:28.435Z, HTTP 200, SHA-256 12cdf0087548615c200030a7ffb375414b431843b6546085beba7c02fcb5e74f
+Page 2: 2026-12-28T12:00:28.439Z to 2026-12-28T12:00:28.755Z, HTTP 200, SHA-256 56663f5c932722dec340e319d542cb701d30b8d96ec59f3b4617487fe86e0c72
+Private snapshot SHA-256 (uncompressed): c3df8757130a5caa5d62cd168acfd98de507a5b8e2fd15e9ca92a051130df8fb
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1664
+GET https://api.twitter.com/2/users/160946337/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-28T19:17:23.333Z to 2026-12-28T19:17:23.688Z, HTTP 200, SHA-256 d29aa85fa96a343c98f33f04f9c6625d21159c0cadd1a629c72e805aad4fac2a
+Page 2: 2026-12-28T19:17:23.692Z to 2026-12-28T19:17:24.037Z, HTTP 200, SHA-256 de938b75e301471f8bfaae21afb6cba94e69c2a2ba6b4c1fef99bb511a21e190
+Private snapshot SHA-256 (uncompressed): 648ea6d714e457aadde91640d884a8a0d88e486373fd2667e009329e169da09c
