@@ -1,0 +1,22 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 101114736_FOLLOW_jackposobiec_cirnosad_b8d81c86b7ac.txt
+Original SHA-256: 5a200acc6b916a9c9ce159212fe0f13f46d16ae78c7c50bb2597449ae8a9ada4
+Change: FOLLOW @jackposobiec (ID 592730371) -> @cirnosad (ID 1468387185330356226)
+Original observation (UTC): 2026-12-28T10:11:14.736Z
+Verified at (UTC): 2026-12-28T10:41:15.178Z
+Elapsed seconds: 1801
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-28T10:11:17.074Z
+Profile response SHA-256: 1b52ab9647ae60c659da7a0b81663e14d2ee828af5ae929601ea233e4a029628
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 987
+GET https://api.twitter.com/2/users/592730371/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-28T10:41:14.835Z to 2026-12-28T10:41:15.178Z, HTTP 200, SHA-256 61a61cef83c1bf25f7fd4f5c9f5a5859ca5e0acdf222a443390caf85cd2b90cc
+Private snapshot SHA-256 (uncompressed): 57a51467661d6e6e815ad438619b9cba5a69bdfc86e70b8714d7dc77490bff40
