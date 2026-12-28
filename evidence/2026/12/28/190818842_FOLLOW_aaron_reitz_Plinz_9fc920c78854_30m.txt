@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 190818842_FOLLOW_aaron_reitz_Plinz_9fc920c78854.txt
+Original SHA-256: 90c6a361672bce2ae9b16eceb78dd4b1a195e8540b67a5e551efdfa8349852ec
+Change: FOLLOW @aaron_reitz (ID 2697193014) -> @Plinz (ID 28131948)
+Original observation (UTC): 2026-12-28T19:08:18.842Z
+Verified at (UTC): 2026-12-28T19:38:29.647Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-28T19:08:23.538Z
+Profile response SHA-256: 300a216ba2a11b3e2062a8992fb32b00a1a7a747d1544ec439e7883d0552dbef
+Latest visible post (UTC): 2026-12-28T18:34:46Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2995
+GET https://api.twitter.com/2/users/2697193014/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-28T19:38:28.346Z to 2026-12-28T19:38:28.686Z, HTTP 200, SHA-256 e8ee4c0b56511c6ca608f0b1022e2d7e073525a0ecbc39d0bc62a0cfa210fd9c
+Page 2: 2026-12-28T19:38:28.691Z to 2026-12-28T19:38:29.113Z, HTTP 200, SHA-256 c1b99627c4e480664b9b627a637680821215274ed862d41e1afb785441c8eab0
+Page 3: 2026-12-28T19:38:29.116Z to 2026-12-28T19:38:29.647Z, HTTP 200, SHA-256 c8ae654e1fde9b3c301f3e922467e1d0689bdb960abf8da83d2ac8213ceff8be
+Private snapshot SHA-256 (uncompressed): 2b3dc45841052c460c337c7efe63c551733fcca707467ed96ee595d77ffa5a2c
