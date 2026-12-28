@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 132706105_FOLLOW_senmikelee_MiddleEarthPaul_212625e04266.txt
+Original SHA-256: 31988426fce4f3f9e56ae328e05c3a4b26bd422c18445f841718925a6ae18810
+Change: FOLLOW @senmikelee (ID 88784440) -> @MiddleEarthPaul (ID 495527886)
+Original observation (UTC): 2026-12-28T13:27:06.105Z
+Verified at (UTC): 2026-12-28T13:57:13.891Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-28T13:27:08.100Z
+Profile response SHA-256: 9c2c9ebba2bf3a7d73938ca94775d14cf4fe8898a0e720b252fcc72b33dd75a3
+Latest visible post (UTC): 2026-12-28T00:57:25Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2063
+GET https://api.twitter.com/2/users/88784440/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-28T13:57:12.876Z to 2026-12-28T13:57:13.217Z, HTTP 200, SHA-256 83ae6597a7446e097423cdf31f55eb31f969494eef3d075e021473aaef757ada
+Page 2: 2026-12-28T13:57:13.225Z to 2026-12-28T13:57:13.635Z, HTTP 200, SHA-256 05a14fbe1935d01abc4791bcf17e737f594704010f07f4dc7be9974e9ebe5ac4
+Page 3: 2026-12-28T13:57:13.638Z to 2026-12-28T13:57:13.891Z, HTTP 200, SHA-256 f4f51a9d1b56c13bcfcde8e67e5f7aba41a8d396b3bf563d613d4d270eaeaec1
+Private snapshot SHA-256 (uncompressed): 4406b6399f212de89f204a6f84f6d4a67f7832631ca388962a2b7c8c0c0c0ebb
