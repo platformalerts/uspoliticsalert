@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 054412739_FOLLOW_elisestefanik_awilkinson_24161a5f33c9
+Change: FOLLOW (inferred from account IDs)
+Source: @elisestefanik (ID 109579534) https://x.com/elisestefanik
+Target: @awilkinson (ID 3302) https://x.com/awilkinson
+X account fields (JSON extract): {"id":"3302","name":"Andrew Wilkinson","username":"awilkinson"}
+Observed at (UTC): 2026-12-28T05:44:12.739Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1551
+GET https://api.twitter.com/2/users/109579534/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-27T07:14:15.545Z to 2026-12-27T07:14:15.935Z, HTTP 200, SHA-256 f669cb5175b3c39478d638a86f6d294209867f397080543c9564f0efaa02b6b4
+Page 2: 2026-12-27T07:14:15.937Z to 2026-12-27T07:14:16.213Z, HTTP 200, SHA-256 5cf07ca08606f52630619bbecc5f3a39a8dd45adb14c6a161f3203014e68a953
+Private snapshot SHA-256 (uncompressed): c018dde5487e1ad40e78b3ae6871a4ab91591567759b9144e9a24fb32071eda7
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1553
+GET https://api.twitter.com/2/users/109579534/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-28T05:44:12.085Z to 2026-12-28T05:44:12.442Z, HTTP 200, SHA-256 ad8942c5e8eb3238ad8bc5f1e82728ffb86d990511b981736329b30dbe340654
+Page 2: 2026-12-28T05:44:12.447Z to 2026-12-28T05:44:12.739Z, HTTP 200, SHA-256 bcbd15c50daf8dcd0318a616c9be8d462c94620add8fcd100a5f0628e105305d
+Private snapshot SHA-256 (uncompressed): c116394c67c936e18ea7df148f4c6c405bc9a0bce69b30725690846cf32bdfa3
