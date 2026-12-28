@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 020412946_UNFOLLOW_aaron_reitz_euronationalizt_9de09e2aa3ae.txt
+Original SHA-256: 85245a135d2cc8e19eff68e5fdffc007a4e59412fcd57c0e7ba41ce5de8a5586
+Change: UNFOLLOW @aaron_reitz (ID 2697193014) -> @euronationalizt (ID 1686507303472705537)
+Original observation (UTC): 2026-12-28T02:04:12.946Z
+Verified at (UTC): 2026-12-28T02:34:15.744Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-28T02:04:17.104Z
+Profile response SHA-256: fdb2fb41c5314426868eb5413c97eb877897fe8b957efe28f93575b7aed892a6
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2992
+GET https://api.twitter.com/2/users/2697193014/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-28T02:34:14.651Z to 2026-12-28T02:34:14.997Z, HTTP 200, SHA-256 a182413ed8b8372c080ea77549c0fe998d20238749b62dc5136e375f85e73fed
+Page 2: 2026-12-28T02:34:15.000Z to 2026-12-28T02:34:15.420Z, HTTP 200, SHA-256 302776b7b7c2cf745aad8f01e72fe718f50d24686235e44388e1b339cf52f0a5
+Page 3: 2026-12-28T02:34:15.430Z to 2026-12-28T02:34:15.744Z, HTTP 200, SHA-256 88ef8d2e29193a9001c2b4077c28cb7e0e658b7fb5a1090328ae3fb53f06b5b0
+Private snapshot SHA-256 (uncompressed): b1a1b1394fed56154b4f23ffc4c1eaabf8ef503038968f27bd0035cd9b75e1fd
