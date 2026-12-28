@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 053127062_FOLLOW_govwesmoore_LaurelPark_61830d47820a
+Change: FOLLOW (inferred from account IDs)
+Source: @govwesmoore (ID 1617901640274837504) https://x.com/govwesmoore
+Target: @LaurelPark (ID 18993176) https://x.com/LaurelPark
+X account fields (JSON extract): {"id":"18993176","name":"The Maryland Jockey Club, Inc.","username":"LaurelPark"}
+Observed at (UTC): 2026-12-28T05:31:27.062Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 574
+GET https://api.twitter.com/2/users/1617901640274837504/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-27T14:16:27.865Z to 2026-12-27T14:16:28.208Z, HTTP 200, SHA-256 8c5ef74cf01c9b67b09b77e91babaf1dea2ea20105289822edb3a5e9acad4946
+Private snapshot SHA-256 (uncompressed): 47239c5fc14873eae43bc16dbf88a58a9e75877a0512359e32ca2ec5834a4836
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 576
+GET https://api.twitter.com/2/users/1617901640274837504/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-28T05:31:26.720Z to 2026-12-28T05:31:27.062Z, HTTP 200, SHA-256 a8a3f607796a6afd202e43bc7e5db7c02e9e839605a8fe0a363c4caa7bc66c76
+Private snapshot SHA-256 (uncompressed): e4ad5bc721ad576030dcf54422da94f38cb4db7e9936a757d14fdc19b140cc9f
