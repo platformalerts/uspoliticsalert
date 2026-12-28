@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 131720176_FOLLOW_repluna_RepStefanik_2eb58eddce01.txt
+Original SHA-256: 9dff69988578b240819d4fc8c454b3ed8d5b08bc4a26cc92f216380c0b627250
+Change: FOLLOW @repluna (ID 1610230835289923584) -> @RepStefanik (ID 2962813893)
+Original observation (UTC): 2026-12-28T13:17:20.176Z
+Verified at (UTC): 2026-12-28T13:47:22.213Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: reactivated?
+Checked at (UTC): 2026-12-28T13:17:23.876Z
+Profile response SHA-256: c15f1dba5f7752b15e623d69e3e0bb0be505f63f76c7d2b99cf9b7b07562728d
+Latest visible post (UTC): 2026-05-20T17:37:44Z
+Post date derived from the most recent post ID returned by X.
+Possible reactivation only. No visible post in over 180 days does not establish reactivation.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 382
+GET https://api.twitter.com/2/users/1610230835289923584/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-28T13:47:21.940Z to 2026-12-28T13:47:22.213Z, HTTP 200, SHA-256 900dad24e95d1f4da3447614c7a00d2472aab9867a7b55dfecdbeb241bc4ea1c
+Private snapshot SHA-256 (uncompressed): 8f24ca2e1268551b340240d2b24759405b7c90ffb478898675089d96337908b4
