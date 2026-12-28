@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 061712219_UNFOLLOW_dbongino_hpmcd1_c75bb6071642
+Change: UNFOLLOW (inferred from account IDs)
+Source: @dbongino (ID 232901331) https://x.com/dbongino
+Target: @hpmcd1 (ID 1703786415845257216) https://x.com/hpmcd1
+X account fields (JSON extract): {"id":"1703786415845257216","name":"Park MacDougald","username":"hpmcd1"}
+Observed at (UTC): 2026-12-28T06:17:12.219Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2752
+GET https://api.twitter.com/2/users/232901331/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-27T03:33:08.082Z to 2026-12-27T03:33:08.627Z, HTTP 200, SHA-256 e93e8d1151cb124d49d3fd5e61d73b3481fb3d42e820c55873ac5ac16941c3ba
+Page 2: 2026-12-27T03:33:08.634Z to 2026-12-27T03:33:09.012Z, HTTP 200, SHA-256 cb05b90750c561585ac1eb4dab54c97e511e3be19cc778e291ad10387271d376
+Page 3: 2026-12-27T03:33:09.019Z to 2026-12-27T03:33:09.604Z, HTTP 200, SHA-256 6de2b024111a102cb5f1f63dd06524af9163f877358219058a0cde3a694033d3
+Private snapshot SHA-256 (uncompressed): 7bc30d90720656d6225867da8cd3c2b30df21fac00382c462d88c45d288dc960
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2752
+GET https://api.twitter.com/2/users/232901331/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-28T06:17:10.949Z to 2026-12-28T06:17:11.357Z, HTTP 200, SHA-256 707b6490a108a9a2834830d0dacc9da8024641255a8062388f261604dbb52920
+Page 2: 2026-12-28T06:17:11.360Z to 2026-12-28T06:17:11.845Z, HTTP 200, SHA-256 cb05b90750c561585ac1eb4dab54c97e511e3be19cc778e291ad10387271d376
+Page 3: 2026-12-28T06:17:11.849Z to 2026-12-28T06:17:12.219Z, HTTP 200, SHA-256 6de2b024111a102cb5f1f63dd06524af9163f877358219058a0cde3a694033d3
+Private snapshot SHA-256 (uncompressed): 3cd2f91cb05205f3ebe30fe047f5750b08087c1ca7677311c797343c3ce095b1
