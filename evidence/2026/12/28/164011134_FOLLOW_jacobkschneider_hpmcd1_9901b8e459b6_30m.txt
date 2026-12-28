@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 164011134_FOLLOW_jacobkschneider_hpmcd1_9901b8e459b6.txt
+Original SHA-256: 99d520c91d520ebf683a1867d3a07ee901e85f2a5d88c9620d723a12cf8c4382
+Change: FOLLOW @jacobkschneider (ID 18501983) -> @hpmcd1 (ID 1703786415845257216)
+Original observation (UTC): 2026-12-28T16:40:11.134Z
+Verified at (UTC): 2026-12-28T17:10:23.246Z
+Elapsed seconds: 1812
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-28T16:40:18.928Z
+Profile response SHA-256: d4d8db56d9c7938e8295bc5237b0be16c6682dd31dc826ec459274ad3c50f582
+Latest visible post (UTC): 2026-12-28T15:46:18Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4061
+GET https://api.twitter.com/2/users/18501983/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-28T17:10:21.262Z to 2026-12-28T17:10:21.805Z, HTTP 200, SHA-256 cf405806d49346bd2f97098dfa21388789217b76bc9a4a71c52184a72b93b328
+Page 2: 2026-12-28T17:10:21.807Z to 2026-12-28T17:10:22.232Z, HTTP 200, SHA-256 14c072b4af5ace24d898f8f0b8380a5fd5b2a06a6eef067320229effb753e6f2
+Page 3: 2026-12-28T17:10:22.234Z to 2026-12-28T17:10:22.622Z, HTTP 200, SHA-256 156bcf7046b35c79c8720db7723b5fac2a5e33eaa8d4f93a3c235380857f6c19
+Page 4: 2026-12-28T17:10:22.627Z to 2026-12-28T17:10:23.015Z, HTTP 200, SHA-256 4b8f0e874f8e41bfe685b703cb33056887e328752eb859a6617091d4716b89b3
+Page 5: 2026-12-28T17:10:23.018Z to 2026-12-28T17:10:23.246Z, HTTP 200, SHA-256 0f1c936138566bb5fbaca86f25302dae4133a018355ad1ebbc66d5fea3aca5b3
+Private snapshot SHA-256 (uncompressed): 351e85900f8cca783ce96554cc60828dfe51bc8f05fd686577ce125aa79e2a1e
