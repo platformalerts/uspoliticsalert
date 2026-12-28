@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 005408401_FOLLOW_katiemiller_RepStefanik_4d94abf1c74c
+Change: FOLLOW (inferred from account IDs)
+Source: @katiemiller (ID 240504013) https://x.com/katiemiller
+Target: @RepStefanik (ID 2962813893) https://x.com/RepStefanik
+X account fields (JSON extract): {"id":"2962813893","name":"Rep. Elise Stefanik","username":"RepStefanik"}
+Observed at (UTC): 2026-12-28T00:54:08.401Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 924
+GET https://api.twitter.com/2/users/240504013/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-27T07:28:57.012Z to 2026-12-27T07:28:57.456Z, HTTP 200, SHA-256 16176480089c3739781390bb9bf8f9624d6fe262847823bdc20c554a8e6b11bb
+Private snapshot SHA-256 (uncompressed): 9eb61eb2e46c1d817329d6bfa3cd99d9b101941f662d811dfb3ed9f79bc6c879
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 924
+GET https://api.twitter.com/2/users/240504013/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-28T00:54:07.998Z to 2026-12-28T00:54:08.401Z, HTTP 200, SHA-256 168a9008bee5e5a1c329c4f669980c09661bccc64130858fe94ecf7fba0a7cde
+Private snapshot SHA-256 (uncompressed): e96af63ed5a7cff149257cf9e6c9ed2871b9d3f05612d47143c582ac85c1d318
