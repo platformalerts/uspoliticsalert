@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 190818842_FOLLOW_aaron_reitz_shagbark_hick_cadb8219dde0.txt
+Original SHA-256: c24b538af195cc221e75029df11cc2d99844816d11fc2ba88ab12835829940b3
+Change: FOLLOW @aaron_reitz (ID 2697193014) -> @shagbark_hick (ID 1392919510550663171)
+Original observation (UTC): 2026-12-28T19:08:18.842Z
+Verified at (UTC): 2026-12-28T19:38:29.647Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-28T19:08:23.776Z
+Profile response SHA-256: 3aa7c012e33cb08137d80415e9a82b3f0ab7e9e43ef18afb9aeab6fd251bed1a
+Latest visible post (UTC): 2026-12-28T18:50:04Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2995
+GET https://api.twitter.com/2/users/2697193014/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-28T19:38:28.346Z to 2026-12-28T19:38:28.686Z, HTTP 200, SHA-256 e8ee4c0b56511c6ca608f0b1022e2d7e073525a0ecbc39d0bc62a0cfa210fd9c
+Page 2: 2026-12-28T19:38:28.691Z to 2026-12-28T19:38:29.113Z, HTTP 200, SHA-256 c1b99627c4e480664b9b627a637680821215274ed862d41e1afb785441c8eab0
+Page 3: 2026-12-28T19:38:29.116Z to 2026-12-28T19:38:29.647Z, HTTP 200, SHA-256 c8ae654e1fde9b3c301f3e922467e1d0689bdb960abf8da83d2ac8213ceff8be
+Private snapshot SHA-256 (uncompressed): 2b3dc45841052c460c337c7efe63c551733fcca707467ed96ee595d77ffa5a2c
