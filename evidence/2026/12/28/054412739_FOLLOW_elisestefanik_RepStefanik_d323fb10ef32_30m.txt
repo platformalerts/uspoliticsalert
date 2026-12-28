@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 054412739_FOLLOW_elisestefanik_RepStefanik_d323fb10ef32.txt
+Original SHA-256: 79b1a4fafe4d2c2f149254632cd752060437559cb2a0299edf31be2414f0dff0
+Change: FOLLOW @elisestefanik (ID 109579534) -> @RepStefanik (ID 2962813893)
+Original observation (UTC): 2026-12-28T05:44:12.739Z
+Verified at (UTC): 2026-12-28T06:14:14.577Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: reactivated?
+Checked at (UTC): 2026-12-28T05:44:15.567Z
+Profile response SHA-256: c15f1dba5f7752b15e623d69e3e0bb0be505f63f76c7d2b99cf9b7b07562728d
+Latest visible post (UTC): 2026-05-20T17:37:44Z
+Post date derived from the most recent post ID returned by X.
+Possible reactivation only. No visible post in over 180 days does not establish reactivation.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1553
+GET https://api.twitter.com/2/users/109579534/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-28T06:14:13.841Z to 2026-12-28T06:14:14.243Z, HTTP 200, SHA-256 ad8942c5e8eb3238ad8bc5f1e82728ffb86d990511b981736329b30dbe340654
+Page 2: 2026-12-28T06:14:14.246Z to 2026-12-28T06:14:14.577Z, HTTP 200, SHA-256 bcbd15c50daf8dcd0318a616c9be8d462c94620add8fcd100a5f0628e105305d
+Private snapshot SHA-256 (uncompressed): 10a28dd895536aabc89d4ee204124cc303080bba9e77ee0b4032bbd6769ac1d8
