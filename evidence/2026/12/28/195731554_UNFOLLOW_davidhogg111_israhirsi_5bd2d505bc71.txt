@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 195731554_UNFOLLOW_davidhogg111_israhirsi_5bd2d505bc71
+Change: UNFOLLOW (inferred from account IDs)
+Source: @davidhogg111 (ID 1915033663) https://x.com/davidhogg111
+Target: @israhirsi (ID 836408868355846145) https://x.com/israhirsi
+X account fields (JSON extract): {"id":"836408868355846145","name":"isra hirsi","username":"israhirsi"}
+Observed at (UTC): 2026-12-28T19:57:31.554Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2814
+GET https://api.twitter.com/2/users/1915033663/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-28T10:22:06.950Z to 2026-12-28T10:22:07.324Z, HTTP 200, SHA-256 f587667eba44a425b8bbf422852f783fe2f8349687107906530040c17c3f53aa
+Page 2: 2026-12-28T10:22:07.325Z to 2026-12-28T10:22:07.720Z, HTTP 200, SHA-256 a99d783760f78afc83c4430dbff3e80652c838b0726c410f1477357679b1a635
+Page 3: 2026-12-28T10:22:07.724Z to 2026-12-28T10:22:08.056Z, HTTP 200, SHA-256 db244243c77eb7f8dcdf0d8156175d2dcab389f58492deac67b94221f28dbf27
+Private snapshot SHA-256 (uncompressed): 8ced5d5b028f416d5c458f8211404c1a54ac0968721f8a901573165263f9491b
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2813
+GET https://api.twitter.com/2/users/1915033663/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-28T19:57:30.305Z to 2026-12-28T19:57:30.721Z, HTTP 200, SHA-256 f587667eba44a425b8bbf422852f783fe2f8349687107906530040c17c3f53aa
+Page 2: 2026-12-28T19:57:30.724Z to 2026-12-28T19:57:31.109Z, HTTP 200, SHA-256 9641e9b2ddcf8daa0c3e65e2c68326d327e1487a202584df017229ff0cfc0ca1
+Page 3: 2026-12-28T19:57:31.115Z to 2026-12-28T19:57:31.554Z, HTTP 200, SHA-256 5235a265fd4c80389e409878c45f38836e3a3c18231f04311075ee2c89ad9a7a
+Private snapshot SHA-256 (uncompressed): 4c9372a5315c4f93261b6bd524b20529ef38ba97e54e54693bd66074b2c3c044
