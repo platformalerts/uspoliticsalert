@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 113613264_FOLLOW_donaldjtrumpjr_RepStefanik_a1b2a19a327a.txt
+Original SHA-256: 1acae69f11b17d4ce081e6524305219b85cd9708cf685f7cdff3409508d66cae
+Change: FOLLOW @donaldjtrumpjr (ID 39344374) -> @RepStefanik (ID 2962813893)
+Original observation (UTC): 2026-12-28T11:36:13.264Z
+Verified at (UTC): 2026-12-28T12:06:19.972Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: reactivated?
+Checked at (UTC): 2026-12-28T11:36:21.290Z
+Profile response SHA-256: c15f1dba5f7752b15e623d69e3e0bb0be505f63f76c7d2b99cf9b7b07562728d
+Latest visible post (UTC): 2026-05-20T17:37:44Z
+Post date derived from the most recent post ID returned by X.
+Possible reactivation only. No visible post in over 180 days does not establish reactivation.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2354
+GET https://api.twitter.com/2/users/39344374/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-28T12:06:18.873Z to 2026-12-28T12:06:19.306Z, HTTP 200, SHA-256 ff4f6fd39b5d7d363199c856bf3788e5c15df409ed88bce742caba8388b1cf28
+Page 2: 2026-12-28T12:06:19.309Z to 2026-12-28T12:06:19.678Z, HTTP 200, SHA-256 e75bc3d16e3f8b998f5782ac04685392ae172a367dbebddb9f8f819e680dd6e6
+Page 3: 2026-12-28T12:06:19.681Z to 2026-12-28T12:06:19.972Z, HTTP 200, SHA-256 b3cec1b3f2d94d7668ecc0f3bd2933df9bec2fe439dfcbd13988a737ec58a151
+Private snapshot SHA-256 (uncompressed): 4fdcc18461c3ad975b08bc0937e703a3aa4594c9371793a15d0c605cce7a6183
