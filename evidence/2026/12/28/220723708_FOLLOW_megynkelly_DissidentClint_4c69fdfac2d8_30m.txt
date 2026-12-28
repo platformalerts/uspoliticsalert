@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 220723708_FOLLOW_megynkelly_DissidentClint_4c69fdfac2d8.txt
+Original SHA-256: 8a37442b09850c294a8cbe0d255487ae2c799b2d3a8076e3629989fdb6c0cff5
+Change: FOLLOW @megynkelly (ID 110445334) -> @DissidentClint (ID 844911451101908993)
+Original observation (UTC): 2026-12-28T22:07:23.708Z
+Verified at (UTC): 2026-12-28T22:37:28.686Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-28T22:07:29.297Z
+Profile response SHA-256: 30adecef07d195b1cf24c9735fc37ad99b53226409056c9ac7303ab42981bc55
+Latest visible post (UTC): 2026-12-28T22:06:45Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4319
+GET https://api.twitter.com/2/users/110445334/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-28T22:37:26.854Z to 2026-12-28T22:37:27.249Z, HTTP 200, SHA-256 3f049cd4de55aad18a65bcd4ceac5db6279f7dd4b7e05c444370afe8cdc199c4
+Page 2: 2026-12-28T22:37:27.252Z to 2026-12-28T22:37:27.599Z, HTTP 200, SHA-256 e83f3a606117cf6ee5da220df42bedaefd49be7e73e87b91fb0452b32b6b109b
+Page 3: 2026-12-28T22:37:27.604Z to 2026-12-28T22:37:27.973Z, HTTP 200, SHA-256 6ad96e057932b6d2c271472957c9376c2341e23914f3d1d8b1e884d5fcd80f82
+Page 4: 2026-12-28T22:37:27.976Z to 2026-12-28T22:37:28.406Z, HTTP 200, SHA-256 fe1bb23cc6e8b626fce0aff5ce494ac45a8e67ce7ecd783559e95ea1ae8e5956
+Page 5: 2026-12-28T22:37:28.408Z to 2026-12-28T22:37:28.686Z, HTTP 200, SHA-256 f9796a345c0eac28dad3f261359420c1e4ee03b455f655797c1f1a7878e502b1
+Private snapshot SHA-256 (uncompressed): 9ab6aa4ffc461de9d4804376079fb7a2b6a5f97dd78d2b019ec33145c5f30c62
