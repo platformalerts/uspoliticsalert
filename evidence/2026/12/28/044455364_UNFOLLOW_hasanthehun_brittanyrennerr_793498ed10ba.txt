@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 044455364_UNFOLLOW_hasanthehun_brittanyrennerr_793498ed10ba
+Change: UNFOLLOW (inferred from account IDs)
+Source: @hasanthehun (ID 326756275) https://x.com/hasanthehun
+Target: @brittanyrennerr (ID 1856350404) https://x.com/brittanyrennerr
+X account fields (JSON extract): {"id":"1856350404","name":"Brittany Renner","username":"brittanyrennerr"}
+Observed at (UTC): 2026-12-28T04:44:55.364Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2677
+GET https://api.twitter.com/2/users/326756275/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-26T10:09:14.751Z to 2026-12-26T10:09:15.119Z, HTTP 200, SHA-256 e2808d10bfdeb4ba8a8b862ae62affc2340e9c9c45624204cc68e610e482a5be
+Page 2: 2026-12-26T10:09:15.123Z to 2026-12-26T10:09:15.486Z, HTTP 200, SHA-256 b1d244ba18ff65d182eb6e06ceef3442f0c55f58575a9f77460328de6963aa17
+Page 3: 2026-12-26T10:09:15.489Z to 2026-12-26T10:09:15.806Z, HTTP 200, SHA-256 e8b17aa0245309b7dbe2441995943155a38293ecc842bf7102610bab900a411c
+Private snapshot SHA-256 (uncompressed): 5d0042816c7fc332356fffe5c8b144080d4c642f2ecafbb83e2e4de4fe88ae29
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2678
+GET https://api.twitter.com/2/users/326756275/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-28T04:44:54.242Z to 2026-12-28T04:44:54.632Z, HTTP 200, SHA-256 0a1a162c70276304efcbc6c519f6b7b87ac1bc977a46d946b22e74afe74e434d
+Page 2: 2026-12-28T04:44:54.634Z to 2026-12-28T04:44:55.018Z, HTTP 200, SHA-256 8bec2fc4a836cf632e6c4cddc49b1be381126b6e8daae9e4b0a43549f9d0e11b
+Page 3: 2026-12-28T04:44:55.020Z to 2026-12-28T04:44:55.364Z, HTTP 200, SHA-256 9b76694840acf516b70dd02885dde61c51ffa4e3c41b6070b73a6ebba4cda4a6
+Private snapshot SHA-256 (uncompressed): d0021e42e080dec565c796be4711e1887bc4b84f0a8e26ba72077a2fbc7acacd
