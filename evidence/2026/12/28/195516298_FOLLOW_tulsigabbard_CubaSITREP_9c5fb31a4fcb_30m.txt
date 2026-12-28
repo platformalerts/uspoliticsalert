@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 195516298_FOLLOW_tulsigabbard_CubaSITREP_9c5fb31a4fcb.txt
+Original SHA-256: 1eaa967192a3147066c5866dacb8661dfff705d0771023258a6acb1d2c14d892
+Change: FOLLOW @tulsigabbard (ID 26637348) -> @CubaSITREP (ID 1432380597884833796)
+Original observation (UTC): 2026-12-28T19:55:16.298Z
+Verified at (UTC): 2026-12-28T20:25:25.610Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-28T19:55:24.840Z
+Profile response SHA-256: f974401a78c9748389ae0440aa1503eea2adc8d4f57c7822bd0ca1d578f9a81e
+Latest visible post (UTC): 2026-12-28T15:41:31Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1229
+GET https://api.twitter.com/2/users/26637348/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-28T20:25:24.847Z to 2026-12-28T20:25:25.221Z, HTTP 200, SHA-256 267bdc678defb75e1afe625a6a401cc58f1269d01521b6fb156a7bd98d1efc3e
+Page 2: 2026-12-28T20:25:25.224Z to 2026-12-28T20:25:25.610Z, HTTP 200, SHA-256 144a4a887435903646677d9f77404015cd3a98ce4118ab2ae3cc337f4fb03b5e
+Private snapshot SHA-256 (uncompressed): 11b5233ab57df8aa57ca0b5724856a9dc80dbe6604ee257faa243203ecadcf2a
