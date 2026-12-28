@@ -1,0 +1,30 @@
+Platform Alerts | X following list observation
+Evidence ID: 054313047_UNFOLLOW_davidsacks_Benioff_22faa70aa311
+Change: UNFOLLOW (inferred from account IDs)
+Source: @davidsacks (ID 1137701) https://x.com/davidsacks
+Target: @Benioff (ID 22330739) https://x.com/Benioff
+X account fields (JSON extract): {"id":"22330739","name":"Marc Benioff","username":"Benioff"}
+Observed at (UTC): 2026-12-28T05:43:13.047Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 3533
+GET https://api.twitter.com/2/users/1137701/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-27T22:42:12.890Z to 2026-12-27T22:42:13.324Z, HTTP 200, SHA-256 fbf95555dfee3063feec14188189fd79ca23ed26a7f41eea31ad2b22bcd9b200
+Page 2: 2026-12-27T22:42:13.327Z to 2026-12-27T22:42:13.795Z, HTTP 200, SHA-256 49cfe6905f001c18a4bc39557c2f41ccccba8acf39977e9d0a9be4f441c3fbbe
+Page 3: 2026-12-27T22:42:13.805Z to 2026-12-27T22:42:14.198Z, HTTP 200, SHA-256 68ecd5e6e463a9691bbd7a38214b8f8d19abd6bd06e4b57d82ce2c569a160704
+Page 4: 2026-12-27T22:42:14.200Z to 2026-12-27T22:42:14.485Z, HTTP 200, SHA-256 5c25534733bd9909e93c13d71b924b0529102f7a83367d9d983fc6778b2d394f
+Private snapshot SHA-256 (uncompressed): 1d821f46ca116890768e2da412fa0b6c5149655d2cbf537d3adc91d2c409397b
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 3532
+GET https://api.twitter.com/2/users/1137701/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-28T05:43:11.574Z to 2026-12-28T05:43:11.982Z, HTTP 200, SHA-256 fbf95555dfee3063feec14188189fd79ca23ed26a7f41eea31ad2b22bcd9b200
+Page 2: 2026-12-28T05:43:11.984Z to 2026-12-28T05:43:12.377Z, HTTP 200, SHA-256 82361c11df6f3278d6bd6d30e454effd6a0fc969469ba04428ae7e003bcd14df
+Page 3: 2026-12-28T05:43:12.381Z to 2026-12-28T05:43:12.746Z, HTTP 200, SHA-256 68ecd5e6e463a9691bbd7a38214b8f8d19abd6bd06e4b57d82ce2c569a160704
+Page 4: 2026-12-28T05:43:12.748Z to 2026-12-28T05:43:13.047Z, HTTP 200, SHA-256 21372f4640d9ba1bbb1c8fee29ddd3d867354ab0769e0b76c64e5a0a0e1d657e
+Private snapshot SHA-256 (uncompressed): 6b8c1b6d6bdf02138a99344a6c5ce54cc2ec67a2c4a0f52f1273da32305ad531
