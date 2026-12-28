@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 220723708_FOLLOW_megynkelly_healthnutritipz_18c75a933846.txt
+Original SHA-256: d5ab4b9a5489922138a531339fe7bfa266b3d446bcda1382889bd5b9b4d9dd7e
+Change: FOLLOW @megynkelly (ID 110445334) -> @healthnutritipz (ID 1458709099495837696)
+Original observation (UTC): 2026-12-28T22:07:23.708Z
+Verified at (UTC): 2026-12-28T22:37:28.686Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-28T22:07:29.513Z
+Profile response SHA-256: 7ac6a47c5950b0f4c37e976a26f3f65ce2aff1ab3242f35fd7f748a51e21b274
+Latest visible post (UTC): 2026-12-28T17:45:02Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4319
+GET https://api.twitter.com/2/users/110445334/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-28T22:37:26.854Z to 2026-12-28T22:37:27.249Z, HTTP 200, SHA-256 3f049cd4de55aad18a65bcd4ceac5db6279f7dd4b7e05c444370afe8cdc199c4
+Page 2: 2026-12-28T22:37:27.252Z to 2026-12-28T22:37:27.599Z, HTTP 200, SHA-256 e83f3a606117cf6ee5da220df42bedaefd49be7e73e87b91fb0452b32b6b109b
+Page 3: 2026-12-28T22:37:27.604Z to 2026-12-28T22:37:27.973Z, HTTP 200, SHA-256 6ad96e057932b6d2c271472957c9376c2341e23914f3d1d8b1e884d5fcd80f82
+Page 4: 2026-12-28T22:37:27.976Z to 2026-12-28T22:37:28.406Z, HTTP 200, SHA-256 fe1bb23cc6e8b626fce0aff5ce494ac45a8e67ce7ecd783559e95ea1ae8e5956
+Page 5: 2026-12-28T22:37:28.408Z to 2026-12-28T22:37:28.686Z, HTTP 200, SHA-256 f9796a345c0eac28dad3f261359420c1e4ee03b455f655797c1f1a7878e502b1
+Private snapshot SHA-256 (uncompressed): 9ab6aa4ffc461de9d4804376079fb7a2b6a5f97dd78d2b019ec33145c5f30c62
