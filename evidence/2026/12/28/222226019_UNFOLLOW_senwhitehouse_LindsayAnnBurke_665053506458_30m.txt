@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 222226019_UNFOLLOW_senwhitehouse_LindsayAnnBurke_665053506458.txt
+Original SHA-256: 3d23897a9d77d174bd2c2e6ddc3066c80994a8eda8f3e4fb7de88d39c4884342
+Change: UNFOLLOW @senwhitehouse (ID 242555999) -> @LindsayAnnBurke (ID 457809603)
+Original observation (UTC): 2026-12-28T22:22:26.019Z
+Verified at (UTC): 2026-12-28T22:52:37.342Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-28T22:22:27.060Z
+Profile response SHA-256: 210e48cecb327c6102e40efe09d65a8f9eda5fb2826178eb3daa1df2ee11f665
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1980
+GET https://api.twitter.com/2/users/242555999/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-28T22:52:36.429Z to 2026-12-28T22:52:36.949Z, HTTP 200, SHA-256 910ca42b456563ec743c2684e50ef851adaaa2de354f7241f68e1034e94c7dbe
+Page 2: 2026-12-28T22:52:36.951Z to 2026-12-28T22:52:37.342Z, HTTP 200, SHA-256 f7add26f0a6eaac792e5c6cb45132a433972eea4fbab7b9fbafdf531507f4458
+Private snapshot SHA-256 (uncompressed): 030ab84c3a0ab6488a397b748e6074676797bcae5ba5eccb510449af00bafd6e
