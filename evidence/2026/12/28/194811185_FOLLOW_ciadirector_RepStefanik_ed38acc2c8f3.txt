@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 194811185_FOLLOW_ciadirector_RepStefanik_ed38acc2c8f3
+Change: FOLLOW (inferred from account IDs)
+Source: @ciadirector (ID 2847221717) https://x.com/ciadirector
+Target: @RepStefanik (ID 2962813893) https://x.com/RepStefanik
+X account fields (JSON extract): {"id":"2962813893","name":"Rep. Elise Stefanik","username":"RepStefanik"}
+Observed at (UTC): 2026-12-28T19:48:11.185Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 934
+GET https://api.twitter.com/2/users/2847221717/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-27T08:18:08.230Z to 2026-12-27T08:18:08.762Z, HTTP 200, SHA-256 a107ba3a6051400369b593fb1755fcf3f360aa0d568800a9772727bf00e9fc65
+Private snapshot SHA-256 (uncompressed): d920ef08e8a3ea590371e9e1934d3a94b14a23c1319dc323882ce4d4f87eef73
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 935
+GET https://api.twitter.com/2/users/2847221717/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-28T19:48:10.763Z to 2026-12-28T19:48:11.185Z, HTTP 200, SHA-256 1353170b51681f1dea9d0a3da9373bcfc75df87e698a2bdd20e9efa4fa2efaa2
+Private snapshot SHA-256 (uncompressed): 67b57c3109f3f0d23e6c1a687e27611701afc9873af76f80f088931e6b5916e8
