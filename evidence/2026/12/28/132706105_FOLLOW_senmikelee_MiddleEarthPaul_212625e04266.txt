@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 132706105_FOLLOW_senmikelee_MiddleEarthPaul_212625e04266
+Change: FOLLOW (inferred from account IDs)
+Source: @senmikelee (ID 88784440) https://x.com/senmikelee
+Target: @MiddleEarthPaul (ID 495527886) https://x.com/MiddleEarthPaul
+X account fields (JSON extract): {"id":"495527886","name":"Paul Hess","username":"MiddleEarthPaul"}
+Observed at (UTC): 2026-12-28T13:27:06.105Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2062
+GET https://api.twitter.com/2/users/88784440/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-27T14:15:11.915Z to 2026-12-27T14:15:12.444Z, HTTP 200, SHA-256 a1401b18235dac6d177053ac5c50690aa0f8e4cfd75098435464f4af554de501
+Page 2: 2026-12-27T14:15:12.446Z to 2026-12-27T14:15:12.922Z, HTTP 200, SHA-256 fc1b61af8e6b48272d1e2d752458de0585a657149fe7f8dea149fd952802d9c5
+Page 3: 2026-12-27T14:15:12.927Z to 2026-12-27T14:15:13.158Z, HTTP 200, SHA-256 449e8c5c63fa5f248bef1c7a2c53e39c070a620feb248998f730b331f32e49a9
+Private snapshot SHA-256 (uncompressed): ea988979c017e5ccd5eae6ce1db5f4683676a3d3cce6a9760b3b8754ae7c4ca2
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2063
+GET https://api.twitter.com/2/users/88784440/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-28T13:27:04.958Z to 2026-12-28T13:27:05.395Z, HTTP 200, SHA-256 83ae6597a7446e097423cdf31f55eb31f969494eef3d075e021473aaef757ada
+Page 2: 2026-12-28T13:27:05.396Z to 2026-12-28T13:27:05.851Z, HTTP 200, SHA-256 05a14fbe1935d01abc4791bcf17e737f594704010f07f4dc7be9974e9ebe5ac4
+Page 3: 2026-12-28T13:27:05.855Z to 2026-12-28T13:27:06.105Z, HTTP 200, SHA-256 f4f51a9d1b56c13bcfcde8e67e5f7aba41a8d396b3bf563d613d4d270eaeaec1
+Private snapshot SHA-256 (uncompressed): 8aeab0d5ea18a29583e4c3959fe6614f254801609e40ca2e51e11476a84009f3
