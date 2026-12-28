@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 084238568_UNFOLLOW_senrandpaul_jmnemes_6e460436ced0.txt
+Original SHA-256: 48931b1e40deba9d43b3b2c3be7f3ca8d0ef1cd38c6fb52a69d32d0772683a64
+Change: UNFOLLOW @senrandpaul (ID 1298624375692894210) -> @jmnemes (ID 1367793234)
+Original observation (UTC): 2026-12-28T08:42:38.568Z
+Verified at (UTC): 2026-12-28T09:12:46.113Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-28T08:42:44.588Z
+Profile response SHA-256: 902aca4baad49bac5703b974d651259b3730536a883ef43b90b2916326bdf63d
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 466
+GET https://api.twitter.com/2/users/1298624375692894210/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-28T09:12:45.840Z to 2026-12-28T09:12:46.113Z, HTTP 200, SHA-256 b2ece952095c7c28e9926ace07554cc53f5edfe9d86ef766c2b1ee98d433fbe2
+Private snapshot SHA-256 (uncompressed): 5e34d2ce3c9cbf38fbc6774cb2897664e926b32ad287c8cd4ff8309f6583330a
