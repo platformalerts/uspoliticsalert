@@ -1,0 +1,32 @@
+Platform Alerts | X following list observation
+Evidence ID: 202319308_UNFOLLOW_aoc_israhirsi_05f95d3f4290
+Change: UNFOLLOW (inferred from account IDs)
+Source: @aoc (ID 138203134) https://x.com/aoc
+Target: @israhirsi (ID 836408868355846145) https://x.com/israhirsi
+X account fields (JSON extract): {"id":"836408868355846145","name":"isra hirsi","username":"israhirsi"}
+Observed at (UTC): 2026-12-28T20:23:19.308Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 4374
+GET https://api.twitter.com/2/users/138203134/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-28T01:20:34.565Z to 2026-12-28T01:20:34.895Z, HTTP 200, SHA-256 fc4241ad92e673bb45f12312afc3ee5b84d986ee7dfee526d8eecde6c6ed05a1
+Page 2: 2026-12-28T01:20:34.899Z to 2026-12-28T01:20:35.404Z, HTTP 200, SHA-256 cb415dd171ad45f4ac7264ac6170efa1e5bdcd166e263559daeb0c8cdc6508b4
+Page 3: 2026-12-28T01:20:35.406Z to 2026-12-28T01:20:35.827Z, HTTP 200, SHA-256 b2d33898e7af94782aa1dc4e2b4272590133c942cb03089f36a266217f4e2f34
+Page 4: 2026-12-28T01:20:35.830Z to 2026-12-28T01:20:36.195Z, HTTP 200, SHA-256 76ccc436dc73be5f79779423d4266c823492c001657ef3a058d33ba56c14a2b9
+Page 5: 2026-12-28T01:20:36.198Z to 2026-12-28T01:20:36.497Z, HTTP 200, SHA-256 80d32c39f57eefff0cb8ab1902ec0028b268a6796eba3264c1aa19162b94e2f7
+Private snapshot SHA-256 (uncompressed): ab47a3d721640a4b43682e39999f9c08f14cada558bffca92dfea689c06f16df
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 4374
+GET https://api.twitter.com/2/users/138203134/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-28T20:23:17.444Z to 2026-12-28T20:23:17.820Z, HTTP 200, SHA-256 fc4241ad92e673bb45f12312afc3ee5b84d986ee7dfee526d8eecde6c6ed05a1
+Page 2: 2026-12-28T20:23:17.824Z to 2026-12-28T20:23:18.235Z, HTTP 200, SHA-256 c3d5d8c7ccc23436ef84c248e1f3144fe2a50bfd56ad91e2c620bc91579c1859
+Page 3: 2026-12-28T20:23:18.239Z to 2026-12-28T20:23:18.593Z, HTTP 200, SHA-256 da691ee798d392fe0f0d3bfd0660fca3e2159e673e363ec557dbe5305c1ae10c
+Page 4: 2026-12-28T20:23:18.595Z to 2026-12-28T20:23:19.030Z, HTTP 200, SHA-256 76ccc436dc73be5f79779423d4266c823492c001657ef3a058d33ba56c14a2b9
+Page 5: 2026-12-28T20:23:19.033Z to 2026-12-28T20:23:19.308Z, HTTP 200, SHA-256 80d32c39f57eefff0cb8ab1902ec0028b268a6796eba3264c1aa19162b94e2f7
+Private snapshot SHA-256 (uncompressed): ef4a12bd8d589af428b72fdc6ef632d61606e2766a3625c8e6424df6d768d7bc
