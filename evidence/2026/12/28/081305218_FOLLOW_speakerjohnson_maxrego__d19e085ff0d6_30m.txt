@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 081305218_FOLLOW_speakerjohnson_maxrego__d19e085ff0d6.txt
+Original SHA-256: 595dc87a38a26be8b501dd5d35288de258d4699e2d2189d9c3103275cac605ae
+Change: FOLLOW @speakerjohnson (ID 827279765287559171) -> @maxrego_ (ID 923210315319463936)
+Original observation (UTC): 2026-12-28T08:13:05.218Z
+Verified at (UTC): 2026-12-28T08:43:06.188Z
+Elapsed seconds: 1801
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-28T08:13:11.651Z
+Profile response SHA-256: 65e0d3df4a9cf1c14efb6978fa38159d0b58cbfb49da20e2043147f07721bdc4
+Latest visible post (UTC): 2026-12-24T02:11:32Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 752
+GET https://api.twitter.com/2/users/827279765287559171/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-28T08:43:05.866Z to 2026-12-28T08:43:06.188Z, HTTP 200, SHA-256 fb92e8cb7ba5b60fc1109478f62c2ff18f27142da60dd58dc8f5e869f242b320
+Private snapshot SHA-256 (uncompressed): 296e33a91dc8bde9593985fd47fc66c5c24ebb142c841bce84bb750dbd691a59
