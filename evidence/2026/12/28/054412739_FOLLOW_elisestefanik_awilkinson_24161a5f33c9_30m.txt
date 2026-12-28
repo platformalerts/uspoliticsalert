@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 054412739_FOLLOW_elisestefanik_awilkinson_24161a5f33c9.txt
+Original SHA-256: e161188e5606413562d98440b1982831fe04ad31779e6b1e7ad3ecaac12eb135
+Change: FOLLOW @elisestefanik (ID 109579534) -> @awilkinson (ID 3302)
+Original observation (UTC): 2026-12-28T05:44:12.739Z
+Verified at (UTC): 2026-12-28T06:14:14.577Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-28T05:44:15.848Z
+Profile response SHA-256: 533cd1ef35016b0cef272a6dbf2db17d8a5675a30ce0bec7eafd92dd80e916d7
+Latest visible post (UTC): 2026-12-27T21:20:19Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1553
+GET https://api.twitter.com/2/users/109579534/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-28T06:14:13.841Z to 2026-12-28T06:14:14.243Z, HTTP 200, SHA-256 ad8942c5e8eb3238ad8bc5f1e82728ffb86d990511b981736329b30dbe340654
+Page 2: 2026-12-28T06:14:14.246Z to 2026-12-28T06:14:14.577Z, HTTP 200, SHA-256 bcbd15c50daf8dcd0318a616c9be8d462c94620add8fcd100a5f0628e105305d
+Private snapshot SHA-256 (uncompressed): 10a28dd895536aabc89d4ee204124cc303080bba9e77ee0b4032bbd6769ac1d8
