@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 034005452_UNFOLLOW_freedomcaucus_Mainlinerstill_45a6369c023a.txt
+Original SHA-256: 4ef3b9b5b51b6b049d4fc933637c9a83d33badca405af1bf0c4ec63999da2654
+Change: UNFOLLOW @freedomcaucus (ID 2990729241) -> @Mainlinerstill (ID 1877534656611885056)
+Original observation (UTC): 2026-12-28T03:40:05.452Z
+Verified at (UTC): 2026-12-28T04:10:07.543Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-28T03:40:09.691Z
+Profile response SHA-256: b2979bd0d37ef1734e859eeb5a2375cce37edd4f23f9e80bfb4c4517115d88ef
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1179
+GET https://api.twitter.com/2/users/2990729241/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-28T04:10:06.848Z to 2026-12-28T04:10:07.196Z, HTTP 200, SHA-256 5a68d9f3acef234a81d98782a6db4359767ec6b047e1a76d23c587f0f19908c2
+Page 2: 2026-12-28T04:10:07.199Z to 2026-12-28T04:10:07.543Z, HTTP 200, SHA-256 1aac02512b82abde0b691284949ff3d53be3dfc8a2b1927750e31889b8fa6ecf
+Private snapshot SHA-256 (uncompressed): 3049816bcdb94900aa8363332fa5d646030d173a64c9ecb727612440f1824def
