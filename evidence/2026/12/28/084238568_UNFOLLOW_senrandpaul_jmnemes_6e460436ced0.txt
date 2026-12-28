@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 084238568_UNFOLLOW_senrandpaul_jmnemes_6e460436ced0
+Change: UNFOLLOW (inferred from account IDs)
+Source: @senrandpaul (ID 1298624375692894210) https://x.com/senrandpaul
+Target: @jmnemes (ID 1367793234) https://x.com/jmnemes
+X account fields (JSON extract): {"id":"1367793234","name":"Jason Nemes","username":"jmnemes"}
+Observed at (UTC): 2026-12-28T08:42:38.568Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 467
+GET https://api.twitter.com/2/users/1298624375692894210/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-27T21:25:09.738Z to 2026-12-27T21:25:10.139Z, HTTP 200, SHA-256 947cf59c14d4e54500e29603b94693355f77dc745f4667b97e64294ae566745c
+Private snapshot SHA-256 (uncompressed): 96da035dd628d602a70f2897c296a4440ec8dfa256a85d17d2509274b02f3991
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 466
+GET https://api.twitter.com/2/users/1298624375692894210/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-28T08:42:38.207Z to 2026-12-28T08:42:38.568Z, HTTP 200, SHA-256 b2ece952095c7c28e9926ace07554cc53f5edfe9d86ef766c2b1ee98d433fbe2
+Private snapshot SHA-256 (uncompressed): 17db55588da4380d29e431e2071c64c8a9770418ec1146c0c9c91547ec12dd28
