@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 195019818_FOLLOW_repboebert_Tommy_USA_be6eb316da91
+Change: FOLLOW (inferred from account IDs)
+Source: @repboebert (ID 1342989756611907584) https://x.com/repboebert
+Target: @Tommy_USA (ID 55348094) https://x.com/Tommy_USA
+X account fields (JSON extract): {"id":"55348094","name":"Tommy Schultz 🇺🇸","username":"Tommy_USA"}
+Observed at (UTC): 2026-12-28T19:50:19.818Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 577
+GET https://api.twitter.com/2/users/1342989756611907584/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-28T08:52:50.122Z to 2026-12-28T08:52:50.426Z, HTTP 200, SHA-256 c8f26dd744fa488937633e23afead2fc21346872cfb8c0faa59b036f215e3a69
+Private snapshot SHA-256 (uncompressed): 8288d082199f24bd5634d24fd4989eba39acb9c21fb46500549795e6abd5f66f
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 578
+GET https://api.twitter.com/2/users/1342989756611907584/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-28T19:50:19.432Z to 2026-12-28T19:50:19.818Z, HTTP 200, SHA-256 ac6618ac1b6d590477e9c343c9f3ee5f3a6242508d7fce1313fbbc9e74983a13
+Private snapshot SHA-256 (uncompressed): 0882e5048956c492972eaf8ec716dc1ab4dc789e52f15fc5cbccf22f4d36ec03
