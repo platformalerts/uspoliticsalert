@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 214225660_FOLLOW_jaredkushner_DavidD_Chapman_cb5001e1bae8.txt
+Original SHA-256: 1ca81f8826f0c4d64d6b01b504481b1a1815696a55c0490e2675a2e2e7f76215
+Change: FOLLOW @jaredkushner (ID 29547260) -> @DavidD_Chapman (ID 3063933906)
+Original observation (UTC): 2026-12-28T21:42:25.660Z
+Verified at (UTC): 2026-12-28T22:12:34.240Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-28T21:42:35.502Z
+Profile response SHA-256: 20386d691fd65378e491bb818fa0edaea045c3ddb3e9228a8f5b5da403921918
+Latest visible post (UTC): 2026-12-28T21:34:47Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 3286
+GET https://api.twitter.com/2/users/29547260/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-28T22:12:32.851Z to 2026-12-28T22:12:33.205Z, HTTP 200, SHA-256 f6dfa1b9d7054130868ace8cd98d7eac6ef1c8bae11c4d2bd4ce88c6308b220c
+Page 2: 2026-12-28T22:12:33.208Z to 2026-12-28T22:12:33.571Z, HTTP 200, SHA-256 c3f833e08643016bc070e14ee2e1c876badc83041a9c091ea9063eeda9219411
+Page 3: 2026-12-28T22:12:33.576Z to 2026-12-28T22:12:33.962Z, HTTP 200, SHA-256 1d148ee2bd9c72b041e4c6da315caab8f4e7be539b9c19531c35443257fa2b52
+Page 4: 2026-12-28T22:12:33.965Z to 2026-12-28T22:12:34.240Z, HTTP 200, SHA-256 bea1ae698454b8dd0a2b5455a2d7f0cafcbc86523500d59771bc55a8201da42c
+Private snapshot SHA-256 (uncompressed): 8e64a4b66d9f985d9ada2ef2ee15956361cc9de896da41440f595eeb826c946f
