@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 020110414_FOLLOW_johnratcliffe_RepStefanik_c4bddc559082
+Change: FOLLOW (inferred from account IDs)
+Source: @johnratcliffe (ID 2847221717) https://x.com/johnratcliffe
+Target: @RepStefanik (ID 2962813893) https://x.com/RepStefanik
+X account fields (JSON extract): {"id":"2962813893","name":"Rep. Elise Stefanik","username":"RepStefanik"}
+Observed at (UTC): 2026-12-28T02:01:10.414Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 934
+GET https://api.twitter.com/2/users/2847221717/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-27T09:54:22.509Z to 2026-12-27T09:54:22.943Z, HTTP 200, SHA-256 a107ba3a6051400369b593fb1755fcf3f360aa0d568800a9772727bf00e9fc65
+Private snapshot SHA-256 (uncompressed): 669f2709f6ec7b12aacf6ab9b5a0f71018028f95c1d924b69d7ab815fd94648f
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 935
+GET https://api.twitter.com/2/users/2847221717/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-28T02:01:10.018Z to 2026-12-28T02:01:10.414Z, HTTP 200, SHA-256 1353170b51681f1dea9d0a3da9373bcfc75df87e698a2bdd20e9efa4fa2efaa2
+Private snapshot SHA-256 (uncompressed): 2afebdb4a6e41cfb29f8490d4b8e7eb1da2f86e18f4d56de4a50d4752878eba7
