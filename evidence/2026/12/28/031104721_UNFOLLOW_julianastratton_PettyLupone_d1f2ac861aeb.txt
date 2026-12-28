@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 031104721_UNFOLLOW_julianastratton_PettyLupone_d1f2ac861aeb
+Change: UNFOLLOW (inferred from account IDs)
+Source: @julianastratton (ID 897208139430457344) https://x.com/julianastratton
+Target: @PettyLupone (ID 3260204767) https://x.com/PettyLupone
+X account fields (JSON extract): {"id":"3260204767","name":"Renee","username":"PettyLupone"}
+Observed at (UTC): 2026-12-28T03:11:04.721Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 892
+GET https://api.twitter.com/2/users/897208139430457344/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-26T22:13:06.713Z to 2026-12-26T22:13:07.164Z, HTTP 200, SHA-256 449998785fea2d9c57098e667a40dfa0aca2002b325b5448dcd00c9675bd7b5d
+Private snapshot SHA-256 (uncompressed): 931c8854e2126e20ce275471bb5e920e000e9cb82b6e8282e108b8003d76190c
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 891
+GET https://api.twitter.com/2/users/897208139430457344/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-28T03:11:04.361Z to 2026-12-28T03:11:04.721Z, HTTP 200, SHA-256 12f72e5466f566afd296f2d90fe3f8db52e68651d89d1326e10c29df3ffd1ca6
+Private snapshot SHA-256 (uncompressed): ae6d528c81b1cd1a8861d7d36b64a05ebec435f0202d575ea449ab95d064fca4
