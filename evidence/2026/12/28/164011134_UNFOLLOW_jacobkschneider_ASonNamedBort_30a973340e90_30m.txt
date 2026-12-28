@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 164011134_UNFOLLOW_jacobkschneider_ASonNamedBort_30a973340e90.txt
+Original SHA-256: 4dde8663855dbf8fca79f946102cc2340ff635ece5def8033aa698e7393ed17e
+Change: UNFOLLOW @jacobkschneider (ID 18501983) -> @ASonNamedBort (ID 1075457364940255234)
+Original observation (UTC): 2026-12-28T16:40:11.134Z
+Verified at (UTC): 2026-12-28T17:10:23.246Z
+Elapsed seconds: 1812
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-28T16:40:19.132Z
+Profile response SHA-256: 12f8f561ab4ce4ebbd3ffc78ed317bec68a8ed3aca596837cb90702e58da2d94
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 4061
+GET https://api.twitter.com/2/users/18501983/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-28T17:10:21.262Z to 2026-12-28T17:10:21.805Z, HTTP 200, SHA-256 cf405806d49346bd2f97098dfa21388789217b76bc9a4a71c52184a72b93b328
+Page 2: 2026-12-28T17:10:21.807Z to 2026-12-28T17:10:22.232Z, HTTP 200, SHA-256 14c072b4af5ace24d898f8f0b8380a5fd5b2a06a6eef067320229effb753e6f2
+Page 3: 2026-12-28T17:10:22.234Z to 2026-12-28T17:10:22.622Z, HTTP 200, SHA-256 156bcf7046b35c79c8720db7723b5fac2a5e33eaa8d4f93a3c235380857f6c19
+Page 4: 2026-12-28T17:10:22.627Z to 2026-12-28T17:10:23.015Z, HTTP 200, SHA-256 4b8f0e874f8e41bfe685b703cb33056887e328752eb859a6617091d4716b89b3
+Page 5: 2026-12-28T17:10:23.018Z to 2026-12-28T17:10:23.246Z, HTTP 200, SHA-256 0f1c936138566bb5fbaca86f25302dae4133a018355ad1ebbc66d5fea3aca5b3
+Private snapshot SHA-256 (uncompressed): 351e85900f8cca783ce96554cc60828dfe51bc8f05fd686577ce125aa79e2a1e
