@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 062509236_FOLLOW_basedmikelee_HandshakeBets_65aa01a19148.txt
+Original SHA-256: 73b0a89c6d04d4cf3e9cce578f9c9981facd464f03693ae408e8b751dffb602e
+Change: FOLLOW @basedmikelee (ID 1551266822460162051) -> @HandshakeBets (ID 1270144898256289793)
+Original observation (UTC): 2026-12-28T06:25:09.236Z
+Verified at (UTC): 2026-12-28T06:55:14.664Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-28T06:25:12.238Z
+Profile response SHA-256: ce969a98dd776d340bbfc2b65b3bba00e3c11f2c138695db70466bea72855a5d
+Latest visible post (UTC): 2026-12-28T02:51:45Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4106
+GET https://api.twitter.com/2/users/1551266822460162051/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-28T06:55:12.880Z to 2026-12-28T06:55:13.261Z, HTTP 200, SHA-256 68c59dbd04d9974021a657f3e715a6659f5148ebd4f76674b9fedf7f7be7e732
+Page 2: 2026-12-28T06:55:13.264Z to 2026-12-28T06:55:13.648Z, HTTP 200, SHA-256 1880eb4f09547929014e736d11b651cf8858a49ecbdd5405fa72164a52f2581c
+Page 3: 2026-12-28T06:55:13.660Z to 2026-12-28T06:55:14.085Z, HTTP 200, SHA-256 0d0d9aeb5c1a93a57fcb6f4dc6da25d944da1b85ce629894e4a8f483304a2e54
+Page 4: 2026-12-28T06:55:14.089Z to 2026-12-28T06:55:14.446Z, HTTP 200, SHA-256 0395a6e9f8d812e273b63381f909131b52dc02af05a28dd8f6852cba52c7a73b
+Page 5: 2026-12-28T06:55:14.449Z to 2026-12-28T06:55:14.664Z, HTTP 200, SHA-256 84ec9b84688d7330f62be7116c893983fb4ae48d48d178b2ea32c9668b8f358c
+Private snapshot SHA-256 (uncompressed): 0115c5abd4e01297099a1a58dea4ec353c5a20cb36248a893990270fa97f6276
