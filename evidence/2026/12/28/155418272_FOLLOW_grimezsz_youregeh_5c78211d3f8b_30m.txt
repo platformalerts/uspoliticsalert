@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 155418272_FOLLOW_grimezsz_youregeh_5c78211d3f8b.txt
+Original SHA-256: f6d442fef85688dbf55dcc0f7ce14f97f1a09d42749b308dcbfa248ee28c0d27
+Change: FOLLOW @grimezsz (ID 276540738) -> @youregeh (ID 1861572527954202624)
+Original observation (UTC): 2026-12-28T15:54:18.272Z
+Verified at (UTC): 2026-12-28T16:24:27.831Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-28T15:54:20.492Z
+Profile response SHA-256: b2d27858effa1359b87b205ab0f4310b9de653cce3fbf54ed35079bc30b1474e
+Latest visible post (UTC): 2026-12-28T15:32:30Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 3903
+GET https://api.twitter.com/2/users/276540738/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-28T16:24:26.170Z to 2026-12-28T16:24:26.526Z, HTTP 200, SHA-256 61b6cc8803dd70c6173b0a8f9361d3c354314a8c1e83e8804031b562c6f47a9b
+Page 2: 2026-12-28T16:24:26.529Z to 2026-12-28T16:24:27.089Z, HTTP 200, SHA-256 4d66df5fb527131c2c6c64afd1cf98245a17afcbf2e994d36be6737145aea358
+Page 3: 2026-12-28T16:24:27.102Z to 2026-12-28T16:24:27.492Z, HTTP 200, SHA-256 14cd06aecc438f47fd44a4eeccd5eb075d39022ae390764f4385ec27cd42c426
+Page 4: 2026-12-28T16:24:27.499Z to 2026-12-28T16:24:27.831Z, HTTP 200, SHA-256 83f60c3cc1b4a36f9f55046f0a24816f537131c76f3067057a6018fa137d5f25
+Private snapshot SHA-256 (uncompressed): b8d1061ff2a5a794d2691811f90d41517a8baaa8ce86e61d54d4a8f6bd02aadb
