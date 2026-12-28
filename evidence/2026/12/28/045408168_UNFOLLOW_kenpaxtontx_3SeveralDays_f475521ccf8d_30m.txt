@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 045408168_UNFOLLOW_kenpaxtontx_3SeveralDays_f475521ccf8d.txt
+Original SHA-256: 67182094687070914612726b0c990bc86654c73a6eb85bffcb00ffae7d8a0942
+Change: UNFOLLOW @kenpaxtontx (ID 45840174) -> @3SeveralDays (ID 1389425919400546305)
+Original observation (UTC): 2026-12-28T04:54:08.168Z
+Verified at (UTC): 2026-12-28T05:24:18.448Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-28T04:54:11.074Z
+Profile response SHA-256: a97fcad5372df66bc25b47e77438977d7fcd240050f4916588d4ab668b7fe754
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 3513
+GET https://api.twitter.com/2/users/45840174/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-28T05:24:16.869Z to 2026-12-28T05:24:17.235Z, HTTP 200, SHA-256 99b6c6ce243e40a40f1a552456399cf22f6782ddc632d116f3bbdab1cc2c3921
+Page 2: 2026-12-28T05:24:17.240Z to 2026-12-28T05:24:17.677Z, HTTP 200, SHA-256 23593703bae4f6276617dd2e05b2ccf325d7cef27e7fa7c7c24c25846257fe6d
+Page 3: 2026-12-28T05:24:17.683Z to 2026-12-28T05:24:18.152Z, HTTP 200, SHA-256 6235e48772403506c206c7b21134eb3353b894e152d3290b4012bc7d450d1f45
+Page 4: 2026-12-28T05:24:18.156Z to 2026-12-28T05:24:18.448Z, HTTP 200, SHA-256 a663fdf778f81a64c0944a596e856fd22a9e074e323195f76a329860b5035a2a
+Private snapshot SHA-256 (uncompressed): 0c9d0f4fdae0967a0e2e843222c7cc6260362281a2ea124e1a7631005935589d
