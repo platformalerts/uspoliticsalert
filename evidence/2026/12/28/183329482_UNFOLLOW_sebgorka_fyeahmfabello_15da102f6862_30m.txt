@@ -1,0 +1,30 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 183329482_UNFOLLOW_sebgorka_fyeahmfabello_15da102f6862.txt
+Original SHA-256: 5eee7298a478c0e38b590801a61fcf4be433f3ff9bc0ad74c54d534a045d28e5
+Change: UNFOLLOW @sebgorka (ID 2417586104) -> @fyeahmfabello (ID 320154349)
+Original observation (UTC): 2026-12-28T18:33:29.482Z
+Verified at (UTC): 2026-12-28T19:03:42.243Z
+Elapsed seconds: 1813
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-28T18:33:34.816Z
+Profile response SHA-256: 543c036898d7a26b1e8cf679996c7209e29c29dfbf81fd9efcb16e5f154574fc
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 7545
+GET https://api.twitter.com/2/users/2417586104/following?max_results=1000
+Pages: 8 (no further token)
+Page 1: 2026-12-28T19:03:38.847Z to 2026-12-28T19:03:39.222Z, HTTP 200, SHA-256 b9ce95b22acddf5fde5ece854ab463e48b02b298a53bb9025aad278c4d7c1397
+Page 2: 2026-12-28T19:03:39.225Z to 2026-12-28T19:03:39.717Z, HTTP 200, SHA-256 0a5363f73bd0866ceb88b550fe83239d805c5669719a17528a4d23a8eb4d6aad
+Page 3: 2026-12-28T19:03:39.724Z to 2026-12-28T19:03:40.140Z, HTTP 200, SHA-256 872ffdea6ec89c3dc769b2085ee2e08f90529f74536b6727456cfc5058bc4ec6
+Page 4: 2026-12-28T19:03:40.152Z to 2026-12-28T19:03:40.574Z, HTTP 200, SHA-256 148f1fc412420b897da4a3b4739ac7a15e7be42e2c70447835e2a506f5851328
+Page 5: 2026-12-28T19:03:40.577Z to 2026-12-28T19:03:40.941Z, HTTP 200, SHA-256 125d0ee7c4fcb9334ccf85161909c04b6a1e675a5833b2b8dae31a835acea9c0
+Page 6: 2026-12-28T19:03:40.947Z to 2026-12-28T19:03:41.324Z, HTTP 200, SHA-256 263d6d03ad0e9d7fa3dd53331bb5994d16dc03077a4d4db965356e22cbe944cd
+Page 7: 2026-12-28T19:03:41.329Z to 2026-12-28T19:03:41.902Z, HTTP 200, SHA-256 0b21ca618ea7cdddd00ea24de23912d893b25c80d60d73184bc28981bf4b2683
+Page 8: 2026-12-28T19:03:41.907Z to 2026-12-28T19:03:42.243Z, HTTP 200, SHA-256 a83a811fd95c553f3a490a9a07513a4fbdc2cbb7cf54787517f37e66aa87abed
+Private snapshot SHA-256 (uncompressed): a82e25e422ad2b26d7aac6908a2c65735d9d03f25182d24ade9108d99cd890b1
