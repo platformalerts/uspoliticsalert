@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 083128199_UNFOLLOW_laurenboebert_RealLukeEdison_c8124be90e11
+Change: UNFOLLOW (inferred from account IDs)
+Source: @laurenboebert (ID 1201670995435646976) https://x.com/laurenboebert
+Target: @RealLukeEdison (ID 2557400970) https://x.com/RealLukeEdison
+X account fields (JSON extract): {"id":"2557400970","name":"Luke Edison","username":"RealLukeEdison"}
+Observed at (UTC): 2026-12-28T08:31:28.199Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2044
+GET https://api.twitter.com/2/users/1201670995435646976/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-27T17:11:09.429Z to 2026-12-27T17:11:09.852Z, HTTP 200, SHA-256 154f210c7d40eda81bc567f6fda7217c2adcb58d57e1d9d1c60d7f2a41c3e000
+Page 2: 2026-12-27T17:11:09.855Z to 2026-12-27T17:11:10.396Z, HTTP 200, SHA-256 c40e6efb1d7c053d5b892511e4b77d9dd6c9024b03f57df6ae9d4d91c358dd9b
+Page 3: 2026-12-27T17:11:10.399Z to 2026-12-27T17:11:10.625Z, HTTP 200, SHA-256 439281dd0cc14b33ab48a6617e9ac051a968cc96943a83dac6ee0d846d1adacc
+Private snapshot SHA-256 (uncompressed): a4112a628af9a9b783ff82ae9afa49f78a7eb5ef6621ad5075d49b3ff3df2ece
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2044
+GET https://api.twitter.com/2/users/1201670995435646976/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-28T08:31:27.084Z to 2026-12-28T08:31:27.583Z, HTTP 200, SHA-256 154f210c7d40eda81bc567f6fda7217c2adcb58d57e1d9d1c60d7f2a41c3e000
+Page 2: 2026-12-28T08:31:27.585Z to 2026-12-28T08:31:27.975Z, HTTP 200, SHA-256 979e9d2c6154e65798c59e5a50c5111632b277bf4b9a6666f6ad0d1125355568
+Page 3: 2026-12-28T08:31:27.979Z to 2026-12-28T08:31:28.199Z, HTTP 200, SHA-256 439281dd0cc14b33ab48a6617e9ac051a968cc96943a83dac6ee0d846d1adacc
+Private snapshot SHA-256 (uncompressed): e1a4448c04fcc3e801dba6c0d2015fdbea8e70c16226b34ce1db88caa90b9704
