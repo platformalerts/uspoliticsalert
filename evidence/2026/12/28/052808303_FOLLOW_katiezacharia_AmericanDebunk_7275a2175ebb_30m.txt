@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 052808303_FOLLOW_katiezacharia_AmericanDebunk_7275a2175ebb.txt
+Original SHA-256: 1467d9175d2850ed6ef48dd14cc5955933f486b89ae5421256140b54b5b69253
+Change: FOLLOW @katiezacharia (ID 1589725007189458947) -> @AmericanDebunk (ID 1399433770688712704)
+Original observation (UTC): 2026-12-28T05:28:08.303Z
+Verified at (UTC): 2026-12-28T05:58:14.355Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-28T05:28:18.425Z
+Profile response SHA-256: 249729f0b9662d01ce54d3c2ff09dc0e64b140b30c4024fa381f69c89de19ad9
+Latest visible post (UTC): 2026-12-28T05:06:07Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2642
+GET https://api.twitter.com/2/users/1589725007189458947/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-28T05:58:12.847Z to 2026-12-28T05:58:13.267Z, HTTP 200, SHA-256 dcb454010b227bf0d4dabe622851c06e9341a6f4132abf85f3125cd9e86b8bb1
+Page 2: 2026-12-28T05:58:13.270Z to 2026-12-28T05:58:14.013Z, HTTP 200, SHA-256 04f6f4c7e37f21ad2ac5b4a0069e958f525d2eb29c37b34d572f79cde51fbd76
+Page 3: 2026-12-28T05:58:14.024Z to 2026-12-28T05:58:14.355Z, HTTP 200, SHA-256 65ae958eef84146386898627e6144e095a2d9bab581ed6886fc4b9e5e2c18e22
+Private snapshot SHA-256 (uncompressed): b681133a2c897fb0258e4d63f23bc6fce3eaadb5b7ea21715d72a3f083484d0c
