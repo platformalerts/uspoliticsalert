@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 003428314_FOLLOW_trumpwarroom_RepStefanik_d2e2ce704f9f
+Change: FOLLOW (inferred from account IDs)
+Source: @trumpwarroom (ID 1108472017144201216) https://x.com/trumpwarroom
+Target: @RepStefanik (ID 2962813893) https://x.com/RepStefanik
+X account fields (JSON extract): {"id":"2962813893","name":"Rep. Elise Stefanik","username":"RepStefanik"}
+Observed at (UTC): 2026-12-28T00:34:28.314Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 334
+GET https://api.twitter.com/2/users/1108472017144201216/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-27T04:15:17.218Z to 2026-12-27T04:15:17.555Z, HTTP 200, SHA-256 d0014722483721048a34d221e7ab4e00903e6998b9c5904b5d5e11b2de802cf9
+Private snapshot SHA-256 (uncompressed): 19f8ada0b90749f2d7e1ce13259068f0480e799a7f4ed09c6f9742e70572a3df
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 335
+GET https://api.twitter.com/2/users/1108472017144201216/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-28T00:34:28.044Z to 2026-12-28T00:34:28.314Z, HTTP 200, SHA-256 34c77f03d5f06a198b620458ef38fd93e53548cd1d4f286886ca8039026e722b
+Private snapshot SHA-256 (uncompressed): dc54ab99169aab09172eaf6b5a98d068b4499f26b6ae829d5f2c8928d8bda5b2
