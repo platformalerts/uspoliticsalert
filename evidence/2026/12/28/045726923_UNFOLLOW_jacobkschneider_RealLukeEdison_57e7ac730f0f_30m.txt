@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 045726923_UNFOLLOW_jacobkschneider_RealLukeEdison_57e7ac730f0f.txt
+Original SHA-256: bf63d7ea3e3f3c45594ed5646ea4107c1cf01baa650b3a20b4e8f71347de4dd9
+Change: UNFOLLOW @jacobkschneider (ID 18501983) -> @RealLukeEdison (ID 2557400970)
+Original observation (UTC): 2026-12-28T04:57:26.923Z
+Verified at (UTC): 2026-12-28T05:27:35.592Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-28T04:57:36.335Z
+Profile response SHA-256: f222d83148ccd9c65439fadfe260ef3cfed6ccdb65357e945cb63705e2543755
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 4061
+GET https://api.twitter.com/2/users/18501983/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-28T05:27:33.859Z to 2026-12-28T05:27:34.230Z, HTTP 200, SHA-256 b6443fe29a09777e70cdb08d36fcdcb0991fe4bb4d7e419b7c805ca62abc8221
+Page 2: 2026-12-28T05:27:34.233Z to 2026-12-28T05:27:34.599Z, HTTP 200, SHA-256 14c072b4af5ace24d898f8f0b8380a5fd5b2a06a6eef067320229effb753e6f2
+Page 3: 2026-12-28T05:27:34.602Z to 2026-12-28T05:27:34.957Z, HTTP 200, SHA-256 156bcf7046b35c79c8720db7723b5fac2a5e33eaa8d4f93a3c235380857f6c19
+Page 4: 2026-12-28T05:27:34.962Z to 2026-12-28T05:27:35.370Z, HTTP 200, SHA-256 ec01c332035639210e6bd279e7cc489e1bb89d1b65e70b75bd4cd029e968930c
+Page 5: 2026-12-28T05:27:35.374Z to 2026-12-28T05:27:35.592Z, HTTP 200, SHA-256 0f1c936138566bb5fbaca86f25302dae4133a018355ad1ebbc66d5fea3aca5b3
+Private snapshot SHA-256 (uncompressed): d3364a43c665242902562b2b8783780b147a6456ff0f63e596b0fdd90074d3a9
