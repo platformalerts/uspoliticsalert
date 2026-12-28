@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 025538051_FOLLOW_sarahhuckabee_RepStefanik_629a9d4659a2.txt
+Original SHA-256: 3ce4e78aa6b604e471f2c9122492f5a3627e9ade6f21867d27af34a211c09728
+Change: FOLLOW @sarahhuckabee (ID 5509762) -> @RepStefanik (ID 2962813893)
+Original observation (UTC): 2026-12-28T02:55:38.051Z
+Verified at (UTC): 2026-12-28T03:25:43.294Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: reactivated?
+Checked at (UTC): 2026-12-28T02:55:44.931Z
+Profile response SHA-256: c15f1dba5f7752b15e623d69e3e0bb0be505f63f76c7d2b99cf9b7b07562728d
+Latest visible post (UTC): 2026-05-20T17:37:44Z
+Post date derived from the most recent post ID returned by X.
+Possible reactivation only. No visible post in over 180 days does not establish reactivation.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 3338
+GET https://api.twitter.com/2/users/5509762/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-28T03:25:41.838Z to 2026-12-28T03:25:42.195Z, HTTP 200, SHA-256 adfe7c057cfdcbff0567b71778cf4a9d755b6f88b04273566a2e3f7f3b8de165
+Page 2: 2026-12-28T03:25:42.198Z to 2026-12-28T03:25:42.537Z, HTTP 200, SHA-256 6ecd0de97c13c2d4282aadeb4d486e5367ffe7a92d371d320407f37e738861ec
+Page 3: 2026-12-28T03:25:42.538Z to 2026-12-28T03:25:43.005Z, HTTP 200, SHA-256 e7774d670b362c996638bb9431df8169bf59aae7093f58cece637fd56f68d25f
+Page 4: 2026-12-28T03:25:43.008Z to 2026-12-28T03:25:43.294Z, HTTP 200, SHA-256 c48a5ec2215333c4dcc5bd9dc7aa0fd14e28b1884d8d337f8dbb2b97e3dd895c
+Private snapshot SHA-256 (uncompressed): e12fb4af905bc78efab3c5ba3e80d9003fea3188cce9be6c1421e98af356b257
