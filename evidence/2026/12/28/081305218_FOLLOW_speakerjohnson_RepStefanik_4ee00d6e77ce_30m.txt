@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 081305218_FOLLOW_speakerjohnson_RepStefanik_4ee00d6e77ce.txt
+Original SHA-256: a1cb251ed0ee949c6773adca0ea87d0c1b56b0508b2ffce74c9e9ddfa9aa8962
+Change: FOLLOW @speakerjohnson (ID 827279765287559171) -> @RepStefanik (ID 2962813893)
+Original observation (UTC): 2026-12-28T08:13:05.218Z
+Verified at (UTC): 2026-12-28T08:43:06.188Z
+Elapsed seconds: 1801
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: reactivated?
+Checked at (UTC): 2026-12-28T08:13:11.436Z
+Profile response SHA-256: c15f1dba5f7752b15e623d69e3e0bb0be505f63f76c7d2b99cf9b7b07562728d
+Latest visible post (UTC): 2026-05-20T17:37:44Z
+Post date derived from the most recent post ID returned by X.
+Possible reactivation only. No visible post in over 180 days does not establish reactivation.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 752
+GET https://api.twitter.com/2/users/827279765287559171/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-28T08:43:05.866Z to 2026-12-28T08:43:06.188Z, HTTP 200, SHA-256 fb92e8cb7ba5b60fc1109478f62c2ff18f27142da60dd58dc8f5e869f242b320
+Private snapshot SHA-256 (uncompressed): 296e33a91dc8bde9593985fd47fc66c5c24ebb142c841bce84bb750dbd691a59
