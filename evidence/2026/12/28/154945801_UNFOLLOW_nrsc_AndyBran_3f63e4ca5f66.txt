@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 154945801_UNFOLLOW_nrsc_AndyBran_3f63e4ca5f66
+Change: UNFOLLOW (inferred from account IDs)
+Source: @nrsc (ID 5693842) https://x.com/nrsc
+Target: @AndyBran (ID 17363928) https://x.com/AndyBran
+X account fields (JSON extract): {"id":"17363928","name":"AndyUSA","username":"AndyBran"}
+Observed at (UTC): 2026-12-28T15:49:45.801Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2885
+GET https://api.twitter.com/2/users/5693842/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-28T11:19:08.057Z to 2026-12-28T11:19:08.504Z, HTTP 200, SHA-256 56d171ae217e2c31e29d1bfbf187835e38b1fe4a45fbf5fcedb20b8a83c888e5
+Page 2: 2026-12-28T11:19:08.507Z to 2026-12-28T11:19:08.844Z, HTTP 200, SHA-256 8a86076445fd20a3405cd1d81526eb2a52f1074ab67a6601bbf06873545a5e56
+Page 3: 2026-12-28T11:19:08.846Z to 2026-12-28T11:19:09.171Z, HTTP 200, SHA-256 fc5528abf652b7709bbc0a24e6885ec687a2e385ba7051edfe8c8f3564868554
+Private snapshot SHA-256 (uncompressed): 14c4153cd87d7a802083b00cf4c3e194976814094e4871b8aefe41f304c59da3
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2884
+GET https://api.twitter.com/2/users/5693842/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-28T15:49:44.638Z to 2026-12-28T15:49:45.096Z, HTTP 200, SHA-256 a1846811ff239f7f73ff9bd792dd1182349799ff4220f26b19670f2a4dd99aa3
+Page 2: 2026-12-28T15:49:45.099Z to 2026-12-28T15:49:45.450Z, HTTP 200, SHA-256 f113f2e3f037cf8f0610f66d50400c37d067afee253d72c262f2587630262e1d
+Page 3: 2026-12-28T15:49:45.454Z to 2026-12-28T15:49:45.801Z, HTTP 200, SHA-256 5b0171ebd1a0aec53064088455613c85abc04575eb9fafb8b7b98742944e4546
+Private snapshot SHA-256 (uncompressed): 93373c5fae0cce6c121a823ed1d67544e6304f63e9dcb192f7db7aea9be7234c
