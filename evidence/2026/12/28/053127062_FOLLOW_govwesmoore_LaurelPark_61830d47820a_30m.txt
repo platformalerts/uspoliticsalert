@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 053127062_FOLLOW_govwesmoore_LaurelPark_61830d47820a.txt
+Original SHA-256: 108f64912adcb4b1c4d8ae5ab420b7c94e10c10848fad62a2fc88be3bf2c1d32
+Change: FOLLOW @govwesmoore (ID 1617901640274837504) -> @LaurelPark (ID 18993176)
+Original observation (UTC): 2026-12-28T05:31:27.062Z
+Verified at (UTC): 2026-12-28T06:01:30.136Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-28T05:31:35.751Z
+Profile response SHA-256: 0bc498c4138d6b52ede56060c8f4dbaf32fa4f3c9439555a68db3600561c4eb2
+Latest visible post (UTC): 2026-12-28T00:27:32Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 576
+GET https://api.twitter.com/2/users/1617901640274837504/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-28T06:01:29.854Z to 2026-12-28T06:01:30.136Z, HTTP 200, SHA-256 a8a3f607796a6afd202e43bc7e5db7c02e9e839605a8fe0a363c4caa7bc66c76
+Private snapshot SHA-256 (uncompressed): 8aa1ecb7a2c894563377760c619554f3f80817f2a4d0a1b905b74cdf7baecc06
