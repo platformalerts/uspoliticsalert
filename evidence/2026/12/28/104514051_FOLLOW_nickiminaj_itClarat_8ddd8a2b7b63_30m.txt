@@ -1,0 +1,30 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 104514051_FOLLOW_nickiminaj_itClarat_8ddd8a2b7b63.txt
+Original SHA-256: d6fd6413cb103c70098672dd73da33dea1b85f2bd85d2bec842e657b687510a7
+Change: FOLLOW @nickiminaj (ID 35787166) -> @itClarat (ID 1540724165929422848)
+Original observation (UTC): 2026-12-28T10:45:14.051Z
+Verified at (UTC): 2026-12-28T11:15:23.616Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-28T10:45:22.134Z
+Profile response SHA-256: 5bb96ed940533aa99b2ef3d99864d56c3410fec1674135a92c931d98406af02e
+Latest visible post (UTC): 2026-11-27T03:42:17Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 6914
+GET https://api.twitter.com/2/users/35787166/following?max_results=1000
+Pages: 7 (no further token)
+Page 1: 2026-12-28T11:15:20.858Z to 2026-12-28T11:15:21.280Z, HTTP 200, SHA-256 dab5d9d8800d90f587e67f695654f746ef51db68eea7075a0554a3c4df6bf923
+Page 2: 2026-12-28T11:15:21.285Z to 2026-12-28T11:15:21.621Z, HTTP 200, SHA-256 255493011186faca1ee19096cca22a597c5c6c7daa0cf499248c973381c594b3
+Page 3: 2026-12-28T11:15:21.635Z to 2026-12-28T11:15:22.010Z, HTTP 200, SHA-256 311f4252d9894df2101137ddc8d06a7283fef6853f13f9cad8f043f181e89676
+Page 4: 2026-12-28T11:15:22.024Z to 2026-12-28T11:15:22.408Z, HTTP 200, SHA-256 4f1d9821f0e8b62fdff148562398dd21861574bf5a792c7335f1018c878829a2
+Page 5: 2026-12-28T11:15:22.420Z to 2026-12-28T11:15:22.795Z, HTTP 200, SHA-256 72386f092abb72e4af06d141a2d5fb1d2fee101278cf05b0626b6593229f0aa0
+Page 6: 2026-12-28T11:15:22.802Z to 2026-12-28T11:15:23.236Z, HTTP 200, SHA-256 845d5323c70ed937a658c41fc52b0cde8f2a00713a1709af888fde496008a813
+Page 7: 2026-12-28T11:15:23.241Z to 2026-12-28T11:15:23.616Z, HTTP 200, SHA-256 1e1129f5cbf65d756017eda68a84f89c2f0df9473bf27f1e98d59b241fc7f98b
+Private snapshot SHA-256 (uncompressed): e058fa47a123dcc4bac4812728e509dee71b55443ae9fcd34a909773664ebb4c
