@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 053608661_FOLLOW_aipac_RepStefanik_76a6f2b73bb2.txt
+Original SHA-256: c0f5cf7e06c2b6225dfaffeb49851ca78997e3f367d9ca21ee2dfb1d2e22845c
+Change: FOLLOW @aipac (ID 15987296) -> @RepStefanik (ID 2962813893)
+Original observation (UTC): 2026-12-28T05:36:08.661Z
+Verified at (UTC): 2026-12-28T06:06:10.105Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: reactivated?
+Checked at (UTC): 2026-12-28T05:36:19.126Z
+Profile response SHA-256: c15f1dba5f7752b15e623d69e3e0bb0be505f63f76c7d2b99cf9b7b07562728d
+Latest visible post (UTC): 2026-05-20T17:37:44Z
+Post date derived from the most recent post ID returned by X.
+Possible reactivation only. No visible post in over 180 days does not establish reactivation.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2861
+GET https://api.twitter.com/2/users/15987296/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-28T06:06:08.875Z to 2026-12-28T06:06:09.371Z, HTTP 200, SHA-256 e472b35ba2ffc82423600359002af5680ac8f030413a02a44eda789579f3d49a
+Page 2: 2026-12-28T06:06:09.374Z to 2026-12-28T06:06:09.790Z, HTTP 200, SHA-256 99b3c6cbc7b7874a5b9313f5572d348c4e272b7624b196986348382c2a5788d1
+Page 3: 2026-12-28T06:06:09.797Z to 2026-12-28T06:06:10.105Z, HTTP 200, SHA-256 30d334f2f49a783433afc0126b208dac8e0fbef7b01cf15f788dcb646d6d4917
+Private snapshot SHA-256 (uncompressed): 886626c17276b598d005a375191018a07c003bda72b1d5c962d90c1d19bd3329
