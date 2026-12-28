@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 214512827_FOLLOW_katiezacharia_MushtaqBilalPhD_fc0448b8dd0a.txt
+Original SHA-256: 65f1340372ca9ef550f428988390d82a2bf097c3acca9e2395094f0c75ec3809
+Change: FOLLOW @katiezacharia (ID 1589725007189458947) -> @MushtaqBilalPhD (ID 1513235298192437262)
+Original observation (UTC): 2026-12-28T21:45:12.827Z
+Verified at (UTC): 2026-12-28T22:15:15.155Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-28T21:45:17.333Z
+Profile response SHA-256: 0c8850248528c172d244271a4f276582d8f2f881bc55c4283a4c0094852e9dbd
+Latest visible post (UTC): 2026-12-28T21:42:01Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2643
+GET https://api.twitter.com/2/users/1589725007189458947/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-28T22:15:13.956Z to 2026-12-28T22:15:14.330Z, HTTP 200, SHA-256 f42c3a0b0b710b1f540d90c65220332d4e338bd425f22afb594ed076aa3162a6
+Page 2: 2026-12-28T22:15:14.336Z to 2026-12-28T22:15:14.698Z, HTTP 200, SHA-256 8abcf3a38b16799191c013bb4f5ce6c5235e4d0267ae1ea715cc5134a68cfba7
+Page 3: 2026-12-28T22:15:14.706Z to 2026-12-28T22:15:15.155Z, HTTP 200, SHA-256 c0e083727b625bdfdf11389d93f835bc7c9a3e3e5468776699e7e3195171371e
+Private snapshot SHA-256 (uncompressed): 0272e2d20636b1050b574631099bc6b129cb265595be512b1d8040850f538630
