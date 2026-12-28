@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 083128199_UNFOLLOW_laurenboebert_RealLukeEdison_c8124be90e11.txt
+Original SHA-256: 632a8f46ad9012004a8d3fd9ab317bbafb2c1456826548e75ce75f2f1860aec5
+Change: UNFOLLOW @laurenboebert (ID 1201670995435646976) -> @RealLukeEdison (ID 2557400970)
+Original observation (UTC): 2026-12-28T08:31:28.199Z
+Verified at (UTC): 2026-12-28T09:01:35.883Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-28T08:31:39.340Z
+Profile response SHA-256: f222d83148ccd9c65439fadfe260ef3cfed6ccdb65357e945cb63705e2543755
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2044
+GET https://api.twitter.com/2/users/1201670995435646976/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-28T09:01:34.866Z to 2026-12-28T09:01:35.259Z, HTTP 200, SHA-256 154f210c7d40eda81bc567f6fda7217c2adcb58d57e1d9d1c60d7f2a41c3e000
+Page 2: 2026-12-28T09:01:35.263Z to 2026-12-28T09:01:35.634Z, HTTP 200, SHA-256 979e9d2c6154e65798c59e5a50c5111632b277bf4b9a6666f6ad0d1125355568
+Page 3: 2026-12-28T09:01:35.637Z to 2026-12-28T09:01:35.883Z, HTTP 200, SHA-256 439281dd0cc14b33ab48a6617e9ac051a968cc96943a83dac6ee0d846d1adacc
+Private snapshot SHA-256 (uncompressed): 2f47d65dd717bdafb69965fd945e02691377024aee421b3d382c97e57d7bc19f
