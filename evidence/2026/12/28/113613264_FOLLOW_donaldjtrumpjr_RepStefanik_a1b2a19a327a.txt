@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 113613264_FOLLOW_donaldjtrumpjr_RepStefanik_a1b2a19a327a
+Change: FOLLOW (inferred from account IDs)
+Source: @donaldjtrumpjr (ID 39344374) https://x.com/donaldjtrumpjr
+Target: @RepStefanik (ID 2962813893) https://x.com/RepStefanik
+X account fields (JSON extract): {"id":"2962813893","name":"Rep. Elise Stefanik","username":"RepStefanik"}
+Observed at (UTC): 2026-12-28T11:36:13.264Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2353
+GET https://api.twitter.com/2/users/39344374/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-27T10:17:14.095Z to 2026-12-27T10:17:14.470Z, HTTP 200, SHA-256 6ecfbba0885690e69b6444c4e0c9108e69e2500854f922ec1ac18905759e43cf
+Page 2: 2026-12-27T10:17:14.478Z to 2026-12-27T10:17:14.883Z, HTTP 200, SHA-256 9e9a37b1fff52b916b7ef16342e5eeea877ebd50a88c7038c1b61c5fa92877a6
+Page 3: 2026-12-27T10:17:14.886Z to 2026-12-27T10:17:15.189Z, HTTP 200, SHA-256 50d4ed19a822f3e5296d3a26d8608e81c7810aed911aad2cb3e8086b9948aa3f
+Private snapshot SHA-256 (uncompressed): 7195c1ce5f855da615c2e1c44fb60a7552e045db2ff89c04b0b0099ce4e91514
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2354
+GET https://api.twitter.com/2/users/39344374/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-28T11:36:12.084Z to 2026-12-28T11:36:12.606Z, HTTP 200, SHA-256 ff4f6fd39b5d7d363199c856bf3788e5c15df409ed88bce742caba8388b1cf28
+Page 2: 2026-12-28T11:36:12.609Z to 2026-12-28T11:36:12.972Z, HTTP 200, SHA-256 e75bc3d16e3f8b998f5782ac04685392ae172a367dbebddb9f8f819e680dd6e6
+Page 3: 2026-12-28T11:36:12.975Z to 2026-12-28T11:36:13.264Z, HTTP 200, SHA-256 b3cec1b3f2d94d7668ecc0f3bd2933df9bec2fe439dfcbd13988a737ec58a151
+Private snapshot SHA-256 (uncompressed): 71a8a625d025be92a85312f4039633fd3dcb0d7dad2310128296e2fbe234995c
