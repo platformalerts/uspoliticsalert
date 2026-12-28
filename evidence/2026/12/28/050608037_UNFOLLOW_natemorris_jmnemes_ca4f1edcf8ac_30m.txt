@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 050608037_UNFOLLOW_natemorris_jmnemes_ca4f1edcf8ac.txt
+Original SHA-256: 1d1f9b3b084edb4052eca183ba11e8c63380c8606af00ab9e577ecc4b11daee9
+Change: UNFOLLOW @natemorris (ID 18659230) -> @jmnemes (ID 1367793234)
+Original observation (UTC): 2026-12-28T05:06:08.037Z
+Verified at (UTC): 2026-12-28T05:36:18.505Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-28T05:06:13.562Z
+Profile response SHA-256: 902aca4baad49bac5703b974d651259b3730536a883ef43b90b2916326bdf63d
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1137
+GET https://api.twitter.com/2/users/18659230/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-28T05:36:17.865Z to 2026-12-28T05:36:18.240Z, HTTP 200, SHA-256 e246ec72932ffdf4da68d69cef603e9f597ae335cc4afd976d4ed98a2268de21
+Page 2: 2026-12-28T05:36:18.242Z to 2026-12-28T05:36:18.505Z, HTTP 200, SHA-256 4c36b4ee2964ff208e74ad447e9c201efb470b5ab939b80812c1b4e28498cc6a
+Private snapshot SHA-256 (uncompressed): a9d2e3c8f5b73c1c584d24d0243e3ca5f6de116e95d43628aadf60fc06ac4c06
