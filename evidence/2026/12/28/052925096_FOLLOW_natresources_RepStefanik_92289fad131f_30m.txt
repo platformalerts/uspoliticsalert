@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 052925096_FOLLOW_natresources_RepStefanik_92289fad131f.txt
+Original SHA-256: 6912ef0f76fa5b12d1887253909384d4c573ff349c6fb8d27a31ce67bf0446d0
+Change: FOLLOW @natresources (ID 41445718) -> @RepStefanik (ID 2962813893)
+Original observation (UTC): 2026-12-28T05:29:25.096Z
+Verified at (UTC): 2026-12-28T05:59:29.633Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: reactivated?
+Checked at (UTC): 2026-12-28T05:29:26.026Z
+Profile response SHA-256: c15f1dba5f7752b15e623d69e3e0bb0be505f63f76c7d2b99cf9b7b07562728d
+Latest visible post (UTC): 2026-05-20T17:37:44Z
+Post date derived from the most recent post ID returned by X.
+Possible reactivation only. No visible post in over 180 days does not establish reactivation.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1366
+GET https://api.twitter.com/2/users/41445718/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-28T05:59:28.862Z to 2026-12-28T05:59:29.351Z, HTTP 200, SHA-256 5b8ecf464c1783015c3b3b4a9d02129cb526fd418fdc62ba277a1577ba052cbd
+Page 2: 2026-12-28T05:59:29.353Z to 2026-12-28T05:59:29.633Z, HTTP 200, SHA-256 ef9b21ab0e50ecd9cd6b0675a60c1dd61fe5b6281add10b2918fa658b9d41ce0
+Private snapshot SHA-256 (uncompressed): e8d6651379efb82234ca6c3aac982e2319472bdaae17f0b927b22a5b69419194
