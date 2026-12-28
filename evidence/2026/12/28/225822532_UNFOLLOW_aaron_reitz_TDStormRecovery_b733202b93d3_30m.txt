@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 225822532_UNFOLLOW_aaron_reitz_TDStormRecovery_b733202b93d3.txt
+Original SHA-256: 87b5a43479dd4833805a8d020f0a995853c5f5f1e4b25cb3db083de8ab3aedac
+Change: UNFOLLOW @aaron_reitz (ID 2697193014) -> @TDStormRecovery (ID 1816930555822563328)
+Original observation (UTC): 2026-12-28T22:58:22.532Z
+Verified at (UTC): 2026-12-28T23:28:29.955Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-28T22:58:26.039Z
+Profile response SHA-256: 2b125377b789f748b5370762aff9a5e9d34fe07eeae0b9d59e8eb12e59586cf5
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2994
+GET https://api.twitter.com/2/users/2697193014/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-28T23:28:28.845Z to 2026-12-28T23:28:29.264Z, HTTP 200, SHA-256 e8ee4c0b56511c6ca608f0b1022e2d7e073525a0ecbc39d0bc62a0cfa210fd9c
+Page 2: 2026-12-28T23:28:29.268Z to 2026-12-28T23:28:29.610Z, HTTP 200, SHA-256 61e64df093d77ff8cf7ad288f86d7cb015ac0ae2c00786432ac4395a73e5810b
+Page 3: 2026-12-28T23:28:29.613Z to 2026-12-28T23:28:29.955Z, HTTP 200, SHA-256 6f203e8ef1b819f26391b5380b86ab034cb8468a64f98ad11d2b749d10a96623
+Private snapshot SHA-256 (uncompressed): fda70311e2dbc805456d5757b7a8baaa3f0b8135bc6c79613b880ce49387b770
