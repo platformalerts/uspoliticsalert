@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 125218925_UNFOLLOW_haleyformi_JaxAustin_b0f67ab2fc6e.txt
+Original SHA-256: 7bdb890e72bbae9d3c3e36562004b550ae09b86cee851b20a90119d3cbed47f1
+Change: UNFOLLOW @haleyformi (ID 391445643) -> @JaxAustin (ID 175500549)
+Original observation (UTC): 2026-12-28T12:52:18.925Z
+Verified at (UTC): 2026-12-28T13:22:27.153Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-28T12:52:29.057Z
+Profile response SHA-256: 626bfcf44914e28563f8aa4935afad8e79672f2c2d5641af063923041754483a
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2669
+GET https://api.twitter.com/2/users/391445643/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-28T13:22:25.855Z to 2026-12-28T13:22:26.243Z, HTTP 200, SHA-256 12237977b18db3f5abad5e53ebc2a51a7c9dbd8bfd6d55c12e391e0dcfb5290d
+Page 2: 2026-12-28T13:22:26.245Z to 2026-12-28T13:22:26.732Z, HTTP 200, SHA-256 8acefa962b4b40a48503045e28ff01fecad2ec521a9fd4666bcd0aef7044deb6
+Page 3: 2026-12-28T13:22:26.734Z to 2026-12-28T13:22:27.153Z, HTTP 200, SHA-256 e30d82b89b91fbf3a78e4660d65e53e87b988593b08bba37571b6db292d52b17
+Private snapshot SHA-256 (uncompressed): 46d7dfec6be84a0e01eb91ddbe34ebe821a0498d5ba602f29d2850efa843e16d
