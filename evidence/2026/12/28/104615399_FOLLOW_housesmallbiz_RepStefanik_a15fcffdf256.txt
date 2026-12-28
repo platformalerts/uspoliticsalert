@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 104615399_FOLLOW_housesmallbiz_RepStefanik_a15fcffdf256
+Change: FOLLOW (inferred from account IDs)
+Source: @housesmallbiz (ID 2978291435) https://x.com/housesmallbiz
+Target: @RepStefanik (ID 2962813893) https://x.com/RepStefanik
+X account fields (JSON extract): {"id":"2962813893","name":"Rep. Elise Stefanik","username":"RepStefanik"}
+Observed at (UTC): 2026-12-28T10:46:15.399Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 847
+GET https://api.twitter.com/2/users/2978291435/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-27T16:06:15.220Z to 2026-12-27T16:06:15.561Z, HTTP 200, SHA-256 67d5a5ee7c7e4a53e19567d404626b95766b188d93e7342168c8416fc92a1d53
+Private snapshot SHA-256 (uncompressed): 891e4af89e2758355949d88f02ca3f8b58a835cb3722f2ebd9cd2ea3a0642ce7
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 848
+GET https://api.twitter.com/2/users/2978291435/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-28T10:46:15.028Z to 2026-12-28T10:46:15.399Z, HTTP 200, SHA-256 268498328cef7cf1a120c1db908a15eeb7d0e65d787468dd0d6c358ea9e494bd
+Private snapshot SHA-256 (uncompressed): 84e178282725f05461db63447e570b98aa3e125fa4d9732af1ed76b58472b341
