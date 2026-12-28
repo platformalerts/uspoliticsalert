@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 053127062_FOLLOW_govwesmoore_MDNRPolice_2d61a48faad4.txt
+Original SHA-256: b4d33be947bc7e5e81f2b673f0dba05b0a4391ef33cb453b0b6aab2be624671d
+Change: FOLLOW @govwesmoore (ID 1617901640274837504) -> @MDNRPolice (ID 1900902990)
+Original observation (UTC): 2026-12-28T05:31:27.062Z
+Verified at (UTC): 2026-12-28T06:01:30.136Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-28T05:31:36.012Z
+Profile response SHA-256: c9fc7b3b6f85d5130b462f5a2b96c5b487bf0f5bfbe8501aee41235a20bda648
+Latest visible post (UTC): 2026-12-08T16:05:50Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 576
+GET https://api.twitter.com/2/users/1617901640274837504/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-28T06:01:29.854Z to 2026-12-28T06:01:30.136Z, HTTP 200, SHA-256 a8a3f607796a6afd202e43bc7e5db7c02e9e839605a8fe0a363c4caa7bc66c76
+Private snapshot SHA-256 (uncompressed): 8aa1ecb7a2c894563377760c619554f3f80817f2a4d0a1b905b74cdf7baecc06
