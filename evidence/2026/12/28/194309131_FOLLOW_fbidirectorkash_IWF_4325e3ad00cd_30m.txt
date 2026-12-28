@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 194309131_FOLLOW_fbidirectorkash_IWF_4325e3ad00cd.txt
+Original SHA-256: e83bcfc2bb7dab4dd5f0d9bb190ffb85c6b844cdefe6a8b8a9da8714a1f5a13a
+Change: FOLLOW @fbidirectorkash (ID 1892594777075417088) -> @IWF (ID 16667912)
+Original observation (UTC): 2026-12-28T19:43:09.131Z
+Verified at (UTC): 2026-12-28T20:13:19.175Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-28T19:43:14.324Z
+Profile response SHA-256: 6948ce1dfc1fe64fd611d144cc4fac936a129467ad7edc31ca890f7a3ac924c7
+Latest visible post (UTC): 2026-12-28T18:42:39Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 326
+GET https://api.twitter.com/2/users/1892594777075417088/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-28T20:13:18.881Z to 2026-12-28T20:13:19.175Z, HTTP 200, SHA-256 347b0bbf830101b012921b2e4c23dd3c0532f51803ded65e1fd38ac1636fb23c
+Private snapshot SHA-256 (uncompressed): 156bad9bd149cb068a6d3d87600d0bc725825555045e317470490f9f6a714b5a
