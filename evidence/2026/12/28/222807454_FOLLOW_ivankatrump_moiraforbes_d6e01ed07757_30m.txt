@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 222807454_FOLLOW_ivankatrump_moiraforbes_d6e01ed07757.txt
+Original SHA-256: 9f962b690f8f59260e4c77ffff9185a344b20bce7ebd740b8f4265009c82f87e
+Change: FOLLOW @ivankatrump (ID 52544275) -> @moiraforbes (ID 42212356)
+Original observation (UTC): 2026-12-28T22:28:07.454Z
+Verified at (UTC): 2026-12-28T22:58:13.645Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: reactivated?
+Checked at (UTC): 2026-12-28T22:28:09.119Z
+Profile response SHA-256: 87290fc5b45a6e0100122452469d112a7a6d34eb81e53291671d81ede5d88b85
+Latest visible post (UTC): 2025-10-03T22:31:23Z
+Post date derived from the most recent post ID returned by X.
+Possible reactivation only. No visible post in over 180 days does not establish reactivation.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1833
+GET https://api.twitter.com/2/users/52544275/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-28T22:58:12.844Z to 2026-12-28T22:58:13.320Z, HTTP 200, SHA-256 a0711ecf38523d2fa56fab6270e7002a67ae41e2c3e3259e455729f934b42ad7
+Page 2: 2026-12-28T22:58:13.323Z to 2026-12-28T22:58:13.645Z, HTTP 200, SHA-256 98df641e38f1975e87023290208456ac1e421b6f6bff3445bf06a007b182c8f2
+Private snapshot SHA-256 (uncompressed): baad0b8393287a17aee60d5b45c9f21f6723196777af4078d400f2c48edd22fa
