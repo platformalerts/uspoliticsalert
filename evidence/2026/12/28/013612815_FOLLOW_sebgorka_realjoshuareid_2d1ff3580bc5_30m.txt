@@ -1,0 +1,31 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 013612815_FOLLOW_sebgorka_realjoshuareid_2d1ff3580bc5.txt
+Original SHA-256: 6343539548ff4624f9cccf07583163e00f48584cce90754388ea776c5e219ddf
+Change: FOLLOW @sebgorka (ID 2417586104) -> @realjoshuareid (ID 904811819335688192)
+Original observation (UTC): 2026-12-28T01:36:12.815Z
+Verified at (UTC): 2026-12-28T02:06:18.720Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-28T01:36:24.487Z
+Profile response SHA-256: 4e13c32697e694c7ddd6a77ae1fbfddb41854b2a81aa990509f4743c782f12d2
+Latest visible post (UTC): 2026-12-28T01:26:25Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 7546
+GET https://api.twitter.com/2/users/2417586104/following?max_results=1000
+Pages: 8 (no further token)
+Page 1: 2026-12-28T02:06:15.595Z to 2026-12-28T02:06:15.950Z, HTTP 200, SHA-256 b9ce95b22acddf5fde5ece854ab463e48b02b298a53bb9025aad278c4d7c1397
+Page 2: 2026-12-28T02:06:15.953Z to 2026-12-28T02:06:16.357Z, HTTP 200, SHA-256 0a5363f73bd0866ceb88b550fe83239d805c5669719a17528a4d23a8eb4d6aad
+Page 3: 2026-12-28T02:06:16.364Z to 2026-12-28T02:06:16.706Z, HTTP 200, SHA-256 872ffdea6ec89c3dc769b2085ee2e08f90529f74536b6727456cfc5058bc4ec6
+Page 4: 2026-12-28T02:06:16.710Z to 2026-12-28T02:06:17.064Z, HTTP 200, SHA-256 89f4a6cf9040fd29b84a4466bdf9410481db300c316803f63562643ad466c419
+Page 5: 2026-12-28T02:06:17.072Z to 2026-12-28T02:06:17.588Z, HTTP 200, SHA-256 5f05e887fcac0678a5d3959dc7312711620c318035dac2eb8b382b4c9facacde
+Page 6: 2026-12-28T02:06:17.595Z to 2026-12-28T02:06:17.952Z, HTTP 200, SHA-256 cb74c3ed88a410b6ca5e03850fb471982ec998f1d0124adb9677d13f07da0cf4
+Page 7: 2026-12-28T02:06:17.955Z to 2026-12-28T02:06:18.410Z, HTTP 200, SHA-256 cd638601be2c988d05db0bc86cf2f9f43bb1833b386bfb9bf3417ef6a59856b4
+Page 8: 2026-12-28T02:06:18.414Z to 2026-12-28T02:06:18.720Z, HTTP 200, SHA-256 706afeb60fcdb049f0aafe83d42189797627bc26df372e0cab0452505a26cee8
+Private snapshot SHA-256 (uncompressed): 7251c6497504b396251267353acede932877867e8f2d57d125a655673f25c577
