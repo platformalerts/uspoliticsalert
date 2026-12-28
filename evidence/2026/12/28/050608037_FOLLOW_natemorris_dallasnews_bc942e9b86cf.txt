@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 050608037_FOLLOW_natemorris_dallasnews_bc942e9b86cf
+Change: FOLLOW (inferred from account IDs)
+Source: @natemorris (ID 18659230) https://x.com/natemorris
+Target: @dallasnews (ID 15679641) https://x.com/dallasnews
+X account fields (JSON extract): {"id":"15679641","name":"Dallas Morning News","username":"dallasnews"}
+Observed at (UTC): 2026-12-28T05:06:08.037Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1136
+GET https://api.twitter.com/2/users/18659230/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-27T15:06:12.610Z to 2026-12-27T15:06:13.114Z, HTTP 200, SHA-256 59acb5e1e274c7df7c45e0ac0bf77c3a4090fdf019f2c5dc9d5c2a866117ac5d
+Page 2: 2026-12-27T15:06:13.125Z to 2026-12-27T15:06:13.405Z, HTTP 200, SHA-256 7ab3537855dc17b13c19cdaeed26735984d9f89be633fded179fb6267f1899b8
+Private snapshot SHA-256 (uncompressed): 06257ced1f88a0b4431ee109c4a4c2693b8dc6084a2f8ee2a7737d1bc83e28ad
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1137
+GET https://api.twitter.com/2/users/18659230/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-28T05:06:07.292Z to 2026-12-28T05:06:07.792Z, HTTP 200, SHA-256 e246ec72932ffdf4da68d69cef603e9f597ae335cc4afd976d4ed98a2268de21
+Page 2: 2026-12-28T05:06:07.794Z to 2026-12-28T05:06:08.037Z, HTTP 200, SHA-256 4c36b4ee2964ff208e74ad447e9c201efb470b5ab939b80812c1b4e28498cc6a
+Private snapshot SHA-256 (uncompressed): 26f7027ef6c2e35bcd5c74a8fde13b2f0c21da381cb86687d9b6a2a45379082a
