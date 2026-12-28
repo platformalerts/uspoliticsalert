@@ -1,0 +1,30 @@
+Platform Alerts | X following list observation
+Evidence ID: 094922566_UNFOLLOW_senatortimscott_the843balla_a4722565ea8a
+Change: UNFOLLOW (inferred from account IDs)
+Source: @senatortimscott (ID 217543151) https://x.com/senatortimscott
+Target: @the843balla (ID 149319643) https://x.com/the843balla
+X account fields (JSON extract): {"id":"149319643","name":"Jackson Hurston","username":"the843balla"}
+Observed at (UTC): 2026-12-28T09:49:22.566Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 3618
+GET https://api.twitter.com/2/users/217543151/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-27T22:50:25.739Z to 2026-12-27T22:50:26.111Z, HTTP 200, SHA-256 a1f7b8d9f3ba03634db4d53dcab663c72c2f6c0eacbf382da45d8e09bfc5137b
+Page 2: 2026-12-27T22:50:26.113Z to 2026-12-27T22:50:26.629Z, HTTP 200, SHA-256 fb2b15b509984265988a26ab15fc101addc52f6013303bf66f0a495606dd4f1d
+Page 3: 2026-12-27T22:50:26.633Z to 2026-12-27T22:50:26.984Z, HTTP 200, SHA-256 59b46ad3233006f54a2b2227ccbd5917f1a375c69fd0844acfd74dd1d35d8363
+Page 4: 2026-12-27T22:50:26.986Z to 2026-12-27T22:50:27.291Z, HTTP 200, SHA-256 cc62279cfcd2a859e3c61a1e46cdfb97faf62fd4c6639c0bd64f2f7c8e4b9c85
+Private snapshot SHA-256 (uncompressed): 3edd62087dab93677bd1e7625e660dc68ff8c5fc53b7bc34bc22303fa0a71016
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 3616
+GET https://api.twitter.com/2/users/217543151/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-28T09:49:21.118Z to 2026-12-28T09:49:21.475Z, HTTP 200, SHA-256 a1f7b8d9f3ba03634db4d53dcab663c72c2f6c0eacbf382da45d8e09bfc5137b
+Page 2: 2026-12-28T09:49:21.477Z to 2026-12-28T09:49:21.847Z, HTTP 200, SHA-256 686b72c0959a85fcae3ffb8b8a6809f1dbf73dbc6b66b8270b86925a7d7d2586
+Page 3: 2026-12-28T09:49:21.849Z to 2026-12-28T09:49:22.240Z, HTTP 200, SHA-256 4ac825d2beb285ba2c1b005a5854d315f0c084004414e218b6cce9e493bc8001
+Page 4: 2026-12-28T09:49:22.242Z to 2026-12-28T09:49:22.566Z, HTTP 200, SHA-256 acb592e7b2b7f474ee1edbae44578d2b147074618c9d0f6aad9c536844a658b9
+Private snapshot SHA-256 (uncompressed): 1297ad547aca0be62a1085481d99623d472261bd0985fabaefba121c62bfeb07
