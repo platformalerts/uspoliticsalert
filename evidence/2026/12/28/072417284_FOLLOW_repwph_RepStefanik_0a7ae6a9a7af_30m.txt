@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 072417284_FOLLOW_repwph_RepStefanik_0a7ae6a9a7af.txt
+Original SHA-256: 78eb957848cf301c5ddd672a1c686c33304c7de7b9affc6cc0db3c86cd77142f
+Change: FOLLOW @repwph (ID 1602751001756311556) -> @RepStefanik (ID 2962813893)
+Original observation (UTC): 2026-12-28T07:24:17.284Z
+Verified at (UTC): 2026-12-28T07:54:27.227Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: reactivated?
+Checked at (UTC): 2026-12-28T07:24:24.091Z
+Profile response SHA-256: c15f1dba5f7752b15e623d69e3e0bb0be505f63f76c7d2b99cf9b7b07562728d
+Latest visible post (UTC): 2026-05-20T17:37:44Z
+Post date derived from the most recent post ID returned by X.
+Possible reactivation only. No visible post in over 180 days does not establish reactivation.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 177
+GET https://api.twitter.com/2/users/1602751001756311556/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-28T07:54:26.856Z to 2026-12-28T07:54:27.227Z, HTTP 200, SHA-256 964d364783aea5cdc7fac5eca5278ca139792855c8c07f403ad3de4e7425469c
+Private snapshot SHA-256 (uncompressed): eb589e1fd356aca81407777f0dbe98641172b935c6d7b485a17b795e876b1120
