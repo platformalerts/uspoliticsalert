@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 005319003_FOLLOW_chrislandauusa_tenminutecrafts_efed0e2c14c0.txt
+Original SHA-256: 8141b76515bfe7b1dde0205d8fc8bf845b7b86a172ff7d0f242e793bb4c1780d
+Change: FOLLOW @chrislandauusa (ID 816061098231296000) -> @tenminutecrafts (ID 1850004168036990976)
+Original observation (UTC): 2026-12-28T00:53:19.003Z
+Verified at (UTC): 2026-12-28T01:23:26.182Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-28T00:53:22.031Z
+Profile response SHA-256: aba55b1402d73f53f428838b1e337c74eb71b507ed37baa7f16538c8c11db2c6
+Latest visible post (UTC): 2026-12-27T23:42:24Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 589
+GET https://api.twitter.com/2/users/816061098231296000/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-28T01:23:25.858Z to 2026-12-28T01:23:26.182Z, HTTP 200, SHA-256 55ff0eec4393b9527269e752b702becccc403f40d5beb3d224c305f7bd10249d
+Private snapshot SHA-256 (uncompressed): 6a78845fd6d09b57eb4602a06527f29964f7c64075aa892e91ef23e0d7f5959e
