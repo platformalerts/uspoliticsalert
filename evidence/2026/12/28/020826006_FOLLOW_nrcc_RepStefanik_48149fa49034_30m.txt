@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 020826006_FOLLOW_nrcc_RepStefanik_48149fa49034.txt
+Original SHA-256: ce33b15198d5c365fcb414ee0aba6ca4c1f4cfa7d1e045a3b01f285898eef8cd
+Change: FOLLOW @nrcc (ID 5496932) -> @RepStefanik (ID 2962813893)
+Original observation (UTC): 2026-12-28T02:08:26.006Z
+Verified at (UTC): 2026-12-28T02:38:34.282Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: reactivated?
+Checked at (UTC): 2026-12-28T02:08:28.049Z
+Profile response SHA-256: c15f1dba5f7752b15e623d69e3e0bb0be505f63f76c7d2b99cf9b7b07562728d
+Latest visible post (UTC): 2026-05-20T17:37:44Z
+Post date derived from the most recent post ID returned by X.
+Possible reactivation only. No visible post in over 180 days does not establish reactivation.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 795
+GET https://api.twitter.com/2/users/5496932/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-28T02:38:33.886Z to 2026-12-28T02:38:34.282Z, HTTP 200, SHA-256 53589878fb18fa872ffd7c3a2914f98f2152e9ec38a39afef22c6136364ebe9e
+Private snapshot SHA-256 (uncompressed): b893f07eeb490c2020553bc3a9a80d3591eef5173e4ce53f559524870196f99c
