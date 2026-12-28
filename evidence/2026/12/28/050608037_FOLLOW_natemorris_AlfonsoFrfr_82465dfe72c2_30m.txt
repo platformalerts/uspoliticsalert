@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 050608037_FOLLOW_natemorris_AlfonsoFrfr_82465dfe72c2.txt
+Original SHA-256: bbcc888880ddfcf4526dec56c8c0e051b828527f6fa9a3ee505e2d7515a899e6
+Change: FOLLOW @natemorris (ID 18659230) -> @AlfonsoFrfr (ID 1623067052943503367)
+Original observation (UTC): 2026-12-28T05:06:08.037Z
+Verified at (UTC): 2026-12-28T05:36:18.505Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-28T05:06:11.036Z
+Profile response SHA-256: a98456d4f053200901b4afe10d1b65d520c61cda187cd51ab1d4cef45d0a2a32
+Latest visible post (UTC): 2026-12-28T04:40:12Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1137
+GET https://api.twitter.com/2/users/18659230/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-28T05:36:17.865Z to 2026-12-28T05:36:18.240Z, HTTP 200, SHA-256 e246ec72932ffdf4da68d69cef603e9f597ae335cc4afd976d4ed98a2268de21
+Page 2: 2026-12-28T05:36:18.242Z to 2026-12-28T05:36:18.505Z, HTTP 200, SHA-256 4c36b4ee2964ff208e74ad447e9c201efb470b5ab939b80812c1b4e28498cc6a
+Private snapshot SHA-256 (uncompressed): a9d2e3c8f5b73c1c584d24d0243e3ca5f6de116e95d43628aadf60fc06ac4c06
