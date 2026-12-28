@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 070411061_FOLLOW_grimezsz_sashachapin_de448da61816.txt
+Original SHA-256: ecec45c1459b9c02d07a4020e5ce069044552297ecf018cc7cae751a019552b2
+Change: FOLLOW @grimezsz (ID 276540738) -> @sashachapin (ID 2568851817)
+Original observation (UTC): 2026-12-28T07:04:11.061Z
+Verified at (UTC): 2026-12-28T07:34:22.319Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: reactivated?
+Checked at (UTC): 2026-12-28T07:04:15.304Z
+Profile response SHA-256: d3fe592fd7481b025536af4c8a754031b4cb57e2a92428ea4ce4605ebad01778
+Latest visible post (UTC): 2024-12-01T19:30:59Z
+Post date derived from the most recent post ID returned by X.
+Possible reactivation only. No visible post in over 180 days does not establish reactivation.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 3902
+GET https://api.twitter.com/2/users/276540738/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-28T07:34:20.850Z to 2026-12-28T07:34:21.215Z, HTTP 200, SHA-256 53fa896087ab1334dd96e953e214994db4d43d1a1a09b197f42b2b1eadd4c8c6
+Page 2: 2026-12-28T07:34:21.218Z to 2026-12-28T07:34:21.599Z, HTTP 200, SHA-256 524f6fe61bb4fce18d17ae0f674d71e9f93288da3cfe101eff850531a184de07
+Page 3: 2026-12-28T07:34:21.604Z to 2026-12-28T07:34:21.953Z, HTTP 200, SHA-256 fa3662f40ef05410fbe492d0822eb4bc79ee847551b062a2530555d335054676
+Page 4: 2026-12-28T07:34:21.961Z to 2026-12-28T07:34:22.319Z, HTTP 200, SHA-256 67df24173e65c31142e16a6d47552397c135ef639a1d89f2a09ed5934edd76df
+Private snapshot SHA-256 (uncompressed): 6dce45bebdede9e2d526db6a0350bf63bb2e74f8dd4c3382a4e2808259baa09a
