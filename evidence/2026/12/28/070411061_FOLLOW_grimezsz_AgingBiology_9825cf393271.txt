@@ -1,0 +1,30 @@
+Platform Alerts | X following list observation
+Evidence ID: 070411061_FOLLOW_grimezsz_AgingBiology_9825cf393271
+Change: FOLLOW (inferred from account IDs)
+Source: @grimezsz (ID 276540738) https://x.com/grimezsz
+Target: @AgingBiology (ID 2211008923) https://x.com/AgingBiology
+X account fields (JSON extract): {"id":"2211008923","name":"Aging Science News","username":"AgingBiology"}
+Observed at (UTC): 2026-12-28T07:04:11.061Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 3900
+GET https://api.twitter.com/2/users/276540738/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-27T23:11:17.490Z to 2026-12-27T23:11:17.858Z, HTTP 200, SHA-256 86079bab960c61fef717150f97e72efeb27bd5159cd6a1358a32de3bf4c4d3ed
+Page 2: 2026-12-27T23:11:17.860Z to 2026-12-27T23:11:18.240Z, HTTP 200, SHA-256 52714d50ff0850758de1d32eadef0f0a8e80b01a6f489717471abc132377aa49
+Page 3: 2026-12-27T23:11:18.245Z to 2026-12-27T23:11:18.631Z, HTTP 200, SHA-256 58fffee7abfdb7e03a713c4691a67c90733db7bd82878219545efddb6ee478df
+Page 4: 2026-12-27T23:11:18.635Z to 2026-12-27T23:11:19.042Z, HTTP 200, SHA-256 b84e6da28a186db68d19b98249879aa35d1bd2176e28fde4004a6e72c2f91663
+Private snapshot SHA-256 (uncompressed): 1ab4021e5abadfcb8d65d7365c3e32ada24766a891d4f2406d1950ab67422a19
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 3902
+GET https://api.twitter.com/2/users/276540738/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-28T07:04:09.390Z to 2026-12-28T07:04:09.819Z, HTTP 200, SHA-256 53fa896087ab1334dd96e953e214994db4d43d1a1a09b197f42b2b1eadd4c8c6
+Page 2: 2026-12-28T07:04:09.823Z to 2026-12-28T07:04:10.190Z, HTTP 200, SHA-256 524f6fe61bb4fce18d17ae0f674d71e9f93288da3cfe101eff850531a184de07
+Page 3: 2026-12-28T07:04:10.194Z to 2026-12-28T07:04:10.707Z, HTTP 200, SHA-256 fa3662f40ef05410fbe492d0822eb4bc79ee847551b062a2530555d335054676
+Page 4: 2026-12-28T07:04:10.712Z to 2026-12-28T07:04:11.061Z, HTTP 200, SHA-256 67df24173e65c31142e16a6d47552397c135ef639a1d89f2a09ed5934edd76df
+Private snapshot SHA-256 (uncompressed): 6681f34c03e87f2dac23a624965fd764349414bf5d9388a60e15491333e8e38d
