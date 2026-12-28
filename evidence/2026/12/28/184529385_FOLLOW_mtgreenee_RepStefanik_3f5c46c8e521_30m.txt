@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 184529385_FOLLOW_mtgreenee_RepStefanik_3f5c46c8e521.txt
+Original SHA-256: cfaec462780cec60bf636748e0f7cc67e5b1115ca4de0824df19b478cea80ed1
+Change: FOLLOW @mtgreenee (ID 826065164504006657) -> @RepStefanik (ID 2962813893)
+Original observation (UTC): 2026-12-28T18:45:29.385Z
+Verified at (UTC): 2026-12-28T19:15:37.630Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: reactivated?
+Checked at (UTC): 2026-12-28T18:45:38.247Z
+Profile response SHA-256: c15f1dba5f7752b15e623d69e3e0bb0be505f63f76c7d2b99cf9b7b07562728d
+Latest visible post (UTC): 2026-05-20T17:37:44Z
+Post date derived from the most recent post ID returned by X.
+Possible reactivation only. No visible post in over 180 days does not establish reactivation.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1952
+GET https://api.twitter.com/2/users/826065164504006657/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-28T19:15:36.908Z to 2026-12-28T19:15:37.276Z, HTTP 200, SHA-256 2f329878aedd697e01c15ab42a4970a4cda2c7ad55d91eac2496a709a7b4c11a
+Page 2: 2026-12-28T19:15:37.278Z to 2026-12-28T19:15:37.630Z, HTTP 200, SHA-256 adfdae6d2d00dcc1498a59d3542c58d7342c95d1094bd499ff8da13b932d269b
+Private snapshot SHA-256 (uncompressed): e25e4a647795148f5cb64d3789c63924d4131f210b113d3e4c029b8ff19446a9
