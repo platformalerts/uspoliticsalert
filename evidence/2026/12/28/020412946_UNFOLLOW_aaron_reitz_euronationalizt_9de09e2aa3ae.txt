@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 020412946_UNFOLLOW_aaron_reitz_euronationalizt_9de09e2aa3ae
+Change: UNFOLLOW (inferred from account IDs)
+Source: @aaron_reitz (ID 2697193014) https://x.com/aaron_reitz
+Target: @euronationalizt (ID 1686507303472705537) https://x.com/euronationalizt
+X account fields (JSON extract): {"id":"1686507303472705537","name":"Nationalist","username":"euronationalizt"}
+Observed at (UTC): 2026-12-28T02:04:12.946Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2993
+GET https://api.twitter.com/2/users/2697193014/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-27T11:15:34.158Z to 2026-12-27T11:15:34.534Z, HTTP 200, SHA-256 b2f481045aad1ad63a07b87636d5be23e9d1148a6f4fb8855ed7c9b02ec93d41
+Page 2: 2026-12-27T11:15:34.536Z to 2026-12-27T11:15:34.925Z, HTTP 200, SHA-256 8e249ce4550e055b2f892df6be44f4fb1ae4c59c3a5d4501d9fc87a729fc23c4
+Page 3: 2026-12-27T11:15:34.935Z to 2026-12-27T11:15:35.294Z, HTTP 200, SHA-256 a530df4f485e62a629c67ac66f1598916149b1856d5c456e19ca981efa1f98e7
+Private snapshot SHA-256 (uncompressed): d5ece4092bd46ac82c29ef6fb60c266a4bbbafaf8d5730fab497757fef2886da
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2992
+GET https://api.twitter.com/2/users/2697193014/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-28T02:04:11.787Z to 2026-12-28T02:04:12.209Z, HTTP 200, SHA-256 05b8acfafd4b70d6211064ee04c38ad7f46df696cd90f48017d24ebedf67c213
+Page 2: 2026-12-28T02:04:12.212Z to 2026-12-28T02:04:12.560Z, HTTP 200, SHA-256 302776b7b7c2cf745aad8f01e72fe718f50d24686235e44388e1b339cf52f0a5
+Page 3: 2026-12-28T02:04:12.565Z to 2026-12-28T02:04:12.946Z, HTTP 200, SHA-256 88ef8d2e29193a9001c2b4077c28cb7e0e658b7fb5a1090328ae3fb53f06b5b0
+Private snapshot SHA-256 (uncompressed): 26215f3f18824064731e9aff480d5528a7c7e0f2e67f698132f40c3a5e71541e
