@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 043829235_FOLLOW_judiciarygop_RepStefanik_cf982f8bc0ea
+Change: FOLLOW (inferred from account IDs)
+Source: @judiciarygop (ID 1131917492) https://x.com/judiciarygop
+Target: @RepStefanik (ID 2962813893) https://x.com/RepStefanik
+X account fields (JSON extract): {"id":"2962813893","name":"Rep. Elise Stefanik","username":"RepStefanik"}
+Observed at (UTC): 2026-12-28T04:38:29.235Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 820
+GET https://api.twitter.com/2/users/1131917492/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-27T09:54:31.493Z to 2026-12-27T09:54:31.789Z, HTTP 200, SHA-256 f6ebe8e4ff2d9809e921f06a13db55765e959c508729c48c431cf89fef97a33a
+Private snapshot SHA-256 (uncompressed): 622861c76bcea0fe644924f66f0df87f5a5c0f9c98408863d7e4b49a011fa473
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 821
+GET https://api.twitter.com/2/users/1131917492/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-28T04:38:28.828Z to 2026-12-28T04:38:29.235Z, HTTP 200, SHA-256 ab8bd33f403d4d6874b676f67e24d6241650d9df53ec4af106e0217deb092416
+Private snapshot SHA-256 (uncompressed): 38922ca3c374bb41bf95d581552325fe089c8db9e8885a3449d2c141de0bd763
