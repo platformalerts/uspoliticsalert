@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 061712219_FOLLOW_dbongino_RealAlyLegge_1ade8b18913b.txt
+Original SHA-256: 646321bf23e7f577cf3d7aed10796a77a44f3b9cd633984c3d7eaa53fafbe8b6
+Change: FOLLOW @dbongino (ID 232901331) -> @RealAlyLegge (ID 1452803710732709896)
+Original observation (UTC): 2026-12-28T06:17:12.219Z
+Verified at (UTC): 2026-12-28T06:47:15.026Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-28T06:17:15.641Z
+Profile response SHA-256: 5a8c6668e61409d6b0539d338edfde002cd9825882b1bfcccbd7de30b0cbfae5
+Latest visible post (UTC): 2026-12-28T02:30:17Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2752
+GET https://api.twitter.com/2/users/232901331/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-28T06:47:13.872Z to 2026-12-28T06:47:14.201Z, HTTP 200, SHA-256 707b6490a108a9a2834830d0dacc9da8024641255a8062388f261604dbb52920
+Page 2: 2026-12-28T06:47:14.204Z to 2026-12-28T06:47:14.562Z, HTTP 200, SHA-256 cb05b90750c561585ac1eb4dab54c97e511e3be19cc778e291ad10387271d376
+Page 3: 2026-12-28T06:47:14.565Z to 2026-12-28T06:47:15.026Z, HTTP 200, SHA-256 6de2b024111a102cb5f1f63dd06524af9163f877358219058a0cde3a694033d3
+Private snapshot SHA-256 (uncompressed): 82d958fa9cb8c77937f207f6bc792368c58d1314789d03fcf8a1a7e4c83cc64f
