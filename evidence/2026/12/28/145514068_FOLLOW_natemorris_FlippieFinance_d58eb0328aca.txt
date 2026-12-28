@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 145514068_FOLLOW_natemorris_FlippieFinance_d58eb0328aca
+Change: FOLLOW (inferred from account IDs)
+Source: @natemorris (ID 18659230) https://x.com/natemorris
+Target: @FlippieFinance (ID 2010698364757987328) https://x.com/FlippieFinance
+X account fields (JSON extract): {"id":"2010698364757987328","name":"Flip","username":"FlippieFinance"}
+Observed at (UTC): 2026-12-28T14:55:14.068Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1137
+GET https://api.twitter.com/2/users/18659230/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-28T09:37:11.686Z to 2026-12-28T09:37:12.134Z, HTTP 200, SHA-256 e246ec72932ffdf4da68d69cef603e9f597ae335cc4afd976d4ed98a2268de21
+Page 2: 2026-12-28T09:37:12.137Z to 2026-12-28T09:37:12.413Z, HTTP 200, SHA-256 4c36b4ee2964ff208e74ad447e9c201efb470b5ab939b80812c1b4e28498cc6a
+Private snapshot SHA-256 (uncompressed): 7fa05269a355ecf959345669d417625e526e4b9ec1dc5e162f1290762261538f
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1139
+GET https://api.twitter.com/2/users/18659230/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-28T14:55:13.324Z to 2026-12-28T14:55:13.796Z, HTTP 200, SHA-256 c33d64061b0a3bdf9b2379ca96ad4f263e2201a62d5b072e61513421e7087f96
+Page 2: 2026-12-28T14:55:13.800Z to 2026-12-28T14:55:14.068Z, HTTP 200, SHA-256 48beaf42dfcd80e312094115fad21b651bd80bf801d84625a188b4776181f0a3
+Private snapshot SHA-256 (uncompressed): 432ce0597fa0d80aef1d386171e585865ede042a046a7801c88b87d8b8069e4d
