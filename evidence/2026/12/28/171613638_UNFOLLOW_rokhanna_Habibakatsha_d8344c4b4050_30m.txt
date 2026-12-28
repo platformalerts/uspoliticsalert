@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 171613638_UNFOLLOW_rokhanna_Habibakatsha_d8344c4b4050.txt
+Original SHA-256: 6880da0bfe115ade94e4bf259fd9dfbdd8132afc10f86f48093442df15be8ba0
+Change: UNFOLLOW @rokhanna (ID 771152516) -> @Habibakatsha (ID 96231039)
+Original observation (UTC): 2026-12-28T17:16:13.638Z
+Verified at (UTC): 2026-12-28T17:46:22.337Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-28T17:16:14.143Z
+Profile response SHA-256: a519422b6deafdf49dd5840a6af6f323b839c2f8bfad9461d021012a82925e2b
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 3215
+GET https://api.twitter.com/2/users/771152516/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-28T17:46:20.857Z to 2026-12-28T17:46:21.242Z, HTTP 200, SHA-256 24bc2d46b9f9480127bb0c483e066d37927408c1bf8df1060a72cc6d112b815f
+Page 2: 2026-12-28T17:46:21.245Z to 2026-12-28T17:46:21.663Z, HTTP 200, SHA-256 61512311b6e6489bcba4e1cd89d8a01ece026ba53f96d7852d1324cd3ec2097f
+Page 3: 2026-12-28T17:46:21.670Z to 2026-12-28T17:46:22.064Z, HTTP 200, SHA-256 1657e90e1a244763a637e92e0c297ddc93baface29ead6d1e38b3b564c92472a
+Page 4: 2026-12-28T17:46:22.072Z to 2026-12-28T17:46:22.337Z, HTTP 200, SHA-256 279c5b49ba175a7ceb9d4749d59a51889cb19b6b2cf7106cc77fea809fb72227
+Private snapshot SHA-256 (uncompressed): fdbbea3c7a050647ec2ccbd87214b61c8bfe13bd3daa4c624c54050b51025236
