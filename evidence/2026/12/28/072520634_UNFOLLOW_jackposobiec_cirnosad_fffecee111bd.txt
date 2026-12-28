@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 072520634_UNFOLLOW_jackposobiec_cirnosad_fffecee111bd
+Change: UNFOLLOW (inferred from account IDs)
+Source: @jackposobiec (ID 592730371) https://x.com/jackposobiec
+Target: @cirnosad (ID 1468387185330356226) https://x.com/cirnosad
+X account fields (JSON extract): {"id":"1468387185330356226","name":"Korobochka (コロボ) 🇦🇺✝️🇷🇺","username":"cirnosad"}
+Observed at (UTC): 2026-12-28T07:25:20.634Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 987
+GET https://api.twitter.com/2/users/592730371/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-27T12:58:14.409Z to 2026-12-27T12:58:14.859Z, HTTP 200, SHA-256 61a61cef83c1bf25f7fd4f5c9f5a5859ca5e0acdf222a443390caf85cd2b90cc
+Private snapshot SHA-256 (uncompressed): ee522f5fb32ee85d59cef9a0115a4ede8635a6eb9b3b9db75e319a59de62a0e4
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 986
+GET https://api.twitter.com/2/users/592730371/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-28T07:25:20.265Z to 2026-12-28T07:25:20.634Z, HTTP 200, SHA-256 55119c064c5c1c7a8f9f1a140dcf0daf95396e5d3d184aaf0690df25b9118295
+Private snapshot SHA-256 (uncompressed): 291ac3d702051e1de5838b39bbbab1caa38df536ff22c9321b3fd11397acfa80
