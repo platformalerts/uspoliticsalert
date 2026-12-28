@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 195516298_FOLLOW_tulsigabbard_DineshDSouza_6916ed442b6a
+Change: FOLLOW (inferred from account IDs)
+Source: @tulsigabbard (ID 26637348) https://x.com/tulsigabbard
+Target: @DineshDSouza (ID 91882544) https://x.com/DineshDSouza
+X account fields (JSON extract): {"id":"91882544","name":"Dinesh D'Souza","username":"DineshDSouza"}
+Observed at (UTC): 2026-12-28T19:55:16.298Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1227
+GET https://api.twitter.com/2/users/26637348/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-28T09:15:11.281Z to 2026-12-28T09:15:11.672Z, HTTP 200, SHA-256 506c5e5235f29c916b50e0938079e1810e4374abaa77dae355dd30dfc06b2636
+Page 2: 2026-12-28T09:15:11.675Z to 2026-12-28T09:15:11.941Z, HTTP 200, SHA-256 1829d6f3db41ad1cdfca507348bb95276c208898587024a9a9acea28bc0e0f3e
+Private snapshot SHA-256 (uncompressed): d4c0f07ec4e51367a0d25225cf97dae44b77d68d1518965794ec6cf9ccfc71c8
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1229
+GET https://api.twitter.com/2/users/26637348/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-28T19:55:15.531Z to 2026-12-28T19:55:16.017Z, HTTP 200, SHA-256 267bdc678defb75e1afe625a6a401cc58f1269d01521b6fb156a7bd98d1efc3e
+Page 2: 2026-12-28T19:55:16.019Z to 2026-12-28T19:55:16.298Z, HTTP 200, SHA-256 144a4a887435903646677d9f77404015cd3a98ce4118ab2ae3cc337f4fb03b5e
+Private snapshot SHA-256 (uncompressed): 8a38869b045551b4c001b4dbcaa4fa2e4e397d480d9c16d2d70377f97ae037cb
