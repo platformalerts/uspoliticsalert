@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 031104721_UNFOLLOW_julianastratton_PettyLupone_d1f2ac861aeb.txt
+Original SHA-256: 6c041ee1413cf31a1f4dfaad8bc1955b62fea763e58dd972923b300534ec52a5
+Change: UNFOLLOW @julianastratton (ID 897208139430457344) -> @PettyLupone (ID 3260204767)
+Original observation (UTC): 2026-12-28T03:11:04.721Z
+Verified at (UTC): 2026-12-28T03:41:14.607Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-28T03:11:11.248Z
+Profile response SHA-256: 19b91d6edc8fbe2e6e36b16b20eecef8845e1f3f1b65a5f3b4cc8c589079d646
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 891
+GET https://api.twitter.com/2/users/897208139430457344/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-28T03:41:14.221Z to 2026-12-28T03:41:14.607Z, HTTP 200, SHA-256 12f72e5466f566afd296f2d90fe3f8db52e68651d89d1326e10c29df3ffd1ca6
+Private snapshot SHA-256 (uncompressed): 323ad0570bcdb18515cd5e941af3447e036c69c7a8c120771d1f618b5c112272
