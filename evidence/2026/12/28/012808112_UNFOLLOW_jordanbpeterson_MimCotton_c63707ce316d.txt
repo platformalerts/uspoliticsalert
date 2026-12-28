@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 012808112_UNFOLLOW_jordanbpeterson_MimCotton_c63707ce316d
+Change: UNFOLLOW (inferred from account IDs)
+Source: @jordanbpeterson (ID 95092020) https://x.com/jordanbpeterson
+Target: @MimCotton (ID 24494633) https://x.com/MimCotton
+X account fields (JSON extract): {"id":"24494633","name":"Mim Cotton","username":"MimCotton"}
+Observed at (UTC): 2026-12-28T01:28:08.112Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1645
+GET https://api.twitter.com/2/users/95092020/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-27T09:53:05.346Z to 2026-12-27T09:53:05.714Z, HTTP 200, SHA-256 9e68b529f42c67a569fc741cc8c5fdaabbba0da72d12a88bcdd522553c62874d
+Page 2: 2026-12-27T09:53:05.720Z to 2026-12-27T09:53:06.055Z, HTTP 200, SHA-256 4e68c96f3f6bad85be803839ea67b91079623519301067aca926d9a48bc943ca
+Private snapshot SHA-256 (uncompressed): 58d8c98d4d8011ecce36a2630768fcfdc755b8c5de6b088568b55808bdc521d6
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1644
+GET https://api.twitter.com/2/users/95092020/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-28T01:28:07.301Z to 2026-12-28T01:28:07.740Z, HTTP 200, SHA-256 0d50dc16c53cc7bac8be76fd832bd095e3da01fcddf5eb57fe6dc9191f714999
+Page 2: 2026-12-28T01:28:07.743Z to 2026-12-28T01:28:08.112Z, HTTP 200, SHA-256 0726fa66b2b94dfc21b1bca4f4625c02b26921da0801c5d7bb8c9886160df89b
+Private snapshot SHA-256 (uncompressed): adad8707316bbe078a43c6551a75d2ce712dc031541e967a081bd9726da2c0f2
