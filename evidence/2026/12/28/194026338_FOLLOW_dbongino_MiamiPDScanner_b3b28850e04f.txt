@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 194026338_FOLLOW_dbongino_MiamiPDScanner_b3b28850e04f
+Change: FOLLOW (inferred from account IDs)
+Source: @dbongino (ID 232901331) https://x.com/dbongino
+Target: @MiamiPDScanner (ID 1436763897277595649) https://x.com/MiamiPDScanner
+X account fields (JSON extract): {"id":"1436763897277595649","name":"Miami PD Scanner","username":"MiamiPDScanner"}
+Observed at (UTC): 2026-12-28T19:40:26.338Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2752
+GET https://api.twitter.com/2/users/232901331/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-28T12:53:10.976Z to 2026-12-28T12:53:11.368Z, HTTP 200, SHA-256 707b6490a108a9a2834830d0dacc9da8024641255a8062388f261604dbb52920
+Page 2: 2026-12-28T12:53:11.371Z to 2026-12-28T12:53:11.811Z, HTTP 200, SHA-256 cb05b90750c561585ac1eb4dab54c97e511e3be19cc778e291ad10387271d376
+Page 3: 2026-12-28T12:53:11.813Z to 2026-12-28T12:53:12.153Z, HTTP 200, SHA-256 6de2b024111a102cb5f1f63dd06524af9163f877358219058a0cde3a694033d3
+Private snapshot SHA-256 (uncompressed): 82fbeab3d2ce400587a8a6bcd2ea72bdd739cc33d1b008fb5c910f08646bfb0e
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2754
+GET https://api.twitter.com/2/users/232901331/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-28T19:40:25.002Z to 2026-12-28T19:40:25.474Z, HTTP 200, SHA-256 1647b7e719679c9922d3c3d0bed0f49ead13b415ba092f9978067c868bafee39
+Page 2: 2026-12-28T19:40:25.479Z to 2026-12-28T19:40:25.877Z, HTTP 200, SHA-256 9b72b2b83472537a8198b3968cbf35bbd2eae3298104255c48d2fdfcea128b8c
+Page 3: 2026-12-28T19:40:25.882Z to 2026-12-28T19:40:26.338Z, HTTP 200, SHA-256 1c38aabb2d883d08cdddc15853b2eeff61b2aba7ef3842d26adba2bf0014bb79
+Private snapshot SHA-256 (uncompressed): efab1903cd642b1f7b569d0241c22c713d5fe7ca85c173ee5ab353e111e2e047
