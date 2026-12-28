@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 050608037_FOLLOW_natemorris_dallasnews_bc942e9b86cf.txt
+Original SHA-256: d49c99acad75af986f6dbe291cd9164f2820b3073f6eac1a0484958a028691e6
+Change: FOLLOW @natemorris (ID 18659230) -> @dallasnews (ID 15679641)
+Original observation (UTC): 2026-12-28T05:06:08.037Z
+Verified at (UTC): 2026-12-28T05:36:18.505Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-28T05:06:11.746Z
+Profile response SHA-256: 1cddd3feee61e974ab4a967d8a3fbc0964d988e1d94613da213147e39fd31b42
+Latest visible post (UTC): 2026-12-28T05:04:23Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1137
+GET https://api.twitter.com/2/users/18659230/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-28T05:36:17.865Z to 2026-12-28T05:36:18.240Z, HTTP 200, SHA-256 e246ec72932ffdf4da68d69cef603e9f597ae335cc4afd976d4ed98a2268de21
+Page 2: 2026-12-28T05:36:18.242Z to 2026-12-28T05:36:18.505Z, HTTP 200, SHA-256 4c36b4ee2964ff208e74ad447e9c201efb470b5ab939b80812c1b4e28498cc6a
+Private snapshot SHA-256 (uncompressed): a9d2e3c8f5b73c1c584d24d0243e3ca5f6de116e95d43628aadf60fc06ac4c06
