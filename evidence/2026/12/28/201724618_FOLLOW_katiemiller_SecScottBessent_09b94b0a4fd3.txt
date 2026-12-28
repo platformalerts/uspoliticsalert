@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 201724618_FOLLOW_katiemiller_SecScottBessent_09b94b0a4fd3
+Change: FOLLOW (inferred from account IDs)
+Source: @katiemiller (ID 240504013) https://x.com/katiemiller
+Target: @SecScottBessent (ID 1889019333960998912) https://x.com/SecScottBessent
+X account fields (JSON extract): {"id":"1889019333960998912","name":"Treasury Secretary Scott Bessent","username":"SecScottBessent"}
+Observed at (UTC): 2026-12-28T20:17:24.618Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 925
+GET https://api.twitter.com/2/users/240504013/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-28T19:29:27.480Z to 2026-12-28T19:29:27.929Z, HTTP 200, SHA-256 539db38b9edd59896aea8207bb7844292257c5141acd30901e8d0b2969815fa7
+Private snapshot SHA-256 (uncompressed): 571c280d7dc322c800fd37ad6ca9d6d76c83ad12a538f8b17773e3e134b1f4bd
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 926
+GET https://api.twitter.com/2/users/240504013/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-28T20:17:24.259Z to 2026-12-28T20:17:24.618Z, HTTP 200, SHA-256 91589cf18b88305615debd09efea6e0f24057152ed6b02b42c6ba372669d5e72
+Private snapshot SHA-256 (uncompressed): 8cd842195cd21147de500a9f62641ebe55a662ee13098970fd5ca882b2716fbe
