@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 191724037_FOLLOW_faanews_whwire_73cad17d925f.txt
+Original SHA-256: 21ad9f5ac9c91f0d8d322dad1fbd61b93101ffaf8306b3f4448a27063a9705f1
+Change: FOLLOW @faanews (ID 160946337) -> @whwire (ID 1917835860935946240)
+Original observation (UTC): 2026-12-28T19:17:24.037Z
+Verified at (UTC): 2026-12-28T19:47:29.184Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-28T19:17:25.779Z
+Profile response SHA-256: bf16e4848840e60a7bc8efb09e85de805a16c04ed5fb0c6e7b665218240a7878
+Latest visible post (UTC): 2026-12-28T19:14:19Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1664
+GET https://api.twitter.com/2/users/160946337/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-28T19:47:28.411Z to 2026-12-28T19:47:28.790Z, HTTP 200, SHA-256 d29aa85fa96a343c98f33f04f9c6625d21159c0cadd1a629c72e805aad4fac2a
+Page 2: 2026-12-28T19:47:28.793Z to 2026-12-28T19:47:29.184Z, HTTP 200, SHA-256 de938b75e301471f8bfaae21afb6cba94e69c2a2ba6b4c1fef99bb511a21e190
+Private snapshot SHA-256 (uncompressed): e96199840f80d2ac861063e359818a37d96df6e66086ac1a6d803b3dbd875097
