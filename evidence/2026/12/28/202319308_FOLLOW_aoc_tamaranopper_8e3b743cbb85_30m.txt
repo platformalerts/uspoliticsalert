@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 202319308_FOLLOW_aoc_tamaranopper_8e3b743cbb85.txt
+Original SHA-256: bdf96f8f0606d3b52805a21de091b99c606a2d03a119b2981d9d498e4fa17595
+Change: FOLLOW @aoc (ID 138203134) -> @tamaranopper (ID 2646866478)
+Original observation (UTC): 2026-12-28T20:23:19.308Z
+Verified at (UTC): 2026-12-28T20:53:30.151Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-28T20:23:25.455Z
+Profile response SHA-256: 9242076186d25a3fe3c2dac345ac4add150f0849706bf0ea8093239944e9b4ce
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4374
+GET https://api.twitter.com/2/users/138203134/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-28T20:53:27.858Z to 2026-12-28T20:53:28.282Z, HTTP 200, SHA-256 fc4241ad92e673bb45f12312afc3ee5b84d986ee7dfee526d8eecde6c6ed05a1
+Page 2: 2026-12-28T20:53:28.284Z to 2026-12-28T20:53:28.698Z, HTTP 200, SHA-256 c3d5d8c7ccc23436ef84c248e1f3144fe2a50bfd56ad91e2c620bc91579c1859
+Page 3: 2026-12-28T20:53:28.700Z to 2026-12-28T20:53:29.117Z, HTTP 200, SHA-256 da691ee798d392fe0f0d3bfd0660fca3e2159e673e363ec557dbe5305c1ae10c
+Page 4: 2026-12-28T20:53:29.120Z to 2026-12-28T20:53:29.806Z, HTTP 200, SHA-256 76ccc436dc73be5f79779423d4266c823492c001657ef3a058d33ba56c14a2b9
+Page 5: 2026-12-28T20:53:29.814Z to 2026-12-28T20:53:30.151Z, HTTP 200, SHA-256 80d32c39f57eefff0cb8ab1902ec0028b268a6796eba3264c1aa19162b94e2f7
+Private snapshot SHA-256 (uncompressed): 5e1863a5f28061823ad3318c718e283f1b9454595e24c2337fd14217f5b5fab9
