@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 194309131_FOLLOW_fbidirectorkash_IWF_4325e3ad00cd
+Change: FOLLOW (inferred from account IDs)
+Source: @fbidirectorkash (ID 1892594777075417088) https://x.com/fbidirectorkash
+Target: @IWF (ID 16667912) https://x.com/IWF
+X account fields (JSON extract): {"id":"16667912","name":"Independent Women","username":"IWF"}
+Observed at (UTC): 2026-12-28T19:43:09.131Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 325
+GET https://api.twitter.com/2/users/1892594777075417088/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-28T16:37:25.430Z to 2026-12-28T16:37:25.724Z, HTTP 200, SHA-256 0f40f4408c69d29dd30a4aea79d703a14dbce3a3f8f6b8afd4b971d57a027718
+Private snapshot SHA-256 (uncompressed): f76136eb9932d43e2ebb6a9354b304885ec8cbec7b80567678f1c93890898f62
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 326
+GET https://api.twitter.com/2/users/1892594777075417088/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-28T19:43:08.853Z to 2026-12-28T19:43:09.131Z, HTTP 200, SHA-256 347b0bbf830101b012921b2e4c23dd3c0532f51803ded65e1fd38ac1636fb23c
+Private snapshot SHA-256 (uncompressed): 711d89838b67e482f3fc8b234e4ed1c23b4c483f02aa6d09f05ce06380bd39c6
