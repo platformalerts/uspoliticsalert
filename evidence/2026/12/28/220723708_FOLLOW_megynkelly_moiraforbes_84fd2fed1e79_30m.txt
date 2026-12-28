@@ -1,0 +1,29 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 220723708_FOLLOW_megynkelly_moiraforbes_84fd2fed1e79.txt
+Original SHA-256: 0c403cae036e4918255aa0270dd3e7a2504b5f67033f2da2ad0e817203afe9ce
+Change: FOLLOW @megynkelly (ID 110445334) -> @moiraforbes (ID 42212356)
+Original observation (UTC): 2026-12-28T22:07:23.708Z
+Verified at (UTC): 2026-12-28T22:37:28.686Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: reactivated?
+Checked at (UTC): 2026-12-28T22:07:29.718Z
+Profile response SHA-256: 87290fc5b45a6e0100122452469d112a7a6d34eb81e53291671d81ede5d88b85
+Latest visible post (UTC): 2025-10-03T22:31:23Z
+Post date derived from the most recent post ID returned by X.
+Possible reactivation only. No visible post in over 180 days does not establish reactivation.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4319
+GET https://api.twitter.com/2/users/110445334/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-28T22:37:26.854Z to 2026-12-28T22:37:27.249Z, HTTP 200, SHA-256 3f049cd4de55aad18a65bcd4ceac5db6279f7dd4b7e05c444370afe8cdc199c4
+Page 2: 2026-12-28T22:37:27.252Z to 2026-12-28T22:37:27.599Z, HTTP 200, SHA-256 e83f3a606117cf6ee5da220df42bedaefd49be7e73e87b91fb0452b32b6b109b
+Page 3: 2026-12-28T22:37:27.604Z to 2026-12-28T22:37:27.973Z, HTTP 200, SHA-256 6ad96e057932b6d2c271472957c9376c2341e23914f3d1d8b1e884d5fcd80f82
+Page 4: 2026-12-28T22:37:27.976Z to 2026-12-28T22:37:28.406Z, HTTP 200, SHA-256 fe1bb23cc6e8b626fce0aff5ce494ac45a8e67ce7ecd783559e95ea1ae8e5956
+Page 5: 2026-12-28T22:37:28.408Z to 2026-12-28T22:37:28.686Z, HTTP 200, SHA-256 f9796a345c0eac28dad3f261359420c1e4ee03b455f655797c1f1a7878e502b1
+Private snapshot SHA-256 (uncompressed): 9ab6aa4ffc461de9d4804376079fb7a2b6a5f97dd78d2b019ec33145c5f30c62
