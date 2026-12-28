@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 162205119_FOLLOW_winred_RepStefanik_bf7bf191e8ba.txt
+Original SHA-256: f0547b163b2b536cb62cf286794ac78e0962c5ba3e6952219d799a18539251f0
+Change: FOLLOW @winred (ID 1121327121723527168) -> @RepStefanik (ID 2962813893)
+Original observation (UTC): 2026-12-28T16:22:05.119Z
+Verified at (UTC): 2026-12-28T16:52:11.122Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: reactivated?
+Checked at (UTC): 2026-12-28T16:22:08.065Z
+Profile response SHA-256: c15f1dba5f7752b15e623d69e3e0bb0be505f63f76c7d2b99cf9b7b07562728d
+Latest visible post (UTC): 2026-05-20T17:37:44Z
+Post date derived from the most recent post ID returned by X.
+Possible reactivation only. No visible post in over 180 days does not establish reactivation.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 317
+GET https://api.twitter.com/2/users/1121327121723527168/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-28T16:52:10.848Z to 2026-12-28T16:52:11.122Z, HTTP 200, SHA-256 39ac6e47b3627db4b4af3c30fde2f916d66e28f17afc04724b03bb913ca2ca65
+Private snapshot SHA-256 (uncompressed): 86d48e81a251f36376c478f8702297ae2026624c3cc65506172418f34a14381e
