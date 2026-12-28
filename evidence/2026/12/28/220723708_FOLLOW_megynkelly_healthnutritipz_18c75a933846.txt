@@ -1,0 +1,32 @@
+Platform Alerts | X following list observation
+Evidence ID: 220723708_FOLLOW_megynkelly_healthnutritipz_18c75a933846
+Change: FOLLOW (inferred from account IDs)
+Source: @megynkelly (ID 110445334) https://x.com/megynkelly
+Target: @healthnutritipz (ID 1458709099495837696) https://x.com/healthnutritipz
+X account fields (JSON extract): {"id":"1458709099495837696","name":"Health & Nutrition Tips","username":"healthnutritipz"}
+Observed at (UTC): 2026-12-28T22:07:23.708Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 4316
+GET https://api.twitter.com/2/users/110445334/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-28T06:57:20.911Z to 2026-12-28T06:57:21.412Z, HTTP 200, SHA-256 860d0c76ca3f5b90bd64cb5daec22734d8b735c334a929b776497058a1bed63d
+Page 2: 2026-12-28T06:57:21.415Z to 2026-12-28T06:57:21.814Z, HTTP 200, SHA-256 9c8300873e1b8c8c49041a43447913c19c49635f953804104a554206f6a1b1e9
+Page 3: 2026-12-28T06:57:21.817Z to 2026-12-28T06:57:22.186Z, HTTP 200, SHA-256 1e2734c19bdc8c191ad4b1bf206df12b4925b0c16844489827edc28304623fd3
+Page 4: 2026-12-28T06:57:22.190Z to 2026-12-28T06:57:22.695Z, HTTP 200, SHA-256 60388272f06c4833242ab9776d74897d99eaf8fd0cf82bc95525a9019f4bb5d9
+Page 5: 2026-12-28T06:57:22.699Z to 2026-12-28T06:57:22.990Z, HTTP 200, SHA-256 a84cc2475bd8b58b98dc5cfb9ff57528111c567fcf19a2d029fd1ff7a9bb346d
+Private snapshot SHA-256 (uncompressed): fb694b77d2892b0fe4a61730c1e4938cf540f6b88f215b7f8d25ec0d8f6061eb
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 4319
+GET https://api.twitter.com/2/users/110445334/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-28T22:07:21.665Z to 2026-12-28T22:07:22.017Z, HTTP 200, SHA-256 3f049cd4de55aad18a65bcd4ceac5db6279f7dd4b7e05c444370afe8cdc199c4
+Page 2: 2026-12-28T22:07:22.023Z to 2026-12-28T22:07:22.513Z, HTTP 200, SHA-256 e83f3a606117cf6ee5da220df42bedaefd49be7e73e87b91fb0452b32b6b109b
+Page 3: 2026-12-28T22:07:22.521Z to 2026-12-28T22:07:22.967Z, HTTP 200, SHA-256 6ad96e057932b6d2c271472957c9376c2341e23914f3d1d8b1e884d5fcd80f82
+Page 4: 2026-12-28T22:07:22.972Z to 2026-12-28T22:07:23.410Z, HTTP 200, SHA-256 fe1bb23cc6e8b626fce0aff5ce494ac45a8e67ce7ecd783559e95ea1ae8e5956
+Page 5: 2026-12-28T22:07:23.417Z to 2026-12-28T22:07:23.708Z, HTTP 200, SHA-256 f9796a345c0eac28dad3f261359420c1e4ee03b455f655797c1f1a7878e502b1
+Private snapshot SHA-256 (uncompressed): 1ff9d4588162da2b0522b5de151d676f1e547708ddac9e26d4a0cdcb024f9b17
