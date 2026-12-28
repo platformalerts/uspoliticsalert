@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 021010547_FOLLOW_tulsigabbard_KatieZacharia_a9a74cb5f6bf
+Change: FOLLOW (inferred from account IDs)
+Source: @tulsigabbard (ID 26637348) https://x.com/tulsigabbard
+Target: @KatieZacharia (ID 1589725007189458947) https://x.com/KatieZacharia
+X account fields (JSON extract): {"id":"1589725007189458947","name":"Katie Zacharia","username":"KatieZacharia"}
+Observed at (UTC): 2026-12-28T02:10:10.547Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1226
+GET https://api.twitter.com/2/users/26637348/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-27T04:51:04.956Z to 2026-12-27T04:51:05.325Z, HTTP 200, SHA-256 b015c4c84232dbb3dc1b3740408c29c8555c2ea97f6dbff50d720af4dd690e99
+Page 2: 2026-12-27T04:51:05.329Z to 2026-12-27T04:51:05.622Z, HTTP 200, SHA-256 57427c21acc63991b5be8db510d41e493706624f95ab5a6ed020b85ba3168cb9
+Private snapshot SHA-256 (uncompressed): e50a7cef2ece2f08f8fae9e7e69a60891f36b985f5830c83490a1400cf149295
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1227
+GET https://api.twitter.com/2/users/26637348/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-28T02:10:09.889Z to 2026-12-28T02:10:10.312Z, HTTP 200, SHA-256 506c5e5235f29c916b50e0938079e1810e4374abaa77dae355dd30dfc06b2636
+Page 2: 2026-12-28T02:10:10.316Z to 2026-12-28T02:10:10.547Z, HTTP 200, SHA-256 1829d6f3db41ad1cdfca507348bb95276c208898587024a9a9acea28bc0e0f3e
+Private snapshot SHA-256 (uncompressed): b442a539598bdaa069babd3fc29e89c2319dd1d8ca788fd57f5dd32979b54149
