@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 225621944_UNFOLLOW_abdulelsayed_israhirsi_574e66bff5ef.txt
+Original SHA-256: af2fd30b7b278c8e06a34d572aa24da8db4e9312a250f8102a504ffe6f02080a
+Change: UNFOLLOW @abdulelsayed (ID 35516339) -> @israhirsi (ID 836408868355846145)
+Original observation (UTC): 2026-12-28T22:56:21.944Z
+Verified at (UTC): 2026-12-28T23:26:30.315Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-28T22:56:24.258Z
+Profile response SHA-256: 5b3efd61297fa7f9d5652eeff02fd7a806de4fbd6f96ca3f0ce47a47bce46e96
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 5902
+GET https://api.twitter.com/2/users/35516339/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2026-12-28T23:26:27.858Z to 2026-12-28T23:26:28.347Z, HTTP 200, SHA-256 d749b4bd8cbea24426a50f15bdca050600fd87cec3ff5699015365d3896589b9
+Page 2: 2026-12-28T23:26:28.353Z to 2026-12-28T23:26:28.770Z, HTTP 200, SHA-256 43a487dfdd046d6750c6dcd73eb01a1af5c33db968cc258196d231e98777dd0d
+Page 3: 2026-12-28T23:26:28.778Z to 2026-12-28T23:26:29.145Z, HTTP 200, SHA-256 3a00765e1010e7aed225540c3b14d8f007e82ba0b118383eaf05be23c01d5740
+Page 4: 2026-12-28T23:26:29.152Z to 2026-12-28T23:26:29.551Z, HTTP 200, SHA-256 53b97cb679706d2d6832708eccabb5563ce2bafcea1531cf1c40821ec0cf0ceb
+Page 5: 2026-12-28T23:26:29.556Z to 2026-12-28T23:26:29.937Z, HTTP 200, SHA-256 f2ee4c1f66e0cbc26b38ee3b2615df1c07b274351207e019c5c12dcd3a54b7a6
+Page 6: 2026-12-28T23:26:29.940Z to 2026-12-28T23:26:30.315Z, HTTP 200, SHA-256 7e8725c311b5903d7d69fdf2ee2ff8c25bb02df38c5e116d44a1c37a95eabd48
+Private snapshot SHA-256 (uncompressed): 2d34caa09921a75ef8295308659c0a45a24f010c9ca1388974d34f322899a6e0
