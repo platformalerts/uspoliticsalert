@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 130424518_FOLLOW_scaramucci_Cryptollica_343679de66ec.txt
+Original SHA-256: 5097e3bdb17d33628f40a7af80eaff3d7d8bf39bf4304bf2c8ee5e7daa3cf6a8
+Change: FOLLOW @scaramucci (ID 24578794) -> @Cryptollica (ID 3647443106)
+Original observation (UTC): 2026-12-28T13:04:24.518Z
+Verified at (UTC): 2026-12-28T13:34:29.603Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-28T13:04:34.097Z
+Profile response SHA-256: 26e5bac067f913f9e221f118753f7289f76c2317db94bf88637e0d03654effd9
+Latest visible post (UTC): 2026-12-28T10:54:20Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4195
+GET https://api.twitter.com/2/users/24578794/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-28T13:34:27.691Z to 2026-12-28T13:34:28.111Z, HTTP 200, SHA-256 1ef60e6f0e891742dc2892ee894e77be908724984cd09b96bedd36c4ee991b04
+Page 2: 2026-12-28T13:34:28.115Z to 2026-12-28T13:34:28.483Z, HTTP 200, SHA-256 3a52f545ca41db363a6291102e4048690872392c221e7d79c2f9de39a22a6286
+Page 3: 2026-12-28T13:34:28.488Z to 2026-12-28T13:34:28.878Z, HTTP 200, SHA-256 de7304b2ae697d0b9f24bef6d6d3c182ff390fc2a6a13c7ed1f1ca31608f0fc3
+Page 4: 2026-12-28T13:34:28.881Z to 2026-12-28T13:34:29.334Z, HTTP 200, SHA-256 5d2b644aab127a3d041b7491e76d3f7d3f7e4f84a0295d74471d59f0f4d07280
+Page 5: 2026-12-28T13:34:29.336Z to 2026-12-28T13:34:29.603Z, HTTP 200, SHA-256 d3dac83e90050ec8b93fe8e0855e584d56ad9a9aee7f70738ca210017f1baeea
+Private snapshot SHA-256 (uncompressed): cc22b7a1b031ef0c663d80bb94dc73745e0b0b0939bc8e3b07a12d3bbdbe49dd
