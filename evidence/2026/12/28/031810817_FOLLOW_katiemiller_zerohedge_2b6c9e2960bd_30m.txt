@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 031810817_FOLLOW_katiemiller_zerohedge_2b6c9e2960bd.txt
+Original SHA-256: 4bc707948c84f584547eb1ba6bcc674a1fc161a196b2833c1006506aac81a91e
+Change: FOLLOW @katiemiller (ID 240504013) -> @zerohedge (ID 18856867)
+Original observation (UTC): 2026-12-28T03:18:10.817Z
+Verified at (UTC): 2026-12-28T03:48:20.649Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-28T03:18:12.745Z
+Profile response SHA-256: 0345b31d6d8b4e20ae123fdab77d1643d7ebdfb83387230d5f9b3d3a3b741c66
+Latest visible post (UTC): 2026-12-28T03:18:10Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 925
+GET https://api.twitter.com/2/users/240504013/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-28T03:48:20.262Z to 2026-12-28T03:48:20.649Z, HTTP 200, SHA-256 539db38b9edd59896aea8207bb7844292257c5141acd30901e8d0b2969815fa7
+Private snapshot SHA-256 (uncompressed): ae7e89aa885dcac28209143259fea79d466e6dcbf6cbd65877f9b68b46c52f07
