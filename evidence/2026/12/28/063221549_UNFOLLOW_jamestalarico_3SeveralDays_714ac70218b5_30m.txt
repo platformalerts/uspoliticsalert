@@ -1,0 +1,29 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 063221549_UNFOLLOW_jamestalarico_3SeveralDays_714ac70218b5.txt
+Original SHA-256: d5084222561d10e38f242d29a6dad042b0a3c092fcbe7c5482dfedd1514b61bc
+Change: UNFOLLOW @jamestalarico (ID 77098233) -> @3SeveralDays (ID 1389425919400546305)
+Original observation (UTC): 2026-12-28T06:32:21.549Z
+Verified at (UTC): 2026-12-28T07:02:28.436Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-28T06:32:24.623Z
+Profile response SHA-256: a97fcad5372df66bc25b47e77438977d7fcd240050f4916588d4ab668b7fe754
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 6155
+GET https://api.twitter.com/2/users/77098233/following?max_results=1000
+Pages: 7 (no further token)
+Page 1: 2026-12-28T07:02:25.871Z to 2026-12-28T07:02:26.318Z, HTTP 200, SHA-256 0fe270dffbb2358277478c426d571cd4765d312329704c914fd4bc91327bc8bb
+Page 2: 2026-12-28T07:02:26.321Z to 2026-12-28T07:02:26.686Z, HTTP 200, SHA-256 e8607ecdd2c703a09e9bc2d8eced219e8f2cc91939f518396317c2ccad7cd0d7
+Page 3: 2026-12-28T07:02:26.690Z to 2026-12-28T07:02:27.046Z, HTTP 200, SHA-256 63f6916fde1d22efcbd8846ac96c80cafcef090c8b49a0e3b347e09fcd2e93e1
+Page 4: 2026-12-28T07:02:27.048Z to 2026-12-28T07:02:27.468Z, HTTP 200, SHA-256 343888cd25239308703ae514c2864c1527b996183a9cc6017993f324406e8b0c
+Page 5: 2026-12-28T07:02:27.474Z to 2026-12-28T07:02:27.878Z, HTTP 200, SHA-256 0b886ff04f164b5b8dd4601c2ca0bd3b6eaa7e45aea0e7d720491c3632b65f41
+Page 6: 2026-12-28T07:02:27.882Z to 2026-12-28T07:02:28.209Z, HTTP 200, SHA-256 d026a5f57092263e58d53193920d382d941fb41aab6405b127d9a5584078b71e
+Page 7: 2026-12-28T07:02:28.212Z to 2026-12-28T07:02:28.436Z, HTTP 200, SHA-256 3e777c5e43bb48e5122e890af476f4e10599ad60c1e38687b141f4f91e0f6a47
+Private snapshot SHA-256 (uncompressed): 385c5299dcfb8463249249321f5e23395e2da67149d6afd8c99786426d88f0db
