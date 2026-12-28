@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 005408401_FOLLOW_katiemiller_RepStefanik_4d94abf1c74c.txt
+Original SHA-256: 9024457800b155f9f18c1c3267b65cdddb8576e1749937fbdd152add66950a1e
+Change: FOLLOW @katiemiller (ID 240504013) -> @RepStefanik (ID 2962813893)
+Original observation (UTC): 2026-12-28T00:54:08.401Z
+Verified at (UTC): 2026-12-28T01:24:09.223Z
+Elapsed seconds: 1801
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: reactivated?
+Checked at (UTC): 2026-12-28T00:54:15.555Z
+Profile response SHA-256: c15f1dba5f7752b15e623d69e3e0bb0be505f63f76c7d2b99cf9b7b07562728d
+Latest visible post (UTC): 2026-05-20T17:37:44Z
+Post date derived from the most recent post ID returned by X.
+Possible reactivation only. No visible post in over 180 days does not establish reactivation.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 924
+GET https://api.twitter.com/2/users/240504013/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-28T01:24:08.854Z to 2026-12-28T01:24:09.223Z, HTTP 200, SHA-256 168a9008bee5e5a1c329c4f669980c09661bccc64130858fe94ecf7fba0a7cde
+Private snapshot SHA-256 (uncompressed): 0316981ff6ba4de3cc7b0cba6402badb760e79e1ab6a565d8797db8f19b5173a
