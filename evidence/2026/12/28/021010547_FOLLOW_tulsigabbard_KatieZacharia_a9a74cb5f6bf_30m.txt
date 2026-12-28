@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 021010547_FOLLOW_tulsigabbard_KatieZacharia_a9a74cb5f6bf.txt
+Original SHA-256: 00fcf7b83437edbd968a7c0c5d6da331a351396c025a8387a9ef03e871e43e74
+Change: FOLLOW @tulsigabbard (ID 26637348) -> @KatieZacharia (ID 1589725007189458947)
+Original observation (UTC): 2026-12-28T02:10:10.547Z
+Verified at (UTC): 2026-12-28T02:40:11.738Z
+Elapsed seconds: 1801
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-28T02:10:16.044Z
+Profile response SHA-256: 44224a2794cdadc641159841d6095611f7b18c0ec4c33516c6fa1a816670a34f
+Latest visible post (UTC): 2026-12-28T01:44:56Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1227
+GET https://api.twitter.com/2/users/26637348/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-28T02:40:11.072Z to 2026-12-28T02:40:11.491Z, HTTP 200, SHA-256 506c5e5235f29c916b50e0938079e1810e4374abaa77dae355dd30dfc06b2636
+Page 2: 2026-12-28T02:40:11.493Z to 2026-12-28T02:40:11.738Z, HTTP 200, SHA-256 1829d6f3db41ad1cdfca507348bb95276c208898587024a9a9acea28bc0e0f3e
+Private snapshot SHA-256 (uncompressed): d0cb4a65bc217257a365ad236f141f66fa11d48874e00ff99c58a9e4147fdc72
