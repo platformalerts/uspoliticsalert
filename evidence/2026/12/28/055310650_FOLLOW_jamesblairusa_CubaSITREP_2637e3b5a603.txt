@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 055310650_FOLLOW_jamesblairusa_CubaSITREP_2637e3b5a603
+Change: FOLLOW (inferred from account IDs)
+Source: @jamesblairusa (ID 1061762696) https://x.com/jamesblairusa
+Target: @CubaSITREP (ID 1432380597884833796) https://x.com/CubaSITREP
+X account fields (JSON extract): {"id":"1432380597884833796","name":"Cuba SITREP","username":"CubaSITREP"}
+Observed at (UTC): 2026-12-28T05:53:10.650Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2087
+GET https://api.twitter.com/2/users/1061762696/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-27T20:18:40.580Z to 2026-12-27T20:18:41.007Z, HTTP 200, SHA-256 956b5dbe317c21c06202bc54288dd284de2aa6de779745cba0674f754d76d31e
+Page 2: 2026-12-27T20:18:41.010Z to 2026-12-27T20:18:41.444Z, HTTP 200, SHA-256 c5a2ffffc1f6b8b763b47f0e03e5800e3313d4924393c83a94f805e6c4bbeb0f
+Page 3: 2026-12-27T20:18:41.447Z to 2026-12-27T20:18:41.702Z, HTTP 200, SHA-256 79ba7f85d261f8badbe9d605c6a256d8f33c823752908bee9b30fb4e133a2d41
+Private snapshot SHA-256 (uncompressed): ec3d3b469f22e8afff9f53ec0ff78ca576b37d87958dc36d21ee58dad13999ad
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2089
+GET https://api.twitter.com/2/users/1061762696/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-28T05:53:09.627Z to 2026-12-28T05:53:10.015Z, HTTP 200, SHA-256 2a660580c345ff3e06728452958e78f3c5ced259a3dd0d779dac235ea322a0de
+Page 2: 2026-12-28T05:53:10.018Z to 2026-12-28T05:53:10.423Z, HTTP 200, SHA-256 7bae8ab2d3d7df4b6d41bb071e6ec00e051e93a7384a897de2627170995e829e
+Page 3: 2026-12-28T05:53:10.426Z to 2026-12-28T05:53:10.650Z, HTTP 200, SHA-256 77355e9ddc0c99c3fa49a4c8d46e6ac048500c5b34ffd129edab5e49b01f5c72
+Private snapshot SHA-256 (uncompressed): 2fdfd570ccdb86bef05e87992392a87522b5ff52b0929a394dcb00802adf7a63
