@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 201724618_FOLLOW_katiemiller_SecScottBessent_09b94b0a4fd3.txt
+Original SHA-256: 35771f1d367a99f138a7f770b439bb836187d7e2a30c25cb3016b95b828a668e
+Change: FOLLOW @katiemiller (ID 240504013) -> @SecScottBessent (ID 1889019333960998912)
+Original observation (UTC): 2026-12-28T20:17:24.618Z
+Verified at (UTC): 2026-12-28T20:47:27.123Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-28T20:17:31.063Z
+Profile response SHA-256: 1ed5e15a9885788c66e4bcb2e52f4e4e09658b45ae908459c95e2697f9048938
+Latest visible post (UTC): 2026-12-27T20:21:22Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 926
+GET https://api.twitter.com/2/users/240504013/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-28T20:47:26.764Z to 2026-12-28T20:47:27.123Z, HTTP 200, SHA-256 91589cf18b88305615debd09efea6e0f24057152ed6b02b42c6ba372669d5e72
+Private snapshot SHA-256 (uncompressed): e3187526d510c864c34d3e33e6af3c1f3ae866e7f837e9b70e1372e3a4906b97
