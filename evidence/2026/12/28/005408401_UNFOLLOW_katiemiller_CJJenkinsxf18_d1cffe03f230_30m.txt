@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 005408401_UNFOLLOW_katiemiller_CJJenkinsxf18_d1cffe03f230.txt
+Original SHA-256: 44f29de7b8f462521b868483a4f23f359d6914511fa8712d3eb8621e9865b72f
+Change: UNFOLLOW @katiemiller (ID 240504013) -> @CJJenkinsxf18 (ID 2084651643480444928)
+Original observation (UTC): 2026-12-28T00:54:08.401Z
+Verified at (UTC): 2026-12-28T01:24:09.223Z
+Elapsed seconds: 1801
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-28T00:54:15.811Z
+Profile response SHA-256: 02b29ba5ca6950f4051ba1107bffda9fbdb908b485a20c1c78e55f4b125f7fbb
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 924
+GET https://api.twitter.com/2/users/240504013/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-28T01:24:08.854Z to 2026-12-28T01:24:09.223Z, HTTP 200, SHA-256 168a9008bee5e5a1c329c4f669980c09661bccc64130858fe94ecf7fba0a7cde
+Private snapshot SHA-256 (uncompressed): 0316981ff6ba4de3cc7b0cba6402badb760e79e1ab6a565d8797db8f19b5173a
