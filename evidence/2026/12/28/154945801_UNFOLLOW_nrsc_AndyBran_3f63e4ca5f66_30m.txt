@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 154945801_UNFOLLOW_nrsc_AndyBran_3f63e4ca5f66.txt
+Original SHA-256: 2e06b2f6b52a365645e2777011a5d37e51e07e073e7d2f65df4fbb1267d25f2c
+Change: UNFOLLOW @nrsc (ID 5693842) -> @AndyBran (ID 17363928)
+Original observation (UTC): 2026-12-28T15:49:45.801Z
+Verified at (UTC): 2026-12-28T16:19:56.116Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: suspended
+Checked at (UTC): 2026-12-28T15:49:55.038Z
+Profile response SHA-256: a8331d8fca7f972711d98ea88d8ca4cb0cf6af6ea37c5d399c6ba8121d6457ef
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2884
+GET https://api.twitter.com/2/users/5693842/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-28T16:19:54.867Z to 2026-12-28T16:19:55.277Z, HTTP 200, SHA-256 a1846811ff239f7f73ff9bd792dd1182349799ff4220f26b19670f2a4dd99aa3
+Page 2: 2026-12-28T16:19:55.282Z to 2026-12-28T16:19:55.697Z, HTTP 200, SHA-256 f113f2e3f037cf8f0610f66d50400c37d067afee253d72c262f2587630262e1d
+Page 3: 2026-12-28T16:19:55.701Z to 2026-12-28T16:19:56.116Z, HTTP 200, SHA-256 5b0171ebd1a0aec53064088455613c85abc04575eb9fafb8b7b98742944e4546
+Private snapshot SHA-256 (uncompressed): 422a35f6d38b3167c564015d71969d119f78e6e9597499adbd4f14d43b7775d1
