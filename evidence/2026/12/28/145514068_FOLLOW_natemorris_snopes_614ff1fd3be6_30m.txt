@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 145514068_FOLLOW_natemorris_snopes_614ff1fd3be6.txt
+Original SHA-256: 69735a5663ff38d5a0404189dd68fce4503a24d0bb742d9f3a04639d23ec3d16
+Change: FOLLOW @natemorris (ID 18659230) -> @snopes (ID 14294848)
+Original observation (UTC): 2026-12-28T14:55:14.068Z
+Verified at (UTC): 2026-12-28T15:25:25.689Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-28T14:55:16.442Z
+Profile response SHA-256: 45412051188bf2d4b57ce595ef7a3e4b448a0ec39d862f4e200fd0fa04859e2b
+Latest visible post (UTC): 2026-12-28T00:04:18Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1139
+GET https://api.twitter.com/2/users/18659230/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-28T15:25:24.876Z to 2026-12-28T15:25:25.350Z, HTTP 200, SHA-256 c33d64061b0a3bdf9b2379ca96ad4f263e2201a62d5b072e61513421e7087f96
+Page 2: 2026-12-28T15:25:25.353Z to 2026-12-28T15:25:25.689Z, HTTP 200, SHA-256 48beaf42dfcd80e312094115fad21b651bd80bf801d84625a188b4776181f0a3
+Private snapshot SHA-256 (uncompressed): 07cec4bdc3695fbecff9a1d936eb5d82067469e5d792b9cdb23f94725d16af83
