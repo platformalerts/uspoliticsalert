@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 125218925_UNFOLLOW_haleyformi_JaxAustin_b0f67ab2fc6e
+Change: UNFOLLOW (inferred from account IDs)
+Source: @haleyformi (ID 391445643) https://x.com/haleyformi
+Target: @JaxAustin (ID 175500549) https://x.com/JaxAustin
+X account fields (JSON extract): {"id":"175500549","name":".","username":"JaxAustin"}
+Observed at (UTC): 2026-12-28T12:52:18.925Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2670
+GET https://api.twitter.com/2/users/391445643/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-27T19:31:09.398Z to 2026-12-27T19:31:09.912Z, HTTP 200, SHA-256 12237977b18db3f5abad5e53ebc2a51a7c9dbd8bfd6d55c12e391e0dcfb5290d
+Page 2: 2026-12-27T19:31:09.914Z to 2026-12-27T19:31:10.289Z, HTTP 200, SHA-256 fa10b9abe15365309315e06b2e4e37d0c242aeed8b784cb4d800365cdc90e96e
+Page 3: 2026-12-27T19:31:10.292Z to 2026-12-27T19:31:10.660Z, HTTP 200, SHA-256 eddb9bbcfb1b98a35d83ee69e7b937d69c9485739b883c568da203131cc3a577
+Private snapshot SHA-256 (uncompressed): 7c3f41df1c1fcf4dfd7bfe285cd393b43feb7bf30d82fdbe8717343998e381b7
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2669
+GET https://api.twitter.com/2/users/391445643/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-28T12:52:17.623Z to 2026-12-28T12:52:17.962Z, HTTP 200, SHA-256 12237977b18db3f5abad5e53ebc2a51a7c9dbd8bfd6d55c12e391e0dcfb5290d
+Page 2: 2026-12-28T12:52:17.967Z to 2026-12-28T12:52:18.438Z, HTTP 200, SHA-256 8acefa962b4b40a48503045e28ff01fecad2ec521a9fd4666bcd0aef7044deb6
+Page 3: 2026-12-28T12:52:18.442Z to 2026-12-28T12:52:18.925Z, HTTP 200, SHA-256 e30d82b89b91fbf3a78e4660d65e53e87b988593b08bba37571b6db292d52b17
+Private snapshot SHA-256 (uncompressed): 21de5d35aa55c9579540e68eee04d438ef899c649ce6a6d41b8bc1433934281d
