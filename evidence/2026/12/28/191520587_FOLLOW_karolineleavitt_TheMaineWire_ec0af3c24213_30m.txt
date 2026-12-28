@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 191520587_FOLLOW_karolineleavitt_TheMaineWire_ec0af3c24213.txt
+Original SHA-256: 8a0dd3afaad0f4cafcbc703e291fbe80362dd593d7af0e1d6c7e21ab0f2f4b61
+Change: FOLLOW @karolineleavitt (ID 844732519966801921) -> @TheMaineWire (ID 435824969)
+Original observation (UTC): 2026-12-28T19:15:20.587Z
+Verified at (UTC): 2026-12-28T19:45:28.265Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-28T19:15:26.125Z
+Profile response SHA-256: 0176e43b4043cc4d48d2620f81e2d0773e59c1c16411bc65131dbe60ec78785a
+Latest visible post (UTC): 2026-12-28T19:13:33Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 3018
+GET https://api.twitter.com/2/users/844732519966801921/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-28T19:45:26.855Z to 2026-12-28T19:45:27.207Z, HTTP 200, SHA-256 03af0a7c767813f7535de1247549a818d7db90d9f24382b47db9f189631a4c29
+Page 2: 2026-12-28T19:45:27.212Z to 2026-12-28T19:45:27.575Z, HTTP 200, SHA-256 e64937cfd6bfeb6e958f49c37f28baee90e57eb79fc322b22e7caba2bc0eff1c
+Page 3: 2026-12-28T19:45:27.581Z to 2026-12-28T19:45:27.977Z, HTTP 200, SHA-256 385ddbbefacc01c6583d2852ae7fa59b117e6fc2cc515697e8793bfdf018f631
+Page 4: 2026-12-28T19:45:27.979Z to 2026-12-28T19:45:28.265Z, HTTP 200, SHA-256 d65f83994fdd95b408ce54de6989903e31b9235fbadbd06bcbf59173b6755f82
+Private snapshot SHA-256 (uncompressed): c69a6c4f5c15ab01b4c8198f42aa68bbdb942d886de2086f35684604db687dc2
