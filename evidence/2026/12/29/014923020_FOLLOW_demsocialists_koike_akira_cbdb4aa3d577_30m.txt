@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 014923020_FOLLOW_demsocialists_koike_akira_cbdb4aa3d577.txt
+Original SHA-256: 5d0566f9ad8a7760efefe6bc32eea1ab692b1bd11a69fdbceb86960e50e2f954
+Change: FOLLOW @demsocialists (ID 355591226) -> @koike_akira (ID 72974186)
+Original observation (UTC): 2026-12-29T01:49:23.020Z
+Verified at (UTC): 2026-12-29T02:19:28.032Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-29T01:49:32.098Z
+Profile response SHA-256: e9406880ae708a141a219696cdbf2c66e3ba0731bb238960c7c2f2f85093c956
+Latest visible post (UTC): 2026-12-28T22:52:22Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4637
+GET https://api.twitter.com/2/users/355591226/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-29T02:19:25.874Z to 2026-12-29T02:19:26.278Z, HTTP 200, SHA-256 4262650977d769b440df0f7bcd21827597fbda21035de850279e99408fdb9cac
+Page 2: 2026-12-29T02:19:26.280Z to 2026-12-29T02:19:26.709Z, HTTP 200, SHA-256 263510c09028cc681a5e4554272c73cc31e96dea998ca8c6b88566a8abbbd86d
+Page 3: 2026-12-29T02:19:26.714Z to 2026-12-29T02:19:27.253Z, HTTP 200, SHA-256 7bb6237c9c3e4ce598bb2ca09d13f4ab9925fce7ce6b05c0c77af73253d3a2a1
+Page 4: 2026-12-29T02:19:27.255Z to 2026-12-29T02:19:27.682Z, HTTP 200, SHA-256 8a4ccdc5e3f695002fa2f89daf6d9db79f70418fe63726d29fa0c2c0f14f6efc
+Page 5: 2026-12-29T02:19:27.685Z to 2026-12-29T02:19:28.032Z, HTTP 200, SHA-256 125423e75fcc55c0f01cd086b0c3349e5f82f5684acaa09c49071e11687f520c
+Private snapshot SHA-256 (uncompressed): c05514a450fe1bbf51c851a2ceea4bb280c9222af76c32b24d2a53da638ba65a
