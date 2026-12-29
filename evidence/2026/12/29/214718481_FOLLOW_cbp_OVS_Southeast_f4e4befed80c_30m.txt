@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 214718481_FOLLOW_cbp_OVS_Southeast_f4e4befed80c.txt
+Original SHA-256: fa18cb171f1afa025a2abb5d4c8fa51946f89aedd7c369b2f0339167e281fcd9
+Change: FOLLOW @cbp (ID 16613128) -> @OVS_Southeast (ID 1549889484640194561)
+Original observation (UTC): 2026-12-29T21:47:18.481Z
+Verified at (UTC): 2026-12-29T22:17:20.127Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-29T21:47:24.794Z
+Profile response SHA-256: 8adf41c2420adf11f9f789cb94fb2bb23c1454c97e285e60e14ef2b9a2ccacac
+Latest visible post (UTC): 2026-12-29T13:09:48Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 434
+GET https://api.twitter.com/2/users/16613128/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-29T22:17:19.850Z to 2026-12-29T22:17:20.127Z, HTTP 200, SHA-256 57ef19251df278ca41bdcebf46acffe696ec38300c9280ff4c306610061ebe2a
+Private snapshot SHA-256 (uncompressed): 4c7ad95091db2f47fcf6a4c78a1c12c2bcb4cbd2cd541cd868fdd4beeff2201d
