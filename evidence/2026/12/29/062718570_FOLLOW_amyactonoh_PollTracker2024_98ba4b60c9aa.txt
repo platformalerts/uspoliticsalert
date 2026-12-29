@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 062718570_FOLLOW_amyactonoh_PollTracker2024_98ba4b60c9aa
+Change: FOLLOW (inferred from account IDs)
+Source: @amyactonoh (ID 1876311676070633472) https://x.com/amyactonoh
+Target: @PollTracker2024 (ID 1827527511498006528) https://x.com/PollTracker2024
+X account fields (JSON extract): {"id":"1827527511498006528","name":"Politics & Poll Tracker 📡","username":"PollTracker2024"}
+Observed at (UTC): 2026-12-29T06:27:18.570Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 70
+GET https://api.twitter.com/2/users/1876311676070633472/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-28T02:00:35.192Z to 2026-12-28T02:00:35.429Z, HTTP 200, SHA-256 b0e874b2b4abf4fb0e5d2df94347abb1e4ea53289fac070d4b34eeb629fd22bd
+Private snapshot SHA-256 (uncompressed): 5e7acd4a94102349f9c675f3c429e4168d45427e44a9291c27626f27a739e206
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 71
+GET https://api.twitter.com/2/users/1876311676070633472/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-29T06:27:18.311Z to 2026-12-29T06:27:18.570Z, HTTP 200, SHA-256 4cf7c0523c3a82255bb5abbdef54f6727705e04f84d0a8c26694ab6a2aedd6f5
+Private snapshot SHA-256 (uncompressed): 1f7ace8ddb5168a2df398b604082c3fec406c1924a3f8758aab17be80529fd30
