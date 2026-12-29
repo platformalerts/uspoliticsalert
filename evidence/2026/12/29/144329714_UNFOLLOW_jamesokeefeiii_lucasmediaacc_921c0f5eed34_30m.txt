@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 144329714_UNFOLLOW_jamesokeefeiii_lucasmediaacc_921c0f5eed34.txt
+Original SHA-256: de53e8bcccc3f0f2ac6646d15fcf89f634a3a07b02c11866eac00cd02a95820d
+Change: UNFOLLOW @jamesokeefeiii (ID 16989178) -> @lucasmediaacc (ID 1989089120694697984)
+Original observation (UTC): 2026-12-29T14:43:29.714Z
+Verified at (UTC): 2026-12-29T15:13:34.040Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: suspended
+Checked at (UTC): 2026-12-29T14:43:38.835Z
+Profile response SHA-256: 5e58efa909f97b20bfd63def795521fa12956cb338cfd3c400ecc6388c4e87bb
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2536
+GET https://api.twitter.com/2/users/16989178/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-29T15:13:32.841Z to 2026-12-29T15:13:33.276Z, HTTP 200, SHA-256 f3e48a72c51ab94a8d0ced64b8b7ab3185aa7ed481039255832c8efe7cf4ed8e
+Page 2: 2026-12-29T15:13:33.279Z to 2026-12-29T15:13:33.722Z, HTTP 200, SHA-256 108db52c47d0d3533e9323e9d56fe295a465712149b6e2b09d28c81a1501ac34
+Page 3: 2026-12-29T15:13:33.729Z to 2026-12-29T15:13:34.040Z, HTTP 200, SHA-256 2b53145f5c9dfbc09d51344f92bf1e628f5e8aa7c6653aa13347cc4e7ce7feab
+Private snapshot SHA-256 (uncompressed): 45724ff4e4a86cb3c12dd1321986a538d4cc3d688d81d8fa8acb3ae2296fc26c
