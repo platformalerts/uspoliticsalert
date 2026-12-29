@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 021609774_FOLLOW_jacobkschneider_jjkaplowitz_1bbf99ef3c3a.txt
+Original SHA-256: 35a6c8816cfbaa6bcb906a896c18f045377d67a50940ba9ab92a25a886bc69ce
+Change: FOLLOW @jacobkschneider (ID 18501983) -> @jjkaplowitz (ID 2906911503)
+Original observation (UTC): 2026-12-29T02:16:09.774Z
+Verified at (UTC): 2026-12-29T02:46:18.901Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-29T02:16:18.005Z
+Profile response SHA-256: e06d1275be658d822c29e0894cbbd29bab23f24c9b0fbc47d1d9415c0a764311
+Latest visible post (UTC): 2026-12-29T02:16:14Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4063
+GET https://api.twitter.com/2/users/18501983/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-29T02:46:16.865Z to 2026-12-29T02:46:17.374Z, HTTP 200, SHA-256 8870ef6370fd495dd06e22da0a9247e4309dadaa8c4dfa1a37b19d29a4eba08c
+Page 2: 2026-12-29T02:46:17.379Z to 2026-12-29T02:46:17.845Z, HTTP 200, SHA-256 e098fb120a16197e94373d44fdebec9c1055372abd1a42324d8b55ace5e0ac5c
+Page 3: 2026-12-29T02:46:17.853Z to 2026-12-29T02:46:18.233Z, HTTP 200, SHA-256 005911ba400ee5ff289857e81ae2be4865484e90869ba25dfaa48a8f88b26ec8
+Page 4: 2026-12-29T02:46:18.237Z to 2026-12-29T02:46:18.603Z, HTTP 200, SHA-256 fa84007698ef24b790abb8fda78c43d4bd774dc0c00b7b1ed55bedb7e5bc7fa0
+Page 5: 2026-12-29T02:46:18.606Z to 2026-12-29T02:46:18.901Z, HTTP 200, SHA-256 feb400fb72675b631b7c1b499fee527d81a0167df3f0723a2d785ab7e1bc85c3
+Private snapshot SHA-256 (uncompressed): dab883945d8d5af6074e289111503e8375a20a48eff6bbb4be9cf9f3a7ae85cd
