@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 120906598_FOLLOW_freedomcaucus_Mainlinerstill_d5bfa1c8b4c5
+Change: FOLLOW (inferred from account IDs)
+Source: @freedomcaucus (ID 2990729241) https://x.com/freedomcaucus
+Target: @Mainlinerstill (ID 1877534656611885056) https://x.com/Mainlinerstill
+X account fields (JSON extract): {"id":"1877534656611885056","name":"J. A.","username":"Mainlinerstill"}
+Observed at (UTC): 2026-12-29T12:09:06.598Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1179
+GET https://api.twitter.com/2/users/2990729241/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-28T07:36:25.259Z to 2026-12-28T07:36:25.637Z, HTTP 200, SHA-256 5a68d9f3acef234a81d98782a6db4359767ec6b047e1a76d23c587f0f19908c2
+Page 2: 2026-12-28T07:36:25.639Z to 2026-12-28T07:36:25.906Z, HTTP 200, SHA-256 1aac02512b82abde0b691284949ff3d53be3dfc8a2b1927750e31889b8fa6ecf
+Private snapshot SHA-256 (uncompressed): 4d871948b3b3a481093eb84790d60933cfc8fbbf6b859a441da4599682a12c9b
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1180
+GET https://api.twitter.com/2/users/2990729241/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-29T12:09:05.966Z to 2026-12-29T12:09:06.338Z, HTTP 200, SHA-256 7b8dd5a6ba495cd045a1bc1324694e285d646d54828ee4a55a172feae7a8aea3
+Page 2: 2026-12-29T12:09:06.341Z to 2026-12-29T12:09:06.598Z, HTTP 200, SHA-256 bad5ebee34dfe80888fe5927fbfc525959ad927d67e77e160a693c0068e16119
+Private snapshot SHA-256 (uncompressed): ac8fdcd44f4a3655b630ec42aa71d0e651cd6cf7a468984963d40fb303914029
