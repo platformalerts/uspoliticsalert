@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 074306966_FOLLOW_senjohnkennedy_wardreporter_b0a56493de4e
+Change: FOLLOW (inferred from account IDs)
+Source: @senjohnkennedy (ID 816683274076614656) https://x.com/senjohnkennedy
+Target: @wardreporter (ID 145240393) https://x.com/wardreporter
+X account fields (JSON extract): {"id":"145240393","name":"Steven Ward","username":"wardreporter"}
+Observed at (UTC): 2026-12-29T07:43:06.966Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1357
+GET https://api.twitter.com/2/users/816683274076614656/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-28T11:37:08.901Z to 2026-12-28T11:37:09.260Z, HTTP 200, SHA-256 a0004868e60391dbbb8f77eea2ec28d8afcdb66fbcb8d3ff5828d7694be40501
+Page 2: 2026-12-28T11:37:09.263Z to 2026-12-28T11:37:09.580Z, HTTP 200, SHA-256 ec7b7aa6acb5367fb397fa5de7fe196b84edc5d68b9d11baafdd6d9d5b4f5d21
+Private snapshot SHA-256 (uncompressed): 4a69eb147e89b70ef342bd5967efd94ab5f34f6e7d662f9129a2c8cbb6034049
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1358
+GET https://api.twitter.com/2/users/816683274076614656/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-29T07:43:06.204Z to 2026-12-29T07:43:06.623Z, HTTP 200, SHA-256 98c0df5d146ab06ec5fcc51901243e1e7dc4e215784cc93bb65e23ab3282764a
+Page 2: 2026-12-29T07:43:06.626Z to 2026-12-29T07:43:06.966Z, HTTP 200, SHA-256 82d1d622e51a8dc4a0a09b1e4712cb0f78a03be00acb0a06476fc52314716392
+Private snapshot SHA-256 (uncompressed): 137bee01b14cc00cc5f1c54c4d8d1c6e4d6723865f4d56adf72b8877472192b1
