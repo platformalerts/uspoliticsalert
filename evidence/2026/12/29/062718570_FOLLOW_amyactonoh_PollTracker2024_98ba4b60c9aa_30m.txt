@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 062718570_FOLLOW_amyactonoh_PollTracker2024_98ba4b60c9aa.txt
+Original SHA-256: 5f53a6f41f850dc1f198abd19a11c6044d22dfb813de33206a86d68998cf148d
+Change: FOLLOW @amyactonoh (ID 1876311676070633472) -> @PollTracker2024 (ID 1827527511498006528)
+Original observation (UTC): 2026-12-29T06:27:18.570Z
+Verified at (UTC): 2026-12-29T06:57:19.108Z
+Elapsed seconds: 1801
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-29T06:27:23.180Z
+Profile response SHA-256: 6011426aaa535902f439f7dfda409a1811d063d4e089cd8eac479b19f821dd74
+Latest visible post (UTC): 2026-12-29T05:23:50Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 71
+GET https://api.twitter.com/2/users/1876311676070633472/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-29T06:57:18.856Z to 2026-12-29T06:57:19.108Z, HTTP 200, SHA-256 4cf7c0523c3a82255bb5abbdef54f6727705e04f84d0a8c26694ab6a2aedd6f5
+Private snapshot SHA-256 (uncompressed): 37c127ec5b2746e6088b80cf0fc18ea96b51df3a3b34e362aa394ec997e673a4
