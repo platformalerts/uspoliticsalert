@@ -1,0 +1,32 @@
+Platform Alerts | X following list observation
+Evidence ID: 073842224_FOLLOW_cpac_moiraforbes_8728a560e5fb
+Change: FOLLOW (inferred from account IDs)
+Source: @cpac (ID 120295432) https://x.com/cpac
+Target: @moiraforbes (ID 42212356) https://x.com/moiraforbes
+X account fields (JSON extract): {"id":"42212356","name":"Moira Forbes","username":"moiraforbes"}
+Observed at (UTC): 2026-12-29T07:38:42.224Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 4998
+GET https://api.twitter.com/2/users/120295432/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-28T13:34:11.527Z to 2026-12-28T13:34:12.019Z, HTTP 200, SHA-256 effd5ba08bb7b866bafbdbe384b3a16e06bc1e9f76a1ad3b779921ddc8017068
+Page 2: 2026-12-28T13:34:12.022Z to 2026-12-28T13:34:12.374Z, HTTP 200, SHA-256 0adaaccf7609012f410c2cf5ccff722c9466801eeba970bbfbb39929c02d67f5
+Page 3: 2026-12-28T13:34:12.377Z to 2026-12-28T13:34:12.781Z, HTTP 200, SHA-256 7a6e4925a4641065228db2c18a3f72c6b433775fb1435383d7d436c29f77fe37
+Page 4: 2026-12-28T13:34:12.784Z to 2026-12-28T13:34:13.150Z, HTTP 200, SHA-256 6283595b0a1d6086601a47f61959d48b04bfb42a27c153a391bb309f50e0ea7d
+Page 5: 2026-12-28T13:34:13.152Z to 2026-12-28T13:34:13.714Z, HTTP 200, SHA-256 1d7032e5f43f31bfaba4492158e0c3e56498cf738d200e87da688ca0687e1270
+Private snapshot SHA-256 (uncompressed): 1bbbafc9648ed0a427bb3c78d8f901f2b73c161d94138a143d53344270457649
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 4999
+GET https://api.twitter.com/2/users/120295432/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-29T07:38:40.133Z to 2026-12-29T07:38:40.480Z, HTTP 200, SHA-256 effd5ba08bb7b866bafbdbe384b3a16e06bc1e9f76a1ad3b779921ddc8017068
+Page 2: 2026-12-29T07:38:40.484Z to 2026-12-29T07:38:40.853Z, HTTP 200, SHA-256 0c094e96ad5017fc0e8f0faa31860ade12418d13646bea69c6fec57ea66ac4b3
+Page 3: 2026-12-29T07:38:40.855Z to 2026-12-29T07:38:41.379Z, HTTP 200, SHA-256 1511eaedce31c96a6e8532a0ada06231a3a11b19de544c160f978e1c8da1ae7a
+Page 4: 2026-12-29T07:38:41.384Z to 2026-12-29T07:38:41.835Z, HTTP 200, SHA-256 5976370a7380e675a9cca24276d1ed3ef97428b4bfb89faf5c9ca96f32eafdf8
+Page 5: 2026-12-29T07:38:41.842Z to 2026-12-29T07:38:42.224Z, HTTP 200, SHA-256 642395af4ce5ce5024653b375eda831abae4b0b0356b65b39baef73e1925569e
+Private snapshot SHA-256 (uncompressed): 28c44f001c0365d9c5fb70b51077eb07285cc8f5f7ec2d7a672bda07d97b5105
