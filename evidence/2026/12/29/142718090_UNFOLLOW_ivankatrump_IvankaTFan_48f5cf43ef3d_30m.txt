@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 142718090_UNFOLLOW_ivankatrump_IvankaTFan_48f5cf43ef3d.txt
+Original SHA-256: 7daef790096cda40e4af34103ac0fc9ddff15e3baa4b71bd8b225cd1bff1375d
+Change: UNFOLLOW @ivankatrump (ID 52544275) -> @IvankaTFan (ID 141946686)
+Original observation (UTC): 2026-12-29T14:27:18.090Z
+Verified at (UTC): 2026-12-29T14:57:26.529Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: suspended
+Checked at (UTC): 2026-12-29T14:27:28.857Z
+Profile response SHA-256: b4c55638ab9d24bb58f111c87510e9302d22f765f2b7a3c7c1b1b79b68dcf1d6
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1832
+GET https://api.twitter.com/2/users/52544275/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-29T14:57:25.845Z to 2026-12-29T14:57:26.221Z, HTTP 200, SHA-256 a0711ecf38523d2fa56fab6270e7002a67ae41e2c3e3259e455729f934b42ad7
+Page 2: 2026-12-29T14:57:26.224Z to 2026-12-29T14:57:26.529Z, HTTP 200, SHA-256 c70ffa2eea8c828094ffaaa2f10406ec96fc577dca79a3749e37418e5c92932a
+Private snapshot SHA-256 (uncompressed): 3b15e5861039ab08a7efaaa87cdee12709104dbe6d9ccda350ff2d932bf952fb
