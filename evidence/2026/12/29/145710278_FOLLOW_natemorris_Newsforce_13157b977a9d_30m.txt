@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 145710278_FOLLOW_natemorris_Newsforce_13157b977a9d.txt
+Original SHA-256: c406d75104fa4d265cfb6f6c95fd0f234db353163257e42bc518f395b97a5c60
+Change: FOLLOW @natemorris (ID 18659230) -> @Newsforce (ID 1476449188770729984)
+Original observation (UTC): 2026-12-29T14:57:10.278Z
+Verified at (UTC): 2026-12-29T15:27:13.445Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-29T14:57:15.034Z
+Profile response SHA-256: f6167f88b67197e97f02ad61dd3fab5849d6b8a276261e89845a0835082f9c97
+Latest visible post (UTC): 2026-12-29T14:55:22Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1141
+GET https://api.twitter.com/2/users/18659230/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-29T15:27:12.843Z to 2026-12-29T15:27:13.209Z, HTTP 200, SHA-256 2d085a4086f899d2388d5b1ba61d60fa70622d3cab37aa47db605e575782548c
+Page 2: 2026-12-29T15:27:13.211Z to 2026-12-29T15:27:13.445Z, HTTP 200, SHA-256 d8364c9294113921d9b66eafbc4773623c153494ac0bfa8af4264b82b2311abf
+Private snapshot SHA-256 (uncompressed): 87108153d0b56606ff0b7c44b27e9ac6b7d34db167332cd4b12a9e296a942072
