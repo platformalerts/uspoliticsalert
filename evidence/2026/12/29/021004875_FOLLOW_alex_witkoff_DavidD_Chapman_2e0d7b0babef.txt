@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 021004875_FOLLOW_alex_witkoff_DavidD_Chapman_2e0d7b0babef
+Change: FOLLOW (inferred from account IDs)
+Source: @alex_witkoff (ID 1813196080848265217) https://x.com/alex_witkoff
+Target: @DavidD_Chapman (ID 3063933906) https://x.com/DavidD_Chapman
+X account fields (JSON extract): {"id":"3063933906","name":"David D. Chapman","username":"DavidD_Chapman"}
+Observed at (UTC): 2026-12-29T02:10:04.875Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 689
+GET https://api.twitter.com/2/users/1813196080848265217/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-28T12:11:15.308Z to 2026-12-28T12:11:15.684Z, HTTP 200, SHA-256 4d6bc14590d49b6c41dd230e31f25d733df2f8bf78d3061056d42ae7398bb451
+Private snapshot SHA-256 (uncompressed): e810cd8f53cdc6dc890467e49867becfd092f20ff4a4ebd63c84aa83f28583e5
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 690
+GET https://api.twitter.com/2/users/1813196080848265217/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-29T02:10:04.466Z to 2026-12-29T02:10:04.875Z, HTTP 200, SHA-256 83d022386d81e27b1080ce46ce3cbc059c1fc70ebbe268156274827c4e34604f
+Private snapshot SHA-256 (uncompressed): e93bdfa9688dc5fb3e84af7cfa00ac46a144ea70566af5307fe15d2b54079ad0
