@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 150709603_FOLLOW_ingrahamangle_euvitin0_b26d9f160299.txt
+Original SHA-256: f1bc89eceb1c00a68b5fe1ae92c994ba32a2adfc1c8d92e9fa67b7c2dfefbb1e
+Change: FOLLOW @ingrahamangle (ID 50769180) -> @euvitin0 (ID 2946718529)
+Original observation (UTC): 2026-12-29T15:07:09.603Z
+Verified at (UTC): 2026-12-29T15:37:13.243Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-29T15:07:11.042Z
+Profile response SHA-256: edfe4890c040b2192303cfd3bb3d4998685117381395cd56aa3afdd7f690bc41
+Latest visible post (UTC): 2026-12-29T01:16:29Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 908
+GET https://api.twitter.com/2/users/50769180/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-29T15:37:12.849Z to 2026-12-29T15:37:13.243Z, HTTP 200, SHA-256 d64a588b37ac892e884e03b37dd6d791699de9561838cb8a433213a27c6c8ae6
+Private snapshot SHA-256 (uncompressed): 97ab1f7826e3b182cb3b6abf42892276dbf480b465560189d88be617b5df42ea
