@@ -1,0 +1,32 @@
+Platform Alerts | X following list observation
+Evidence ID: 050004110_FOLLOW_scaramucci_awilkinson_6da13fa71b69
+Change: FOLLOW (inferred from account IDs)
+Source: @scaramucci (ID 24578794) https://x.com/scaramucci
+Target: @awilkinson (ID 3302) https://x.com/awilkinson
+X account fields (JSON extract): {"id":"3302","name":"Andrew Wilkinson","username":"awilkinson"}
+Observed at (UTC): 2026-12-29T05:00:04.110Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 4195
+GET https://api.twitter.com/2/users/24578794/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-28T14:27:21.389Z to 2026-12-28T14:27:21.791Z, HTTP 200, SHA-256 1ef60e6f0e891742dc2892ee894e77be908724984cd09b96bedd36c4ee991b04
+Page 2: 2026-12-28T14:27:21.795Z to 2026-12-28T14:27:22.352Z, HTTP 200, SHA-256 3a52f545ca41db363a6291102e4048690872392c221e7d79c2f9de39a22a6286
+Page 3: 2026-12-28T14:27:22.356Z to 2026-12-28T14:27:22.797Z, HTTP 200, SHA-256 de7304b2ae697d0b9f24bef6d6d3c182ff390fc2a6a13c7ed1f1ca31608f0fc3
+Page 4: 2026-12-28T14:27:22.799Z to 2026-12-28T14:27:23.257Z, HTTP 200, SHA-256 5d2b644aab127a3d041b7491e76d3f7d3f7e4f84a0295d74471d59f0f4d07280
+Page 5: 2026-12-28T14:27:23.259Z to 2026-12-28T14:27:23.511Z, HTTP 200, SHA-256 d3dac83e90050ec8b93fe8e0855e584d56ad9a9aee7f70738ca210017f1baeea
+Private snapshot SHA-256 (uncompressed): f3325c7f23530987c14a2eb00aad765a97e3b335569c76980b5b1d56a972fdf3
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 4197
+GET https://api.twitter.com/2/users/24578794/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-29T05:00:02.167Z to 2026-12-29T05:00:02.656Z, HTTP 200, SHA-256 1f112ce8a6770fdc5146bbdd5699cce759c8e3da33bd564c0b13af1cb09dd8d6
+Page 2: 2026-12-29T05:00:02.660Z to 2026-12-29T05:00:03.030Z, HTTP 200, SHA-256 20f366576a13553e70500bdcf234fe9c857306b9246a9034ff4019a19dfcdfb1
+Page 3: 2026-12-29T05:00:03.032Z to 2026-12-29T05:00:03.413Z, HTTP 200, SHA-256 c7796532dd7d141f74a10666e19f2e3d82c5c36b3f8df3062165aeb076c9bffa
+Page 4: 2026-12-29T05:00:03.418Z to 2026-12-29T05:00:03.816Z, HTTP 200, SHA-256 d54459ecf0bba168617d51766cf7d4cabca9fdb7a5cc53aa3c870e71d6b85ee1
+Page 5: 2026-12-29T05:00:03.820Z to 2026-12-29T05:00:04.110Z, HTTP 200, SHA-256 103aaaf64c200c35cf4de78126c461091d88746c18e5d6f99fc1d681e85dd6db
+Private snapshot SHA-256 (uncompressed): 6cdbe9a6c60e91eddc4989eef014fef808d85908247cdc713b8749156eadd35e
