@@ -1,0 +1,32 @@
+Platform Alerts | X following list observation
+Evidence ID: 014923020_FOLLOW_demsocialists_koike_akira_cbdb4aa3d577
+Change: FOLLOW (inferred from account IDs)
+Source: @demsocialists (ID 355591226) https://x.com/demsocialists
+Target: @koike_akira (ID 72974186) https://x.com/koike_akira
+X account fields (JSON extract): {"id":"72974186","name":"小池　晃（日本共産党　Japanese Communist Party　JCP）","username":"koike_akira"}
+Observed at (UTC): 2026-12-29T01:49:23.020Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 4636
+GET https://api.twitter.com/2/users/355591226/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-28T07:49:09.146Z to 2026-12-28T07:49:14.560Z, HTTP 200, SHA-256 2fb0039f7b8882df54863ae6ffed612f6cf7c5c16bc81738a5a7cf55db9b9d2f
+Page 2: 2026-12-28T07:49:14.563Z to 2026-12-28T07:49:14.915Z, HTTP 200, SHA-256 d358156a604d04a6882594833e5f26848feca9aa68c93da29b187592a15ba2ef
+Page 3: 2026-12-28T07:49:14.922Z to 2026-12-28T07:49:15.264Z, HTTP 200, SHA-256 debd63bc8289118694ab2f0a922d4cc2c171c0340c80de78a72570f7e428c33f
+Page 4: 2026-12-28T07:49:15.266Z to 2026-12-28T07:49:15.775Z, HTTP 200, SHA-256 7bedac775316f7d9bb54494f43b83f13e9404dbeaee9f5264071aa7d31682cc9
+Page 5: 2026-12-28T07:49:15.777Z to 2026-12-28T07:49:16.112Z, HTTP 200, SHA-256 71f39149177ad39d6683dac0a81d4b9f83a30d8f7a253ae60368ad82c548a0bc
+Private snapshot SHA-256 (uncompressed): c07f103805254b3ba6e32a2ba22d83c3cd6fe5dfbcfbd1dd5d977cba594f77ea
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 4637
+GET https://api.twitter.com/2/users/355591226/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-29T01:49:21.211Z to 2026-12-29T01:49:21.576Z, HTTP 200, SHA-256 4262650977d769b440df0f7bcd21827597fbda21035de850279e99408fdb9cac
+Page 2: 2026-12-29T01:49:21.585Z to 2026-12-29T01:49:21.936Z, HTTP 200, SHA-256 263510c09028cc681a5e4554272c73cc31e96dea998ca8c6b88566a8abbbd86d
+Page 3: 2026-12-29T01:49:21.943Z to 2026-12-29T01:49:22.350Z, HTTP 200, SHA-256 7bb6237c9c3e4ce598bb2ca09d13f4ab9925fce7ce6b05c0c77af73253d3a2a1
+Page 4: 2026-12-29T01:49:22.353Z to 2026-12-29T01:49:22.705Z, HTTP 200, SHA-256 8a4ccdc5e3f695002fa2f89daf6d9db79f70418fe63726d29fa0c2c0f14f6efc
+Page 5: 2026-12-29T01:49:22.709Z to 2026-12-29T01:49:23.020Z, HTTP 200, SHA-256 125423e75fcc55c0f01cd086b0c3349e5f82f5684acaa09c49071e11687f520c
+Private snapshot SHA-256 (uncompressed): 847ca8f60da0549b74b64c83812c2fe0781ba9fb214d6e79e6740c282357757a
