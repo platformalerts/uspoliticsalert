@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 014106289_FOLLOW_sarahemcbride_SethMagaziner_d21ca3f9b207.txt
+Original SHA-256: 12a0810d9251fba0f1075efde4b2dd48bc0012c3bfcb50238947dd41c7b079ec
+Change: FOLLOW @sarahemcbride (ID 272191896) -> @SethMagaziner (ID 1434052620)
+Original observation (UTC): 2026-12-29T01:41:06.289Z
+Verified at (UTC): 2026-12-29T02:11:10.311Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-29T01:41:17.083Z
+Profile response SHA-256: 48a71624f2164f3b8000566961ba9fb871d0eb47b393ba92ba67a3a9602ba574
+Latest visible post (UTC): 2026-12-28T23:25:00Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 3925
+GET https://api.twitter.com/2/users/272191896/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-29T02:11:08.844Z to 2026-12-29T02:11:09.236Z, HTTP 200, SHA-256 c98ce6817c484b26e62dc2f30b43a053f26114cf995100b0c0b2df8c53f077ae
+Page 2: 2026-12-29T02:11:09.240Z to 2026-12-29T02:11:09.593Z, HTTP 200, SHA-256 f54f41a32f1791189583dbd01edcb35c187e69854ca524d807aecca73b034a38
+Page 3: 2026-12-29T02:11:09.596Z to 2026-12-29T02:11:09.957Z, HTTP 200, SHA-256 068885c82ad9b3cf2009debdb0905582c90e61ee6d35613126e2a768cef4d6a1
+Page 4: 2026-12-29T02:11:09.963Z to 2026-12-29T02:11:10.311Z, HTTP 200, SHA-256 c5de0162912f62705d5f0f85b98cf6274a45ce7ad0e77bda1c3d4383451c71ec
+Private snapshot SHA-256 (uncompressed): 3137532bf8b6edc6b07bb041d863b664fed9206253a39f91803006684973733f
