@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 022811316_FOLLOW_asahutchinson_PhilCollinsWI_0e7ad176fc05.txt
+Original SHA-256: 4ff41d6b7156c92cf62f0db7a2e4616bf8867444e0be971960044c99e4f6a638
+Change: FOLLOW @asahutchinson (ID 269992801) -> @PhilCollinsWI (ID 36383638)
+Original observation (UTC): 2026-12-29T02:28:11.316Z
+Verified at (UTC): 2026-12-29T02:58:21.652Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-29T02:28:19.029Z
+Profile response SHA-256: 42a4c21d27edafa68e7b7ad8e7f050370a79ee8315fe199648ca906c70e8e913
+Latest visible post (UTC): 2026-12-28T21:53:01Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 724
+GET https://api.twitter.com/2/users/269992801/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-29T02:58:21.337Z to 2026-12-29T02:58:21.652Z, HTTP 200, SHA-256 88495b5caa6856ce7c33e259d664d11fdf9e6f890010145c4a84b5c2f4f1cb37
+Private snapshot SHA-256 (uncompressed): 98f5906ee7b87569d9cd6ada79f8e8ee58c2ec38f670f69d7319259b18f81d25
