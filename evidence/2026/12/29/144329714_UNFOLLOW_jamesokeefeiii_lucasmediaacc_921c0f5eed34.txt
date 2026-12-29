@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 144329714_UNFOLLOW_jamesokeefeiii_lucasmediaacc_921c0f5eed34
+Change: UNFOLLOW (inferred from account IDs)
+Source: @jamesokeefeiii (ID 16989178) https://x.com/jamesokeefeiii
+Target: @lucasmediaacc (ID 1989089120694697984) https://x.com/lucasmediaacc
+X account fields (JSON extract): {"id":"1989089120694697984","name":"luca's media","username":"lucasmediaacc"}
+Observed at (UTC): 2026-12-29T14:43:29.714Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2537
+GET https://api.twitter.com/2/users/16989178/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-29T03:58:07.092Z to 2026-12-29T03:58:07.673Z, HTTP 200, SHA-256 e6bc0bc6aa41b0cbfd46e21d76fe464b26988c8830b6df769d3233d3da728ac3
+Page 2: 2026-12-29T03:58:07.681Z to 2026-12-29T03:58:08.088Z, HTTP 200, SHA-256 8c12a9b509653bb1b61e6228a54660f5bcae84d4a622b607c756b14d0a1be158
+Page 3: 2026-12-29T03:58:08.093Z to 2026-12-29T03:58:08.422Z, HTTP 200, SHA-256 2706e7f32c8759a4f3c187dd444f092173fd7ee04cba63931b72fa1117553749
+Private snapshot SHA-256 (uncompressed): a008e4605cc2b8718f06dd14f7caabd5bcb42f1d34b1eff4d877b7bf42fc5e0e
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2536
+GET https://api.twitter.com/2/users/16989178/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-29T14:43:28.024Z to 2026-12-29T14:43:28.440Z, HTTP 200, SHA-256 f3e48a72c51ab94a8d0ced64b8b7ab3185aa7ed481039255832c8efe7cf4ed8e
+Page 2: 2026-12-29T14:43:28.446Z to 2026-12-29T14:43:29.333Z, HTTP 200, SHA-256 108db52c47d0d3533e9323e9d56fe295a465712149b6e2b09d28c81a1501ac34
+Page 3: 2026-12-29T14:43:29.340Z to 2026-12-29T14:43:29.714Z, HTTP 200, SHA-256 2b53145f5c9dfbc09d51344f92bf1e628f5e8aa7c6653aa13347cc4e7ce7feab
+Private snapshot SHA-256 (uncompressed): da9cbc06cccdee5e14694182278685c5b11e0347655a7af0f8f0167674875fee
