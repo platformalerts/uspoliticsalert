@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 125322633_FOLLOW_jacobkschneider_KevinTober1776_4274728544ce.txt
+Original SHA-256: 92233c4a4444c798ce956be6faa541d3322a3423477fa3919f8466828598fac8
+Change: FOLLOW @jacobkschneider (ID 18501983) -> @KevinTober1776 (ID 2512671896)
+Original observation (UTC): 2026-12-29T12:53:22.633Z
+Verified at (UTC): 2026-12-29T13:23:33.609Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-29T12:53:24.033Z
+Profile response SHA-256: 6230d3a9200f89e63db3ac7282c84ad847aec970f665caa699664d8cd95d1640
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4064
+GET https://api.twitter.com/2/users/18501983/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-29T13:23:31.847Z to 2026-12-29T13:23:32.179Z, HTTP 200, SHA-256 8870ef6370fd495dd06e22da0a9247e4309dadaa8c4dfa1a37b19d29a4eba08c
+Page 2: 2026-12-29T13:23:32.182Z to 2026-12-29T13:23:32.531Z, HTTP 200, SHA-256 3962f154b8f65f9161205098b642cdaf2ea6ac4e2a8982624314eda8fb024bab
+Page 3: 2026-12-29T13:23:32.533Z to 2026-12-29T13:23:32.981Z, HTTP 200, SHA-256 7f992d64a1b3b787097876c9114e7d26d6f3a2e74c466f02fa5ee2961a2fd4b4
+Page 4: 2026-12-29T13:23:32.986Z to 2026-12-29T13:23:33.372Z, HTTP 200, SHA-256 b3edff14871801be7bf08286d3f3133551f2d65558061a4dcc72802e51ee6154
+Page 5: 2026-12-29T13:23:33.377Z to 2026-12-29T13:23:33.609Z, HTTP 200, SHA-256 62d86cb31718c0ef6a9950c5fbab5084acffc6d2b84d7d08ed8cd5f541caeabd
+Private snapshot SHA-256 (uncompressed): 23afe4c8041be0df692f3407974232289231c48794dddd65c2213c889e564f7d
