@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 215520710_UNFOLLOW_kristinoem_NikkiRas_f33b76ddde14
+Change: UNFOLLOW (inferred from account IDs)
+Source: @kristinoem (ID 114388293) https://x.com/kristinoem
+Target: @NikkiRas (ID 63643298) https://x.com/NikkiRas
+X account fields (JSON extract): {"id":"63643298","name":"Nikki Rasmussen","username":"NikkiRas"}
+Observed at (UTC): 2026-12-29T21:55:20.710Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2922
+GET https://api.twitter.com/2/users/114388293/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-29T06:46:21.103Z to 2026-12-29T06:46:21.531Z, HTTP 200, SHA-256 46bb58c897896b273d92d2910ec481f68f6ab83ff608a5b226988eb41261cb8a
+Page 2: 2026-12-29T06:46:21.532Z to 2026-12-29T06:46:21.920Z, HTTP 200, SHA-256 26a073c08a3a2c6936bb22a2c1f7cd137edb2eee62c8b055c65529c91622cbc4
+Page 3: 2026-12-29T06:46:21.923Z to 2026-12-29T06:46:22.298Z, HTTP 200, SHA-256 b204dad992b94f1d40431dadff821d7c4bb7a86a6dee01eb583612078dc9c372
+Private snapshot SHA-256 (uncompressed): d8078c966bf156fb81a5f750a157b7f0cd384dcc1abe9f5d6617300265869cc2
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2921
+GET https://api.twitter.com/2/users/114388293/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-29T21:55:19.501Z to 2026-12-29T21:55:19.944Z, HTTP 200, SHA-256 46bb58c897896b273d92d2910ec481f68f6ab83ff608a5b226988eb41261cb8a
+Page 2: 2026-12-29T21:55:19.948Z to 2026-12-29T21:55:20.329Z, HTTP 200, SHA-256 8511dfa005b8fe26abe787bdab05fa69204e13df84dc7c7f58e395bc24e7d323
+Page 3: 2026-12-29T21:55:20.334Z to 2026-12-29T21:55:20.710Z, HTTP 200, SHA-256 03bf199d7529e0e0778b109fbf8b9d21eab5d4abed9fccc93a68dac0f0d4366e
+Private snapshot SHA-256 (uncompressed): ff1dd01b658c4bb2618a181ba6483bfbc75ce89312de0f88e2b6b718ceccd6df
