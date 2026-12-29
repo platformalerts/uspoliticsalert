@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 112205601_UNFOLLOW_tulsigabbard_cameron8digi_9152ad0aae91.txt
+Original SHA-256: f7f5ce7fa5139b3c30ad963f5ccd2be9f2c5537160723c9c72ccad13f512eb65
+Change: UNFOLLOW @tulsigabbard (ID 26637348) -> @cameron8digi (ID 1092578712145588224)
+Original observation (UTC): 2026-12-29T11:22:05.601Z
+Verified at (UTC): 2026-12-29T11:52:09.510Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: suspended
+Checked at (UTC): 2026-12-29T11:22:12.966Z
+Profile response SHA-256: 05097685a4dbb7adfff7d35f29ebb0e57408e944479932faf813099b24d50eee
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1228
+GET https://api.twitter.com/2/users/26637348/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-29T11:52:08.839Z to 2026-12-29T11:52:09.246Z, HTTP 200, SHA-256 268410adf36b798b1c2fe6cca3cf75892a649ec722d175fa1dd9c5030e9abf19
+Page 2: 2026-12-29T11:52:09.249Z to 2026-12-29T11:52:09.510Z, HTTP 200, SHA-256 d1975717f5993f8608e3a718035399cbe7cb1868bd90df09b50a82356750d886
+Private snapshot SHA-256 (uncompressed): 89a7604cbfc573d6fc1cba7ba9ca48db470194a294885867248640aa7ea70743
