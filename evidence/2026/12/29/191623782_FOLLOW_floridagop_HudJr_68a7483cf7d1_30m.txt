@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 191623782_FOLLOW_floridagop_HudJr_68a7483cf7d1.txt
+Original SHA-256: d485765599a171fc3ac52dc59c333392bb8e44d2508bd93ab4890506684cbdf5
+Change: FOLLOW @floridagop (ID 15444711) -> @HudJr (ID 70986498)
+Original observation (UTC): 2026-12-29T19:16:23.782Z
+Verified at (UTC): 2026-12-29T19:46:29.854Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-29T19:16:34.064Z
+Profile response SHA-256: 235ff07d57a65155d38afc6d68092390b396c996e8a3434175f21643de853b53
+Latest visible post (UTC): 2026-12-29T17:27:35Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2514
+GET https://api.twitter.com/2/users/15444711/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-29T19:46:28.862Z to 2026-12-29T19:46:29.199Z, HTTP 200, SHA-256 2fcf4985563ab4e8c6b5fc066fdec511bd06d3fca4b0ec756ec8668e5dad889a
+Page 2: 2026-12-29T19:46:29.202Z to 2026-12-29T19:46:29.573Z, HTTP 200, SHA-256 c2b4c5acff540ea06eac71c0ad7bf1f73c35920cd9f111f26990b20f55e9f248
+Page 3: 2026-12-29T19:46:29.577Z to 2026-12-29T19:46:29.854Z, HTTP 200, SHA-256 cafdf354dcf66e32e59e154dec55670ba7701a45040ff58adf130164ab2e5107
+Private snapshot SHA-256 (uncompressed): 4ffa12ac34c0177cab4ad61bdded8d3b0db1739307cc8efac59a7073f587235f
