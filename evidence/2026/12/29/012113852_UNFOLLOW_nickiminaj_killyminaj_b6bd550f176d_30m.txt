@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 012113852_UNFOLLOW_nickiminaj_killyminaj_b6bd550f176d.txt
+Original SHA-256: c2a3c392e26f7087c7d428be5526045540b021ea5f52f0fb57f6edf6d50dc550
+Change: UNFOLLOW @nickiminaj (ID 35787166) -> @killyminaj (ID 2525892447)
+Original observation (UTC): 2026-12-29T01:21:13.852Z
+Verified at (UTC): 2026-12-29T01:51:24.666Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: suspended
+Checked at (UTC): 2026-12-29T01:21:16.424Z
+Profile response SHA-256: 154508262a192c9c354737b454413e0ead688f8b5e9cd96346dc1867ade8ba28
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 6913
+GET https://api.twitter.com/2/users/35787166/following?max_results=1000
+Pages: 7 (no further token)
+Page 1: 2026-12-29T01:51:21.909Z to 2026-12-29T01:51:22.341Z, HTTP 200, SHA-256 56e76b6d22f63b9d6a9f4f8f6205a92444ef8f0ddfd7863a3dd61a45729a1662
+Page 2: 2026-12-29T01:51:22.346Z to 2026-12-29T01:51:22.691Z, HTTP 200, SHA-256 0e2b04731a9a69967c0cf98d52e51751dc5924d79cd0c824126a0db3f9c336d7
+Page 3: 2026-12-29T01:51:22.697Z to 2026-12-29T01:51:23.193Z, HTTP 200, SHA-256 436f08fe5fe68c06be58dddcf3e22d9d3f05e99e94e76828d29a53c9e7ac13c7
+Page 4: 2026-12-29T01:51:23.202Z to 2026-12-29T01:51:23.594Z, HTTP 200, SHA-256 353abcf3752f0cf1aa68f19b89e2846146f861980b7277d050b5375e5bd779e7
+Page 5: 2026-12-29T01:51:23.611Z to 2026-12-29T01:51:23.954Z, HTTP 200, SHA-256 0defd647a05c2b7dec1fd77f452fb0f043ff73d29ece1ca6b0e4c910fd948ea0
+Page 6: 2026-12-29T01:51:23.959Z to 2026-12-29T01:51:24.324Z, HTTP 200, SHA-256 437872daf77c4d0f4148eb13f5d7ef951b4986efe379599455ccb5e0786b8d75
+Page 7: 2026-12-29T01:51:24.326Z to 2026-12-29T01:51:24.666Z, HTTP 200, SHA-256 dbfc24b2ff8e2b37e7731e889ecaa7a916db3eb0d6e6ed20c7ba923d8d6a8fcc
+Private snapshot SHA-256 (uncompressed): 094863ab12fcf0b2d7ee2c0f737436ec02ab7e3ee02f7c3d08b450936d31f6aa
