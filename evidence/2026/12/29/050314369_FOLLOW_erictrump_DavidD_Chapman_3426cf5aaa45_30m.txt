@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 050314369_FOLLOW_erictrump_DavidD_Chapman_3426cf5aaa45.txt
+Original SHA-256: a1890f46bcedad53f973add3530e42abe12390fafdd9f16a56fbc9f8cbe6cd06
+Change: FOLLOW @erictrump (ID 39349894) -> @DavidD_Chapman (ID 3063933906)
+Original observation (UTC): 2026-12-29T05:03:14.369Z
+Verified at (UTC): 2026-12-29T05:33:19.555Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-29T05:03:22.272Z
+Profile response SHA-256: 3f4e1468975d8812539501bd321a9d8854465dfa19d973ce463c563558c24d72
+Latest visible post (UTC): 2026-12-29T04:27:15Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1314
+GET https://api.twitter.com/2/users/39349894/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-29T05:33:18.846Z to 2026-12-29T05:33:19.252Z, HTTP 200, SHA-256 7b1e3d288c7b5885285fbe7600e1dd2163d0b069e55167bf123bb8c12dad5928
+Page 2: 2026-12-29T05:33:19.255Z to 2026-12-29T05:33:19.555Z, HTTP 200, SHA-256 922502c604326fa40278dd7a1123ae0c38095f013db2714dd2251c9ff280bd41
+Private snapshot SHA-256 (uncompressed): 2da29e0d16d37bbe8b789eb25b244945d2940f9415fd3488e98b29c2c47a13fc
