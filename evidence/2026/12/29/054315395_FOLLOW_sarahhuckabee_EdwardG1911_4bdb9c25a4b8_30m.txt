@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 054315395_FOLLOW_sarahhuckabee_EdwardG1911_4bdb9c25a4b8.txt
+Original SHA-256: 421f9200e5fdf3aaa65bb187222f8ca0dacb2cb1c4ba34210cbf1f20ba85875d
+Change: FOLLOW @sarahhuckabee (ID 5509762) -> @EdwardG1911 (ID 827902447771320321)
+Original observation (UTC): 2026-12-29T05:43:15.395Z
+Verified at (UTC): 2026-12-29T06:13:27.293Z
+Elapsed seconds: 1812
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-29T05:43:17.360Z
+Profile response SHA-256: 3b2cb6b9ba2e310c3519717c68f728a376eb4ccd8fa080664f9405c07e0bd3a2
+Latest visible post (UTC): 2026-12-26T16:17:52Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 3339
+GET https://api.twitter.com/2/users/5509762/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-29T06:13:25.856Z to 2026-12-29T06:13:26.245Z, HTTP 200, SHA-256 2933f02ade2645e8e76b99ea2b563b40be05717a512826b1ecc91f5a99a2987e
+Page 2: 2026-12-29T06:13:26.247Z to 2026-12-29T06:13:26.648Z, HTTP 200, SHA-256 2dd3e13ece56d2ad24d366016b0156b022548dc54c27818587b43b0fb9539430
+Page 3: 2026-12-29T06:13:26.657Z to 2026-12-29T06:13:27.041Z, HTTP 200, SHA-256 7631d731b0e44df3be3a505f3a57601a3152bdeac692355fcb98415de14abd56
+Page 4: 2026-12-29T06:13:27.044Z to 2026-12-29T06:13:27.293Z, HTTP 200, SHA-256 26f50a1fa1843b43a95cbdb14ccef1551f2fd52990fe5c385130d7800e101ab6
+Private snapshot SHA-256 (uncompressed): 50e139d7e315e9d5e1802e599e94a12ac0bb3fcaa16500eeadb2a29cb2c1d191
