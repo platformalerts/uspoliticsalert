@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 095122536_UNFOLLOW_danscavino_MaxMillerOH_89f24e2fdefb.txt
+Original SHA-256: 9ab2f84e7072af0746b266eb180eb8a440b582b3652044a55594e48652ad96e5
+Change: UNFOLLOW @danscavino (ID 620571475) -> @MaxMillerOH (ID 1148299267481563138)
+Original observation (UTC): 2026-12-29T09:51:22.536Z
+Verified at (UTC): 2026-12-29T10:21:25.032Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-29T09:51:25.035Z
+Profile response SHA-256: 7c3fb953515dc3b87005177b8dcf01060d8f1dd48b988ed64092e9f21e0229b8
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1008
+GET https://api.twitter.com/2/users/620571475/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-29T10:21:24.363Z to 2026-12-29T10:21:24.832Z, HTTP 200, SHA-256 100d4a320346b1fb6a2c6460c8421d8c3d95ee48bbb83f2b4de82e5c78608a79
+Page 2: 2026-12-29T10:21:24.835Z to 2026-12-29T10:21:25.032Z, HTTP 200, SHA-256 53e167e2ff6a946cb6aec0ea7b62f5881ea989dc5c83a84b186a3d388511696f
+Private snapshot SHA-256 (uncompressed): 50bdc0f356f2014d3dad1a39021742e3a6af1fa9184893e63d6923d1dc889b29
