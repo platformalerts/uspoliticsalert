@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 160626735_FOLLOW_katiemiller_emilyakopp_7873bfd6f8bf.txt
+Original SHA-256: 8e26186ab102ae1e0619a21c4f41953342b89af8d44b705d8a504ad77015488b
+Change: FOLLOW @katiemiller (ID 240504013) -> @emilyakopp (ID 303434772)
+Original observation (UTC): 2026-12-29T16:06:26.735Z
+Verified at (UTC): 2026-12-29T16:36:35.359Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-29T16:06:32.307Z
+Profile response SHA-256: 21a73c9b5140e82bdf233432685fd8cab523d77056d2fc1ee05ab4347354f71a
+Latest visible post (UTC): 2026-12-29T15:11:52Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 928
+GET https://api.twitter.com/2/users/240504013/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-29T16:36:34.854Z to 2026-12-29T16:36:35.359Z, HTTP 200, SHA-256 62e5d51a7d79adb29e7113a0c9449be9151c3630ec2acd9a93da3cb5e994744f
+Private snapshot SHA-256 (uncompressed): ece087b68e62afdda2fdecfb42158d093f610ef7771dac7ca8b15884d2174fb3
