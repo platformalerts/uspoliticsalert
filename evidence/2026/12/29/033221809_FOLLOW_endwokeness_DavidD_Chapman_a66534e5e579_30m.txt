@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 033221809_FOLLOW_endwokeness_DavidD_Chapman_a66534e5e579.txt
+Original SHA-256: 7fbd083630002ae9db2a31e3e7f8668293b7bb8d1cabb7cc0eaf392c1dad7195
+Change: FOLLOW @endwokeness (ID 1552795969959636992) -> @DavidD_Chapman (ID 3063933906)
+Original observation (UTC): 2026-12-29T03:32:21.809Z
+Verified at (UTC): 2026-12-29T04:02:29.487Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-29T03:32:22.838Z
+Profile response SHA-256: 5cabb45df3b43166268fba1dc8b3278cea7fd8b9942efacd64f8428de179f90f
+Latest visible post (UTC): 2026-12-29T00:59:02Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1451
+GET https://api.twitter.com/2/users/1552795969959636992/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-29T04:02:28.853Z to 2026-12-29T04:02:29.206Z, HTTP 200, SHA-256 71cc2af440e0b417c2b6faf720d434bac49129b58ae57fe1dbe8c3f86f5032b1
+Page 2: 2026-12-29T04:02:29.209Z to 2026-12-29T04:02:29.487Z, HTTP 200, SHA-256 ee6b8a28ad288e6e861301c041871fe6fcabb45778dd4e0c41b015e9e2e76441
+Private snapshot SHA-256 (uncompressed): 57f621b1a8554d050649fab91428a8dce256db8671f232e06769419c2289b7ab
