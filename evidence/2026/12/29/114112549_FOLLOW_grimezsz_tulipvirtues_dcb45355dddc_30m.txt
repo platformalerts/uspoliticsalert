@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 114112549_FOLLOW_grimezsz_tulipvirtues_dcb45355dddc.txt
+Original SHA-256: b82561276456c435b1f91a2f41ca85c877b17e2aa10baf6d5c5f33d3f47c3e73
+Change: FOLLOW @grimezsz (ID 276540738) -> @tulipvirtues (ID 1496391760167280647)
+Original observation (UTC): 2026-12-29T11:41:12.549Z
+Verified at (UTC): 2026-12-29T12:11:18.577Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-29T11:41:24.071Z
+Profile response SHA-256: 4647bc69292efa350996a0cd53bfce307e846c2ba9063a4a653aa91ae52a5110
+Latest visible post (UTC): 2026-12-29T01:55:05Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 3906
+GET https://api.twitter.com/2/users/276540738/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-29T12:11:16.876Z to 2026-12-29T12:11:17.290Z, HTTP 200, SHA-256 d466fc235cb89c71cb89d9eaa566945066ef58fd2855c2a7593055f5ada5a212
+Page 2: 2026-12-29T12:11:17.293Z to 2026-12-29T12:11:17.696Z, HTTP 200, SHA-256 ea501d6167c2f90857ec64442972b32155ca01440a256ce001f6eee363a83a08
+Page 3: 2026-12-29T12:11:17.701Z to 2026-12-29T12:11:18.172Z, HTTP 200, SHA-256 c43034aa741944c2ac438a2d5f70e812230a56023c1c1bd1fa8190f515987423
+Page 4: 2026-12-29T12:11:18.181Z to 2026-12-29T12:11:18.577Z, HTTP 200, SHA-256 484c2ccaae9e09e86f8e3e865788059c32e3247b8bf5cccba594fcccc6aae7a5
+Private snapshot SHA-256 (uncompressed): 399e81ba92e88d5f68b820678f80a259b4247c9ad6522a6e27b4db4901ebff0f
