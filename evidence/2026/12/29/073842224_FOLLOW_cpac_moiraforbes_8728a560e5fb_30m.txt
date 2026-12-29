@@ -1,0 +1,29 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 073842224_FOLLOW_cpac_moiraforbes_8728a560e5fb.txt
+Original SHA-256: 1b3b1ce1d34b6f292c4e1257e83c9203320aa90104af1045071d14c1b1b20dc7
+Change: FOLLOW @cpac (ID 120295432) -> @moiraforbes (ID 42212356)
+Original observation (UTC): 2026-12-29T07:38:42.224Z
+Verified at (UTC): 2026-12-29T08:08:52.111Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: reactivated?
+Checked at (UTC): 2026-12-29T07:38:48.040Z
+Profile response SHA-256: 87290fc5b45a6e0100122452469d112a7a6d34eb81e53291671d81ede5d88b85
+Latest visible post (UTC): 2025-10-03T22:31:23Z
+Post date derived from the most recent post ID returned by X.
+Possible reactivation only. No visible post in over 180 days does not establish reactivation.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4999
+GET https://api.twitter.com/2/users/120295432/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-29T08:08:49.856Z to 2026-12-29T08:08:50.256Z, HTTP 200, SHA-256 effd5ba08bb7b866bafbdbe384b3a16e06bc1e9f76a1ad3b779921ddc8017068
+Page 2: 2026-12-29T08:08:50.259Z to 2026-12-29T08:08:50.667Z, HTTP 200, SHA-256 0c094e96ad5017fc0e8f0faa31860ade12418d13646bea69c6fec57ea66ac4b3
+Page 3: 2026-12-29T08:08:50.673Z to 2026-12-29T08:08:51.094Z, HTTP 200, SHA-256 1511eaedce31c96a6e8532a0ada06231a3a11b19de544c160f978e1c8da1ae7a
+Page 4: 2026-12-29T08:08:51.098Z to 2026-12-29T08:08:51.532Z, HTTP 200, SHA-256 5976370a7380e675a9cca24276d1ed3ef97428b4bfb89faf5c9ca96f32eafdf8
+Page 5: 2026-12-29T08:08:51.537Z to 2026-12-29T08:08:52.111Z, HTTP 200, SHA-256 642395af4ce5ce5024653b375eda831abae4b0b0356b65b39baef73e1925569e
+Private snapshot SHA-256 (uncompressed): ddf94c023f06b260081aed6a55f0057141e9a3905baa4f9b9d89bd2325d15322
