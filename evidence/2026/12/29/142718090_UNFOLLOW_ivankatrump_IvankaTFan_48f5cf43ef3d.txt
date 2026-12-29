@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 142718090_UNFOLLOW_ivankatrump_IvankaTFan_48f5cf43ef3d
+Change: UNFOLLOW (inferred from account IDs)
+Source: @ivankatrump (ID 52544275) https://x.com/ivankatrump
+Target: @IvankaTFan (ID 141946686) https://x.com/IvankaTFan
+X account fields (JSON extract): {"id":"141946686","name":"Ivanka Trump Fan","username":"IvankaTFan"}
+Observed at (UTC): 2026-12-29T14:27:18.090Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1833
+GET https://api.twitter.com/2/users/52544275/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-29T01:50:58.122Z to 2026-12-29T01:51:03.676Z, HTTP 200, SHA-256 a0711ecf38523d2fa56fab6270e7002a67ae41e2c3e3259e455729f934b42ad7
+Page 2: 2026-12-29T01:51:03.678Z to 2026-12-29T01:51:04.026Z, HTTP 200, SHA-256 98df641e38f1975e87023290208456ac1e421b6f6bff3445bf06a007b182c8f2
+Private snapshot SHA-256 (uncompressed): f8469f09515292f3dcd7f58c8bf28328082b3176d8fd510dc5e902da0dedf52c
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1832
+GET https://api.twitter.com/2/users/52544275/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-29T14:27:17.232Z to 2026-12-29T14:27:17.704Z, HTTP 200, SHA-256 a0711ecf38523d2fa56fab6270e7002a67ae41e2c3e3259e455729f934b42ad7
+Page 2: 2026-12-29T14:27:17.706Z to 2026-12-29T14:27:18.090Z, HTTP 200, SHA-256 c70ffa2eea8c828094ffaaa2f10406ec96fc577dca79a3749e37418e5c92932a
+Private snapshot SHA-256 (uncompressed): d856f07341f8ceab2c29c26049d786703f16a121c9b4d4fd143ce8962e67cd90
