@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 181420490_FOLLOW_aaron_reitz_PrayTheRosary_54283689b103.txt
+Original SHA-256: e7c88dbd086d67970c7c24a607aceb39db3170153f290896b72ba3d7d6d51f75
+Change: FOLLOW @aaron_reitz (ID 2697193014) -> @PrayTheRosary (ID 1457480515477442568)
+Original observation (UTC): 2026-12-29T18:14:20.490Z
+Verified at (UTC): 2026-12-29T18:44:32.013Z
+Elapsed seconds: 1812
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-29T18:14:29.785Z
+Profile response SHA-256: 2722d03761d88d144fe4afd62570d84d2f3621330b8b06e6bb96daf2be358cff
+Latest visible post (UTC): 2026-12-29T15:19:58Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2995
+GET https://api.twitter.com/2/users/2697193014/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-29T18:44:30.841Z to 2026-12-29T18:44:31.259Z, HTTP 200, SHA-256 e8ee4c0b56511c6ca608f0b1022e2d7e073525a0ecbc39d0bc62a0cfa210fd9c
+Page 2: 2026-12-29T18:44:31.263Z to 2026-12-29T18:44:31.647Z, HTTP 200, SHA-256 566ed46c9f63028444e07e20315ccde4c89a1a9a952442aadf48a38a728b4919
+Page 3: 2026-12-29T18:44:31.658Z to 2026-12-29T18:44:32.013Z, HTTP 200, SHA-256 c8ae654e1fde9b3c301f3e922467e1d0689bdb960abf8da83d2ac8213ceff8be
+Private snapshot SHA-256 (uncompressed): 7aeb8e25569dd2407982182f16fc6a3b5bef22b7ad12cf777aa0b99ae3f88867
