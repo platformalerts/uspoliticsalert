@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 135922467_FOLLOW_glennbeck_bobvanderplaats_6b488c1d52e2
+Change: FOLLOW (inferred from account IDs)
+Source: @glennbeck (ID 17454769) https://x.com/glennbeck
+Target: @bobvanderplaats (ID 19602035) https://x.com/bobvanderplaats
+X account fields (JSON extract): {"id":"19602035","name":"Bob Vander Plaats","username":"bobvanderplaats"}
+Observed at (UTC): 2026-12-29T13:59:22.467Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 897
+GET https://api.twitter.com/2/users/17454769/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-29T09:30:11.706Z to 2026-12-29T09:30:12.062Z, HTTP 200, SHA-256 dfd0d46779040932c5fbcde6191ceca48457a5a6353e572014f817984ad4a835
+Private snapshot SHA-256 (uncompressed): 4e06ed225e10f37862920aa3d68d1388b6a92a3a40259b93004b493444440caf
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 898
+GET https://api.twitter.com/2/users/17454769/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-29T13:59:22.086Z to 2026-12-29T13:59:22.467Z, HTTP 200, SHA-256 9b9c429882db06f662375db0ab90b67add2916e7cf6f678a420f0830405944a7
+Private snapshot SHA-256 (uncompressed): 8513904e9aabc3b28674b2fca3fa240c401a5a07e3a456990f59e9c5db4f5dd3
