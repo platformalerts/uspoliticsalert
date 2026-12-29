@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 112205601_UNFOLLOW_tulsigabbard_cameron8digi_9152ad0aae91
+Change: UNFOLLOW (inferred from account IDs)
+Source: @tulsigabbard (ID 26637348) https://x.com/tulsigabbard
+Target: @cameron8digi (ID 1092578712145588224) https://x.com/cameron8digi
+X account fields (JSON extract): {"id":"1092578712145588224","name":"cameron🇺🇸","username":"cameron8digi"}
+Observed at (UTC): 2026-12-29T11:22:05.601Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1229
+GET https://api.twitter.com/2/users/26637348/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-28T22:23:10.094Z to 2026-12-28T22:23:10.588Z, HTTP 200, SHA-256 267bdc678defb75e1afe625a6a401cc58f1269d01521b6fb156a7bd98d1efc3e
+Page 2: 2026-12-28T22:23:10.590Z to 2026-12-28T22:23:10.879Z, HTTP 200, SHA-256 144a4a887435903646677d9f77404015cd3a98ce4118ab2ae3cc337f4fb03b5e
+Private snapshot SHA-256 (uncompressed): e9bf94ef2fcd5cee74610572591d155a26e6f49a6ce3312799f6abe7c2083006
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1228
+GET https://api.twitter.com/2/users/26637348/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-29T11:22:04.942Z to 2026-12-29T11:22:05.324Z, HTTP 200, SHA-256 268410adf36b798b1c2fe6cca3cf75892a649ec722d175fa1dd9c5030e9abf19
+Page 2: 2026-12-29T11:22:05.327Z to 2026-12-29T11:22:05.601Z, HTTP 200, SHA-256 d1975717f5993f8608e3a718035399cbe7cb1868bd90df09b50a82356750d886
+Private snapshot SHA-256 (uncompressed): a5b355888253d64b2d39abf671e1980b5bf638f9259f23de316dc81eb515c6cf
