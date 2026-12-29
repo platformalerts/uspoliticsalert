@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 050314369_FOLLOW_erictrump_DavidD_Chapman_3426cf5aaa45
+Change: FOLLOW (inferred from account IDs)
+Source: @erictrump (ID 39349894) https://x.com/erictrump
+Target: @DavidD_Chapman (ID 3063933906) https://x.com/DavidD_Chapman
+X account fields (JSON extract): {"id":"3063933906","name":"David D. Chapman","username":"DavidD_Chapman"}
+Observed at (UTC): 2026-12-29T05:03:14.369Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1313
+GET https://api.twitter.com/2/users/39349894/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-28T19:06:15.102Z to 2026-12-28T19:06:15.571Z, HTTP 200, SHA-256 9020bf6297f65eb5fcc2185921367e03f94ba9a5f797cc1b9c40f381c6b35d18
+Page 2: 2026-12-28T19:06:15.573Z to 2026-12-28T19:06:15.859Z, HTTP 200, SHA-256 fd170e31b31fa78fa4f16c671453bd626249831dcace030296d9bf063c5f1f83
+Private snapshot SHA-256 (uncompressed): 53174ccbfbec17bd44c50d13acc367ccc6e383b677663087bf37472a325edd88
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1314
+GET https://api.twitter.com/2/users/39349894/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-29T05:03:13.733Z to 2026-12-29T05:03:14.111Z, HTTP 200, SHA-256 7b1e3d288c7b5885285fbe7600e1dd2163d0b069e55167bf123bb8c12dad5928
+Page 2: 2026-12-29T05:03:14.115Z to 2026-12-29T05:03:14.369Z, HTTP 200, SHA-256 922502c604326fa40278dd7a1123ae0c38095f013db2714dd2251c9ff280bd41
+Private snapshot SHA-256 (uncompressed): 900b4aac2d1a9dc099fa62eb153f15c268eaf9687fb2d5c205bf6407c4826a4b
