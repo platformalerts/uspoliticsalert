@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 022811316_FOLLOW_asahutchinson_PhilCollinsWI_0e7ad176fc05
+Change: FOLLOW (inferred from account IDs)
+Source: @asahutchinson (ID 269992801) https://x.com/asahutchinson
+Target: @PhilCollinsWI (ID 36383638) https://x.com/PhilCollinsWI
+X account fields (JSON extract): {"id":"36383638","name":"Phil Collins","username":"PhilCollinsWI"}
+Observed at (UTC): 2026-12-29T02:28:11.316Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 723
+GET https://api.twitter.com/2/users/269992801/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-27T18:51:05.020Z to 2026-12-27T18:51:05.327Z, HTTP 200, SHA-256 06a7ac9d6f1481830d0c2a60e76ba9ae2582ff10a5ace8a029564400a4648f75
+Private snapshot SHA-256 (uncompressed): 0ded64983aeeff2ddea654eeb268d18ff1fd12bde1a43b9f750f1b380bacf2d1
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 724
+GET https://api.twitter.com/2/users/269992801/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-29T02:28:10.924Z to 2026-12-29T02:28:11.316Z, HTTP 200, SHA-256 88495b5caa6856ce7c33e259d664d11fdf9e6f890010145c4a84b5c2f4f1cb37
+Private snapshot SHA-256 (uncompressed): 0423fe4dbf0a02170ebfd51c1f8ff6b1454aaf1e55b77724331fe82d318b3d1e
