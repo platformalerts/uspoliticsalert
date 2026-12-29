@@ -1,0 +1,30 @@
+Platform Alerts | X following list observation
+Evidence ID: 045919638_UNFOLLOW_davidsacks_sfpiotr_8461a2224a29
+Change: UNFOLLOW (inferred from account IDs)
+Source: @davidsacks (ID 1137701) https://x.com/davidsacks
+Target: @sfpiotr (ID 2332321658) https://x.com/sfpiotr
+X account fields (JSON extract): {"id":"2332321658","name":"Piotrus Stanislaw","username":"sfpiotr"}
+Observed at (UTC): 2026-12-29T04:59:19.638Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 3532
+GET https://api.twitter.com/2/users/1137701/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-28T07:59:09.154Z to 2026-12-28T07:59:09.509Z, HTTP 200, SHA-256 fbf95555dfee3063feec14188189fd79ca23ed26a7f41eea31ad2b22bcd9b200
+Page 2: 2026-12-28T07:59:09.511Z to 2026-12-28T07:59:10.063Z, HTTP 200, SHA-256 82361c11df6f3278d6bd6d30e454effd6a0fc969469ba04428ae7e003bcd14df
+Page 3: 2026-12-28T07:59:10.066Z to 2026-12-28T07:59:10.492Z, HTTP 200, SHA-256 68ecd5e6e463a9691bbd7a38214b8f8d19abd6bd06e4b57d82ce2c569a160704
+Page 4: 2026-12-28T07:59:10.494Z to 2026-12-28T07:59:10.837Z, HTTP 200, SHA-256 21372f4640d9ba1bbb1c8fee29ddd3d867354ab0769e0b76c64e5a0a0e1d657e
+Private snapshot SHA-256 (uncompressed): 19c42e97656a88468c9fabc85aff26a20403a24b70543aedc42bbe606c24148c
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 3531
+GET https://api.twitter.com/2/users/1137701/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-29T04:59:17.866Z to 2026-12-29T04:59:18.478Z, HTTP 200, SHA-256 fbf95555dfee3063feec14188189fd79ca23ed26a7f41eea31ad2b22bcd9b200
+Page 2: 2026-12-29T04:59:18.482Z to 2026-12-29T04:59:18.862Z, HTTP 200, SHA-256 21399372b86c7b8a20f4ec56f09da2d5088ca806eb3d0365119cc189dab3ed00
+Page 3: 2026-12-29T04:59:18.865Z to 2026-12-29T04:59:19.364Z, HTTP 200, SHA-256 8bc9f214ead971c1f443890c557238891e70c27dfba10e283ecf12d44eafeaff
+Page 4: 2026-12-29T04:59:19.367Z to 2026-12-29T04:59:19.638Z, HTTP 200, SHA-256 74557e88d1a4ae5c915f5b144a8d571196737cf820b207bd34a721c8843d2e15
+Private snapshot SHA-256 (uncompressed): 4227e30e52fe0aae1005f36a755d0a43739c1ed21a254ae7d1f3ff9328f004d2
