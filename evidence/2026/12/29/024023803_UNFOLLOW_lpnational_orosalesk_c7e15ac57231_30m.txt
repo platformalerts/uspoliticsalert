@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 024023803_UNFOLLOW_lpnational_orosalesk_c7e15ac57231.txt
+Original SHA-256: 1baffaa4ac59737cb9b3b1e2a23ad4f0ab719e69e572c27dcf57819b97f9ef55
+Change: UNFOLLOW @lpnational (ID 31464977) -> @orosalesk (ID 73822947)
+Original observation (UTC): 2026-12-29T02:40:23.803Z
+Verified at (UTC): 2026-12-29T03:10:29.917Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-29T02:40:34.297Z
+Profile response SHA-256: 9525acf3e3c897519834958c4bcc220a5bb46393aeed451d67f760cd0806aada
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 6677
+GET https://api.twitter.com/2/users/31464977/following?max_results=1000
+Pages: 7 (no further token)
+Page 1: 2026-12-29T03:10:26.940Z to 2026-12-29T03:10:27.426Z, HTTP 200, SHA-256 be8bc3be338dc9ebbbb4e247c52d06a41e4a11969e2096435edd972fc1f033c3
+Page 2: 2026-12-29T03:10:27.430Z to 2026-12-29T03:10:27.835Z, HTTP 200, SHA-256 b4c28c7bf2b2190026791a81515855f65855b5873cf56959438860ecbcb6b802
+Page 3: 2026-12-29T03:10:27.844Z to 2026-12-29T03:10:28.231Z, HTTP 200, SHA-256 9a2b3afea860c8e7ddc1fdb243e84ef660bc30b8b1e64950a30896aae1052a4b
+Page 4: 2026-12-29T03:10:28.239Z to 2026-12-29T03:10:28.730Z, HTTP 200, SHA-256 91d001378796c6f517c7c65891b7407c1aea86e3294691e2ab91df9385d04a64
+Page 5: 2026-12-29T03:10:28.740Z to 2026-12-29T03:10:29.096Z, HTTP 200, SHA-256 5d681929724ff19f1204a5b2decc563515c4b74b9d7d87c74e8c89ade8803c7a
+Page 6: 2026-12-29T03:10:29.106Z to 2026-12-29T03:10:29.615Z, HTTP 200, SHA-256 1fb7e809db7a5ed8f69d5c1862893d68eebe443af2b2d52bdc83431f6ec6c672
+Page 7: 2026-12-29T03:10:29.622Z to 2026-12-29T03:10:29.917Z, HTTP 200, SHA-256 3d980502a85392b9121f6656f36bd96c5e9ca9aaead8a77a6ef10ddfd1a6c3a2
+Private snapshot SHA-256 (uncompressed): e3dd465195f64f514586236ee2d1d406af018a0e5841305dbeafcd952ea39598
