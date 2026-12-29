@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 173433584_FOLLOW_jessebwatters_DavidD_Chapman_37041ab0546e
+Change: FOLLOW (inferred from account IDs)
+Source: @jessebwatters (ID 56561449) https://x.com/jessebwatters
+Target: @DavidD_Chapman (ID 3063933906) https://x.com/DavidD_Chapman
+X account fields (JSON extract): {"id":"3063933906","name":"David D. Chapman","username":"DavidD_Chapman"}
+Observed at (UTC): 2026-12-29T17:34:33.584Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1904
+GET https://api.twitter.com/2/users/56561449/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-27T21:58:10.212Z to 2026-12-27T21:58:10.553Z, HTTP 200, SHA-256 5945f7878be2b04b26d78b9c6be671f9b0aedc950b61403dae481edb67fd772b
+Page 2: 2026-12-27T21:58:10.555Z to 2026-12-27T21:58:10.934Z, HTTP 200, SHA-256 2368b799f95cf252fda61e8e49c3724fabce2577907573b2fb64e4c843261526
+Private snapshot SHA-256 (uncompressed): 489d694206b583d3dbcc4979c333d8bd22853ad06688fc1636f196c185a67ca4
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1905
+GET https://api.twitter.com/2/users/56561449/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-29T17:34:32.730Z to 2026-12-29T17:34:33.176Z, HTTP 200, SHA-256 e6495477ef7fae3802055b7becfa225f8bf20c194b5a547559735dd16a7cd66c
+Page 2: 2026-12-29T17:34:33.180Z to 2026-12-29T17:34:33.584Z, HTTP 200, SHA-256 5596067fc5840c619eca9629370d57eb044221bfbf6648b48d59ade650466e36
+Private snapshot SHA-256 (uncompressed): de0a1b13b012b8af211f98f7f5bd833fa711d8185541512f81ba860e904a880b
