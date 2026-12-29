@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 025708004_UNFOLLOW_ilhanmn_HaleyforMI_39c35a2e449f
+Change: UNFOLLOW (inferred from account IDs)
+Source: @ilhanmn (ID 783792992) https://x.com/ilhanmn
+Target: @HaleyforMI (ID 391445643) https://x.com/HaleyforMI
+X account fields (JSON extract): {"id":"391445643","name":"Haley Stevens","username":"HaleyforMI"}
+Observed at (UTC): 2026-12-29T02:57:08.004Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1592
+GET https://api.twitter.com/2/users/783792992/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-28T16:24:21.296Z to 2026-12-28T16:24:21.921Z, HTTP 200, SHA-256 967251ca1d24b598870c6c3ffbf3d62f7633393c8d577c3c3dca5e67e91a2a81
+Page 2: 2026-12-28T16:24:21.927Z to 2026-12-28T16:24:22.266Z, HTTP 200, SHA-256 acda08b1d466041a5f1a5af71d91103d127e6468045ff9794fd42f010c58a4a7
+Private snapshot SHA-256 (uncompressed): 451c2663c072b3e4e0eb6ff8d20c9921fd76b15bb4c32b930c60f3c18a8f7659
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1590
+GET https://api.twitter.com/2/users/783792992/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-29T02:57:07.315Z to 2026-12-29T02:57:07.701Z, HTTP 200, SHA-256 38c0005a7a3ee855445ff18c5f2adad5f25fcb3cc8fa0d3ef319f42cb50f7ee2
+Page 2: 2026-12-29T02:57:07.704Z to 2026-12-29T02:57:08.004Z, HTTP 200, SHA-256 447bd8c1083bc070141f8c25073a2fc38773d0a2570a9303c87be6cec155dcf3
+Private snapshot SHA-256 (uncompressed): 0217e407807a1531a2a65e79b609b56bde72f714493a3bf2ad07e01e81d62e65
