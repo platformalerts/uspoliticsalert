@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 001618321_FOLLOW_natemorris_KatieMiller_b958ae1c8ad8
+Change: FOLLOW (inferred from account IDs)
+Source: @natemorris (ID 18659230) https://x.com/natemorris
+Target: @KatieMiller (ID 240504013) https://x.com/KatieMiller
+X account fields (JSON extract): {"id":"240504013","name":"Katie Miller","username":"KatieMiller"}
+Observed at (UTC): 2026-12-29T00:16:18.321Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1139
+GET https://api.twitter.com/2/users/18659230/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-28T19:26:07.038Z to 2026-12-28T19:26:07.411Z, HTTP 200, SHA-256 d78f8d9f01b1104330edbe72a3c691023e97b02ad4a9a650dd9aa1caaa15a52a
+Page 2: 2026-12-28T19:26:07.414Z to 2026-12-28T19:26:07.693Z, HTTP 200, SHA-256 48beaf42dfcd80e312094115fad21b651bd80bf801d84625a188b4776181f0a3
+Private snapshot SHA-256 (uncompressed): 74b91f51509d41d584794c5382b1698c8304f626a616e8e1573f25c457ece101
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1140
+GET https://api.twitter.com/2/users/18659230/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-29T00:16:17.631Z to 2026-12-29T00:16:18.060Z, HTTP 200, SHA-256 66edd63166616193cd3b3ded6356a86d4a3f32bae4d800c77cbdb535bf800d2f
+Page 2: 2026-12-29T00:16:18.064Z to 2026-12-29T00:16:18.321Z, HTTP 200, SHA-256 5cab4ef18685c5aa289827dfbc38adba846c978c26ecb9641ceaf144f05a4fd5
+Private snapshot SHA-256 (uncompressed): 5ccca66cddfb172d21b5c137c3eb268ad9fc28e8fbc374af4c575cb9e3ae4550
