@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 064622298_UNFOLLOW_kristinoem_Gweisenbeis_f08846d48593
+Change: UNFOLLOW (inferred from account IDs)
+Source: @kristinoem (ID 114388293) https://x.com/kristinoem
+Target: @Gweisenbeis (ID 269009245) https://x.com/Gweisenbeis
+X account fields (JSON extract): {"id":"269009245","name":"Garth Eisenbeis 🇺🇸","username":"Gweisenbeis"}
+Observed at (UTC): 2026-12-29T06:46:22.298Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2923
+GET https://api.twitter.com/2/users/114388293/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-28T13:35:22.090Z to 2026-12-28T13:35:22.520Z, HTTP 200, SHA-256 8f2408c562284160a11086aa1661706f263c92390267a74a9ae0bd5019d321a7
+Page 2: 2026-12-28T13:35:22.523Z to 2026-12-28T13:35:23.031Z, HTTP 200, SHA-256 7e583aedc21e427ce455741bdc0ba7e0befbca2a688d90c871c4245b8ea2e13f
+Page 3: 2026-12-28T13:35:23.036Z to 2026-12-28T13:35:23.402Z, HTTP 200, SHA-256 8c77cb9de9b6b5ec752c24e5c32d8d42bdb398a7fa9ca3907689353049612f41
+Private snapshot SHA-256 (uncompressed): 47ea431a15788ce93b2960356b4ac762a6f24fbcb57380ecfb8abbebdc5455de
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2922
+GET https://api.twitter.com/2/users/114388293/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-29T06:46:21.103Z to 2026-12-29T06:46:21.531Z, HTTP 200, SHA-256 46bb58c897896b273d92d2910ec481f68f6ab83ff608a5b226988eb41261cb8a
+Page 2: 2026-12-29T06:46:21.532Z to 2026-12-29T06:46:21.920Z, HTTP 200, SHA-256 26a073c08a3a2c6936bb22a2c1f7cd137edb2eee62c8b055c65529c91622cbc4
+Page 3: 2026-12-29T06:46:21.923Z to 2026-12-29T06:46:22.298Z, HTTP 200, SHA-256 b204dad992b94f1d40431dadff821d7c4bb7a86a6dee01eb583612078dc9c372
+Private snapshot SHA-256 (uncompressed): d8078c966bf156fb81a5f750a157b7f0cd384dcc1abe9f5d6617300265869cc2
