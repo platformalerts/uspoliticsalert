@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 145710278_FOLLOW_natemorris_Newsforce_13157b977a9d
+Change: FOLLOW (inferred from account IDs)
+Source: @natemorris (ID 18659230) https://x.com/natemorris
+Target: @Newsforce (ID 1476449188770729984) https://x.com/Newsforce
+X account fields (JSON extract): {"id":"1476449188770729984","name":"NewsForce","username":"Newsforce"}
+Observed at (UTC): 2026-12-29T14:57:10.278Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1140
+GET https://api.twitter.com/2/users/18659230/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-29T07:09:15.623Z to 2026-12-29T07:09:15.989Z, HTTP 200, SHA-256 66edd63166616193cd3b3ded6356a86d4a3f32bae4d800c77cbdb535bf800d2f
+Page 2: 2026-12-29T07:09:15.992Z to 2026-12-29T07:09:16.306Z, HTTP 200, SHA-256 5cab4ef18685c5aa289827dfbc38adba846c978c26ecb9641ceaf144f05a4fd5
+Private snapshot SHA-256 (uncompressed): 7b52ee5f6f096f0cffb3603f724821c3ae24f876b5b4e07887ce8aa1684e7ff4
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1141
+GET https://api.twitter.com/2/users/18659230/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-29T14:57:09.657Z to 2026-12-29T14:57:10.022Z, HTTP 200, SHA-256 2d085a4086f899d2388d5b1ba61d60fa70622d3cab37aa47db605e575782548c
+Page 2: 2026-12-29T14:57:10.026Z to 2026-12-29T14:57:10.278Z, HTTP 200, SHA-256 d8364c9294113921d9b66eafbc4773623c153494ac0bfa8af4264b82b2311abf
+Private snapshot SHA-256 (uncompressed): 547c801f3c925bc4ecdb5ef97efb276cccbc479cb0db0e704f264162e055dd99
