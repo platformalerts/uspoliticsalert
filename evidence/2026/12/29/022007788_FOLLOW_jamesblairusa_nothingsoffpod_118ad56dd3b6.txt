@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 022007788_FOLLOW_jamesblairusa_nothingsoffpod_118ad56dd3b6
+Change: FOLLOW (inferred from account IDs)
+Source: @jamesblairusa (ID 1061762696) https://x.com/jamesblairusa
+Target: @nothingsoffpod (ID 1897350293366456320) https://x.com/nothingsoffpod
+X account fields (JSON extract): {"id":"1897350293366456320","name":"Nothing’s Off The Table with Louis Ruggiero","username":"nothingsoffpod"}
+Observed at (UTC): 2026-12-29T02:20:07.788Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2089
+GET https://api.twitter.com/2/users/1061762696/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-28T12:09:06.798Z to 2026-12-28T12:09:07.251Z, HTTP 200, SHA-256 2a660580c345ff3e06728452958e78f3c5ced259a3dd0d779dac235ea322a0de
+Page 2: 2026-12-28T12:09:07.254Z to 2026-12-28T12:09:07.816Z, HTTP 200, SHA-256 7bae8ab2d3d7df4b6d41bb071e6ec00e051e93a7384a897de2627170995e829e
+Page 3: 2026-12-28T12:09:07.819Z to 2026-12-28T12:09:08.046Z, HTTP 200, SHA-256 77355e9ddc0c99c3fa49a4c8d46e6ac048500c5b34ffd129edab5e49b01f5c72
+Private snapshot SHA-256 (uncompressed): f88a3394eb9d47d74eb40256f52c49bda422ebfdf39e1b76f0efb52613e33181
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2093
+GET https://api.twitter.com/2/users/1061762696/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-29T02:20:06.644Z to 2026-12-29T02:20:07.105Z, HTTP 200, SHA-256 9f0fc5466d16d2205121565cd826e4c66c390e00c1a0c8f8f20a7bf13eeba667
+Page 2: 2026-12-29T02:20:07.109Z to 2026-12-29T02:20:07.542Z, HTTP 200, SHA-256 072d465443e95d04d4730aad4ba3afd8017414bcfb4e0575ff4f5bea4c60ef94
+Page 3: 2026-12-29T02:20:07.546Z to 2026-12-29T02:20:07.788Z, HTTP 200, SHA-256 067d1f4e04d6b1c2210662c31a1a7be870ae7a34c2b522978dfcb558e8144f49
+Private snapshot SHA-256 (uncompressed): 573a50244edcf5366e5f072232ffeaaf996825e7668964484d941c05cdb141b0
