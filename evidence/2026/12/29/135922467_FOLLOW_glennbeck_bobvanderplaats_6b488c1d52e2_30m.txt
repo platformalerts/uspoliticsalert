@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 135922467_FOLLOW_glennbeck_bobvanderplaats_6b488c1d52e2.txt
+Original SHA-256: af090b1b26de81abddca357fd3d8aa46fc70e57a556946ea4e0fc390e5df0296
+Change: FOLLOW @glennbeck (ID 17454769) -> @bobvanderplaats (ID 19602035)
+Original observation (UTC): 2026-12-29T13:59:22.467Z
+Verified at (UTC): 2026-12-29T14:29:28.272Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-29T13:59:25.052Z
+Profile response SHA-256: 1b179ebbdd6b964523f6670a95268643b44315a4bf54a5ff0160b8fc3b2467e1
+Latest visible post (UTC): 2026-12-24T15:28:20Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 898
+GET https://api.twitter.com/2/users/17454769/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-29T14:29:27.849Z to 2026-12-29T14:29:28.272Z, HTTP 200, SHA-256 9b9c429882db06f662375db0ab90b67add2916e7cf6f678a420f0830405944a7
+Private snapshot SHA-256 (uncompressed): d3bcf6e5f7c30206b80e507349a0246e7528c8e2f9c71daf85c3eca602d74ce4
