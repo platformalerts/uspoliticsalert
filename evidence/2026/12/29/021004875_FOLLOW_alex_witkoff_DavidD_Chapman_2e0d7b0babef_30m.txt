@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 021004875_FOLLOW_alex_witkoff_DavidD_Chapman_2e0d7b0babef.txt
+Original SHA-256: 97644227a00c9c2f8a61135decd7b96d4590ce1ace325d7259cada36e61b1262
+Change: FOLLOW @alex_witkoff (ID 1813196080848265217) -> @DavidD_Chapman (ID 3063933906)
+Original observation (UTC): 2026-12-29T02:10:04.875Z
+Verified at (UTC): 2026-12-29T02:40:13.268Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-29T02:10:15.334Z
+Profile response SHA-256: 5cabb45df3b43166268fba1dc8b3278cea7fd8b9942efacd64f8428de179f90f
+Latest visible post (UTC): 2026-12-29T00:59:02Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 690
+GET https://api.twitter.com/2/users/1813196080848265217/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-29T02:40:12.961Z to 2026-12-29T02:40:13.268Z, HTTP 200, SHA-256 83d022386d81e27b1080ce46ce3cbc059c1fc70ebbe268156274827c4e34604f
+Private snapshot SHA-256 (uncompressed): c13a468df729b6f308ed93e282c11bf2dc54091a949a261aa052d98e234bf279
