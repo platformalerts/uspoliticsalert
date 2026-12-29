@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 215830827_UNFOLLOW_marcorubio_Martiasper_007efbdcf494.txt
+Original SHA-256: 69e7c80857552e11529c545fd4c87428da52cd5b4ab3bf12439a28cb714138f6
+Change: UNFOLLOW @marcorubio (ID 15745368) -> @Martiasper (ID 33683646)
+Original observation (UTC): 2026-12-29T21:58:30.827Z
+Verified at (UTC): 2026-12-29T22:28:38.192Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-29T21:58:33.416Z
+Profile response SHA-256: 3b239706b4a9abcde433afe103a4d6cce53d732f412d05160f0030020de35b99
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2599
+GET https://api.twitter.com/2/users/15745368/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-29T22:28:36.841Z to 2026-12-29T22:28:37.418Z, HTTP 200, SHA-256 3685f935f4fe68b478655b76bce429d5036dd54580be698cbb5ce6fdc9c2c62c
+Page 2: 2026-12-29T22:28:37.420Z to 2026-12-29T22:28:37.860Z, HTTP 200, SHA-256 b98936fa836ac023a3a528ecbf49c8edc4a1017deccfea78a95e03162ebd51da
+Page 3: 2026-12-29T22:28:37.864Z to 2026-12-29T22:28:38.192Z, HTTP 200, SHA-256 7478b15d6516a9c399cab5122ddc888619568c0714fa92dcbe5f49e323b3767e
+Private snapshot SHA-256 (uncompressed): bad0146ca11af671cb1b059e5a1bd93c822ec194a56c135b665b5ffe287d6d52
