@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 114112549_FOLLOW_grimezsz_knowerofmarkets_c21e55acc6d8.txt
+Original SHA-256: 4109eaac0cc4323cab74d5ca7ba27e0ca369c7985f9b3977c44d35059bed1441
+Change: FOLLOW @grimezsz (ID 276540738) -> @knowerofmarkets (ID 1359201532810571779)
+Original observation (UTC): 2026-12-29T11:41:12.549Z
+Verified at (UTC): 2026-12-29T12:11:18.577Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-29T11:41:23.780Z
+Profile response SHA-256: f194888fb3a91150cc58c192048b8b807425b7bab2fc8230cec172f50aa16ba6
+Latest visible post (UTC): 2026-12-29T02:15:07Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 3906
+GET https://api.twitter.com/2/users/276540738/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-29T12:11:16.876Z to 2026-12-29T12:11:17.290Z, HTTP 200, SHA-256 d466fc235cb89c71cb89d9eaa566945066ef58fd2855c2a7593055f5ada5a212
+Page 2: 2026-12-29T12:11:17.293Z to 2026-12-29T12:11:17.696Z, HTTP 200, SHA-256 ea501d6167c2f90857ec64442972b32155ca01440a256ce001f6eee363a83a08
+Page 3: 2026-12-29T12:11:17.701Z to 2026-12-29T12:11:18.172Z, HTTP 200, SHA-256 c43034aa741944c2ac438a2d5f70e812230a56023c1c1bd1fa8190f515987423
+Page 4: 2026-12-29T12:11:18.181Z to 2026-12-29T12:11:18.577Z, HTTP 200, SHA-256 484c2ccaae9e09e86f8e3e865788059c32e3247b8bf5cccba594fcccc6aae7a5
+Private snapshot SHA-256 (uncompressed): 399e81ba92e88d5f68b820678f80a259b4247c9ad6522a6e27b4db4901ebff0f
