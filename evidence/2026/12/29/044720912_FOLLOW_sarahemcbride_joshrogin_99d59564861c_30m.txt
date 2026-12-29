@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 044720912_FOLLOW_sarahemcbride_joshrogin_99d59564861c.txt
+Original SHA-256: 7a71dc2c4d842aec5c4a92fa417be48f372ba7788c1ef48de65bf6005b9a1a79
+Change: FOLLOW @sarahemcbride (ID 272191896) -> @joshrogin (ID 15766082)
+Original observation (UTC): 2026-12-29T04:47:20.912Z
+Verified at (UTC): 2026-12-29T05:17:30.614Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-29T04:47:32.067Z
+Profile response SHA-256: ce9eac9e358b36702d6982840c3d07a9c4b247b4edcedf582832296f19a7cfe9
+Latest visible post (UTC): 2026-12-29T01:30:56Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 3925
+GET https://api.twitter.com/2/users/272191896/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-29T05:17:28.858Z to 2026-12-29T05:17:29.303Z, HTTP 200, SHA-256 c98ce6817c484b26e62dc2f30b43a053f26114cf995100b0c0b2df8c53f077ae
+Page 2: 2026-12-29T05:17:29.308Z to 2026-12-29T05:17:29.835Z, HTTP 200, SHA-256 f54f41a32f1791189583dbd01edcb35c187e69854ca524d807aecca73b034a38
+Page 3: 2026-12-29T05:17:29.839Z to 2026-12-29T05:17:30.216Z, HTTP 200, SHA-256 068885c82ad9b3cf2009debdb0905582c90e61ee6d35613126e2a768cef4d6a1
+Page 4: 2026-12-29T05:17:30.220Z to 2026-12-29T05:17:30.614Z, HTTP 200, SHA-256 c5de0162912f62705d5f0f85b98cf6274a45ce7ad0e77bda1c3d4383451c71ec
+Private snapshot SHA-256 (uncompressed): 9f721ff5d574dae90dece7024790106ac8718939a5b3aa73d32246617d58481b
