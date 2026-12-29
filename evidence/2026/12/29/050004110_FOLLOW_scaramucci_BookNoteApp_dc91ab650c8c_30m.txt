@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 050004110_FOLLOW_scaramucci_BookNoteApp_dc91ab650c8c.txt
+Original SHA-256: fb8b43091b83372666bc168e8276a765a5f7c8803c32c8055de4e62d879d4163
+Change: FOLLOW @scaramucci (ID 24578794) -> @BookNoteApp (ID 1793524010577215488)
+Original observation (UTC): 2026-12-29T05:00:04.110Z
+Verified at (UTC): 2026-12-29T05:30:14.155Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-29T05:00:15.141Z
+Profile response SHA-256: 797cc70f62bbf9036dc7d20a6d7a82b2cf2172dc9fa8c983b7cffabd7d5c467f
+Latest visible post (UTC): 2026-12-28T23:15:00Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4197
+GET https://api.twitter.com/2/users/24578794/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-29T05:30:11.853Z to 2026-12-29T05:30:12.472Z, HTTP 200, SHA-256 1f112ce8a6770fdc5146bbdd5699cce759c8e3da33bd564c0b13af1cb09dd8d6
+Page 2: 2026-12-29T05:30:12.474Z to 2026-12-29T05:30:13.010Z, HTTP 200, SHA-256 20f366576a13553e70500bdcf234fe9c857306b9246a9034ff4019a19dfcdfb1
+Page 3: 2026-12-29T05:30:13.013Z to 2026-12-29T05:30:13.417Z, HTTP 200, SHA-256 c7796532dd7d141f74a10666e19f2e3d82c5c36b3f8df3062165aeb076c9bffa
+Page 4: 2026-12-29T05:30:13.422Z to 2026-12-29T05:30:13.868Z, HTTP 200, SHA-256 d54459ecf0bba168617d51766cf7d4cabca9fdb7a5cc53aa3c870e71d6b85ee1
+Page 5: 2026-12-29T05:30:13.872Z to 2026-12-29T05:30:14.155Z, HTTP 200, SHA-256 103aaaf64c200c35cf4de78126c461091d88746c18e5d6f99fc1d681e85dd6db
+Private snapshot SHA-256 (uncompressed): c622ceebc34ee215939e5ed249ddb9519d2630e1f389ec1171e027aadb9cb850
