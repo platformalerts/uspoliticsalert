@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 022007788_FOLLOW_jamesblairusa_Men_Queue_b95e7b58af92.txt
+Original SHA-256: 9e3b23ca60f0271cdf3d8d21da25ace149b3deb6d475aa2bbfa1b5b470dd124f
+Change: FOLLOW @jamesblairusa (ID 1061762696) -> @Men_Queue (ID 1982814112515276800)
+Original observation (UTC): 2026-12-29T02:20:07.788Z
+Verified at (UTC): 2026-12-29T02:50:10.832Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-29T02:20:14.747Z
+Profile response SHA-256: af4b24ac654b8bbcd901988d6d245c1db85e56cf88200bb4939ce51eb43823b1
+Latest visible post (UTC): 2026-12-29T00:36:59Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2093
+GET https://api.twitter.com/2/users/1061762696/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-29T02:50:09.856Z to 2026-12-29T02:50:10.234Z, HTTP 200, SHA-256 9f0fc5466d16d2205121565cd826e4c66c390e00c1a0c8f8f20a7bf13eeba667
+Page 2: 2026-12-29T02:50:10.238Z to 2026-12-29T02:50:10.602Z, HTTP 200, SHA-256 072d465443e95d04d4730aad4ba3afd8017414bcfb4e0575ff4f5bea4c60ef94
+Page 3: 2026-12-29T02:50:10.605Z to 2026-12-29T02:50:10.832Z, HTTP 200, SHA-256 067d1f4e04d6b1c2210662c31a1a7be870ae7a34c2b522978dfcb558e8144f49
+Private snapshot SHA-256 (uncompressed): 55534270478da74ecd0ea70a6320b272c2157c0b3c58dbea3974a4576006dbc9
