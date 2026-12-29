@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 001618321_FOLLOW_natemorris_KatieMiller_b958ae1c8ad8.txt
+Original SHA-256: a3173c7df1fbb727d2f09476d4f0e54ea0027df1bdd7f005bd941de3dee758b0
+Change: FOLLOW @natemorris (ID 18659230) -> @KatieMiller (ID 240504013)
+Original observation (UTC): 2026-12-29T00:16:18.321Z
+Verified at (UTC): 2026-12-29T00:46:19.459Z
+Elapsed seconds: 1801
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-29T00:16:19.746Z
+Profile response SHA-256: a58c314d0d50d26f99c2928757fde1a12c32b9839f9fae10b7d22198039081f9
+Latest visible post (UTC): 2026-12-29T00:04:07Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1140
+GET https://api.twitter.com/2/users/18659230/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-29T00:46:18.851Z to 2026-12-29T00:46:19.213Z, HTTP 200, SHA-256 66edd63166616193cd3b3ded6356a86d4a3f32bae4d800c77cbdb535bf800d2f
+Page 2: 2026-12-29T00:46:19.216Z to 2026-12-29T00:46:19.459Z, HTTP 200, SHA-256 5cab4ef18685c5aa289827dfbc38adba846c978c26ecb9641ceaf144f05a4fd5
+Private snapshot SHA-256 (uncompressed): bd11941da215d70e676e379515927fe5e2c30137550174df39656bbb34b8a046
