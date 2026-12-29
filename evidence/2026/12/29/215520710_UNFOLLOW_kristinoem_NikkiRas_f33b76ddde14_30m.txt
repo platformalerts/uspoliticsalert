@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 215520710_UNFOLLOW_kristinoem_NikkiRas_f33b76ddde14.txt
+Original SHA-256: aefe1ef282ca6f15a3a96c07f8d06c21a75689ec270ad3aee722feb8e26a4ea2
+Change: UNFOLLOW @kristinoem (ID 114388293) -> @NikkiRas (ID 63643298)
+Original observation (UTC): 2026-12-29T21:55:20.710Z
+Verified at (UTC): 2026-12-29T22:25:21.902Z
+Elapsed seconds: 1801
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: suspended
+Checked at (UTC): 2026-12-29T21:55:30.047Z
+Profile response SHA-256: 913d4733ffd05b0bad814f53acc50984e72f2534d3ad2f9185f8614499fd13eb
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2921
+GET https://api.twitter.com/2/users/114388293/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-29T22:25:20.844Z to 2026-12-29T22:25:21.168Z, HTTP 200, SHA-256 46bb58c897896b273d92d2910ec481f68f6ab83ff608a5b226988eb41261cb8a
+Page 2: 2026-12-29T22:25:21.170Z to 2026-12-29T22:25:21.543Z, HTTP 200, SHA-256 8511dfa005b8fe26abe787bdab05fa69204e13df84dc7c7f58e395bc24e7d323
+Page 3: 2026-12-29T22:25:21.547Z to 2026-12-29T22:25:21.902Z, HTTP 200, SHA-256 03bf199d7529e0e0778b109fbf8b9d21eab5d4abed9fccc93a68dac0f0d4366e
+Private snapshot SHA-256 (uncompressed): 343f3d40e0fc0248acb31da68dcfa11ec37fabb0191ced283678cc521409f557
