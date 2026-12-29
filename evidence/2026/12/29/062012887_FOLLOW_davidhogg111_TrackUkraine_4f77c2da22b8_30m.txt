@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 062012887_FOLLOW_davidhogg111_TrackUkraine_4f77c2da22b8.txt
+Original SHA-256: 51406d7a02a5a8c62940c04aca60cd5faa52a5a1f68306ebd2bc866e000bb061
+Change: FOLLOW @davidhogg111 (ID 1915033663) -> @TrackUkraine (ID 2040948611194777600)
+Original observation (UTC): 2026-12-29T06:20:12.887Z
+Verified at (UTC): 2026-12-29T06:50:17.010Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-29T06:20:18.052Z
+Profile response SHA-256: c83aea98c39efeaa853d5aaf210aa7bd70171e22a23bf6b77f48d1a78813170e
+Latest visible post (UTC): 2026-12-29T03:08:02Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2814
+GET https://api.twitter.com/2/users/1915033663/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-29T06:50:15.863Z to 2026-12-29T06:50:16.215Z, HTTP 200, SHA-256 d57fa7641ed995987a1b93b7ad9706dcde79622c711e491a0fd18396ea406989
+Page 2: 2026-12-29T06:50:16.218Z to 2026-12-29T06:50:16.625Z, HTTP 200, SHA-256 37fe00155ba53229a27de8b5208e791e0237fe4bdc3475fb914e5f5ece0350cc
+Page 3: 2026-12-29T06:50:16.632Z to 2026-12-29T06:50:17.010Z, HTTP 200, SHA-256 db244243c77eb7f8dcdf0d8156175d2dcab389f58492deac67b94221f28dbf27
+Private snapshot SHA-256 (uncompressed): 8e95f2c3fbeb808ee3037d2389cd3aad1b4e16df941e65d915e78c2b5ce4f29c
