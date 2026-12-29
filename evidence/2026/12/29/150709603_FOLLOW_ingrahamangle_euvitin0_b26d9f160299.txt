@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 150709603_FOLLOW_ingrahamangle_euvitin0_b26d9f160299
+Change: FOLLOW (inferred from account IDs)
+Source: @ingrahamangle (ID 50769180) https://x.com/ingrahamangle
+Target: @euvitin0 (ID 2946718529) https://x.com/euvitin0
+X account fields (JSON extract): {"id":"2946718529","name":"VITINHO","username":"euvitin0"}
+Observed at (UTC): 2026-12-29T15:07:09.603Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 907
+GET https://api.twitter.com/2/users/50769180/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-29T06:52:24.792Z to 2026-12-29T06:52:25.136Z, HTTP 200, SHA-256 d844979e3646f7af802ab5997b0622ad00a79c52dc818bbcd0a44a37bcc32909
+Private snapshot SHA-256 (uncompressed): 6333be14afed6d1a500c12fff94b7a16aaa78264622b320fa1147233148afc25
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 908
+GET https://api.twitter.com/2/users/50769180/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-29T15:07:09.176Z to 2026-12-29T15:07:09.603Z, HTTP 200, SHA-256 d64a588b37ac892e884e03b37dd6d791699de9561838cb8a433213a27c6c8ae6
+Private snapshot SHA-256 (uncompressed): b462e71c8bf3d56124dcc3daf59f8d6132f8edb07e7086a5cf4b1c8a8a6542e1
