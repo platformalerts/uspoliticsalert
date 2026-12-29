@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 152517453_FOLLOW_nhgop_MargoMartin47_cc27f192e4e4
+Change: FOLLOW (inferred from account IDs)
+Source: @nhgop (ID 67356654) https://x.com/nhgop
+Target: @MargoMartin47 (ID 1881524001412943872) https://x.com/MargoMartin47
+X account fields (JSON extract): {"id":"1881524001412943872","name":"Margo Martin","username":"MargoMartin47"}
+Observed at (UTC): 2026-12-29T15:25:17.453Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 780
+GET https://api.twitter.com/2/users/67356654/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-29T12:26:09.544Z to 2026-12-29T12:26:09.880Z, HTTP 200, SHA-256 401518ba1437a229919318b9f4775265eca2597a7a3e197cacf814016b2bc3fd
+Private snapshot SHA-256 (uncompressed): 42bfb5cfa387e0946b006abe58335360bce5ea90ff698b9be9e53c44755e3793
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 781
+GET https://api.twitter.com/2/users/67356654/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-29T15:25:17.114Z to 2026-12-29T15:25:17.453Z, HTTP 200, SHA-256 61fb3f2a49276a1f52295e75d1303f656a4857b4aeb11a6244964c9f8f3c5cf8
+Private snapshot SHA-256 (uncompressed): 8448c1e538dd479bc28b59dff64123c8a7193244cef18dd51fef69858748df32
