@@ -1,0 +1,30 @@
+Platform Alerts | X following list observation
+Evidence ID: 234319063_FOLLOW_karolineleavitt_realPTmedia_b242e9c47d7a
+Change: FOLLOW (inferred from account IDs)
+Source: @karolineleavitt (ID 844732519966801921) https://x.com/karolineleavitt
+Target: @realPTmedia (ID 2129234766364844032) https://x.com/realPTmedia
+X account fields (JSON extract): {"id":"2129234766364844032","name":"Gleb Staskunas","username":"realPTmedia"}
+Observed at (UTC): 2026-12-29T23:43:19.063Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 3018
+GET https://api.twitter.com/2/users/844732519966801921/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-29T05:26:04.822Z to 2026-12-29T05:26:05.168Z, HTTP 200, SHA-256 03af0a7c767813f7535de1247549a818d7db90d9f24382b47db9f189631a4c29
+Page 2: 2026-12-29T05:26:05.169Z to 2026-12-29T05:26:05.562Z, HTTP 200, SHA-256 e64937cfd6bfeb6e958f49c37f28baee90e57eb79fc322b22e7caba2bc0eff1c
+Page 3: 2026-12-29T05:26:05.565Z to 2026-12-29T05:26:05.964Z, HTTP 200, SHA-256 385ddbbefacc01c6583d2852ae7fa59b117e6fc2cc515697e8793bfdf018f631
+Page 4: 2026-12-29T05:26:05.968Z to 2026-12-29T05:26:06.264Z, HTTP 200, SHA-256 d65f83994fdd95b408ce54de6989903e31b9235fbadbd06bcbf59173b6755f82
+Private snapshot SHA-256 (uncompressed): 71f457cf2e6d66abb03e660bd9b96a8f86df5523af8f3c9d1e87ae74cf2f68f4
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 3019
+GET https://api.twitter.com/2/users/844732519966801921/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-29T23:43:17.578Z to 2026-12-29T23:43:18.004Z, HTTP 200, SHA-256 25c22f597a4b89925671a33c9f6600cd85f49bbdadb201433022a94875ca26ec
+Page 2: 2026-12-29T23:43:18.008Z to 2026-12-29T23:43:18.443Z, HTTP 200, SHA-256 4445f8da85b96edd6a6e0987dc192b9ee2c9b0dbcee78278f34b8c21d65037fe
+Page 3: 2026-12-29T23:43:18.449Z to 2026-12-29T23:43:18.791Z, HTTP 200, SHA-256 6e6f704b6ce0b94fd7e510627a2f9ddec49f6f65bb143c7a54abddeb027bc6d1
+Page 4: 2026-12-29T23:43:18.796Z to 2026-12-29T23:43:19.063Z, HTTP 200, SHA-256 7afc9b68d962f6f14a92c316e4b37e7596b03a6dbb774c8915e14171cb79e2f0
+Private snapshot SHA-256 (uncompressed): a00ba51b4a750ffe20924d5a6a47589e42f2da91057db1a2308edb3434e3a4fe
