@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 073917014_FOLLOW_katiemiller_CJJenkinsxf18_0e9aec17b23b
+Change: FOLLOW (inferred from account IDs)
+Source: @katiemiller (ID 240504013) https://x.com/katiemiller
+Target: @CJJenkinsxf18 (ID 2084651643480444928) https://x.com/CJJenkinsxf18
+X account fields (JSON extract): {"id":"2084651643480444928","name":"CJJenkins","username":"CJJenkinsxf18"}
+Observed at (UTC): 2026-12-29T07:39:17.014Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 926
+GET https://api.twitter.com/2/users/240504013/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-28T20:17:24.259Z to 2026-12-28T20:17:24.618Z, HTTP 200, SHA-256 91589cf18b88305615debd09efea6e0f24057152ed6b02b42c6ba372669d5e72
+Private snapshot SHA-256 (uncompressed): 8cd842195cd21147de500a9f62641ebe55a662ee13098970fd5ca882b2716fbe
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 927
+GET https://api.twitter.com/2/users/240504013/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-29T07:39:16.643Z to 2026-12-29T07:39:17.014Z, HTTP 200, SHA-256 fd1eaef5e6292fa3ad94e38888f016de68486e3a8c80b8047ab6e26a5851694b
+Private snapshot SHA-256 (uncompressed): 6f8d4beeccbe8e9bed007ffd1cd39e14576d62d251c6c36f8525016205046d93
