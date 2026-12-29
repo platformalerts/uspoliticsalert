@@ -1,0 +1,29 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 120938433_UNFOLLOW_nickiminaj_sarryahminaj_008377d7d361.txt
+Original SHA-256: 718c78de8cae9ff197362f64fc39717f5a3b463d11d4c1a6a26067a02ab402df
+Change: UNFOLLOW @nickiminaj (ID 35787166) -> @sarryahminaj (ID 1326312753322209281)
+Original observation (UTC): 2026-12-29T12:09:38.433Z
+Verified at (UTC): 2026-12-29T12:39:50.643Z
+Elapsed seconds: 1812
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-29T12:09:49.057Z
+Profile response SHA-256: 247a80ef8f75fa68aab284a43a889c8cb83609033b8b986898e1e48b2a4da6ac
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 6912
+GET https://api.twitter.com/2/users/35787166/following?max_results=1000
+Pages: 7 (no further token)
+Page 1: 2026-12-29T12:39:47.854Z to 2026-12-29T12:39:48.284Z, HTTP 200, SHA-256 d5662c1ec8072c80a05502f67fc5c5082b3fb34a89a5c0c952c32acf6fc2779e
+Page 2: 2026-12-29T12:39:48.288Z to 2026-12-29T12:39:48.682Z, HTTP 200, SHA-256 ac1f2a9555f297962c80159b1e4a47c5d9a39e3765779eee2edcf64ce07e9bcf
+Page 3: 2026-12-29T12:39:48.689Z to 2026-12-29T12:39:49.083Z, HTTP 200, SHA-256 5cbeae02e415d335ec7c697dffa0e48a5c2752432dadf3e24d20f3a120a77810
+Page 4: 2026-12-29T12:39:49.089Z to 2026-12-29T12:39:49.455Z, HTTP 200, SHA-256 fdd0570052eda8c2d8b300b536ae6c46906d3c00723b4f15a4481f91c9e1b732
+Page 5: 2026-12-29T12:39:49.461Z to 2026-12-29T12:39:49.866Z, HTTP 200, SHA-256 cb107d40d3c11ab52f2669804f771ff4cca17fc5a9a8f8346e8d1ac677a81611
+Page 6: 2026-12-29T12:39:49.872Z to 2026-12-29T12:39:50.264Z, HTTP 200, SHA-256 9e57f1172c6582bd0e0c61b3ae8bbc8b80ce8ef5fb8f9f31864cd9bfb8ca8b15
+Page 7: 2026-12-29T12:39:50.268Z to 2026-12-29T12:39:50.643Z, HTTP 200, SHA-256 a0992ce3e09bb95ae6a042b9c9878026e9ff65d142ecb4f17cbecc21ef589847
+Private snapshot SHA-256 (uncompressed): a224b70d787b701d3052b09a7fd7e709ff4f40ba054785d021245e1f35cb2ba4
