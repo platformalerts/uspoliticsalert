@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 235718549_FOLLOW_pulte_jahimes_9c46b7139939
+Change: FOLLOW (inferred from account IDs)
+Source: @pulte (ID 25029495) https://x.com/pulte
+Target: @jahimes (ID 31611298) https://x.com/jahimes
+X account fields (JSON extract): {"id":"31611298","name":"Jim Himes 🇺🇸🇺🇦","username":"jahimes"}
+Observed at (UTC): 2026-12-29T23:57:18.549Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1383
+GET https://api.twitter.com/2/users/25029495/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-29T09:19:08.092Z to 2026-12-29T09:19:08.502Z, HTTP 200, SHA-256 5bd24ce87eb1e2be9800d2d50938de467e56dfa39cf06e84a0507d80535b775d
+Page 2: 2026-12-29T09:19:08.506Z to 2026-12-29T09:19:08.788Z, HTTP 200, SHA-256 7b9df2ec40a5cf778a2c7262a77404382fa7020ba3821f2c5be3a78f2e8bb1e6
+Private snapshot SHA-256 (uncompressed): 94e82b63962a84f0563795bc2fd85e60033aedeea82c76745697a058481a33cf
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1384
+GET https://api.twitter.com/2/users/25029495/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-29T23:57:17.571Z to 2026-12-29T23:57:18.257Z, HTTP 200, SHA-256 dbf02752a46b19ce89ba801a8e0b7a77a63d868dcb23b370d220a64f1fff4771
+Page 2: 2026-12-29T23:57:18.265Z to 2026-12-29T23:57:18.549Z, HTTP 200, SHA-256 74c7d8917418a815b10a1e667c405683e5e34087ab9fef632785e228c3520bbe
+Private snapshot SHA-256 (uncompressed): f9fa4e20cecb29e788cbf55afee0645023313e726cd5d1956b939d6122ad6a70
