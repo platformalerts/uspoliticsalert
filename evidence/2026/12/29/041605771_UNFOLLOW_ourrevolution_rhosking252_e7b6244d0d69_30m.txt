@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 041605771_UNFOLLOW_ourrevolution_rhosking252_e7b6244d0d69.txt
+Original SHA-256: 94a5336f4b8abc7fb23001e9c4e59d7397ff7a19bd06fd468c9cc195b2e4fa87
+Change: UNFOLLOW @ourrevolution (ID 753623149929869312) -> @rhosking252 (ID 952636350158819328)
+Original observation (UTC): 2026-12-29T04:16:05.771Z
+Verified at (UTC): 2026-12-29T04:46:15.158Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-29T04:16:17.363Z
+Profile response SHA-256: 3fdee3c25746136a1c50524e583bb7547caf1bfccc0d6cdaef0d697b61bd4e0d
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2778
+GET https://api.twitter.com/2/users/753623149929869312/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-29T04:46:14.062Z to 2026-12-29T04:46:14.437Z, HTTP 200, SHA-256 609d88ed11d66053b3d6d581229306aafb03e91a1a0b4c83f067dbc55afeccf3
+Page 2: 2026-12-29T04:46:14.439Z to 2026-12-29T04:46:14.791Z, HTTP 200, SHA-256 15de7288a05ab3162fcfa47dabceec0b8e92f6a4dbe65488ce67dfe00544a2b0
+Page 3: 2026-12-29T04:46:14.794Z to 2026-12-29T04:46:15.158Z, HTTP 200, SHA-256 2b5cced1ad74837a69ef77877906d3338ea3989c3708cc04119128428e75aae5
+Private snapshot SHA-256 (uncompressed): 292dbd112809bf81cecc66ce54eb1abe683f0f3ed0c928733dc3868032ac519c
