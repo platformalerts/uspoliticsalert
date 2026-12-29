@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 013824663_UNFOLLOW_hasanthehun_israhirsi_ec6f48b45197
+Change: UNFOLLOW (inferred from account IDs)
+Source: @hasanthehun (ID 326756275) https://x.com/hasanthehun
+Target: @israhirsi (ID 836408868355846145) https://x.com/israhirsi
+X account fields (JSON extract): {"id":"836408868355846145","name":"isra hirsi","username":"israhirsi"}
+Observed at (UTC): 2026-12-29T01:38:24.663Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2678
+GET https://api.twitter.com/2/users/326756275/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-28T12:33:09.106Z to 2026-12-28T12:33:09.527Z, HTTP 200, SHA-256 0a1a162c70276304efcbc6c519f6b7b87ac1bc977a46d946b22e74afe74e434d
+Page 2: 2026-12-28T12:33:09.532Z to 2026-12-28T12:33:09.953Z, HTTP 200, SHA-256 8bec2fc4a836cf632e6c4cddc49b1be381126b6e8daae9e4b0a43549f9d0e11b
+Page 3: 2026-12-28T12:33:09.956Z to 2026-12-28T12:33:10.314Z, HTTP 200, SHA-256 9b76694840acf516b70dd02885dde61c51ffa4e3c41b6070b73a6ebba4cda4a6
+Private snapshot SHA-256 (uncompressed): 0d38872861df8184a1449d1c1b9fdf12919534936864fb5e05e831f4ac515e99
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2678
+GET https://api.twitter.com/2/users/326756275/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-29T01:38:23.477Z to 2026-12-29T01:38:23.857Z, HTTP 200, SHA-256 f3be6a9f3416ea2f4ab2f837769837fe14038ccf6b24d7c5f82e073f53dd5812
+Page 2: 2026-12-29T01:38:23.862Z to 2026-12-29T01:38:24.263Z, HTTP 200, SHA-256 074bedefc2caf07d1b940c680d4d7451512bf4ee6712a64f182fe5eda111e806
+Page 3: 2026-12-29T01:38:24.269Z to 2026-12-29T01:38:24.663Z, HTTP 200, SHA-256 9b76694840acf516b70dd02885dde61c51ffa4e3c41b6070b73a6ebba4cda4a6
+Private snapshot SHA-256 (uncompressed): 5dff53deb955f0f4776fa6e5a3f1f9e4031db5ef264737aaeaf1e43aed565df6
