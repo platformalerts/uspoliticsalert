@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 174023816_FOLLOW_grimezsz_PrayTheRosary_562b1b009689.txt
+Original SHA-256: e67aadf5bfb4395cbd8e2e43a9c4668b4b3419d16043d2e94bf7b563952bfb11
+Change: FOLLOW @grimezsz (ID 276540738) -> @PrayTheRosary (ID 1457480515477442568)
+Original observation (UTC): 2026-12-29T17:40:23.816Z
+Verified at (UTC): 2026-12-29T18:10:26.534Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-29T17:40:25.046Z
+Profile response SHA-256: 2722d03761d88d144fe4afd62570d84d2f3621330b8b06e6bb96daf2be358cff
+Latest visible post (UTC): 2026-12-29T15:19:58Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 3905
+GET https://api.twitter.com/2/users/276540738/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-29T18:10:24.846Z to 2026-12-29T18:10:25.373Z, HTTP 200, SHA-256 d466fc235cb89c71cb89d9eaa566945066ef58fd2855c2a7593055f5ada5a212
+Page 2: 2026-12-29T18:10:25.377Z to 2026-12-29T18:10:25.777Z, HTTP 200, SHA-256 91a115b202ba5d53b89a8d295406f63c9efc87217c2c5a3ce984824917d6ebdc
+Page 3: 2026-12-29T18:10:25.789Z to 2026-12-29T18:10:26.154Z, HTTP 200, SHA-256 a779fb912d990e02a85d2d52d6721246aa2c6ac521bfcf983cf3fd6751386ecc
+Page 4: 2026-12-29T18:10:26.163Z to 2026-12-29T18:10:26.534Z, HTTP 200, SHA-256 0476da53c1217b8ef43857b0e4b3cd281ed6c59ee8daed97c6742ff73aed54a3
+Private snapshot SHA-256 (uncompressed): 18063f95ff7587ead5d17d148118881187d6ddfe51b2bc276edd87a005e24dd6
