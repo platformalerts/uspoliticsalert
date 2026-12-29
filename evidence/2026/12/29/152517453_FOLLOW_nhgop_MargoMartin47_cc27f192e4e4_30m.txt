@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 152517453_FOLLOW_nhgop_MargoMartin47_cc27f192e4e4.txt
+Original SHA-256: 768b0cfb57e71f0a510d14009d9867bf2de7e84cdcdff716e78c14f21c2403c4
+Change: FOLLOW @nhgop (ID 67356654) -> @MargoMartin47 (ID 1881524001412943872)
+Original observation (UTC): 2026-12-29T15:25:17.453Z
+Verified at (UTC): 2026-12-29T15:55:27.282Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-29T15:25:23.052Z
+Profile response SHA-256: 3048a4552c37bf9d32964a2d9c097ccb4efdcc831f060b7115acf9a53a11596d
+Latest visible post (UTC): 2026-12-28T23:38:24Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 781
+GET https://api.twitter.com/2/users/67356654/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-29T15:55:26.866Z to 2026-12-29T15:55:27.282Z, HTTP 200, SHA-256 61fb3f2a49276a1f52295e75d1303f656a4857b4aeb11a6244964c9f8f3c5cf8
+Private snapshot SHA-256 (uncompressed): fb5a141586322d55bd5493cb334956c46d7654ec8a8cc25a68036509dc87fbe3
