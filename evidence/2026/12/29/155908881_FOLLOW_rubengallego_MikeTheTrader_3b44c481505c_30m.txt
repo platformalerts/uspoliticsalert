@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 155908881_FOLLOW_rubengallego_MikeTheTrader_3b44c481505c.txt
+Original SHA-256: fc9065aa65a84a8b9d2450729c73c58f476cf60b93936d04791a35c1d354fcfb
+Change: FOLLOW @rubengallego (ID 49217025) -> @MikeTheTrader (ID 2794300249)
+Original observation (UTC): 2026-12-29T15:59:08.881Z
+Verified at (UTC): 2026-12-29T16:29:20.444Z
+Elapsed seconds: 1812
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-29T15:59:14.043Z
+Profile response SHA-256: 651eec59e77833591e309a44699f5ac97a35f915a21db399e0fda9a18bdb80d4
+Latest visible post (UTC): 2026-12-29T15:44:41Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2779
+GET https://api.twitter.com/2/users/49217025/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-29T16:29:19.275Z to 2026-12-29T16:29:19.659Z, HTTP 200, SHA-256 317829a91e4c948c0ae6932247fedea63cebdb2b690bcb0300e8c41d88bcbe4d
+Page 2: 2026-12-29T16:29:19.665Z to 2026-12-29T16:29:20.100Z, HTTP 200, SHA-256 cde4b55d2d80dcb6ac14220322056c6af016d2fd3c1ef0be0c5946fd07dbf29f
+Page 3: 2026-12-29T16:29:20.105Z to 2026-12-29T16:29:20.444Z, HTTP 200, SHA-256 77567dce7319ea1e2ede9ec65be7a893300d63ac0e2b6572bb8ee6c6c2c5ba07
+Private snapshot SHA-256 (uncompressed): bc7dd8544fdc7b670c753e3e23f015fe9254ecdab10a645605513379768c5b6e
