@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 045919638_UNFOLLOW_davidsacks_sfpiotr_8461a2224a29.txt
+Original SHA-256: 22e307469c410d4603babec278aacbe0ea86967f67c9e5bc701485288db334a7
+Change: UNFOLLOW @davidsacks (ID 1137701) -> @sfpiotr (ID 2332321658)
+Original observation (UTC): 2026-12-29T04:59:19.638Z
+Verified at (UTC): 2026-12-29T05:29:29.291Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-29T04:59:30.608Z
+Profile response SHA-256: b98a8d1f47925888bc72d6b4fecbfe077793cde0e8e1846087513cf123b80fe3
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 3531
+GET https://api.twitter.com/2/users/1137701/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-29T05:29:27.847Z to 2026-12-29T05:29:28.185Z, HTTP 200, SHA-256 fbf95555dfee3063feec14188189fd79ca23ed26a7f41eea31ad2b22bcd9b200
+Page 2: 2026-12-29T05:29:28.188Z to 2026-12-29T05:29:28.563Z, HTTP 200, SHA-256 21399372b86c7b8a20f4ec56f09da2d5088ca806eb3d0365119cc189dab3ed00
+Page 3: 2026-12-29T05:29:28.569Z to 2026-12-29T05:29:29.012Z, HTTP 200, SHA-256 8bc9f214ead971c1f443890c557238891e70c27dfba10e283ecf12d44eafeaff
+Page 4: 2026-12-29T05:29:29.015Z to 2026-12-29T05:29:29.291Z, HTTP 200, SHA-256 74557e88d1a4ae5c915f5b144a8d571196737cf820b207bd34a721c8843d2e15
+Private snapshot SHA-256 (uncompressed): c1d42b897b684d356afded6f137ce7bb49ce1db0df347fceb7b23ea075eb7aeb
