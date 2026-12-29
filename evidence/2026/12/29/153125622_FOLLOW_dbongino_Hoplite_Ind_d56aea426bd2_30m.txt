@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 153125622_FOLLOW_dbongino_Hoplite_Ind_d56aea426bd2.txt
+Original SHA-256: b23496ea92585e3fa0fea16857c96e49559f94a61dbf4093317bca0ee2bbc089
+Change: FOLLOW @dbongino (ID 232901331) -> @Hoplite_Ind (ID 1679748256031723520)
+Original observation (UTC): 2026-12-29T15:31:25.622Z
+Verified at (UTC): 2026-12-29T16:01:30.529Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-29T15:31:36.402Z
+Profile response SHA-256: 878fc50a234be07cbe8cd0554cc77d8971abf7d7feb35b9fe9f76ee5b2083183
+Latest visible post (UTC): 2026-12-29T05:56:29Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2759
+GET https://api.twitter.com/2/users/232901331/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-29T16:01:29.093Z to 2026-12-29T16:01:29.516Z, HTTP 200, SHA-256 d315cb0cc754482ab542ca8e7fb95dcc88d3630641d0ce518851943ae4733e48
+Page 2: 2026-12-29T16:01:29.520Z to 2026-12-29T16:01:29.900Z, HTTP 200, SHA-256 91e50adb1604c2e1d2f33c45d5f78e4954e4185db5948264e801c12d1dedffa3
+Page 3: 2026-12-29T16:01:29.908Z to 2026-12-29T16:01:30.529Z, HTTP 200, SHA-256 63cfd578d66377cd8461fe9df3da236fa1b49381a0951d57c31c50d9bc0b0383
+Private snapshot SHA-256 (uncompressed): e0531aa39fea098a8ddd6b2d277dcc5f4659fdb74a7ed688fad80dcf962f6d01
