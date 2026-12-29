@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 062012887_FOLLOW_davidhogg111_TrackUkraine_4f77c2da22b8
+Change: FOLLOW (inferred from account IDs)
+Source: @davidhogg111 (ID 1915033663) https://x.com/davidhogg111
+Target: @TrackUkraine (ID 2040948611194777600) https://x.com/TrackUkraine
+X account fields (JSON extract): {"id":"2040948611194777600","name":"Track Ukraine","username":"TrackUkraine"}
+Observed at (UTC): 2026-12-29T06:20:12.887Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2813
+GET https://api.twitter.com/2/users/1915033663/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-28T19:57:30.305Z to 2026-12-28T19:57:30.721Z, HTTP 200, SHA-256 f587667eba44a425b8bbf422852f783fe2f8349687107906530040c17c3f53aa
+Page 2: 2026-12-28T19:57:30.724Z to 2026-12-28T19:57:31.109Z, HTTP 200, SHA-256 9641e9b2ddcf8daa0c3e65e2c68326d327e1487a202584df017229ff0cfc0ca1
+Page 3: 2026-12-28T19:57:31.115Z to 2026-12-28T19:57:31.554Z, HTTP 200, SHA-256 5235a265fd4c80389e409878c45f38836e3a3c18231f04311075ee2c89ad9a7a
+Private snapshot SHA-256 (uncompressed): 4c9372a5315c4f93261b6bd524b20529ef38ba97e54e54693bd66074b2c3c044
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2814
+GET https://api.twitter.com/2/users/1915033663/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-29T06:20:11.605Z to 2026-12-29T06:20:11.995Z, HTTP 200, SHA-256 d57fa7641ed995987a1b93b7ad9706dcde79622c711e491a0fd18396ea406989
+Page 2: 2026-12-29T06:20:12.001Z to 2026-12-29T06:20:12.438Z, HTTP 200, SHA-256 37fe00155ba53229a27de8b5208e791e0237fe4bdc3475fb914e5f5ece0350cc
+Page 3: 2026-12-29T06:20:12.447Z to 2026-12-29T06:20:12.887Z, HTTP 200, SHA-256 db244243c77eb7f8dcdf0d8156175d2dcab389f58492deac67b94221f28dbf27
+Private snapshot SHA-256 (uncompressed): 1f97501de445bff90f647f599a9e6757d0fa05aae67f223c4bb0f83ceaabf822
