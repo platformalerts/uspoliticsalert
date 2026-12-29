@@ -1,0 +1,29 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 103313043_FOLLOW_tedcruz_shivon_5cea90ec2e90.txt
+Original SHA-256: f7d76d64cda2fd1b146480a4aff74b05e7ea8a3fc09e17a42452203c8f9911ca
+Change: FOLLOW @tedcruz (ID 23022687) -> @shivon (ID 446719282)
+Original observation (UTC): 2026-12-29T10:33:13.043Z
+Verified at (UTC): 2026-12-29T11:03:26.304Z
+Elapsed seconds: 1813
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-29T10:33:18.059Z
+Profile response SHA-256: dc59ae8bedc64bc6fe6de91e4f1d18b74fe829436ba2cc0ad25b3a927647fd5e
+Latest visible post (UTC): 2026-12-28T23:13:33Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 5426
+GET https://api.twitter.com/2/users/23022687/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2026-12-29T11:03:23.852Z to 2026-12-29T11:03:24.250Z, HTTP 200, SHA-256 1a3e7f9a4c993d5331e04762ce3f8471d7461cc1f4b492d65d1fe9c1721db55b
+Page 2: 2026-12-29T11:03:24.253Z to 2026-12-29T11:03:24.658Z, HTTP 200, SHA-256 69b2cd7aa6ba0b71101ef7d716b0a98743d36f6399a4a563ab552f5211b94abc
+Page 3: 2026-12-29T11:03:24.661Z to 2026-12-29T11:03:25.168Z, HTTP 200, SHA-256 2c21d154e1e9fdff9e8b674440d23512d6f0f95b1e92c98cefbe53d56b52c4df
+Page 4: 2026-12-29T11:03:25.170Z to 2026-12-29T11:03:25.702Z, HTTP 200, SHA-256 237338f5c75b9347a79b067f5bfdb2be8eeb75a75270e9bc9658ec03f0eba294
+Page 5: 2026-12-29T11:03:25.704Z to 2026-12-29T11:03:26.050Z, HTTP 200, SHA-256 cde8e38c5878da0db27dd97710a422d33b1054f992a32547f9a3ec91ec274d7d
+Page 6: 2026-12-29T11:03:26.054Z to 2026-12-29T11:03:26.304Z, HTTP 200, SHA-256 1bb10aa8939364ad4de1ace609dceb8f50e0903d84a1cab30696431eb3b7bd42
+Private snapshot SHA-256 (uncompressed): c94dbe40b87d55ed72a065e21df305860257ba76168dbdfe4fb23987fa8ed4c2
