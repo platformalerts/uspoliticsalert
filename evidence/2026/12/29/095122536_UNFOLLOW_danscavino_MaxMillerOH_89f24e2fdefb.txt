@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 095122536_UNFOLLOW_danscavino_MaxMillerOH_89f24e2fdefb
+Change: UNFOLLOW (inferred from account IDs)
+Source: @danscavino (ID 620571475) https://x.com/danscavino
+Target: @MaxMillerOH (ID 1148299267481563138) https://x.com/MaxMillerOH
+X account fields (JSON extract): {"id":"1148299267481563138","name":"Max Miller","username":"MaxMillerOH"}
+Observed at (UTC): 2026-12-29T09:51:22.536Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1009
+GET https://api.twitter.com/2/users/620571475/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-28T21:08:13.693Z to 2026-12-28T21:08:14.248Z, HTTP 200, SHA-256 ad81ae2d466f3465b5a4cfbbe1f2e7e40a88c6a7aa01b51cba990b4d51dc4836
+Page 2: 2026-12-28T21:08:14.252Z to 2026-12-28T21:08:14.459Z, HTTP 200, SHA-256 3e75bdee561daa8c63cba417c2a7646686e67b620e63110a03fbb8921e9e6d02
+Private snapshot SHA-256 (uncompressed): c64458b134a0d7ddb77d214ec4858683a1ea400aec4b0073e7fab7cea84735a7
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1008
+GET https://api.twitter.com/2/users/620571475/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-29T09:51:21.945Z to 2026-12-29T09:51:22.329Z, HTTP 200, SHA-256 100d4a320346b1fb6a2c6460c8421d8c3d95ee48bbb83f2b4de82e5c78608a79
+Page 2: 2026-12-29T09:51:22.331Z to 2026-12-29T09:51:22.536Z, HTTP 200, SHA-256 53e167e2ff6a946cb6aec0ea7b62f5881ea989dc5c83a84b186a3d388511696f
+Private snapshot SHA-256 (uncompressed): c5a473c8292bf0b7e197eeb8a3f7925610faee233f8ed6ad5fa04f33ca599dcf
