@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 013824663_UNFOLLOW_hasanthehun_israhirsi_ec6f48b45197.txt
+Original SHA-256: e3369de7c572a7c9bd8991636efcccb62fd0cc2353274a30422f9ed4c9d3c834
+Change: UNFOLLOW @hasanthehun (ID 326756275) -> @israhirsi (ID 836408868355846145)
+Original observation (UTC): 2026-12-29T01:38:24.663Z
+Verified at (UTC): 2026-12-29T02:08:28.945Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-29T01:38:32.783Z
+Profile response SHA-256: 5b3efd61297fa7f9d5652eeff02fd7a806de4fbd6f96ca3f0ce47a47bce46e96
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2678
+GET https://api.twitter.com/2/users/326756275/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-29T02:08:27.844Z to 2026-12-29T02:08:28.215Z, HTTP 200, SHA-256 f3be6a9f3416ea2f4ab2f837769837fe14038ccf6b24d7c5f82e073f53dd5812
+Page 2: 2026-12-29T02:08:28.218Z to 2026-12-29T02:08:28.632Z, HTTP 200, SHA-256 074bedefc2caf07d1b940c680d4d7451512bf4ee6712a64f182fe5eda111e806
+Page 3: 2026-12-29T02:08:28.636Z to 2026-12-29T02:08:28.945Z, HTTP 200, SHA-256 9b76694840acf516b70dd02885dde61c51ffa4e3c41b6070b73a6ebba4cda4a6
+Private snapshot SHA-256 (uncompressed): 04c43684a1b15e613d4a5f1da2928d3dedd22de5d01c396fb45b6361089443b4
