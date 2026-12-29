@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 153125622_FOLLOW_dbongino_77Saunas_0f7d260bb425.txt
+Original SHA-256: d77eb3ba91ad42cb2c446d08ffb80a74e85da29bd0de8615c8867f5732daeec4
+Change: FOLLOW @dbongino (ID 232901331) -> @77Saunas (ID 2136999509393604608)
+Original observation (UTC): 2026-12-29T15:31:25.622Z
+Verified at (UTC): 2026-12-29T16:01:30.529Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-29T15:31:35.295Z
+Profile response SHA-256: ac5b35fd976ebf727dbab11c454949829cf742003b2111def232fb27699ba003
+Latest visible post (UTC): 2026-12-29T15:30:09Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2759
+GET https://api.twitter.com/2/users/232901331/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-29T16:01:29.093Z to 2026-12-29T16:01:29.516Z, HTTP 200, SHA-256 d315cb0cc754482ab542ca8e7fb95dcc88d3630641d0ce518851943ae4733e48
+Page 2: 2026-12-29T16:01:29.520Z to 2026-12-29T16:01:29.900Z, HTTP 200, SHA-256 91e50adb1604c2e1d2f33c45d5f78e4954e4185db5948264e801c12d1dedffa3
+Page 3: 2026-12-29T16:01:29.908Z to 2026-12-29T16:01:30.529Z, HTTP 200, SHA-256 63cfd578d66377cd8461fe9df3da236fa1b49381a0951d57c31c50d9bc0b0383
+Private snapshot SHA-256 (uncompressed): e0531aa39fea098a8ddd6b2d277dcc5f4659fdb74a7ed688fad80dcf962f6d01
