@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 041605771_UNFOLLOW_ourrevolution_rhosking252_e7b6244d0d69
+Change: UNFOLLOW (inferred from account IDs)
+Source: @ourrevolution (ID 753623149929869312) https://x.com/ourrevolution
+Target: @rhosking252 (ID 952636350158819328) https://x.com/rhosking252
+X account fields (JSON extract): {"id":"952636350158819328","name":"Robert Redmayne Hosking 🎤🔥🌊🌿🌸🌼","username":"rhosking252"}
+Observed at (UTC): 2026-12-29T04:16:05.771Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2780
+GET https://api.twitter.com/2/users/753623149929869312/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-28T06:36:11.563Z to 2026-12-28T06:36:11.964Z, HTTP 200, SHA-256 fbffd86ef02a6d80f32ebe294359f0971cff51aa2e0cda126ee9943dd4f0463e
+Page 2: 2026-12-28T06:36:11.966Z to 2026-12-28T06:36:12.324Z, HTTP 200, SHA-256 241b3cc681c8b1ff4ccb8cbb99db1b2e5225599fcb50e731de1bc6cb0db807da
+Page 3: 2026-12-28T06:36:12.328Z to 2026-12-28T06:36:12.723Z, HTTP 200, SHA-256 5eb450281e2fa2c92184cecb7705ccf4b9fa525b57214f93a390e061b0eeed73
+Private snapshot SHA-256 (uncompressed): 3761520bab613cf2f47a2dd4ea6a3320b2d89d1d98eb2b3e5d0a11973f49717c
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2778
+GET https://api.twitter.com/2/users/753623149929869312/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-29T04:16:04.476Z to 2026-12-29T04:16:04.888Z, HTTP 200, SHA-256 609d88ed11d66053b3d6d581229306aafb03e91a1a0b4c83f067dbc55afeccf3
+Page 2: 2026-12-29T04:16:04.891Z to 2026-12-29T04:16:05.382Z, HTTP 200, SHA-256 15de7288a05ab3162fcfa47dabceec0b8e92f6a4dbe65488ce67dfe00544a2b0
+Page 3: 2026-12-29T04:16:05.388Z to 2026-12-29T04:16:05.771Z, HTTP 200, SHA-256 2b5cced1ad74837a69ef77877906d3338ea3989c3708cc04119128428e75aae5
+Private snapshot SHA-256 (uncompressed): 378235caa095e866bf9c6da60c05455ecbce83a01c4b47826db807c46e4e81bb
