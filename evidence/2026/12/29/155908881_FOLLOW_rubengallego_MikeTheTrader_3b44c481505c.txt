@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 155908881_FOLLOW_rubengallego_MikeTheTrader_3b44c481505c
+Change: FOLLOW (inferred from account IDs)
+Source: @rubengallego (ID 49217025) https://x.com/rubengallego
+Target: @MikeTheTrader (ID 2794300249) https://x.com/MikeTheTrader
+X account fields (JSON extract): {"id":"2794300249","name":"Michael, CPA","username":"MikeTheTrader"}
+Observed at (UTC): 2026-12-29T15:59:08.881Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2778
+GET https://api.twitter.com/2/users/49217025/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-29T00:48:12.015Z to 2026-12-29T00:48:12.423Z, HTTP 200, SHA-256 7e0839fc2ec128c4eea00815cba59636cc0024de58a6d7c41a609cc81854ee40
+Page 2: 2026-12-29T00:48:12.428Z to 2026-12-29T00:48:12.788Z, HTTP 200, SHA-256 d32bc92dfcb056606a509bf268656edb5c84dbb98b5120cd6c207e9c29a87f61
+Page 3: 2026-12-29T00:48:12.793Z to 2026-12-29T00:48:13.120Z, HTTP 200, SHA-256 312e22ae3ab494c76d1213b2e72e83ac3de6d3d0507e407349748167ce92c006
+Private snapshot SHA-256 (uncompressed): 6e2696f1df9a1a8f6b5e1cc3b56ce054f2dab4f1e498452bbe8d9884e517d8f2
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2779
+GET https://api.twitter.com/2/users/49217025/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-29T15:59:07.769Z to 2026-12-29T15:59:08.164Z, HTTP 200, SHA-256 317829a91e4c948c0ae6932247fedea63cebdb2b690bcb0300e8c41d88bcbe4d
+Page 2: 2026-12-29T15:59:08.166Z to 2026-12-29T15:59:08.563Z, HTTP 200, SHA-256 cde4b55d2d80dcb6ac14220322056c6af016d2fd3c1ef0be0c5946fd07dbf29f
+Page 3: 2026-12-29T15:59:08.567Z to 2026-12-29T15:59:08.881Z, HTTP 200, SHA-256 77567dce7319ea1e2ede9ec65be7a893300d63ac0e2b6572bb8ee6c6c2c5ba07
+Private snapshot SHA-256 (uncompressed): 98b84396a5dbc09d0b3bbe23cd907c2f159d863e66ffec241645d17cf17b5b67
