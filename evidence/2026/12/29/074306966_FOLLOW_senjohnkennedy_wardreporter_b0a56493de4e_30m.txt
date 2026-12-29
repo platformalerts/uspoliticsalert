@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 074306966_FOLLOW_senjohnkennedy_wardreporter_b0a56493de4e.txt
+Original SHA-256: f4d613a4a8aaa0c9417b3c15b6e804cd326931e56e81f4d6ef390a3d4ac6b531
+Change: FOLLOW @senjohnkennedy (ID 816683274076614656) -> @wardreporter (ID 145240393)
+Original observation (UTC): 2026-12-29T07:43:06.966Z
+Verified at (UTC): 2026-12-29T08:13:14.595Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-29T07:43:16.576Z
+Profile response SHA-256: ae70f6979f37129d0cf0db6693fdf7f54161d06e05b1bc9f68d103f0f2511d3c
+Latest visible post (UTC): 2026-11-25T17:14:59Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1358
+GET https://api.twitter.com/2/users/816683274076614656/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-29T08:13:13.852Z to 2026-12-29T08:13:14.295Z, HTTP 200, SHA-256 98c0df5d146ab06ec5fcc51901243e1e7dc4e215784cc93bb65e23ab3282764a
+Page 2: 2026-12-29T08:13:14.297Z to 2026-12-29T08:13:14.595Z, HTTP 200, SHA-256 82d1d622e51a8dc4a0a09b1e4712cb0f78a03be00acb0a06476fc52314716392
+Private snapshot SHA-256 (uncompressed): 331d60fd826cf851094532d87af91f96d7b8cca6ac4d420d4bd363cd991ec968
