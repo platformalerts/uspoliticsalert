@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 025708004_UNFOLLOW_ilhanmn_israhirsi_8ca64d539575.txt
+Original SHA-256: 9d17d553a79b7a06b6f12114c29525b57d62cae5c47475ae0a326fad299a78a5
+Change: UNFOLLOW @ilhanmn (ID 783792992) -> @israhirsi (ID 836408868355846145)
+Original observation (UTC): 2026-12-29T02:57:08.004Z
+Verified at (UTC): 2026-12-29T03:27:08.888Z
+Elapsed seconds: 1800
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-29T02:57:14.841Z
+Profile response SHA-256: 5b3efd61297fa7f9d5652eeff02fd7a806de4fbd6f96ca3f0ce47a47bce46e96
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1590
+GET https://api.twitter.com/2/users/783792992/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-29T03:27:08.098Z to 2026-12-29T03:27:08.561Z, HTTP 200, SHA-256 38c0005a7a3ee855445ff18c5f2adad5f25fcb3cc8fa0d3ef319f42cb50f7ee2
+Page 2: 2026-12-29T03:27:08.564Z to 2026-12-29T03:27:08.888Z, HTTP 200, SHA-256 447bd8c1083bc070141f8c25073a2fc38773d0a2570a9303c87be6cec155dcf3
+Private snapshot SHA-256 (uncompressed): aa61ba56552ec37555d5e30f0167e0d17244830660eeb0b8cb9aacb65f0b96e7
