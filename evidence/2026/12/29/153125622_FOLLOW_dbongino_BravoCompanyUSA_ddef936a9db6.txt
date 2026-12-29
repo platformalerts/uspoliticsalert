@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 153125622_FOLLOW_dbongino_BravoCompanyUSA_ddef936a9db6
+Change: FOLLOW (inferred from account IDs)
+Source: @dbongino (ID 232901331) https://x.com/dbongino
+Target: @BravoCompanyUSA (ID 262748229) https://x.com/BravoCompanyUSA
+X account fields (JSON extract): {"id":"262748229","name":"Bravo Company","username":"BravoCompanyUSA"}
+Observed at (UTC): 2026-12-29T15:31:25.622Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2754
+GET https://api.twitter.com/2/users/232901331/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-28T19:50:04.348Z to 2026-12-28T19:50:04.749Z, HTTP 200, SHA-256 1647b7e719679c9922d3c3d0bed0f49ead13b415ba092f9978067c868bafee39
+Page 2: 2026-12-28T19:50:04.752Z to 2026-12-28T19:50:05.128Z, HTTP 200, SHA-256 9b72b2b83472537a8198b3968cbf35bbd2eae3298104255c48d2fdfcea128b8c
+Page 3: 2026-12-28T19:50:05.132Z to 2026-12-28T19:50:05.491Z, HTTP 200, SHA-256 1c38aabb2d883d08cdddc15853b2eeff61b2aba7ef3842d26adba2bf0014bb79
+Private snapshot SHA-256 (uncompressed): 70da7a7b8d51b7cf249dde094bdd5517c450d5c32403ba7b8bd729fc150213ad
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2759
+GET https://api.twitter.com/2/users/232901331/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-29T15:31:24.408Z to 2026-12-29T15:31:24.758Z, HTTP 200, SHA-256 d315cb0cc754482ab542ca8e7fb95dcc88d3630641d0ce518851943ae4733e48
+Page 2: 2026-12-29T15:31:24.762Z to 2026-12-29T15:31:25.157Z, HTTP 200, SHA-256 91e50adb1604c2e1d2f33c45d5f78e4954e4185db5948264e801c12d1dedffa3
+Page 3: 2026-12-29T15:31:25.161Z to 2026-12-29T15:31:25.622Z, HTTP 200, SHA-256 63cfd578d66377cd8461fe9df3da236fa1b49381a0951d57c31c50d9bc0b0383
+Private snapshot SHA-256 (uncompressed): 7d0bd1af2e205273c004b39d016bdba38cd083ebe26567c2349d48bccbe0816f
