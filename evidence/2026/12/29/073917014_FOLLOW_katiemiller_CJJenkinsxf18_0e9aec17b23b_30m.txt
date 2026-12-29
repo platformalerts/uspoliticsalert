@@ -1,0 +1,22 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 073917014_FOLLOW_katiemiller_CJJenkinsxf18_0e9aec17b23b.txt
+Original SHA-256: 9cd6ab2d13e1f9232a4f5ee153895a6bce81fd6477b3dac36baff72716450512
+Change: FOLLOW @katiemiller (ID 240504013) -> @CJJenkinsxf18 (ID 2084651643480444928)
+Original observation (UTC): 2026-12-29T07:39:17.014Z
+Verified at (UTC): 2026-12-29T08:09:25.237Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-29T07:39:21.032Z
+Profile response SHA-256: 17ff8c85f1e245d090a0b2fc520ba6289bc2d86af180edfcf1e15c124372f4ff
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 927
+GET https://api.twitter.com/2/users/240504013/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-29T08:09:24.868Z to 2026-12-29T08:09:25.237Z, HTTP 200, SHA-256 fd1eaef5e6292fa3ad94e38888f016de68486e3a8c80b8047ab6e26a5851694b
+Private snapshot SHA-256 (uncompressed): 7db9f53a145cb02221ad77efeea9a1bfa9226fe9f67512851987934c4c607ec4
