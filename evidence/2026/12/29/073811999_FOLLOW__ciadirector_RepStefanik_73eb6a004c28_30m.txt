@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 073811999_FOLLOW__ciadirector_RepStefanik_73eb6a004c28.txt
+Original SHA-256: 9b3d29e9e1701c16d4c127a843ec1ff8ebbbcebfabde2008849f9de60d55cddf
+Change: FOLLOW @_ciadirector (ID 2847221717) -> @RepStefanik (ID 2962813893)
+Original observation (UTC): 2026-12-29T07:38:11.999Z
+Verified at (UTC): 2026-12-29T08:08:17.438Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: reactivated?
+Checked at (UTC): 2026-12-29T07:38:16.071Z
+Profile response SHA-256: c15f1dba5f7752b15e623d69e3e0bb0be505f63f76c7d2b99cf9b7b07562728d
+Latest visible post (UTC): 2026-05-20T17:37:44Z
+Post date derived from the most recent post ID returned by X.
+Possible reactivation only. No visible post in over 180 days does not establish reactivation.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 935
+GET https://api.twitter.com/2/users/2847221717/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-29T08:08:16.854Z to 2026-12-29T08:08:17.438Z, HTTP 200, SHA-256 1353170b51681f1dea9d0a3da9373bcfc75df87e698a2bdd20e9efa4fa2efaa2
+Private snapshot SHA-256 (uncompressed): 9eaa6491c15767e4f01f83da27feacc5168bbbf5578874fcc2773862ef7fc059
