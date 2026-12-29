@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 184817600_FOLLOW_dccc_Rizzmigizz_2ec11a163d4a
+Change: FOLLOW (inferred from account IDs)
+Source: @dccc (ID 14676022) https://x.com/dccc
+Target: @Rizzmigizz (ID 24967439) https://x.com/Rizzmigizz
+X account fields (JSON extract): {"id":"24967439","name":"Ryan Yousefi","username":"Rizzmigizz"}
+Observed at (UTC): 2026-12-29T18:48:17.600Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 338
+GET https://api.twitter.com/2/users/14676022/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-29T09:31:09.756Z to 2026-12-29T09:31:10.060Z, HTTP 200, SHA-256 8f0d8bf7c0322cf84c24059ebefffad1a21822b445befbbc7fc7cee430e8789b
+Private snapshot SHA-256 (uncompressed): 806fc7c568ea287cd80fa7afce871b260a7ab843715bca45ea06a7a51ed1e737
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 339
+GET https://api.twitter.com/2/users/14676022/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-29T18:48:17.278Z to 2026-12-29T18:48:17.600Z, HTTP 200, SHA-256 fb0fc9969aca2ce087c513f3ca0b4511894ba403adb2cbde4124f648a458c708
+Private snapshot SHA-256 (uncompressed): cde9992c9b1ad8acecd9d2a5c530196e5eec810f499fe8107bd662907109ccf2
