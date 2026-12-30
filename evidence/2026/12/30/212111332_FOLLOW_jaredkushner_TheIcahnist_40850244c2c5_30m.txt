@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 212111332_FOLLOW_jaredkushner_TheIcahnist_40850244c2c5.txt
+Original SHA-256: c30c733cbcefcb61eee41d0f26dfc4a76cb5c1d8ac3464c015e9bcd635d5cd21
+Change: FOLLOW @jaredkushner (ID 29547260) -> @TheIcahnist (ID 1661140531274031105)
+Original observation (UTC): 2026-12-30T21:21:11.332Z
+Verified at (UTC): 2026-12-30T21:51:15.368Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-30T21:21:17.999Z
+Profile response SHA-256: bd5e262cfa021fc1fbdf0152ef4b0e9a47ec1b9fa092fdd4bb178ddec5060562
+Latest visible post (UTC): 2026-12-30T01:52:09Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 3289
+GET https://api.twitter.com/2/users/29547260/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-30T21:51:13.850Z to 2026-12-30T21:51:14.227Z, HTTP 200, SHA-256 f7cafd62ce806afb764e30a976e656ce57e560206389b7f655cb28af21b0a8f9
+Page 2: 2026-12-30T21:51:14.230Z to 2026-12-30T21:51:14.586Z, HTTP 200, SHA-256 81fdd9aa98ca1ea9d2662b13c330cc06fe6a9f2fcaed8e14da5123ebe86c30c5
+Page 3: 2026-12-30T21:51:14.590Z to 2026-12-30T21:51:15.075Z, HTTP 200, SHA-256 95713fbcdb8dfd6cfe4264cb74539cf995f0ef394ac737ad6f85ab85a90dab3e
+Page 4: 2026-12-30T21:51:15.084Z to 2026-12-30T21:51:15.368Z, HTTP 200, SHA-256 3fa523bdc36c2c15614dbead7a3d48bb9fb91f598a027ff25437a260a836a1b9
+Private snapshot SHA-256 (uncompressed): 7a8d7616aa9200ded50e45fa4c6a757eea7aca1a567d8da312a44c2bdcc83eb7
