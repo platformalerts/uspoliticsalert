@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 060206858_FOLLOW_foxnews_karolineleavitt_e5f70b8f6bc4
+Change: FOLLOW (inferred from account IDs)
+Source: @foxnews (ID 1367531) https://x.com/foxnews
+Target: @karolineleavitt (ID 844732519966801921) https://x.com/karolineleavitt
+X account fields (JSON extract): {"id":"844732519966801921","name":"Karoline Leavitt","username":"karolineleavitt"}
+Observed at (UTC): 2026-12-30T06:02:06.858Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 186
+GET https://api.twitter.com/2/users/1367531/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-30T01:43:19.950Z to 2026-12-30T01:43:20.208Z, HTTP 200, SHA-256 60e994f645124f2fa7f8cea5800dd8153ae9830dcf03ee79ad81cc03cebb96eb
+Private snapshot SHA-256 (uncompressed): 9f50f327d3334cbc8d5e3453d9d75e1d2e4b25bc558d0716d7f70c090b6f29a0
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 187
+GET https://api.twitter.com/2/users/1367531/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-30T06:02:06.624Z to 2026-12-30T06:02:06.858Z, HTTP 200, SHA-256 635ad4a99cc11dfaf92e6e55d5904dbedb84d9ad4df2606b6a478ac11db63198
+Private snapshot SHA-256 (uncompressed): a80d539305bd7978da5813728ede1c1771b7b8c8eb186a44d22ee4bcce5e1cc3
