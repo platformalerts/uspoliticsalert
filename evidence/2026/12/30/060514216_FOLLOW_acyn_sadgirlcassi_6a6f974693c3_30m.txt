@@ -1,0 +1,29 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 060514216_FOLLOW_acyn_sadgirlcassi_6a6f974693c3.txt
+Original SHA-256: 488707fb5141c3cb74afe0ecdf190e4a698c8b5c8bf188489f132656e8478010
+Change: FOLLOW @acyn (ID 16635277) -> @sadgirlcassi (ID 1104998930557923329)
+Original observation (UTC): 2026-12-30T06:05:14.216Z
+Verified at (UTC): 2026-12-30T06:35:21.838Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-30T06:05:20.338Z
+Profile response SHA-256: d27016edb254cb33792bd407a9e6f874361b5f54731fc9364af0bc9f96582897
+Latest visible post (UTC): 2026-12-30T02:41:40Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 5478
+GET https://api.twitter.com/2/users/16635277/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2026-12-30T06:35:19.580Z to 2026-12-30T06:35:19.948Z, HTTP 200, SHA-256 f8abb9c36591386a7db071a751b2c02d79bd20bdaf5369c41cb1c4812eb40054
+Page 2: 2026-12-30T06:35:19.950Z to 2026-12-30T06:35:20.319Z, HTTP 200, SHA-256 2a26a7e5ffa2780e455bf863b02a16108c1b84881a4e8805afad45fd87ed6556
+Page 3: 2026-12-30T06:35:20.326Z to 2026-12-30T06:35:20.766Z, HTTP 200, SHA-256 329369f603e82c334fea48351a2a59dcd1c6a78d3c44f3c6be28e507ef5e38e8
+Page 4: 2026-12-30T06:35:20.772Z to 2026-12-30T06:35:21.156Z, HTTP 200, SHA-256 3f8ebefee122a77e368070d93cce99c3cccfc99cae15a68a7f00b32be018f0d1
+Page 5: 2026-12-30T06:35:21.160Z to 2026-12-30T06:35:21.572Z, HTTP 200, SHA-256 53380e592e8afa6c5deb4caf0ec40a10bc5e10dc868fe30260b7ae74f5e57275
+Page 6: 2026-12-30T06:35:21.577Z to 2026-12-30T06:35:21.838Z, HTTP 200, SHA-256 6eda8cc4b53b6dd11a8ec5807727359b7109074eb38d350b2440bd59f2c4c3e8
+Private snapshot SHA-256 (uncompressed): ac02e96faceff2e9f1e9942a833897c2631d6daa54691c200acc2211d92039a0
