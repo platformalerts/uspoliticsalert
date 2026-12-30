@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 022523608_UNFOLLOW_lpnational_KansasLpmc_c9d65c15dcdf.txt
+Original SHA-256: 31bb935c355526451a9770ca8ca4ce2ba94a71f7de804c12a00d829dc38205e6
+Change: UNFOLLOW @lpnational (ID 31464977) -> @KansasLpmc (ID 1413959062228713472)
+Original observation (UTC): 2026-12-30T02:25:23.608Z
+Verified at (UTC): 2026-12-30T02:55:28.737Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-30T02:25:32.132Z
+Profile response SHA-256: a1d63cad2826b0214ccd6ee83ef735dd94bf20fef334de84ce3d70806874b40a
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 6672
+GET https://api.twitter.com/2/users/31464977/following?max_results=1000
+Pages: 7 (no further token)
+Page 1: 2026-12-30T02:55:26.009Z to 2026-12-30T02:55:26.405Z, HTTP 200, SHA-256 8ad7addaee76727350ca608c4badafe110fe181e5a81190210294f3205cf5ad8
+Page 2: 2026-12-30T02:55:26.410Z to 2026-12-30T02:55:26.802Z, HTTP 200, SHA-256 3186108751c9058be5ff0806b1139d0b59b2b6950a6ba51a603fe3342ab8d99e
+Page 3: 2026-12-30T02:55:26.808Z to 2026-12-30T02:55:27.154Z, HTTP 200, SHA-256 ff97a93b2c360d67f709c60883873beb0bd7c64fb676ee4ed086d457ddfd58c6
+Page 4: 2026-12-30T02:55:27.160Z to 2026-12-30T02:55:27.540Z, HTTP 200, SHA-256 8c7a41fb3ebe54f47adff92b74a8a3ffee906fc97402d5b84d926b89223b7428
+Page 5: 2026-12-30T02:55:27.545Z to 2026-12-30T02:55:27.955Z, HTTP 200, SHA-256 1b1ed59e66ec526256366a95e345cae58c40bd17e47209a73d9e5da692d9409c
+Page 6: 2026-12-30T02:55:27.963Z to 2026-12-30T02:55:28.364Z, HTTP 200, SHA-256 2710c6309c17e29139249662b128ef912fe13f88259bba4a0fd15bb41c221dea
+Page 7: 2026-12-30T02:55:28.378Z to 2026-12-30T02:55:28.737Z, HTTP 200, SHA-256 47e29cf9543b2d7a24cb4e906fce1058fdf46b1569fb35d8a8746fe03afb9ab4
+Private snapshot SHA-256 (uncompressed): af65c91ef234f6b52c3844918c836d71b4608a255be547bca5c5d7d84b0b42db
