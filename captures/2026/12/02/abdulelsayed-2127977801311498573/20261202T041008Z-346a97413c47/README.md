@@ -1,5 +1,9 @@
 # Archived X screenshot — @abdulelsayed
 
+> **Post deleted**  
+> X `post.delete` event · 2026-12-02 04:13:08 UTC  
+> [Observation record](./removal.json)
+
 ![Screenshot of the X post by @abdulelsayed](./screenshot.png)
 
 [Full-size image](./screenshot.png) · [Full metadata](./metadata.json)
