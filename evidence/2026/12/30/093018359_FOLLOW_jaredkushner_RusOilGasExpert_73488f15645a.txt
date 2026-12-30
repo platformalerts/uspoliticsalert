@@ -1,0 +1,30 @@
+Platform Alerts | X following list observation
+Evidence ID: 093018359_FOLLOW_jaredkushner_RusOilGasExpert_73488f15645a
+Change: FOLLOW (inferred from account IDs)
+Source: @jaredkushner (ID 29547260) https://x.com/jaredkushner
+Target: @RusOilGasExpert (ID 1988692400982892544) https://x.com/RusOilGasExpert
+X account fields (JSON extract): {"id":"1988692400982892544","name":"Russian Oil & Gas Monitor","username":"RusOilGasExpert"}
+Observed at (UTC): 2026-12-30T09:30:18.359Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 3286
+GET https://api.twitter.com/2/users/29547260/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-28T21:42:24.196Z to 2026-12-28T21:42:24.619Z, HTTP 200, SHA-256 f6dfa1b9d7054130868ace8cd98d7eac6ef1c8bae11c4d2bd4ce88c6308b220c
+Page 2: 2026-12-28T21:42:24.624Z to 2026-12-28T21:42:24.987Z, HTTP 200, SHA-256 c3f833e08643016bc070e14ee2e1c876badc83041a9c091ea9063eeda9219411
+Page 3: 2026-12-28T21:42:24.998Z to 2026-12-28T21:42:25.360Z, HTTP 200, SHA-256 1d148ee2bd9c72b041e4c6da315caab8f4e7be539b9c19531c35443257fa2b52
+Page 4: 2026-12-28T21:42:25.365Z to 2026-12-28T21:42:25.660Z, HTTP 200, SHA-256 bea1ae698454b8dd0a2b5455a2d7f0cafcbc86523500d59771bc55a8201da42c
+Private snapshot SHA-256 (uncompressed): 62c947e992a942c0618f6ed6b23cbf7880aa82fdef7782627188e8c61b7c9412
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 3289
+GET https://api.twitter.com/2/users/29547260/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-30T09:30:16.906Z to 2026-12-30T09:30:17.290Z, HTTP 200, SHA-256 203316b54f1321d4d93fa47cf68b9ea03a7aa6a4f6c6820f428d06460e46aa1f
+Page 2: 2026-12-30T09:30:17.295Z to 2026-12-30T09:30:17.690Z, HTTP 200, SHA-256 7de5885a6d19f5a8f3c89f9de073dc89ccb80c66a63f9411fe3d5cba40c87ec1
+Page 3: 2026-12-30T09:30:17.697Z to 2026-12-30T09:30:18.098Z, HTTP 200, SHA-256 7353c3d8f62be171011cc3bd99e2bdac589b7dabb351a537dc5962272f03eb70
+Page 4: 2026-12-30T09:30:18.107Z to 2026-12-30T09:30:18.359Z, HTTP 200, SHA-256 3fa523bdc36c2c15614dbead7a3d48bb9fb91f598a027ff25437a260a836a1b9
+Private snapshot SHA-256 (uncompressed): 71135daeef34c41a834a0bc58640119b58537435deeb2df27aa0d11c9772f529
