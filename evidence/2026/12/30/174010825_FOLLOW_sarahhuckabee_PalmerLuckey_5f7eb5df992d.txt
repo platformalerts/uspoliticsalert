@@ -1,0 +1,30 @@
+Platform Alerts | X following list observation
+Evidence ID: 174010825_FOLLOW_sarahhuckabee_PalmerLuckey_5f7eb5df992d
+Change: FOLLOW (inferred from account IDs)
+Source: @sarahhuckabee (ID 5509762) https://x.com/sarahhuckabee
+Target: @PalmerLuckey (ID 294306372) https://x.com/PalmerLuckey
+X account fields (JSON extract): {"id":"294306372","name":"Palmer Luckey","username":"PalmerLuckey"}
+Observed at (UTC): 2026-12-30T17:40:10.825Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 3339
+GET https://api.twitter.com/2/users/5509762/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-30T11:32:17.010Z to 2026-12-30T11:32:17.491Z, HTTP 200, SHA-256 2933f02ade2645e8e76b99ea2b563b40be05717a512826b1ecc91f5a99a2987e
+Page 2: 2026-12-30T11:32:17.496Z to 2026-12-30T11:32:17.950Z, HTTP 200, SHA-256 2dd3e13ece56d2ad24d366016b0156b022548dc54c27818587b43b0fb9539430
+Page 3: 2026-12-30T11:32:17.958Z to 2026-12-30T11:32:18.440Z, HTTP 200, SHA-256 7631d731b0e44df3be3a505f3a57601a3152bdeac692355fcb98415de14abd56
+Page 4: 2026-12-30T11:32:18.443Z to 2026-12-30T11:32:18.782Z, HTTP 200, SHA-256 26f50a1fa1843b43a95cbdb14ccef1551f2fd52990fe5c385130d7800e101ab6
+Private snapshot SHA-256 (uncompressed): b17c1c6f2d79f6caf5f9118deb935fa02ea4778137efeaa1ed1a4f118e85a1ca
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 3340
+GET https://api.twitter.com/2/users/5509762/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-30T17:40:09.350Z to 2026-12-30T17:40:09.722Z, HTTP 200, SHA-256 d65f04cb3080150076916ba8e1c94c3b69109644270fe64831be59d79a743c23
+Page 2: 2026-12-30T17:40:09.727Z to 2026-12-30T17:40:10.170Z, HTTP 200, SHA-256 3aee9a522c422c3640a5db212cd1db88353abd2e0caea19197214df6e83e07b0
+Page 3: 2026-12-30T17:40:10.173Z to 2026-12-30T17:40:10.547Z, HTTP 200, SHA-256 d5907ea46396cf3f685481e476b69868d271902dc805088d81dc856397e9206d
+Page 4: 2026-12-30T17:40:10.549Z to 2026-12-30T17:40:10.825Z, HTTP 200, SHA-256 7d8a2a38390f46db932bda510f707e7cfa2e5b9b31640323223f49aca20f3388
+Private snapshot SHA-256 (uncompressed): 55617d4c2d9eb3858b07a79ce46f69a7cd664cf723bd6c0d39e4123db5816ce9
