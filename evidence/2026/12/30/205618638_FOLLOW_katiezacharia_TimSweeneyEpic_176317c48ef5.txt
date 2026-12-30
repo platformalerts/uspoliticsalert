@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 205618638_FOLLOW_katiezacharia_TimSweeneyEpic_176317c48ef5
+Change: FOLLOW (inferred from account IDs)
+Source: @katiezacharia (ID 1589725007189458947) https://x.com/katiezacharia
+Target: @TimSweeneyEpic (ID 1686323288) https://x.com/TimSweeneyEpic
+X account fields (JSON extract): {"id":"1686323288","name":"Tim Sweeney","username":"TimSweeneyEpic"}
+Observed at (UTC): 2026-12-30T20:56:18.638Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2644
+GET https://api.twitter.com/2/users/1589725007189458947/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-30T17:21:31.288Z to 2026-12-30T17:21:31.713Z, HTTP 200, SHA-256 b89874f7ea2f92b74e033baa1a4244bdae0d76e9a06b819865c7515e1870bac4
+Page 2: 2026-12-30T17:21:31.717Z to 2026-12-30T17:21:32.192Z, HTTP 200, SHA-256 971691f142cd50d31fd3ca122da6c8282dc6e7f1caad6b18c10111e4019a9092
+Page 3: 2026-12-30T17:21:32.200Z to 2026-12-30T17:21:32.569Z, HTTP 200, SHA-256 bc5f06c955b262a24417fed7551de81dffadbff15350aff21b43f138b61e19a5
+Private snapshot SHA-256 (uncompressed): 0ffabce054ba339cba4e9ac441186415f9627017fe723a088fa2d7a50f013b73
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2645
+GET https://api.twitter.com/2/users/1589725007189458947/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-30T20:56:17.492Z to 2026-12-30T20:56:17.852Z, HTTP 200, SHA-256 b06dc5b78cf38ee65f6a9d8ab356ad35ded73eff28b50f985e60e4b7edea6e9a
+Page 2: 2026-12-30T20:56:17.859Z to 2026-12-30T20:56:18.289Z, HTTP 200, SHA-256 37f94b5907881379d36b6106087e5ee4bfbbd60b68de64b8fdf7028c07e56f5c
+Page 3: 2026-12-30T20:56:18.300Z to 2026-12-30T20:56:18.638Z, HTTP 200, SHA-256 918c726e002e3983b916351231b67575deed885ee89cacc08ea0530e2bbb8480
+Private snapshot SHA-256 (uncompressed): 942cc6c10c9cb45d7cec4a4f621c577e9e081dc2222e9a61482e39cfb0f5efbf
