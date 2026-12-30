@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 205618638_FOLLOW_katiezacharia_TimSweeneyEpic_176317c48ef5.txt
+Original SHA-256: c7715779ed83de03c374e992c7cd06e53e03a42caae1041a0414f2ded3f06e07
+Change: FOLLOW @katiezacharia (ID 1589725007189458947) -> @TimSweeneyEpic (ID 1686323288)
+Original observation (UTC): 2026-12-30T20:56:18.638Z
+Verified at (UTC): 2026-12-30T21:26:28.252Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-30T20:56:21.833Z
+Profile response SHA-256: 402314638b72151d39133e05ff2892f8cd2520d66a1f881214a3e34db837863a
+Latest visible post (UTC): 2026-12-30T20:31:26Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2646
+GET https://api.twitter.com/2/users/1589725007189458947/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-30T21:26:27.063Z to 2026-12-30T21:26:27.448Z, HTTP 200, SHA-256 6b51274d62ae4f8f0555adc8b0e55014304d0e86a696070a477f5f79b60b04ad
+Page 2: 2026-12-30T21:26:27.452Z to 2026-12-30T21:26:27.895Z, HTTP 200, SHA-256 a94f5220a8bab00365f4fbf81aa603249132b1b1673c164da03f4607b97eee00
+Page 3: 2026-12-30T21:26:27.901Z to 2026-12-30T21:26:28.252Z, HTTP 200, SHA-256 5a0cc51a3e473353798fc18aa86237d76eef1d05a4ece49219d7f90bc4fe8458
+Private snapshot SHA-256 (uncompressed): 401ab3cca41df5358ae101c76118a663ac41fa3de9c78496c50fdb47163b02ec
