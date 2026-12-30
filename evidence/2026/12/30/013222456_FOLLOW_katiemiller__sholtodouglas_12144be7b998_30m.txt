@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 013222456_FOLLOW_katiemiller__sholtodouglas_12144be7b998.txt
+Original SHA-256: 743dac6cb63fe01270c16f2efa54e2dcf0a947cd1487ceb918f1b4e165e0217d
+Change: FOLLOW @katiemiller (ID 240504013) -> @_sholtodouglas (ID 968053955845484545)
+Original observation (UTC): 2026-12-30T01:32:22.456Z
+Verified at (UTC): 2026-12-30T02:02:31.912Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-30T01:32:25.811Z
+Profile response SHA-256: 7203ec028e849781814cc70a5b55f9bc62b5319ed2307c07dc98546eb5177ac9
+Latest visible post (UTC): 2026-12-30T00:04:07Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 929
+GET https://api.twitter.com/2/users/240504013/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-30T02:02:31.566Z to 2026-12-30T02:02:31.912Z, HTTP 200, SHA-256 1d919813ae13e942f28d539b1a9f348911bb23ac63ac837123cd2a17819f1a17
+Private snapshot SHA-256 (uncompressed): f6f702e7b0301312d8df9979173ebd6f36977444a40de5b26a575a3a6e29d5d5
