@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 222905500_UNFOLLOW_senpeterwelch_RepGolden_48d8b28edae9.txt
+Original SHA-256: 7f85f67a6d60eb9aebeb0e3695dfcc1bcc7143e29b67416aff7ef38d4966bc82
+Change: UNFOLLOW @senpeterwelch (ID 1410590874) -> @RepGolden (ID 1080891667308298240)
+Original observation (UTC): 2026-12-30T22:29:05.500Z
+Verified at (UTC): 2026-12-30T22:59:16.558Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-30T22:29:08.726Z
+Profile response SHA-256: 925b4bcd09f2152ef59aadbe8862848fb8f9de60fa74df210cff2b38c2a81ad5
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1412
+GET https://api.twitter.com/2/users/1410590874/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-30T22:59:15.846Z to 2026-12-30T22:59:16.296Z, HTTP 200, SHA-256 fabf5aff9df5e5ae0fec1ae18df494eb14bb411f858a9fce1e2d4d19acf17a47
+Page 2: 2026-12-30T22:59:16.298Z to 2026-12-30T22:59:16.558Z, HTTP 200, SHA-256 794f236c7d65e4419a617e47efafc22809d714101ad10645e7a58d05b90773e6
+Private snapshot SHA-256 (uncompressed): d147a1ee04fe016e64e94cb36df321f841b70b6e450e74219f35add0276f43ab
