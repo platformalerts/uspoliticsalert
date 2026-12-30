@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 190019349_UNFOLLOW_laurenboebert_catturd2_f4bd13c7c248.txt
+Original SHA-256: 65219c24c3ff37a4488e9bb9a70c3ad45260287ca4df4edd50e84fe8679e355f
+Change: UNFOLLOW @laurenboebert (ID 1201670995435646976) -> @catturd2 (ID 1043185714437992449)
+Original observation (UTC): 2026-12-30T19:00:19.349Z
+Verified at (UTC): 2026-12-30T19:30:26.978Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-30T19:00:20.870Z
+Profile response SHA-256: da9de558ca592dfe1257b4d2eb372372c2ffada540ddd7b1a0e11a1582d1ff9c
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2041
+GET https://api.twitter.com/2/users/1201670995435646976/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-30T19:30:25.878Z to 2026-12-30T19:30:26.372Z, HTTP 200, SHA-256 66f11760045bdadea99b516d57d70cbba06b8edf440d235b87dee30fa868c61d
+Page 2: 2026-12-30T19:30:26.375Z to 2026-12-30T19:30:26.717Z, HTTP 200, SHA-256 a20f753fd4471c7d4d67e6412e7d018b95771ea2130d613b741e5ec19cfaacd7
+Page 3: 2026-12-30T19:30:26.720Z to 2026-12-30T19:30:26.978Z, HTTP 200, SHA-256 5c146ba8388b5fdd7ec8b67207d56cff75a0916e03221ea2a1809ac44cc6ed6c
+Private snapshot SHA-256 (uncompressed): 843eae68fd853c26feb2a82132559fe83b49a17c9d211a477e3f30beeba7d449
