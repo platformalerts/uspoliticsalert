@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 151614889_UNFOLLOW_aipac_RepGolden_a3c7f6764ba6
+Change: UNFOLLOW (inferred from account IDs)
+Source: @aipac (ID 15987296) https://x.com/aipac
+Target: @RepGolden (ID 1080891667308298240) https://x.com/RepGolden
+X account fields (JSON extract): {"id":"1080891667308298240","name":"Congressman Jared Golden","username":"RepGolden"}
+Observed at (UTC): 2026-12-30T15:16:14.889Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2861
+GET https://api.twitter.com/2/users/15987296/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-30T09:03:18.395Z to 2026-12-30T09:03:18.737Z, HTTP 200, SHA-256 9d1915ce767f57df867965118bef327bb2da37a9f7767deceb03e0c17c43f76c
+Page 2: 2026-12-30T09:03:18.741Z to 2026-12-30T09:03:19.171Z, HTTP 200, SHA-256 3aba1883a72d3a64ab95e318cc5e4c2207e09913e6ff9029d73716cccba15ae8
+Page 3: 2026-12-30T09:03:19.177Z to 2026-12-30T09:03:19.616Z, HTTP 200, SHA-256 30d334f2f49a783433afc0126b208dac8e0fbef7b01cf15f788dcb646d6d4917
+Private snapshot SHA-256 (uncompressed): 9cced20933592f8852abad6fefa54c4ee6ed2199b19f0503190f64e3ecf884b0
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2860
+GET https://api.twitter.com/2/users/15987296/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-30T15:16:13.670Z to 2026-12-30T15:16:14.077Z, HTTP 200, SHA-256 9d1915ce767f57df867965118bef327bb2da37a9f7767deceb03e0c17c43f76c
+Page 2: 2026-12-30T15:16:14.082Z to 2026-12-30T15:16:14.521Z, HTTP 200, SHA-256 53cc12337959bad0ee1827b355add1fd16166405f05a7390525c0bb039d2f8ad
+Page 3: 2026-12-30T15:16:14.525Z to 2026-12-30T15:16:14.889Z, HTTP 200, SHA-256 b88dc1f17f5d1a3c870073e8ab586c86ecdc43efa931cbdcc8b9516305eee099
+Private snapshot SHA-256 (uncompressed): ed15f48df1c1edae8cb26cb2d2d8e71c91fc87bd445b8d9f1f8f6d2388fafc98
