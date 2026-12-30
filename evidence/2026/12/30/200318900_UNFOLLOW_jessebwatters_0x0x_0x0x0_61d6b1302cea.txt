@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 200318900_UNFOLLOW_jessebwatters_0x0x_0x0x0_61d6b1302cea
+Change: UNFOLLOW (inferred from account IDs)
+Source: @jessebwatters (ID 56561449) https://x.com/jessebwatters
+Target: @0x0x_0x0x0 (ID 854746255431315456) https://x.com/0x0x_0x0x0
+X account fields (JSON extract): {"id":"854746255431315456","name":"just zero","username":"0x0x_0x0x0"}
+Observed at (UTC): 2026-12-30T20:03:18.900Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1905
+GET https://api.twitter.com/2/users/56561449/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-30T07:45:08.823Z to 2026-12-30T07:45:09.266Z, HTTP 200, SHA-256 e6495477ef7fae3802055b7becfa225f8bf20c194b5a547559735dd16a7cd66c
+Page 2: 2026-12-30T07:45:09.272Z to 2026-12-30T07:45:09.700Z, HTTP 200, SHA-256 5596067fc5840c619eca9629370d57eb044221bfbf6648b48d59ade650466e36
+Private snapshot SHA-256 (uncompressed): 6402dc2edefb74011daf001f30c2def411ff9fe12d640efbd9fc8aa2de30246f
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1905
+GET https://api.twitter.com/2/users/56561449/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-30T20:03:17.988Z to 2026-12-30T20:03:18.426Z, HTTP 200, SHA-256 51af6e0aaf87ab1d189017c4d5f88dd4c3cdb269777469fe3257cec880b6fede
+Page 2: 2026-12-30T20:03:18.428Z to 2026-12-30T20:03:18.900Z, HTTP 200, SHA-256 de2a4c3378406d5dc9ce8436f39d1d923725a50240741334cb68fd9b0a165ca9
+Private snapshot SHA-256 (uncompressed): ae94367ec15fdfa9d97dcb4eb7bbe57535120f8614250ac46c09b116e645765f
