@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 172132569_FOLLOW_katiezacharia_AaronSRandolph_a3387e8db9e9.txt
+Original SHA-256: 42cf81a611ee52a5f11f83292ac76ba091770fe8f5b522d819965ef7c9625344
+Change: FOLLOW @katiezacharia (ID 1589725007189458947) -> @AaronSRandolph (ID 1532376619272265728)
+Original observation (UTC): 2026-12-30T17:21:32.569Z
+Verified at (UTC): 2026-12-30T17:51:39.674Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-30T17:21:40.812Z
+Profile response SHA-256: 28e0dd273a21ced4fe6d31aa539fee2d7a19612bd787c1a9f6e7406af8573485
+Latest visible post (UTC): 2026-12-30T15:50:56Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2644
+GET https://api.twitter.com/2/users/1589725007189458947/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-30T17:51:38.536Z to 2026-12-30T17:51:38.947Z, HTTP 200, SHA-256 b89874f7ea2f92b74e033baa1a4244bdae0d76e9a06b819865c7515e1870bac4
+Page 2: 2026-12-30T17:51:38.949Z to 2026-12-30T17:51:39.302Z, HTTP 200, SHA-256 971691f142cd50d31fd3ca122da6c8282dc6e7f1caad6b18c10111e4019a9092
+Page 3: 2026-12-30T17:51:39.309Z to 2026-12-30T17:51:39.674Z, HTTP 200, SHA-256 bc5f06c955b262a24417fed7551de81dffadbff15350aff21b43f138b61e19a5
+Private snapshot SHA-256 (uncompressed): 243280851a608e9e7be730c50aab26bf2e31cfc901264d7ecbfb9cf9221d6b2e
