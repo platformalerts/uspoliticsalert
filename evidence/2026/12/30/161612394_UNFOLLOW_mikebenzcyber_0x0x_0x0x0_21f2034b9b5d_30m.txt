@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 161612394_UNFOLLOW_mikebenzcyber_0x0x_0x0x0_21f2034b9b5d.txt
+Original SHA-256: 2bddf53d8be9089cd85d40595b9921394d45a102dd148a68aef5e7142b3cfaa0
+Change: UNFOLLOW @mikebenzcyber (ID 1599510806680535042) -> @0x0x_0x0x0 (ID 854746255431315456)
+Original observation (UTC): 2026-12-30T16:16:12.394Z
+Verified at (UTC): 2026-12-30T16:46:17.710Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-30T16:16:18.090Z
+Profile response SHA-256: 40ab3c8bf3e6364597324594318e8cb673ab3010c87d0e0a2cc2e9cf22b08834
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 830
+GET https://api.twitter.com/2/users/1599510806680535042/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-30T16:46:17.219Z to 2026-12-30T16:46:17.710Z, HTTP 200, SHA-256 dfbd955ae497604e90c0527e910cff8f6eb4c7e88a0742d6639f791ca339d698
+Private snapshot SHA-256 (uncompressed): 513e2f97a6d8d10b09ccc79abc32bf04549688529872564f12a5d7eda0e01fcd
