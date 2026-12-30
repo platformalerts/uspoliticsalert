@@ -1,0 +1,22 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 184808683_UNFOLLOW_alex_witkoff_TheIcahnist_7311f8509f1e.txt
+Original SHA-256: 59234023ed297ad55b4f4d938310046326356f4a5fd126a8797286fdceb8ca77
+Change: UNFOLLOW @alex_witkoff (ID 1813196080848265217) -> @TheIcahnist (ID 1661140531274031105)
+Original observation (UTC): 2026-12-30T18:48:08.683Z
+Verified at (UTC): 2026-12-30T19:18:16.232Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: suspended
+Checked at (UTC): 2026-12-30T18:48:25.532Z
+Profile response SHA-256: 9f9b2af0063b9844ca138a7e71c899aa7795a099305a6c679755ca010f1bf364
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 690
+GET https://api.twitter.com/2/users/1813196080848265217/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-30T19:18:15.854Z to 2026-12-30T19:18:16.232Z, HTTP 200, SHA-256 152c1b0e40599c585f0e0d20395f25f294040ad18163dde198498e5416d10c8f
+Private snapshot SHA-256 (uncompressed): 0585fa6dfbda9209708e89cf0d7aa2478aa06e7804e3c8cf5cb4cf6754f2b159
