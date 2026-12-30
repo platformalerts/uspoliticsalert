@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 060206858_FOLLOW_foxnews_karolineleavitt_e5f70b8f6bc4.txt
+Original SHA-256: 52e04feaa3a69fe258b112a55c8b45c8bc3609e670e579dfa5b9f3c8d4bbaa67
+Change: FOLLOW @foxnews (ID 1367531) -> @karolineleavitt (ID 844732519966801921)
+Original observation (UTC): 2026-12-30T06:02:06.858Z
+Verified at (UTC): 2026-12-30T06:32:16.088Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-30T06:02:18.065Z
+Profile response SHA-256: 3b55ea344437daa5f1291edac7ca72cef77c690e87b91b4f4bcdd6b8263938a1
+Latest visible post (UTC): 2026-12-30T02:33:47Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 187
+GET https://api.twitter.com/2/users/1367531/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-30T06:32:15.849Z to 2026-12-30T06:32:16.088Z, HTTP 200, SHA-256 635ad4a99cc11dfaf92e6e55d5904dbedb84d9ad4df2606b6a478ac11db63198
+Private snapshot SHA-256 (uncompressed): 8fd025197ec20cfd19343dd6065e241272343ea417459c057e98aced0c1ce4a1
