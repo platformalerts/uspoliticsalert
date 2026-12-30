@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 190611035_UNFOLLOW_jamesblairusa_0x0x_0x0x0_a01a5b65a409
+Change: UNFOLLOW (inferred from account IDs)
+Source: @jamesblairusa (ID 1061762696) https://x.com/jamesblairusa
+Target: @0x0x_0x0x0 (ID 854746255431315456) https://x.com/0x0x_0x0x0
+X account fields (JSON extract): {"id":"854746255431315456","name":"just zero","username":"0x0x_0x0x0"}
+Observed at (UTC): 2026-12-30T19:06:11.035Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2093
+GET https://api.twitter.com/2/users/1061762696/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-30T12:48:06.588Z to 2026-12-30T12:48:07.167Z, HTTP 200, SHA-256 3eb60571c2dcd77b6a04c7484958098e395a5482ac0ca8101ecea4c295f20bf7
+Page 2: 2026-12-30T12:48:07.172Z to 2026-12-30T12:48:07.610Z, HTTP 200, SHA-256 072d465443e95d04d4730aad4ba3afd8017414bcfb4e0575ff4f5bea4c60ef94
+Page 3: 2026-12-30T12:48:07.615Z to 2026-12-30T12:48:07.873Z, HTTP 200, SHA-256 067d1f4e04d6b1c2210662c31a1a7be870ae7a34c2b522978dfcb558e8144f49
+Private snapshot SHA-256 (uncompressed): 5fab4413f42be2b217d10903399357c17301ced694133a8f121d124fecc5d53a
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2092
+GET https://api.twitter.com/2/users/1061762696/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-30T19:06:09.902Z to 2026-12-30T19:06:10.318Z, HTTP 200, SHA-256 490696aafe76c618adb39faa6484b77fedc167cd27d82ec9c2b71cafe20d75b6
+Page 2: 2026-12-30T19:06:10.321Z to 2026-12-30T19:06:10.784Z, HTTP 200, SHA-256 300e1a42cbc1f698cda9b4691f907f8476fe93b7af98c35adcfe29e69810189b
+Page 3: 2026-12-30T19:06:10.787Z to 2026-12-30T19:06:11.035Z, HTTP 200, SHA-256 87400513096a0273b67567b7539ee999bbc9f682274aa43f18bae4b611c08745
+Private snapshot SHA-256 (uncompressed): 39be76df8a252ecf1a330a3a338fd1f5df8f44456fd398abe037c9dc1d6eac0a
