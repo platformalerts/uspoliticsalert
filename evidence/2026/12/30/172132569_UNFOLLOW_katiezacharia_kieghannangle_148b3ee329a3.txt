@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 172132569_UNFOLLOW_katiezacharia_kieghannangle_148b3ee329a3
+Change: UNFOLLOW (inferred from account IDs)
+Source: @katiezacharia (ID 1589725007189458947) https://x.com/katiezacharia
+Target: @kieghannangle (ID 1096609999051255808) https://x.com/kieghannangle
+X account fields (JSON extract): {"id":"1096609999051255808","name":"Kieghan Nangle","username":"kieghannangle"}
+Observed at (UTC): 2026-12-30T17:21:32.569Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2643
+GET https://api.twitter.com/2/users/1589725007189458947/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-28T21:45:11.524Z to 2026-12-28T21:45:11.962Z, HTTP 200, SHA-256 f42c3a0b0b710b1f540d90c65220332d4e338bd425f22afb594ed076aa3162a6
+Page 2: 2026-12-28T21:45:11.968Z to 2026-12-28T21:45:12.386Z, HTTP 200, SHA-256 8abcf3a38b16799191c013bb4f5ce6c5235e4d0267ae1ea715cc5134a68cfba7
+Page 3: 2026-12-28T21:45:12.390Z to 2026-12-28T21:45:12.827Z, HTTP 200, SHA-256 c0e083727b625bdfdf11389d93f835bc7c9a3e3e5468776699e7e3195171371e
+Private snapshot SHA-256 (uncompressed): 36c00a4f52ad6842a9e07930a423d295e45288a2f32e098a94cd779cf3cd7fe8
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2644
+GET https://api.twitter.com/2/users/1589725007189458947/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-30T17:21:31.288Z to 2026-12-30T17:21:31.713Z, HTTP 200, SHA-256 b89874f7ea2f92b74e033baa1a4244bdae0d76e9a06b819865c7515e1870bac4
+Page 2: 2026-12-30T17:21:31.717Z to 2026-12-30T17:21:32.192Z, HTTP 200, SHA-256 971691f142cd50d31fd3ca122da6c8282dc6e7f1caad6b18c10111e4019a9092
+Page 3: 2026-12-30T17:21:32.200Z to 2026-12-30T17:21:32.569Z, HTTP 200, SHA-256 bc5f06c955b262a24417fed7551de81dffadbff15350aff21b43f138b61e19a5
+Private snapshot SHA-256 (uncompressed): 0ffabce054ba339cba4e9ac441186415f9627017fe723a088fa2d7a50f013b73
