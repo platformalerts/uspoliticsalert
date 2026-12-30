@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 174523988_FOLLOW_rokhanna_FurkanGozukara_c2740c42c6c2.txt
+Original SHA-256: ea2d310b2e30aeab64e40f6d895292b8cd92fd046799c56667588e472e7fc46d
+Change: FOLLOW @rokhanna (ID 771152516) -> @FurkanGozukara (ID 2965822391)
+Original observation (UTC): 2026-12-30T17:45:23.988Z
+Verified at (UTC): 2026-12-30T18:15:36.568Z
+Elapsed seconds: 1813
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-30T17:45:29.115Z
+Profile response SHA-256: cc1f9e71fc03a28e51fd413c2706847a621ef56e4448afa2417ef471b219e89a
+Latest visible post (UTC): 2026-12-30T17:44:40Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 3215
+GET https://api.twitter.com/2/users/771152516/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-30T18:15:35.042Z to 2026-12-30T18:15:35.395Z, HTTP 200, SHA-256 042c02ff897e588ad3cf266f4f9af94452ba5cb7aaae3cbfe9b1383fb24b0e8f
+Page 2: 2026-12-30T18:15:35.399Z to 2026-12-30T18:15:35.766Z, HTTP 200, SHA-256 3d09abd6bc18cee79a6ec9ffb225eb5b3299e4f3107a22cec0688b39dd288fb1
+Page 3: 2026-12-30T18:15:35.769Z to 2026-12-30T18:15:36.272Z, HTTP 200, SHA-256 9697f69de153c777196a8e2c5b6d8338c33d12fea5aca829e51bfef5fc617a3d
+Page 4: 2026-12-30T18:15:36.274Z to 2026-12-30T18:15:36.568Z, HTTP 200, SHA-256 279c5b49ba175a7ceb9d4749d59a51889cb19b6b2cf7106cc77fea809fb72227
+Private snapshot SHA-256 (uncompressed): 9254d1bd61f01c9a383a08443cec4106fffdedcde8adf274f2f11f1c83cdd648
