@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 113711397_FOLLOW_govmikehuckabee_Vercesub_5b60ee48cdf0.txt
+Original SHA-256: 6c6ef08d9b4438590b4d910c137e20895f4ba84f90e0a904ae0930e4526b9b67
+Change: FOLLOW @govmikehuckabee (ID 15416505) -> @Vercesub (ID 2128453547327160321)
+Original observation (UTC): 2026-12-30T11:37:11.397Z
+Verified at (UTC): 2026-12-30T12:07:15.185Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-30T11:37:13.112Z
+Profile response SHA-256: 80e1ff459928e21785a813d6d13afd5575b0c99f00c2a2962bb6dfb97feb6a98
+Latest visible post (UTC): 2026-12-30T10:21:19Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 649
+GET https://api.twitter.com/2/users/15416505/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-30T12:07:14.840Z to 2026-12-30T12:07:15.185Z, HTTP 200, SHA-256 c06e239a1f452db43f1253c6f1e9b8617df26deb09c65dee99d9f2c20024402c
+Private snapshot SHA-256 (uncompressed): 9268890a217ccc2a322c22889491ca5f33343f34e66baf9f7d32f4a9f00bd334
