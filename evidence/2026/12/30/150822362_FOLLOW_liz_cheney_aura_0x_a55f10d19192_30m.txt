@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 150822362_FOLLOW_liz_cheney_aura_0x_a55f10d19192.txt
+Original SHA-256: e02d5346c0b43dd46bbb6e3e1076dff0b79a6f2e5e689ddbd2b76a61e648143d
+Change: FOLLOW @liz_cheney (ID 98471035) -> @aura_0x (ID 1810644489029156864)
+Original observation (UTC): 2026-12-30T15:08:22.362Z
+Verified at (UTC): 2026-12-30T15:38:31.488Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-30T15:08:25.356Z
+Profile response SHA-256: e9f7a9e5a0363e9c38f0cfcd2c98ed749a7d099b269325d49dbb573ea1670bd6
+Latest visible post (UTC): 2026-12-30T09:23:57Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1007
+GET https://api.twitter.com/2/users/98471035/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-30T15:38:30.849Z to 2026-12-30T15:38:31.281Z, HTTP 200, SHA-256 f4c55ff7033e9814d5f1f48e1e45c893767762c9c3abae28b74b3be8001b255f
+Page 2: 2026-12-30T15:38:31.286Z to 2026-12-30T15:38:31.488Z, HTTP 200, SHA-256 c98f3a98bfed67ef94868f3cd07fd5b1a70464faf2c724e89057c4d5c5d4c5e7
+Private snapshot SHA-256 (uncompressed): 817d5031c46973011963b34981284c53fb481239ee1e9bae2c7386dd8ca85c9e
