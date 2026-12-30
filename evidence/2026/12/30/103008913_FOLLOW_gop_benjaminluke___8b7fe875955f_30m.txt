@@ -1,0 +1,22 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 103008913_FOLLOW_gop_benjaminluke___8b7fe875955f.txt
+Original SHA-256: 53b9ad53569408a77b4a22475767e3632e26ea8b5a9f15f188d80e2a7e3ad89e
+Change: FOLLOW @gop (ID 11134252) -> @benjaminluke__ (ID 1005479701996097536)
+Original observation (UTC): 2026-12-30T10:30:08.913Z
+Verified at (UTC): 2026-12-30T11:00:12.271Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-30T10:30:17.316Z
+Profile response SHA-256: a330e00abad023e91d56cd047613c4f2e52c136877436ae765febf28490feceb
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 997
+GET https://api.twitter.com/2/users/11134252/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-30T11:00:11.859Z to 2026-12-30T11:00:12.271Z, HTTP 200, SHA-256 7d928d57347f06583bf4e83f7c1d2addb218a7a16b48a832397c36b8fa2c88bb
+Private snapshot SHA-256 (uncompressed): 00daeea139088663ce04a24997d2d94758cd546bc1cb41cd1fff27e9bbdad370
