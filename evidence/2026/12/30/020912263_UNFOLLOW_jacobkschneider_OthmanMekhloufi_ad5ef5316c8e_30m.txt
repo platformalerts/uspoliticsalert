@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 020912263_UNFOLLOW_jacobkschneider_OthmanMekhloufi_ad5ef5316c8e.txt
+Original SHA-256: 5afe7daffd774eb160097bfdc5d62a78679ed81b1038c9c6a0c9e30e6e18ebf4
+Change: UNFOLLOW @jacobkschneider (ID 18501983) -> @OthmanMekhloufi (ID 1730203192481206273)
+Original observation (UTC): 2026-12-30T02:09:12.263Z
+Verified at (UTC): 2026-12-30T02:39:20.483Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-30T02:09:17.792Z
+Profile response SHA-256: 1118a61c134bd216ed33bc806e36f8dda6e6ac946b18267a2017ff37dfd0a50a
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 4063
+GET https://api.twitter.com/2/users/18501983/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-30T02:39:18.819Z to 2026-12-30T02:39:19.157Z, HTTP 200, SHA-256 179127bd6939f6d8a4fbf576557f3db093e538504fd436ab74d322885d575826
+Page 2: 2026-12-30T02:39:19.160Z to 2026-12-30T02:39:19.531Z, HTTP 200, SHA-256 e098fb120a16197e94373d44fdebec9c1055372abd1a42324d8b55ace5e0ac5c
+Page 3: 2026-12-30T02:39:19.533Z to 2026-12-30T02:39:19.904Z, HTTP 200, SHA-256 005911ba400ee5ff289857e81ae2be4865484e90869ba25dfaa48a8f88b26ec8
+Page 4: 2026-12-30T02:39:19.910Z to 2026-12-30T02:39:20.255Z, HTTP 200, SHA-256 fa84007698ef24b790abb8fda78c43d4bd774dc0c00b7b1ed55bedb7e5bc7fa0
+Page 5: 2026-12-30T02:39:20.260Z to 2026-12-30T02:39:20.483Z, HTTP 200, SHA-256 feb400fb72675b631b7c1b499fee527d81a0167df3f0723a2d785ab7e1bc85c3
+Private snapshot SHA-256 (uncompressed): b11ad9b80be875128f4a400e773f385a0f57adf5a29f4a64efd8906eca5cd24e
