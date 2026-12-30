@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 224506462_FOLLOW_jackposobiec_EsoShaggy_d9d977a65cbe
+Change: FOLLOW (inferred from account IDs)
+Source: @jackposobiec (ID 592730371) https://x.com/jackposobiec
+Target: @EsoShaggy (ID 1540108905241612288) https://x.com/EsoShaggy
+X account fields (JSON extract): {"id":"1540108905241612288","name":"Esoteric Shaggyism","username":"EsoShaggy"}
+Observed at (UTC): 2026-12-30T22:45:06.462Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 987
+GET https://api.twitter.com/2/users/592730371/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-30T07:48:09.903Z to 2026-12-30T07:48:10.370Z, HTTP 200, SHA-256 fe587a5baf8c64eba87dac84447743f28fd91426999e8aeaf30afccb5a79e6ed
+Private snapshot SHA-256 (uncompressed): 52b74a0364d7328d93f7f152e572f4e14a1536bdb8b487bc945a19c4531a2849
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 987
+GET https://api.twitter.com/2/users/592730371/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-30T22:45:05.953Z to 2026-12-30T22:45:06.462Z, HTTP 200, SHA-256 3c1d9501a80621fffafd3d2be1f156e17e952289297303a74d8d0a6b55360b45
+Private snapshot SHA-256 (uncompressed): e65875973f4f4804b8555a353655fa11ad8fa2b4bf02553f947756628b923214
