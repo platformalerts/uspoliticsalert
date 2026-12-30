@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 065249349_UNFOLLOW_justicedems_vcunningham_36b4e18929bc.txt
+Original SHA-256: 14e986bbc37d9d295fd8408f010591f1b389a5d032a6aceaa30c321b5488b347
+Change: UNFOLLOW @justicedems (ID 820705814906339328) -> @vcunningham (ID 146929240)
+Original observation (UTC): 2026-12-30T06:52:49.349Z
+Verified at (UTC): 2026-12-30T07:22:54.525Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-30T06:52:51.038Z
+Profile response SHA-256: edee199b1097f9a2e03cc1671c709a4deea274610da6419cab8d877e5abaca84
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1039
+GET https://api.twitter.com/2/users/820705814906339328/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-30T07:22:53.850Z to 2026-12-30T07:22:54.279Z, HTTP 200, SHA-256 46b8eb4fc956f904867c79879f5ccbcd772c88a6077b3c305b772d58878a6c94
+Page 2: 2026-12-30T07:22:54.281Z to 2026-12-30T07:22:54.525Z, HTTP 200, SHA-256 1961a5c25bf5c018a27a5fec1ddde184b85de036be9fe291ec230893d95f57f3
+Private snapshot SHA-256 (uncompressed): 15a54c63b181609b0dbb33844da11d3be17a2a43064569436efc86b56d609513
