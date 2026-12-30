@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 200318900_FOLLOW_jessebwatters_walterwhitepill_e77a15a7616d.txt
+Original SHA-256: 1521d35a095f103cc3865bc8430c20c81f1b2ca1b606a35da57ba2ccc16ec02c
+Change: FOLLOW @jessebwatters (ID 56561449) -> @walterwhitepill (ID 808805952975564800)
+Original observation (UTC): 2026-12-30T20:03:18.900Z
+Verified at (UTC): 2026-12-30T20:33:22.655Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-30T20:03:24.302Z
+Profile response SHA-256: be8287670de34cff78df749915e6868535ad986e855ab6ede1dbe4c0da167e48
+Latest visible post (UTC): 2026-12-17T01:59:09Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1905
+GET https://api.twitter.com/2/users/56561449/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-30T20:33:21.857Z to 2026-12-30T20:33:22.297Z, HTTP 200, SHA-256 51af6e0aaf87ab1d189017c4d5f88dd4c3cdb269777469fe3257cec880b6fede
+Page 2: 2026-12-30T20:33:22.299Z to 2026-12-30T20:33:22.655Z, HTTP 200, SHA-256 de2a4c3378406d5dc9ce8436f39d1d923725a50240741334cb68fd9b0a165ca9
+Private snapshot SHA-256 (uncompressed): 82140a6835b72340531369b6725cefabd0cd4cbf2b0615b4c49869bc720b273b
