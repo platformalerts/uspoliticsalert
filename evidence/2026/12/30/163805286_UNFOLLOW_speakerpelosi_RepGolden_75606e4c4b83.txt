@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 163805286_UNFOLLOW_speakerpelosi_RepGolden_75606e4c4b83
+Change: UNFOLLOW (inferred from account IDs)
+Source: @speakerpelosi (ID 15764644) https://x.com/speakerpelosi
+Target: @RepGolden (ID 1080891667308298240) https://x.com/RepGolden
+X account fields (JSON extract): {"id":"1080891667308298240","name":"Congressman Jared Golden","username":"RepGolden"}
+Observed at (UTC): 2026-12-30T16:38:05.286Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 494
+GET https://api.twitter.com/2/users/15764644/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-30T12:38:18.521Z to 2026-12-30T12:38:18.813Z, HTTP 200, SHA-256 b38adbda4705ae23e6bc7cfb585a37900e97e3e58e5cdae4f029be5d3fe595ee
+Private snapshot SHA-256 (uncompressed): 2d02463733effb76e92b4d84dcb240cf79e808b508c22bf762b9eab2a41e99cc
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 493
+GET https://api.twitter.com/2/users/15764644/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-30T16:38:04.899Z to 2026-12-30T16:38:05.286Z, HTTP 200, SHA-256 c9439cbe429f7821733042ec629d7e6b08d4ff665a60de984829f024645907c9
+Private snapshot SHA-256 (uncompressed): b313542345a6bb5df388bb416f81062c1bd9fef1f6eed79ed7a69f0149618f86
