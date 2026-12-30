@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 050247169_FOLLOW_mayemusk_SachaRoytman_e1ada0e5ef60.txt
+Original SHA-256: 77faa56234cf4f82d531c5555732fe10a05961ac65cccdc4f2546f5dee153e0d
+Change: FOLLOW @mayemusk (ID 14171401) -> @SachaRoytman (ID 18479527)
+Original observation (UTC): 2026-12-30T05:02:47.169Z
+Verified at (UTC): 2026-12-30T05:32:53.263Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-30T05:02:57.070Z
+Profile response SHA-256: c329cfd5cad6893771ff01d5e6eab88a4ca7839ce19a9855cf2c1d8aeec278fe
+Latest visible post (UTC): 2026-12-30T04:54:48Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 263
+GET https://api.twitter.com/2/users/14171401/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-30T05:32:52.898Z to 2026-12-30T05:32:53.263Z, HTTP 200, SHA-256 a66c826e5897dd44e4e0013ce1d8146eec92ef05d720ac91179d17661b84f845
+Private snapshot SHA-256 (uncompressed): f0c6a3907c459be81046b4b3173143f50802d5fc6ad21576a514efcfe54be22e
