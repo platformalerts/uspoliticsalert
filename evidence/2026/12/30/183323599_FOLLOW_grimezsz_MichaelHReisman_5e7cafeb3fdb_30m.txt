@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 183323599_FOLLOW_grimezsz_MichaelHReisman_5e7cafeb3fdb.txt
+Original SHA-256: b8802519caf5c61e87b416b9069361fa67996c57f542dab48bc5b353788ab459
+Change: FOLLOW @grimezsz (ID 276540738) -> @MichaelHReisman (ID 2137663977907769344)
+Original observation (UTC): 2026-12-30T18:33:23.599Z
+Verified at (UTC): 2026-12-30T19:03:31.493Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-30T18:33:31.761Z
+Profile response SHA-256: 2bbbde3c92a9b4f341382d87fcbd42ef6b36089765f40cc9a6f83354ba47d488
+Latest visible post (UTC): 2026-12-30T18:31:47Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 3908
+GET https://api.twitter.com/2/users/276540738/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-30T19:03:29.853Z to 2026-12-30T19:03:30.267Z, HTTP 200, SHA-256 f1107cc01078427f6493a356905be9f44d3036ee6b532c90f57cd751219f4c30
+Page 2: 2026-12-30T19:03:30.273Z to 2026-12-30T19:03:30.745Z, HTTP 200, SHA-256 7fcaefa13a352e2e278adb15dc49df807d7d8a20a15593e27382638b2a81e5b2
+Page 3: 2026-12-30T19:03:30.750Z to 2026-12-30T19:03:31.154Z, HTTP 200, SHA-256 4970da974bbd7d996f9a8cdb6727b93554a44cc92dcd95922be33cf3d9489c9b
+Page 4: 2026-12-30T19:03:31.158Z to 2026-12-30T19:03:31.493Z, HTTP 200, SHA-256 cb59a26c2551e285ac641ebe702a4d1898d8f6fb328cebbf5811c4b8a76b7803
+Private snapshot SHA-256 (uncompressed): 2623daa1a4a0ed2090874db3e04181afb9c9bccff46ee13e3b34e72bafa35b83
