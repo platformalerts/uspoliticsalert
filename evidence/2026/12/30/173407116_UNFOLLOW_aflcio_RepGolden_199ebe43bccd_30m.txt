@@ -1,0 +1,29 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 173407116_UNFOLLOW_aflcio_RepGolden_199ebe43bccd.txt
+Original SHA-256: cd435d13b5b551fd64c6f42d5a0a285c899c742d5fc40b10502321ebb24060dd
+Change: UNFOLLOW @aflcio (ID 10069612) -> @RepGolden (ID 1080891667308298240)
+Original observation (UTC): 2026-12-30T17:34:07.116Z
+Verified at (UTC): 2026-12-30T18:04:11.329Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-30T17:34:13.878Z
+Profile response SHA-256: 925b4bcd09f2152ef59aadbe8862848fb8f9de60fa74df210cff2b38c2a81ad5
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 6119
+GET https://api.twitter.com/2/users/10069612/following?max_results=1000
+Pages: 7 (no further token)
+Page 1: 2026-12-30T18:04:08.859Z to 2026-12-30T18:04:09.312Z, HTTP 200, SHA-256 4bc1519bea832030f73143f9a1c6acbc9e69641e91e26255d51bb0424810b3c4
+Page 2: 2026-12-30T18:04:09.315Z to 2026-12-30T18:04:09.656Z, HTTP 200, SHA-256 937453aacd49eb1d0906442c813b3c6401dbc39ffa2d33841e1b2e85d67ff414
+Page 3: 2026-12-30T18:04:09.661Z to 2026-12-30T18:04:10.054Z, HTTP 200, SHA-256 6da59b04d8dbf735f570e83e2818ded315a359e6ca610b8e5d8eafa5b7eedf09
+Page 4: 2026-12-30T18:04:10.056Z to 2026-12-30T18:04:10.403Z, HTTP 200, SHA-256 1a5d70167d2729fdbf45656c979a6c69260baa0483a9e48cbc365b1db8f73491
+Page 5: 2026-12-30T18:04:10.406Z to 2026-12-30T18:04:10.756Z, HTTP 200, SHA-256 6de041aa98ddaf52fb3e265c91424f17cd6536e61a5b7bbe202b090d4d0b7d4f
+Page 6: 2026-12-30T18:04:10.758Z to 2026-12-30T18:04:11.086Z, HTTP 200, SHA-256 35fd08b65bfd4aff49e35009e97f20bc64100ff0c81477cea279937bd7e46d02
+Page 7: 2026-12-30T18:04:11.088Z to 2026-12-30T18:04:11.329Z, HTTP 200, SHA-256 4af9c0b07b4c38fa06fa3e79b27dd788095809f574563b93e7bca2780112e481
+Private snapshot SHA-256 (uncompressed): ba74e78e520fae6bda7085e09b290bfbcc58882f9f5f675aba285efc688b150c
