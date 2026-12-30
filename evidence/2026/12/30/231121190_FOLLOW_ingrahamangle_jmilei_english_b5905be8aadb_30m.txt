@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 231121190_FOLLOW_ingrahamangle_jmilei_english_b5905be8aadb.txt
+Original SHA-256: 0c392f102ba00de63483c7f62fe3d22213422f989e7bcf17f1112dac967f94aa
+Change: FOLLOW @ingrahamangle (ID 50769180) -> @jmilei_english (ID 2005673708200001536)
+Original observation (UTC): 2026-12-30T23:11:21.190Z
+Verified at (UTC): 2026-12-30T23:41:23.525Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-30T23:11:28.291Z
+Profile response SHA-256: 0fb66e1c33b1de749aa8900d574f213157f087a5aeeae98ddc601a1411ff3995
+Latest visible post (UTC): 2026-12-30T02:13:47Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 910
+GET https://api.twitter.com/2/users/50769180/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-30T23:41:23.013Z to 2026-12-30T23:41:23.525Z, HTTP 200, SHA-256 f362945957f8478648d5d096b8502039f262588dbf182ce80cfb521c93d36627
+Private snapshot SHA-256 (uncompressed): 79dd5ca85ea8ce8f9a8a10a23eb4365f94519114289ba2f36ab4b5978c93514a
