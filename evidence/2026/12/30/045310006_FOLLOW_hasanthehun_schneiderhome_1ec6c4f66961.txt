@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 045310006_FOLLOW_hasanthehun_schneiderhome_1ec6c4f66961
+Change: FOLLOW (inferred from account IDs)
+Source: @hasanthehun (ID 326756275) https://x.com/hasanthehun
+Target: @schneiderhome (ID 214863186) https://x.com/schneiderhome
+X account fields (JSON extract): {"id":"214863186","name":"James Schneider","username":"schneiderhome"}
+Observed at (UTC): 2026-12-30T04:53:10.006Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2680
+GET https://api.twitter.com/2/users/326756275/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-30T01:22:40.719Z to 2026-12-30T01:22:41.097Z, HTTP 200, SHA-256 381234165c3e1d92679d2eda2917e0d90e553ec1f0417ba23276a3623e4a7b72
+Page 2: 2026-12-30T01:22:41.098Z to 2026-12-30T01:22:41.509Z, HTTP 200, SHA-256 e86b9ff724eea443acdcb1eadcce643935013df8132b98d6148fdff112739dcb
+Page 3: 2026-12-30T01:22:41.513Z to 2026-12-30T01:22:41.825Z, HTTP 200, SHA-256 602b556a5ce32da94249e4b1262cdfffb77629595ea706468adbb511eef834cb
+Private snapshot SHA-256 (uncompressed): a3e53ccf3244906b8abe37c514278d2a8b0c1d5712e5a8fe361d31d8e5c7941e
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2680
+GET https://api.twitter.com/2/users/326756275/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-30T04:53:08.738Z to 2026-12-30T04:53:09.191Z, HTTP 200, SHA-256 cace00aa747fedb5e6b3d3b7ea0f72b4fb5d2b2d7b1d6b2b57cf83c88fe67c74
+Page 2: 2026-12-30T04:53:09.194Z to 2026-12-30T04:53:09.662Z, HTTP 200, SHA-256 e86b9ff724eea443acdcb1eadcce643935013df8132b98d6148fdff112739dcb
+Page 3: 2026-12-30T04:53:09.665Z to 2026-12-30T04:53:10.006Z, HTTP 200, SHA-256 602b556a5ce32da94249e4b1262cdfffb77629595ea706468adbb511eef834cb
+Private snapshot SHA-256 (uncompressed): ba18fe79a9f0fc54fc29e6daaac8ac1b717ac2f9ec3cbff003d50e2dd925bb70
