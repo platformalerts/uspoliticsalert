@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 184813831_FOLLOW_fbidirectorkash_FBISanFrancisco_cda4d7db0e28.txt
+Original SHA-256: a949261b68a93a8e4fd92ebd17ea68088787fab5b2212943f331c77d40b352a9
+Change: FOLLOW @fbidirectorkash (ID 1892594777075417088) -> @FBISanFrancisco (ID 351897105)
+Original observation (UTC): 2026-12-30T18:48:13.831Z
+Verified at (UTC): 2026-12-30T19:18:16.761Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-30T18:48:26.042Z
+Profile response SHA-256: e07f34c54c72e6c5e3176eebe6d79a778bfaad411eeb44394fe9a71a766e288a
+Latest visible post (UTC): 2026-12-28T23:24:35Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 327
+GET https://api.twitter.com/2/users/1892594777075417088/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-30T19:18:16.479Z to 2026-12-30T19:18:16.761Z, HTTP 200, SHA-256 9859265d91afe841756815f46992ab3b4bc5a7f41a9993c9515aa0d5025cf703
+Private snapshot SHA-256 (uncompressed): 0aff9ef6c7016353801e5dbf556041dd5786c50ac56d238d1bd36080fda0894f
