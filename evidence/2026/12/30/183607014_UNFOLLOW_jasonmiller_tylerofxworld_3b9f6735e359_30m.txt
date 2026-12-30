@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 183607014_UNFOLLOW_jasonmiller_tylerofxworld_3b9f6735e359.txt
+Original SHA-256: fe5c041a02fd2839720dade06f0a4d22f76f957173f4233027569abfa3b89958
+Change: UNFOLLOW @jasonmiller (ID 1084375028) -> @tylerofxworld (ID 143601713)
+Original observation (UTC): 2026-12-30T18:36:07.014Z
+Verified at (UTC): 2026-12-30T19:06:10.160Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: suspended
+Checked at (UTC): 2026-12-30T18:36:09.164Z
+Profile response SHA-256: d5b75a7e95d084009939e4c62cc40c3e7579a3bdae7e1e7099639cf6224cac56
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 5544
+GET https://api.twitter.com/2/users/1084375028/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2026-12-30T19:06:07.838Z to 2026-12-30T19:06:08.263Z, HTTP 200, SHA-256 5c00e5f89b1c19ad7f7fab563819e840509b47480cc4903e0b5b5156d1ec52d5
+Page 2: 2026-12-30T19:06:08.266Z to 2026-12-30T19:06:08.629Z, HTTP 200, SHA-256 afd88fc296724f7547875fd59782966b75855b57db1818d3dad8b4db7c9ab63e
+Page 3: 2026-12-30T19:06:08.631Z to 2026-12-30T19:06:08.970Z, HTTP 200, SHA-256 98cc617543517e5aed2819111394a2e5a3b863dac87193e43f00a8959a4108da
+Page 4: 2026-12-30T19:06:08.973Z to 2026-12-30T19:06:09.343Z, HTTP 200, SHA-256 d763208708a4e0cadfbfd9ad1a3e473c3c00eda688b161d228292cd8a9cf2001
+Page 5: 2026-12-30T19:06:09.346Z to 2026-12-30T19:06:09.688Z, HTTP 200, SHA-256 47547f6f5131a6d44ce45d63837c27abfa5f8faa04380b552ea72a3375db9688
+Page 6: 2026-12-30T19:06:09.690Z to 2026-12-30T19:06:10.160Z, HTTP 200, SHA-256 4fc55145635132f293028fe37c3f97cde1a43b9ea10db43d8319240721d7e9b7
+Private snapshot SHA-256 (uncompressed): cf667dcd2e7c373b708b2830cc38bcf03c8100025fa3b023c27a57f81f3253a8
