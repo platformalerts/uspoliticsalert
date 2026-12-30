@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 093018359_FOLLOW_jaredkushner_TheMetsX_5c0439bcfd30.txt
+Original SHA-256: e53257032fc29dce3b5946bc60cf14be5277caadda0b208c85c5f51cf82029b5
+Change: FOLLOW @jaredkushner (ID 29547260) -> @TheMetsX (ID 1867290956229234688)
+Original observation (UTC): 2026-12-30T09:30:18.359Z
+Verified at (UTC): 2026-12-30T10:00:20.066Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-30T09:30:21.856Z
+Profile response SHA-256: 0ebc264c05ecc07af1e0f9a58ba904b0c1ef67fe658c5d54cbedbd9f7f2e9be2
+Latest visible post (UTC): 2026-12-30T04:33:26Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 3289
+GET https://api.twitter.com/2/users/29547260/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-30T10:00:18.443Z to 2026-12-30T10:00:18.903Z, HTTP 200, SHA-256 203316b54f1321d4d93fa47cf68b9ea03a7aa6a4f6c6820f428d06460e46aa1f
+Page 2: 2026-12-30T10:00:18.907Z to 2026-12-30T10:00:19.361Z, HTTP 200, SHA-256 7de5885a6d19f5a8f3c89f9de073dc89ccb80c66a63f9411fe3d5cba40c87ec1
+Page 3: 2026-12-30T10:00:19.372Z to 2026-12-30T10:00:19.787Z, HTTP 200, SHA-256 7353c3d8f62be171011cc3bd99e2bdac589b7dabb351a537dc5962272f03eb70
+Page 4: 2026-12-30T10:00:19.790Z to 2026-12-30T10:00:20.066Z, HTTP 200, SHA-256 3fa523bdc36c2c15614dbead7a3d48bb9fb91f598a027ff25437a260a836a1b9
+Private snapshot SHA-256 (uncompressed): 9595acd42b55a8df8c04be1ba5fe821815dabd1f7e4f41f16524fa28441d45fe
