@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 190019349_UNFOLLOW_laurenboebert_catturd2_f4bd13c7c248
+Change: UNFOLLOW (inferred from account IDs)
+Source: @laurenboebert (ID 1201670995435646976) https://x.com/laurenboebert
+Target: @catturd2 (ID 1043185714437992449) https://x.com/catturd2
+X account fields (JSON extract): {"id":"1043185714437992449","name":"Catturd ™","username":"catturd2"}
+Observed at (UTC): 2026-12-30T19:00:19.349Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2044
+GET https://api.twitter.com/2/users/1201670995435646976/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-29T10:52:07.751Z to 2026-12-29T10:52:08.143Z, HTTP 200, SHA-256 154f210c7d40eda81bc567f6fda7217c2adcb58d57e1d9d1c60d7f2a41c3e000
+Page 2: 2026-12-29T10:52:08.146Z to 2026-12-29T10:52:08.560Z, HTTP 200, SHA-256 979e9d2c6154e65798c59e5a50c5111632b277bf4b9a6666f6ad0d1125355568
+Page 3: 2026-12-29T10:52:08.563Z to 2026-12-29T10:52:08.785Z, HTTP 200, SHA-256 439281dd0cc14b33ab48a6617e9ac051a968cc96943a83dac6ee0d846d1adacc
+Private snapshot SHA-256 (uncompressed): a7f9c23cc88d0474f65bc80366fc25ab4c11ba53b233852da62b7ee1a7612c2d
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2041
+GET https://api.twitter.com/2/users/1201670995435646976/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-30T19:00:18.412Z to 2026-12-30T19:00:18.775Z, HTTP 200, SHA-256 66f11760045bdadea99b516d57d70cbba06b8edf440d235b87dee30fa868c61d
+Page 2: 2026-12-30T19:00:18.778Z to 2026-12-30T19:00:19.133Z, HTTP 200, SHA-256 a20f753fd4471c7d4d67e6412e7d018b95771ea2130d613b741e5ec19cfaacd7
+Page 3: 2026-12-30T19:00:19.136Z to 2026-12-30T19:00:19.349Z, HTTP 200, SHA-256 5c146ba8388b5fdd7ec8b67207d56cff75a0916e03221ea2a1809ac44cc6ed6c
+Private snapshot SHA-256 (uncompressed): 3951868d0ec307dd01c4be7dcc772c6a0c4a19854540538a0423e409c7b211de
