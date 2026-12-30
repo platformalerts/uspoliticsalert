@@ -1,0 +1,30 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 075709363_FOLLOW_lpnational_jesseproudman_e2427e786eb1.txt
+Original SHA-256: 0bdbb5b8f97de08b50cecaee3c05f26bce2e484155707709b2dfd77fcb9a5d65
+Change: FOLLOW @lpnational (ID 31464977) -> @jesseproudman (ID 32205230)
+Original observation (UTC): 2026-12-30T07:57:09.363Z
+Verified at (UTC): 2026-12-30T08:27:13.639Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-30T07:57:14.709Z
+Profile response SHA-256: 73de0f4e1e369390d345a7d4bcb43fa3418b3eb67306efa85add1174867f74cd
+Latest visible post (UTC): 2026-12-30T01:41:33Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 6674
+GET https://api.twitter.com/2/users/31464977/following?max_results=1000
+Pages: 7 (no further token)
+Page 1: 2026-12-30T08:27:10.921Z to 2026-12-30T08:27:11.320Z, HTTP 200, SHA-256 26ee92a9c6c225375669e0a815e2e928ec061f608a72ae8c8936ac5b86055ea3
+Page 2: 2026-12-30T08:27:11.325Z to 2026-12-30T08:27:11.744Z, HTTP 200, SHA-256 73f1dd07e0b5ff8e9f4b62d1cbf43a0af49e50337930c3d72944738790c2d228
+Page 3: 2026-12-30T08:27:11.749Z to 2026-12-30T08:27:12.152Z, HTTP 200, SHA-256 c689da1bc4a519f863bbb5c5539b66921ccca7c1db946e5b068d10b5901d8ad9
+Page 4: 2026-12-30T08:27:12.161Z to 2026-12-30T08:27:12.552Z, HTTP 200, SHA-256 f84c40983f80dc9e827c81c23a80997f08a47d59f4d542bb4ebe6e14563c3fb4
+Page 5: 2026-12-30T08:27:12.562Z to 2026-12-30T08:27:12.949Z, HTTP 200, SHA-256 360d9a1f7d3cbac0eea13812749fce1b1c97241234d00052418c0f17d33ff527
+Page 6: 2026-12-30T08:27:12.958Z to 2026-12-30T08:27:13.364Z, HTTP 200, SHA-256 7bce1aa55f2caf2d0c9b8c3b582ea776705219f5add1b75572a3edee01248fbf
+Page 7: 2026-12-30T08:27:13.369Z to 2026-12-30T08:27:13.639Z, HTTP 200, SHA-256 c7b632791cd4bd1ee35f3364bf3e72f0222311208673453d4104f8a404c887a6
+Private snapshot SHA-256 (uncompressed): 69f9b68af18177ca29dffd22382b528da424a538ba9333c229d3fdc97eb5cc16
