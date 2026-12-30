@@ -1,0 +1,30 @@
+Platform Alerts | X following list observation
+Evidence ID: 132419744_UNFOLLOW_jaredkushner_TheIcahnist_aa48682773f8
+Change: UNFOLLOW (inferred from account IDs)
+Source: @jaredkushner (ID 29547260) https://x.com/jaredkushner
+Target: @TheIcahnist (ID 1661140531274031105) https://x.com/TheIcahnist
+X account fields (JSON extract): {"id":"1661140531274031105","name":"The Icahnist","username":"TheIcahnist"}
+Observed at (UTC): 2026-12-30T13:24:19.744Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 3289
+GET https://api.twitter.com/2/users/29547260/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-30T09:30:16.906Z to 2026-12-30T09:30:17.290Z, HTTP 200, SHA-256 203316b54f1321d4d93fa47cf68b9ea03a7aa6a4f6c6820f428d06460e46aa1f
+Page 2: 2026-12-30T09:30:17.295Z to 2026-12-30T09:30:17.690Z, HTTP 200, SHA-256 7de5885a6d19f5a8f3c89f9de073dc89ccb80c66a63f9411fe3d5cba40c87ec1
+Page 3: 2026-12-30T09:30:17.697Z to 2026-12-30T09:30:18.098Z, HTTP 200, SHA-256 7353c3d8f62be171011cc3bd99e2bdac589b7dabb351a537dc5962272f03eb70
+Page 4: 2026-12-30T09:30:18.107Z to 2026-12-30T09:30:18.359Z, HTTP 200, SHA-256 3fa523bdc36c2c15614dbead7a3d48bb9fb91f598a027ff25437a260a836a1b9
+Private snapshot SHA-256 (uncompressed): 71135daeef34c41a834a0bc58640119b58537435deeb2df27aa0d11c9772f529
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 3288
+GET https://api.twitter.com/2/users/29547260/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-30T13:24:18.063Z to 2026-12-30T13:24:18.631Z, HTTP 200, SHA-256 203316b54f1321d4d93fa47cf68b9ea03a7aa6a4f6c6820f428d06460e46aa1f
+Page 2: 2026-12-30T13:24:18.634Z to 2026-12-30T13:24:19.054Z, HTTP 200, SHA-256 1f03a2796b053d196a780e4a5370c172900d8783994a0e5447eb0ae8259e6cf3
+Page 3: 2026-12-30T13:24:19.062Z to 2026-12-30T13:24:19.450Z, HTTP 200, SHA-256 c71bebb358c5f2c900740c78add802e9ab80c7ad5f8c458c96a7a7f9deee62f9
+Page 4: 2026-12-30T13:24:19.453Z to 2026-12-30T13:24:19.744Z, HTTP 200, SHA-256 92818af5bc8fb508c82b831bb9a66e15373581c0ba512866771aba87dece3f6c
+Private snapshot SHA-256 (uncompressed): e3288108eea609607c81a2de89b2f1b2e23648f9f3c525dbcfd58b3b81e370e0
