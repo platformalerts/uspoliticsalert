@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 012959122_UNFOLLOW_ronaldreagan_zthartman_b6275c7cc31d.txt
+Original SHA-256: dfe9fdf9a1f69b63e65cf00581fdb170a989522c46e3cd3a31171737864a1c94
+Change: UNFOLLOW @ronaldreagan (ID 26548841) -> @zthartman (ID 24416750)
+Original observation (UTC): 2026-12-30T01:29:59.122Z
+Verified at (UTC): 2026-12-30T02:00:09.839Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-30T01:30:05.010Z
+Profile response SHA-256: a24b6797a6459f3c7af56841d9f0218cf4080da9443ee1f1481e2244edf43095
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 4667
+GET https://api.twitter.com/2/users/26548841/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-30T02:00:07.841Z to 2026-12-30T02:00:08.303Z, HTTP 200, SHA-256 eca8056f6b2104ca3f9b3e9b106810cf440aef8a75626f06ac254b88488e8cf9
+Page 2: 2026-12-30T02:00:08.306Z to 2026-12-30T02:00:08.668Z, HTTP 200, SHA-256 46a189d6ed23c0d44d3eb8851fb250c5b7a3c2a1b9e0ac87f03a4339e79d2988
+Page 3: 2026-12-30T02:00:08.677Z to 2026-12-30T02:00:09.116Z, HTTP 200, SHA-256 afbd061be329e38602f1f78160e1f7a1a9cb9fe2f0de1206fe2aed9e1849399e
+Page 4: 2026-12-30T02:00:09.121Z to 2026-12-30T02:00:09.522Z, HTTP 200, SHA-256 06f80bc9c881d195bba85e2fc07ae0abfee26fe72e9de26006fbff425593a406
+Page 5: 2026-12-30T02:00:09.531Z to 2026-12-30T02:00:09.839Z, HTTP 200, SHA-256 002e4fe0680595236e6dd44b9f4929512de5533fc027c57040307305f46a907c
+Private snapshot SHA-256 (uncompressed): fdbb1ce6ef9ff1afb5bf1decb60d8d2857fd6bbdab30efe5845ef60db5e97e61
