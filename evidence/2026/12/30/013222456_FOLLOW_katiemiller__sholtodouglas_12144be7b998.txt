@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 013222456_FOLLOW_katiemiller__sholtodouglas_12144be7b998
+Change: FOLLOW (inferred from account IDs)
+Source: @katiemiller (ID 240504013) https://x.com/katiemiller
+Target: @_sholtodouglas (ID 968053955845484545) https://x.com/_sholtodouglas
+X account fields (JSON extract): {"id":"968053955845484545","name":"Sholto Douglas","username":"_sholtodouglas"}
+Observed at (UTC): 2026-12-30T01:32:22.456Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 928
+GET https://api.twitter.com/2/users/240504013/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-29T22:03:11.933Z to 2026-12-29T22:03:12.303Z, HTTP 200, SHA-256 62e5d51a7d79adb29e7113a0c9449be9151c3630ec2acd9a93da3cb5e994744f
+Private snapshot SHA-256 (uncompressed): 9f724a5ce22bd6d24ca54463a04e8ce0e1190ce0eed0f6e04282139d18de053a
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 929
+GET https://api.twitter.com/2/users/240504013/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-30T01:32:22.089Z to 2026-12-30T01:32:22.456Z, HTTP 200, SHA-256 1d919813ae13e942f28d539b1a9f348911bb23ac63ac837123cd2a17819f1a17
+Private snapshot SHA-256 (uncompressed): 6ace56ab5142c5f4f90fd7539be26b8aa8f045b2cb5c81637e1a784b650f90a2
