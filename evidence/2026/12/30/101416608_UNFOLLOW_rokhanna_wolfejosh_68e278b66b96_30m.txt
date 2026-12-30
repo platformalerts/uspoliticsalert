@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 101416608_UNFOLLOW_rokhanna_wolfejosh_68e278b66b96.txt
+Original SHA-256: 0083b3bc26c38864fe7c60155e21405e2b06c2d3c9f4a09c6dcd6c8a0a6766db
+Change: UNFOLLOW @rokhanna (ID 771152516) -> @wolfejosh (ID 15370019)
+Original observation (UTC): 2026-12-30T10:14:16.608Z
+Verified at (UTC): 2026-12-30T10:44:27.297Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-30T10:14:19.022Z
+Profile response SHA-256: 7c6b1867b870b27a26e14233011b6c33b2c68dd005ab0dabcaf83a5d840073fb
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 3214
+GET https://api.twitter.com/2/users/771152516/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-30T10:44:25.849Z to 2026-12-30T10:44:26.233Z, HTTP 200, SHA-256 127ad4fe18915eb66f30e963f5b05fc93a24ae91290c6c7d6164c2d7b2d4415e
+Page 2: 2026-12-30T10:44:26.236Z to 2026-12-30T10:44:26.594Z, HTTP 200, SHA-256 1ede2ad9bc3b1a1858a6a3b36fd2f2fcec2dfab14e70575dc78d40a5309c0ef4
+Page 3: 2026-12-30T10:44:26.601Z to 2026-12-30T10:44:27.035Z, HTTP 200, SHA-256 4910aa040766d1be248236d9e2c9ea927e3a20a99b2d035764a5decd8bae6880
+Page 4: 2026-12-30T10:44:27.037Z to 2026-12-30T10:44:27.297Z, HTTP 200, SHA-256 f04aefad6ea7632867ac0b349e70cdc1270b2477dd13fcff63da48fe6aba93b1
+Private snapshot SHA-256 (uncompressed): 99425a827190a8de1361fadcbf3e76256af5ac278f3a73e6cfc015e9dad7f9fd
