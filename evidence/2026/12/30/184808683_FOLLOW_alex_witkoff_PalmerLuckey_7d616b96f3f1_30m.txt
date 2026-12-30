@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 184808683_FOLLOW_alex_witkoff_PalmerLuckey_7d616b96f3f1.txt
+Original SHA-256: 3ad9f6197091e05de396f6dd27085d4e86e8f377a2db18918fe2e7b6ed8b2c71
+Change: FOLLOW @alex_witkoff (ID 1813196080848265217) -> @PalmerLuckey (ID 294306372)
+Original observation (UTC): 2026-12-30T18:48:08.683Z
+Verified at (UTC): 2026-12-30T19:18:16.232Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-30T18:48:24.780Z
+Profile response SHA-256: e4ea199aac62c179b12662206469406c950a518dea776d689bbe913a2ab2a18c
+Latest visible post (UTC): 2026-12-30T07:37:39Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 690
+GET https://api.twitter.com/2/users/1813196080848265217/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-30T19:18:15.854Z to 2026-12-30T19:18:16.232Z, HTTP 200, SHA-256 152c1b0e40599c585f0e0d20395f25f294040ad18163dde198498e5416d10c8f
+Private snapshot SHA-256 (uncompressed): 0585fa6dfbda9209708e89cf0d7aa2478aa06e7804e3c8cf5cb4cf6754f2b159
