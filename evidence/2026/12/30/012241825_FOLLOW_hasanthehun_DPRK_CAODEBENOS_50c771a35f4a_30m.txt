@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 012241825_FOLLOW_hasanthehun_DPRK_CAODEBENOS_50c771a35f4a.txt
+Original SHA-256: b530891b95fb53983f4d1cafdf9aa56821fbd231490948476721d449975ad878
+Change: FOLLOW @hasanthehun (ID 326756275) -> @DPRK_CAODEBENOS (ID 1179525037)
+Original observation (UTC): 2026-12-30T01:22:41.825Z
+Verified at (UTC): 2026-12-30T01:52:45.742Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-30T01:22:49.356Z
+Profile response SHA-256: 3017cb683ec393c7b9a403754539b4cb82780d2bfb962be4d8fcb71c99f0bc27
+Latest visible post (UTC): 2026-12-29T20:50:11Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2680
+GET https://api.twitter.com/2/users/326756275/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-30T01:52:44.660Z to 2026-12-30T01:52:45.029Z, HTTP 200, SHA-256 381234165c3e1d92679d2eda2917e0d90e553ec1f0417ba23276a3623e4a7b72
+Page 2: 2026-12-30T01:52:45.032Z to 2026-12-30T01:52:45.408Z, HTTP 200, SHA-256 e86b9ff724eea443acdcb1eadcce643935013df8132b98d6148fdff112739dcb
+Page 3: 2026-12-30T01:52:45.414Z to 2026-12-30T01:52:45.742Z, HTTP 200, SHA-256 602b556a5ce32da94249e4b1262cdfffb77629595ea706468adbb511eef834cb
+Private snapshot SHA-256 (uncompressed): 75607003e46ba2f38404b811ade0234ba8a4434b6ba9780c557c543524617790
