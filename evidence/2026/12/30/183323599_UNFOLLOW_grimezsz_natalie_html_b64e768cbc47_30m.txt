@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 183323599_UNFOLLOW_grimezsz_natalie_html_b64e768cbc47.txt
+Original SHA-256: ba9dfa4b148c6e7c5d4162c9a5dec8b7ec8b6d292adeed278a964bb395876964
+Change: UNFOLLOW @grimezsz (ID 276540738) -> @natalie_html (ID 1968790691720609792)
+Original observation (UTC): 2026-12-30T18:33:23.599Z
+Verified at (UTC): 2026-12-30T19:03:31.493Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-30T18:33:32.946Z
+Profile response SHA-256: fefd319b7ce9e9ceb31a7924eba8f5e911c4088e2238d98995ebf98ad79cc740
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 3908
+GET https://api.twitter.com/2/users/276540738/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-30T19:03:29.853Z to 2026-12-30T19:03:30.267Z, HTTP 200, SHA-256 f1107cc01078427f6493a356905be9f44d3036ee6b532c90f57cd751219f4c30
+Page 2: 2026-12-30T19:03:30.273Z to 2026-12-30T19:03:30.745Z, HTTP 200, SHA-256 7fcaefa13a352e2e278adb15dc49df807d7d8a20a15593e27382638b2a81e5b2
+Page 3: 2026-12-30T19:03:30.750Z to 2026-12-30T19:03:31.154Z, HTTP 200, SHA-256 4970da974bbd7d996f9a8cdb6727b93554a44cc92dcd95922be33cf3d9489c9b
+Page 4: 2026-12-30T19:03:31.158Z to 2026-12-30T19:03:31.493Z, HTTP 200, SHA-256 cb59a26c2551e285ac641ebe702a4d1898d8f6fb328cebbf5811c4b8a76b7803
+Private snapshot SHA-256 (uncompressed): 2623daa1a4a0ed2090874db3e04181afb9c9bccff46ee13e3b34e72bafa35b83
