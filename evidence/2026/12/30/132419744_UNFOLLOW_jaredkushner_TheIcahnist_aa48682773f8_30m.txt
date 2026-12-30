@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 132419744_UNFOLLOW_jaredkushner_TheIcahnist_aa48682773f8.txt
+Original SHA-256: dccd9868f507bc50be4bc49056596bc968c5b7e2cc4fa79613e535827aedae29
+Change: UNFOLLOW @jaredkushner (ID 29547260) -> @TheIcahnist (ID 1661140531274031105)
+Original observation (UTC): 2026-12-30T13:24:19.744Z
+Verified at (UTC): 2026-12-30T13:54:28.323Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: suspended
+Checked at (UTC): 2026-12-30T13:24:23.076Z
+Profile response SHA-256: 9f9b2af0063b9844ca138a7e71c899aa7795a099305a6c679755ca010f1bf364
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 3288
+GET https://api.twitter.com/2/users/29547260/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-30T13:54:26.870Z to 2026-12-30T13:54:27.290Z, HTTP 200, SHA-256 1438e79144f4a4a8ecf1596e40c673a0482beffce45af2e37bcdd5f09eccf0ee
+Page 2: 2026-12-30T13:54:27.296Z to 2026-12-30T13:54:27.656Z, HTTP 200, SHA-256 1f03a2796b053d196a780e4a5370c172900d8783994a0e5447eb0ae8259e6cf3
+Page 3: 2026-12-30T13:54:27.661Z to 2026-12-30T13:54:28.029Z, HTTP 200, SHA-256 c71bebb358c5f2c900740c78add802e9ab80c7ad5f8c458c96a7a7f9deee62f9
+Page 4: 2026-12-30T13:54:28.035Z to 2026-12-30T13:54:28.323Z, HTTP 200, SHA-256 92818af5bc8fb508c82b831bb9a66e15373581c0ba512866771aba87dece3f6c
+Private snapshot SHA-256 (uncompressed): 0d443d8cea49fcc7299f141546d18cff1a0a29cccd7f1a82d6859af875c9b5c9
