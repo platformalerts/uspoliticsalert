@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 014106905_FOLLOW_margomartin47_jamiesongreer_828bd0731a1d
+Change: FOLLOW (inferred from account IDs)
+Source: @margomartin47 (ID 1881524001412943872) https://x.com/margomartin47
+Target: @jamiesongreer (ID 1572780417601740800) https://x.com/jamiesongreer
+X account fields (JSON extract): {"id":"1572780417601740800","name":"Jamieson Greer","username":"jamiesongreer"}
+Observed at (UTC): 2026-12-30T01:41:06.905Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 148
+GET https://api.twitter.com/2/users/1881524001412943872/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-29T15:13:11.740Z to 2026-12-29T15:13:11.976Z, HTTP 200, SHA-256 0c0c5dbfa29168738c9113752c509bab9e900fddd07b3df4ca31509527d13b94
+Private snapshot SHA-256 (uncompressed): 55fa40477b9da5a290bd8677604f37e8f10f99baf54c650f6f97dc9ca70e1d8c
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 149
+GET https://api.twitter.com/2/users/1881524001412943872/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-30T01:41:06.579Z to 2026-12-30T01:41:06.905Z, HTTP 200, SHA-256 2532db7564f5982fecfa3c9de65ab17883060d56f48eda17baf2851effc54a6b
+Private snapshot SHA-256 (uncompressed): 920f58fe87a1aa06900d879766396d11ec86e5ee4f69be278da150637d90ac2b
