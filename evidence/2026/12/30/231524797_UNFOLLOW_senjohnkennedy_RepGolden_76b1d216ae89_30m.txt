@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 231524797_UNFOLLOW_senjohnkennedy_RepGolden_76b1d216ae89.txt
+Original SHA-256: 9c76781dcefe5e27129a15f5f48d971318f11407ab4bca5c8bcc1242f211a418
+Change: UNFOLLOW @senjohnkennedy (ID 816683274076614656) -> @RepGolden (ID 1080891667308298240)
+Original observation (UTC): 2026-12-30T23:15:24.797Z
+Verified at (UTC): 2026-12-30T23:45:29.367Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-30T23:15:35.352Z
+Profile response SHA-256: 925b4bcd09f2152ef59aadbe8862848fb8f9de60fa74df210cff2b38c2a81ad5
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1357
+GET https://api.twitter.com/2/users/816683274076614656/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-30T23:45:28.716Z to 2026-12-30T23:45:29.101Z, HTTP 200, SHA-256 3f8a0de83d1c5382455513bf6cbc005589a8fee1a5503dd41c25904f89acefaa
+Page 2: 2026-12-30T23:45:29.104Z to 2026-12-30T23:45:29.367Z, HTTP 200, SHA-256 2e201c98f308010279cd94e3c4a7baae0b903d1a0ddff981c1eb4c6f6e4c297a
+Private snapshot SHA-256 (uncompressed): 9896c1096c7b1e875ef66ddcf2dc60fbff6dccd312e60eae97b66cf2efe8812f
