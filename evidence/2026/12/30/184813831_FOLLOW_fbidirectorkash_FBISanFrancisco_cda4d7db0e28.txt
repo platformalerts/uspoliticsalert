@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 184813831_FOLLOW_fbidirectorkash_FBISanFrancisco_cda4d7db0e28
+Change: FOLLOW (inferred from account IDs)
+Source: @fbidirectorkash (ID 1892594777075417088) https://x.com/fbidirectorkash
+Target: @FBISanFrancisco (ID 351897105) https://x.com/FBISanFrancisco
+X account fields (JSON extract): {"id":"351897105","name":"FBI SanFrancisco","username":"FBISanFrancisco"}
+Observed at (UTC): 2026-12-30T18:48:13.831Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 326
+GET https://api.twitter.com/2/users/1892594777075417088/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-30T02:22:43.959Z to 2026-12-30T02:22:44.399Z, HTTP 200, SHA-256 347b0bbf830101b012921b2e4c23dd3c0532f51803ded65e1fd38ac1636fb23c
+Private snapshot SHA-256 (uncompressed): f7be9923bd018bf49278628f60d5d5065150781df21bf47d6448b1d389582bf9
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 327
+GET https://api.twitter.com/2/users/1892594777075417088/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-30T18:48:13.551Z to 2026-12-30T18:48:13.831Z, HTTP 200, SHA-256 9859265d91afe841756815f46992ab3b4bc5a7f41a9993c9515aa0d5025cf703
+Private snapshot SHA-256 (uncompressed): 7216f1eccc775de014f2f361eea0f45fd65afdae3add2e1ab0d893bad5c3524f
