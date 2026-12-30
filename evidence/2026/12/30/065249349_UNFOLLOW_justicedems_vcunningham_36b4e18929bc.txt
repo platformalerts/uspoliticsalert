@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 065249349_UNFOLLOW_justicedems_vcunningham_36b4e18929bc
+Change: UNFOLLOW (inferred from account IDs)
+Source: @justicedems (ID 820705814906339328) https://x.com/justicedems
+Target: @vcunningham (ID 146929240) https://x.com/vcunningham
+X account fields (JSON extract): {"id":"146929240","name":"Vinson Cunningham","username":"vcunningham"}
+Observed at (UTC): 2026-12-30T06:52:49.349Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1040
+GET https://api.twitter.com/2/users/820705814906339328/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-29T18:54:19.643Z to 2026-12-29T18:54:20.169Z, HTTP 200, SHA-256 5a3d19adb1d63ba2b0bfb767c0ffdafd0cbbf57ff045d806447195ece61cdd8d
+Page 2: 2026-12-29T18:54:20.170Z to 2026-12-29T18:54:20.399Z, HTTP 200, SHA-256 3c95e0469786cf42a76912fc75d21197ec067d810d83fc87d9f1e15e30e8bb75
+Private snapshot SHA-256 (uncompressed): f038536b3cfd8125a8faa8a281e9920d8715c3770581636bbdfdec1abf66edc0
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1039
+GET https://api.twitter.com/2/users/820705814906339328/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-30T06:52:48.734Z to 2026-12-30T06:52:49.125Z, HTTP 200, SHA-256 46b8eb4fc956f904867c79879f5ccbcd772c88a6077b3c305b772d58878a6c94
+Page 2: 2026-12-30T06:52:49.127Z to 2026-12-30T06:52:49.349Z, HTTP 200, SHA-256 1961a5c25bf5c018a27a5fec1ddde184b85de036be9fe291ec230893d95f57f3
+Private snapshot SHA-256 (uncompressed): 390304df9aaa528e3e944d846f7e4ebc3e5829ea68dd9868ce6cf039c200331a
