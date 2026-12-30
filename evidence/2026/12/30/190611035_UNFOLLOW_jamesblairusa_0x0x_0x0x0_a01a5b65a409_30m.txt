@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 190611035_UNFOLLOW_jamesblairusa_0x0x_0x0x0_a01a5b65a409.txt
+Original SHA-256: a92a420031c9e672078d466550642e690458a3716161219b0e5ace33a8020b48
+Change: UNFOLLOW @jamesblairusa (ID 1061762696) -> @0x0x_0x0x0 (ID 854746255431315456)
+Original observation (UTC): 2026-12-30T19:06:11.035Z
+Verified at (UTC): 2026-12-30T19:36:21.852Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-30T19:06:21.379Z
+Profile response SHA-256: 40ab3c8bf3e6364597324594318e8cb673ab3010c87d0e0a2cc2e9cf22b08834
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2092
+GET https://api.twitter.com/2/users/1061762696/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-30T19:36:20.855Z to 2026-12-30T19:36:21.221Z, HTTP 200, SHA-256 490696aafe76c618adb39faa6484b77fedc167cd27d82ec9c2b71cafe20d75b6
+Page 2: 2026-12-30T19:36:21.223Z to 2026-12-30T19:36:21.623Z, HTTP 200, SHA-256 300e1a42cbc1f698cda9b4691f907f8476fe93b7af98c35adcfe29e69810189b
+Page 3: 2026-12-30T19:36:21.626Z to 2026-12-30T19:36:21.852Z, HTTP 200, SHA-256 87400513096a0273b67567b7539ee999bbc9f682274aa43f18bae4b611c08745
+Private snapshot SHA-256 (uncompressed): add6ab4f4a6000f5e79d6ccceb10615f23c0ea2965c80c4e3b0a78abd399680c
