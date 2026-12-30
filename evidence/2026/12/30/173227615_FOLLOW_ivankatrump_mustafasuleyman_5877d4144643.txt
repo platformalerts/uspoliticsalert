@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 173227615_FOLLOW_ivankatrump_mustafasuleyman_5877d4144643
+Change: FOLLOW (inferred from account IDs)
+Source: @ivankatrump (ID 52544275) https://x.com/ivankatrump
+Target: @mustafasuleyman (ID 2314443930) https://x.com/mustafasuleyman
+X account fields (JSON extract): {"id":"2314443930","name":"Mustafa Suleyman","username":"mustafasuleyman"}
+Observed at (UTC): 2026-12-30T17:32:27.615Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1832
+GET https://api.twitter.com/2/users/52544275/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-29T18:33:15.195Z to 2026-12-29T18:33:15.604Z, HTTP 200, SHA-256 a0711ecf38523d2fa56fab6270e7002a67ae41e2c3e3259e455729f934b42ad7
+Page 2: 2026-12-29T18:33:15.607Z to 2026-12-29T18:33:15.968Z, HTTP 200, SHA-256 c70ffa2eea8c828094ffaaa2f10406ec96fc577dca79a3749e37418e5c92932a
+Private snapshot SHA-256 (uncompressed): d33b3f128cd1186f4f01c1780910c90f861481f0cd8b2b17db1d346b9079c171
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1832
+GET https://api.twitter.com/2/users/52544275/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-30T17:32:26.824Z to 2026-12-30T17:32:27.216Z, HTTP 200, SHA-256 604139b10ddb0063cb1fa226f2690bf4438f800afb93a5ac520ff43cfd51f6b3
+Page 2: 2026-12-30T17:32:27.218Z to 2026-12-30T17:32:27.615Z, HTTP 200, SHA-256 c70ffa2eea8c828094ffaaa2f10406ec96fc577dca79a3749e37418e5c92932a
+Private snapshot SHA-256 (uncompressed): 9fc4937b41b212ca37a28792ce2226c561c7bc36db30988d86426a2e32dac88e
