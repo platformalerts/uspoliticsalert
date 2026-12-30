@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 161612394_UNFOLLOW_mikebenzcyber_0x0x_0x0x0_21f2034b9b5d
+Change: UNFOLLOW (inferred from account IDs)
+Source: @mikebenzcyber (ID 1599510806680535042) https://x.com/mikebenzcyber
+Target: @0x0x_0x0x0 (ID 854746255431315456) https://x.com/0x0x_0x0x0
+X account fields (JSON extract): {"id":"854746255431315456","name":"just zero","username":"0x0x_0x0x0"}
+Observed at (UTC): 2026-12-30T16:16:12.394Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 831
+GET https://api.twitter.com/2/users/1599510806680535042/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-30T09:00:05.442Z to 2026-12-30T09:00:05.960Z, HTTP 200, SHA-256 dc7c55894f90bef5e61b925f26895c225bac6966f75c55eddecdfe9e060d22f5
+Private snapshot SHA-256 (uncompressed): c91a0f0c3d9ee2dfd81e32b99f31d00d19e10efb46103339c891410dac3e3859
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 830
+GET https://api.twitter.com/2/users/1599510806680535042/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-30T16:16:11.995Z to 2026-12-30T16:16:12.394Z, HTTP 200, SHA-256 dfbd955ae497604e90c0527e910cff8f6eb4c7e88a0742d6639f791ca339d698
+Private snapshot SHA-256 (uncompressed): a820dd40194df3e97b600eec059476f473aca1e3877d116d6b59ce30cbb5f42c
