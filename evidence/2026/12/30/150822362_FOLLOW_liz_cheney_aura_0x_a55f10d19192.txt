@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 150822362_FOLLOW_liz_cheney_aura_0x_a55f10d19192
+Change: FOLLOW (inferred from account IDs)
+Source: @liz_cheney (ID 98471035) https://x.com/liz_cheney
+Target: @aura_0x (ID 1810644489029156864) https://x.com/aura_0x
+X account fields (JSON extract): {"id":"1810644489029156864","name":"Aura","username":"aura_0x"}
+Observed at (UTC): 2026-12-30T15:08:22.362Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1006
+GET https://api.twitter.com/2/users/98471035/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-29T11:47:25.599Z to 2026-12-29T11:47:25.984Z, HTTP 200, SHA-256 1b03f1974d4cb0c18ce418f49c33b88681d8da251dc614536db7409b8b0f68bc
+Page 2: 2026-12-29T11:47:25.987Z to 2026-12-29T11:47:26.179Z, HTTP 200, SHA-256 91eed43f18178bb4b5056586b46fc5ec113e5d2e247b675315e4ba71dfc879d5
+Private snapshot SHA-256 (uncompressed): fa28cea2a687bb559e817ce4a7dd516c6934f8b9b7eebd4b6a831e87adc7bafa
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1007
+GET https://api.twitter.com/2/users/98471035/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-30T15:08:21.691Z to 2026-12-30T15:08:22.080Z, HTTP 200, SHA-256 f4c55ff7033e9814d5f1f48e1e45c893767762c9c3abae28b74b3be8001b255f
+Page 2: 2026-12-30T15:08:22.084Z to 2026-12-30T15:08:22.362Z, HTTP 200, SHA-256 c98f3a98bfed67ef94868f3cd07fd5b1a70464faf2c724e89057c4d5c5d4c5e7
+Private snapshot SHA-256 (uncompressed): 9b6a49e62a34cba3ff7dd75d5429e15272268e43dc8176d491e732b6cd72819c
