@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 204631762_FOLLOW_ivankatrump_TheIcahnist_b7a627fbef4b
+Change: FOLLOW (inferred from account IDs)
+Source: @ivankatrump (ID 52544275) https://x.com/ivankatrump
+Target: @TheIcahnist (ID 1661140531274031105) https://x.com/TheIcahnist
+X account fields (JSON extract): {"id":"1661140531274031105","name":"The Icahnist","username":"TheIcahnist"}
+Observed at (UTC): 2026-12-30T20:46:31.762Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1832
+GET https://api.twitter.com/2/users/52544275/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-30T17:32:26.824Z to 2026-12-30T17:32:27.216Z, HTTP 200, SHA-256 604139b10ddb0063cb1fa226f2690bf4438f800afb93a5ac520ff43cfd51f6b3
+Page 2: 2026-12-30T17:32:27.218Z to 2026-12-30T17:32:27.615Z, HTTP 200, SHA-256 c70ffa2eea8c828094ffaaa2f10406ec96fc577dca79a3749e37418e5c92932a
+Private snapshot SHA-256 (uncompressed): 9fc4937b41b212ca37a28792ce2226c561c7bc36db30988d86426a2e32dac88e
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1833
+GET https://api.twitter.com/2/users/52544275/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-30T20:46:31.011Z to 2026-12-30T20:46:31.423Z, HTTP 200, SHA-256 e4086c7ced57c6d5e5d13a0617b37195089672763b39214fa0ce1390547448b2
+Page 2: 2026-12-30T20:46:31.425Z to 2026-12-30T20:46:31.762Z, HTTP 200, SHA-256 8bb8bf69afc1e2faee73e06dfb462f61438c9f2cfbc2c486f8a9760cdc2442a4
+Private snapshot SHA-256 (uncompressed): 23079145fdbfe2c9dd91165b58c33dd95813c558e15f4f3d9714a9f67421b1c8
