@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 052508232_UNFOLLOW_chrislandauusa_tenminutecrafts_cbef1348b25e
+Change: UNFOLLOW (inferred from account IDs)
+Source: @chrislandauusa (ID 816061098231296000) https://x.com/chrislandauusa
+Target: @tenminutecrafts (ID 1850004168036990976) https://x.com/tenminutecrafts
+X account fields (JSON extract): {"id":"1850004168036990976","name":"iris","username":"tenminutecrafts"}
+Observed at (UTC): 2026-12-30T05:25:08.232Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 589
+GET https://api.twitter.com/2/users/816061098231296000/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-29T16:26:08.517Z to 2026-12-29T16:26:08.833Z, HTTP 200, SHA-256 55ff0eec4393b9527269e752b702becccc403f40d5beb3d224c305f7bd10249d
+Private snapshot SHA-256 (uncompressed): 49e4ceebc3240f6cc6fca92a36124a5cf67558fcd45bd81f7a4611619d7ef265
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 588
+GET https://api.twitter.com/2/users/816061098231296000/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-30T05:25:07.911Z to 2026-12-30T05:25:08.232Z, HTTP 200, SHA-256 fb98ba1a3651aafeeb216ab71b94ad4e7db06475c04f8ffecf127c4ca0f184fe
+Private snapshot SHA-256 (uncompressed): 4dfad173d42605f2f1e7ae6940bb1b9cd66136ae51f87d68daf25ebb98bdf0ee
