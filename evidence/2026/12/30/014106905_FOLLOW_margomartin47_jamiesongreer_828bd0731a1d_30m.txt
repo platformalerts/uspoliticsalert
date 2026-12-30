@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 014106905_FOLLOW_margomartin47_jamiesongreer_828bd0731a1d.txt
+Original SHA-256: 04c2a1c0a2d143f88a8ac3e1469d7d6ea6f1f3256b42c64436f7cea85c08d5ad
+Change: FOLLOW @margomartin47 (ID 1881524001412943872) -> @jamiesongreer (ID 1572780417601740800)
+Original observation (UTC): 2026-12-30T01:41:06.905Z
+Verified at (UTC): 2026-12-30T02:11:15.101Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-30T01:41:13.676Z
+Profile response SHA-256: 6b79f362eabca1bfd2b026590e9ded1bbbf29222312ce08467465b2260e89e50
+Latest visible post (UTC): 2026-11-06T23:05:04Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 149
+GET https://api.twitter.com/2/users/1881524001412943872/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-30T02:11:14.858Z to 2026-12-30T02:11:15.101Z, HTTP 200, SHA-256 2532db7564f5982fecfa3c9de65ab17883060d56f48eda17baf2851effc54a6b
+Private snapshot SHA-256 (uncompressed): c10e3b63a929896002ff7059856d4276abb4616abad36c56597fa0e35e42d127
