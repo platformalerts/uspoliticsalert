@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 105913380_UNFOLLOW_senbooker_Ortigia2021_b4e78c2f9943.txt
+Original SHA-256: 7521d3e8f3b472c20e5bcb529ecff7795cd566a18fa62e8f31f4538597a918da
+Change: UNFOLLOW @senbooker (ID 2167097881) -> @Ortigia2021 (ID 260068968)
+Original observation (UTC): 2026-12-30T10:59:13.380Z
+Verified at (UTC): 2026-12-30T11:29:16.505Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-30T10:59:18.393Z
+Profile response SHA-256: 70512f921f30a45fc6c1dfe965160c9fbfa68730b8128799364f2b79640bf7e0
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 4293
+GET https://api.twitter.com/2/users/2167097881/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-30T11:29:14.842Z to 2026-12-30T11:29:15.175Z, HTTP 200, SHA-256 e59d56334bfb6833daec40bd1f9dace49f3601aac1595a269e85d9f4543cf749
+Page 2: 2026-12-30T11:29:15.178Z to 2026-12-30T11:29:15.532Z, HTTP 200, SHA-256 abb9c92619999d60967e451286bfc2786e9c7bd187a9dd59e13293ec62f6cef2
+Page 3: 2026-12-30T11:29:15.537Z to 2026-12-30T11:29:15.912Z, HTTP 200, SHA-256 e7fd85b755037dc22b000376398eaf5d203144747ae6904ec3fd37a86ba330e2
+Page 4: 2026-12-30T11:29:15.919Z to 2026-12-30T11:29:16.247Z, HTTP 200, SHA-256 74eb44b5f1dd233483977ad7eb71242e95c95b1f223c6bbce0731b30d70d1612
+Page 5: 2026-12-30T11:29:16.250Z to 2026-12-30T11:29:16.505Z, HTTP 200, SHA-256 15215c1c3ddd4aa312b516d9b3c7700e35f1889b50ea4d073ff914edeeb1fc03
+Private snapshot SHA-256 (uncompressed): e58590eebde13c04f4d039c3228d1ce5b50c14382da0b7ea3d8296cd280c7f6c
