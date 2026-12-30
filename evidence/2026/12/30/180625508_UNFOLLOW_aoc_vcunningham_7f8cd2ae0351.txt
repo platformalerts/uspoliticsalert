@@ -1,0 +1,32 @@
+Platform Alerts | X following list observation
+Evidence ID: 180625508_UNFOLLOW_aoc_vcunningham_7f8cd2ae0351
+Change: UNFOLLOW (inferred from account IDs)
+Source: @aoc (ID 138203134) https://x.com/aoc
+Target: @vcunningham (ID 146929240) https://x.com/vcunningham
+X account fields (JSON extract): {"id":"146929240","name":"Vinson Cunningham","username":"vcunningham"}
+Observed at (UTC): 2026-12-30T18:06:25.508Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 4374
+GET https://api.twitter.com/2/users/138203134/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-29T19:10:23.821Z to 2026-12-29T19:10:24.243Z, HTTP 200, SHA-256 0dedc125aeb4c016044a8e48ef265bf7acbe01282f6c6d38d5f97f3b2927db40
+Page 2: 2026-12-29T19:10:24.245Z to 2026-12-29T19:10:24.603Z, HTTP 200, SHA-256 c3d5d8c7ccc23436ef84c248e1f3144fe2a50bfd56ad91e2c620bc91579c1859
+Page 3: 2026-12-29T19:10:24.606Z to 2026-12-29T19:10:25.036Z, HTTP 200, SHA-256 da691ee798d392fe0f0d3bfd0660fca3e2159e673e363ec557dbe5305c1ae10c
+Page 4: 2026-12-29T19:10:25.039Z to 2026-12-29T19:10:25.419Z, HTTP 200, SHA-256 76ccc436dc73be5f79779423d4266c823492c001657ef3a058d33ba56c14a2b9
+Page 5: 2026-12-29T19:10:25.426Z to 2026-12-29T19:10:25.843Z, HTTP 200, SHA-256 80d32c39f57eefff0cb8ab1902ec0028b268a6796eba3264c1aa19162b94e2f7
+Private snapshot SHA-256 (uncompressed): ddcb260c0a16d27f71aa343e6db933ffe3073fd35b59fbb77cc98feed5aa2101
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 4372
+GET https://api.twitter.com/2/users/138203134/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-30T18:06:23.421Z to 2026-12-30T18:06:23.796Z, HTTP 200, SHA-256 0dedc125aeb4c016044a8e48ef265bf7acbe01282f6c6d38d5f97f3b2927db40
+Page 2: 2026-12-30T18:06:23.799Z to 2026-12-30T18:06:24.289Z, HTTP 200, SHA-256 c3d5d8c7ccc23436ef84c248e1f3144fe2a50bfd56ad91e2c620bc91579c1859
+Page 3: 2026-12-30T18:06:24.292Z to 2026-12-30T18:06:24.644Z, HTTP 200, SHA-256 65650c42117412679e93b4879f5a6286375678acd217799d10efccb818c5cfc4
+Page 4: 2026-12-30T18:06:24.648Z to 2026-12-30T18:06:25.123Z, HTTP 200, SHA-256 7413612c2baee849cd780deca45bce5e01a4389ccb2515e8a259adc8defc5f37
+Page 5: 2026-12-30T18:06:25.129Z to 2026-12-30T18:06:25.508Z, HTTP 200, SHA-256 3eb16045095721dc36c201ae211e638d3863d7afd8c22e32fde3563b588da6f8
+Private snapshot SHA-256 (uncompressed): 2b7e6c25fc2a0b6316e32b7cfc7e7e2adf471c4cee21c0504899cff8b2854438
