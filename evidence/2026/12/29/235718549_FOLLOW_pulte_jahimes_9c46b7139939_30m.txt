@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 235718549_FOLLOW_pulte_jahimes_9c46b7139939.txt
+Original SHA-256: 7f1fb4efbfcc5c27825647e888957d289f6443c7208e5350515c51f5feac05da
+Change: FOLLOW @pulte (ID 25029495) -> @jahimes (ID 31611298)
+Original observation (UTC): 2026-12-29T23:57:18.549Z
+Verified at (UTC): 2026-12-30T00:27:20.586Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-29T23:57:21.060Z
+Profile response SHA-256: 45c2898b4ed593510e4118bdf580a0a71d10156b145d077eedce81b3399fbcd3
+Latest visible post (UTC): 2026-12-29T17:42:41Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1384
+GET https://api.twitter.com/2/users/25029495/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-30T00:27:19.956Z to 2026-12-30T00:27:20.323Z, HTTP 200, SHA-256 dbf02752a46b19ce89ba801a8e0b7a77a63d868dcb23b370d220a64f1fff4771
+Page 2: 2026-12-30T00:27:20.325Z to 2026-12-30T00:27:20.586Z, HTTP 200, SHA-256 74c7d8917418a815b10a1e667c405683e5e34087ab9fef632785e228c3520bbe
+Private snapshot SHA-256 (uncompressed): 24d0292d40b9ce4e50ef7691afbb6bb943df2e35fbe548e12e53772ccd8e4ba3
