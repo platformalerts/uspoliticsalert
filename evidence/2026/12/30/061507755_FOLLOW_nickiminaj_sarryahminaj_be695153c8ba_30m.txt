@@ -1,0 +1,30 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 061507755_FOLLOW_nickiminaj_sarryahminaj_be695153c8ba.txt
+Original SHA-256: b536d291b36ec82a560750fda070eaae2c81ae0e115698737f4c64a42e71df6e
+Change: FOLLOW @nickiminaj (ID 35787166) -> @sarryahminaj (ID 1326312753322209281)
+Original observation (UTC): 2026-12-30T06:15:07.755Z
+Verified at (UTC): 2026-12-30T06:45:18.524Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-30T06:15:14.250Z
+Profile response SHA-256: 189f3108383da58014c70de7ba4b54bd8c60ec841423443a649ea70511a94483
+Latest visible post (UTC): 2026-12-30T06:12:21Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 6912
+GET https://api.twitter.com/2/users/35787166/following?max_results=1000
+Pages: 7 (no further token)
+Page 1: 2026-12-30T06:45:15.845Z to 2026-12-30T06:45:16.250Z, HTTP 200, SHA-256 3d9ad7b92fe967538bc2711acfce75c27fcaac2e9270f8aa3aca6409fea0a103
+Page 2: 2026-12-30T06:45:16.253Z to 2026-12-30T06:45:16.696Z, HTTP 200, SHA-256 9c24cd3659b54c83e94c1ccfe4053944d9f44c1b6f39c2a927e317dc7e83082e
+Page 3: 2026-12-30T06:45:16.702Z to 2026-12-30T06:45:17.095Z, HTTP 200, SHA-256 436f08fe5fe68c06be58dddcf3e22d9d3f05e99e94e76828d29a53c9e7ac13c7
+Page 4: 2026-12-30T06:45:17.105Z to 2026-12-30T06:45:17.439Z, HTTP 200, SHA-256 f8e3f96cde939daeb6849c12ab4ad027e5e8f132e577cee5b04c51b2fefb656d
+Page 5: 2026-12-30T06:45:17.445Z to 2026-12-30T06:45:17.787Z, HTTP 200, SHA-256 cb107d40d3c11ab52f2669804f771ff4cca17fc5a9a8f8346e8d1ac677a81611
+Page 6: 2026-12-30T06:45:17.790Z to 2026-12-30T06:45:18.167Z, HTTP 200, SHA-256 9e57f1172c6582bd0e0c61b3ae8bbc8b80ce8ef5fb8f9f31864cd9bfb8ca8b15
+Page 7: 2026-12-30T06:45:18.169Z to 2026-12-30T06:45:18.524Z, HTTP 200, SHA-256 a0992ce3e09bb95ae6a042b9c9878026e9ff65d142ecb4f17cbecc21ef589847
+Private snapshot SHA-256 (uncompressed): 35e7193fbe6b72ab691032b310afe401a455cb54e23a4e90d2d35f4d9d6bf14c
