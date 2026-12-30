@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 131423926_FOLLOW_aaron_reitz_SMB_Attorney_6abae10612c8
+Change: FOLLOW (inferred from account IDs)
+Source: @aaron_reitz (ID 2697193014) https://x.com/aaron_reitz
+Target: @SMB_Attorney (ID 1429641923627651072) https://x.com/SMB_Attorney
+X account fields (JSON extract): {"id":"1429641923627651072","name":"SMB Attorney","username":"SMB_Attorney"}
+Observed at (UTC): 2026-12-30T13:14:23.926Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2995
+GET https://api.twitter.com/2/users/2697193014/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-30T08:41:24.808Z to 2026-12-30T08:41:25.293Z, HTTP 200, SHA-256 e8ee4c0b56511c6ca608f0b1022e2d7e073525a0ecbc39d0bc62a0cfa210fd9c
+Page 2: 2026-12-30T08:41:25.299Z to 2026-12-30T08:41:25.704Z, HTTP 200, SHA-256 9dea0dfc9a866676ac9e594378ba24c079b371349242feddfbcec1096afcc91b
+Page 3: 2026-12-30T08:41:25.714Z to 2026-12-30T08:41:26.081Z, HTTP 200, SHA-256 c8ae654e1fde9b3c301f3e922467e1d0689bdb960abf8da83d2ac8213ceff8be
+Private snapshot SHA-256 (uncompressed): 2b7611875ce6c6d0fa6d931daed2e94a7f30447bb90d8d74f9cc77cca75e85dc
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2996
+GET https://api.twitter.com/2/users/2697193014/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-30T13:14:22.724Z to 2026-12-30T13:14:23.144Z, HTTP 200, SHA-256 47f4f2b7522b18918e4d76e0faa0436c97ba1b9d0510a909023b121a68f7fc19
+Page 2: 2026-12-30T13:14:23.153Z to 2026-12-30T13:14:23.563Z, HTTP 200, SHA-256 3607e30d8c6938210434a0a4620665cbe0170feb398edbb3587815a4b2ce9611
+Page 3: 2026-12-30T13:14:23.573Z to 2026-12-30T13:14:23.926Z, HTTP 200, SHA-256 65d0cd641980bd8196fad1dfb97faa38573ca31b349c3b600076609cd841ba48
+Private snapshot SHA-256 (uncompressed): dbfb659c5b3262087ccc5070c2b28bba281389163cf8c86e49692666f5df2df9
