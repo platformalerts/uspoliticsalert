@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 174010825_FOLLOW_sarahhuckabee_PalmerLuckey_5f7eb5df992d.txt
+Original SHA-256: 479d5f3752021534a9469735abda418a7ecdd46ec70ca7766f232bb6d1aaee8b
+Change: FOLLOW @sarahhuckabee (ID 5509762) -> @PalmerLuckey (ID 294306372)
+Original observation (UTC): 2026-12-30T17:40:10.825Z
+Verified at (UTC): 2026-12-30T18:10:20.337Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-30T17:40:14.487Z
+Profile response SHA-256: e4ea199aac62c179b12662206469406c950a518dea776d689bbe913a2ab2a18c
+Latest visible post (UTC): 2026-12-30T07:37:39Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 3340
+GET https://api.twitter.com/2/users/5509762/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-30T18:10:18.842Z to 2026-12-30T18:10:19.279Z, HTTP 200, SHA-256 d65f04cb3080150076916ba8e1c94c3b69109644270fe64831be59d79a743c23
+Page 2: 2026-12-30T18:10:19.281Z to 2026-12-30T18:10:19.702Z, HTTP 200, SHA-256 3aee9a522c422c3640a5db212cd1db88353abd2e0caea19197214df6e83e07b0
+Page 3: 2026-12-30T18:10:19.708Z to 2026-12-30T18:10:20.073Z, HTTP 200, SHA-256 d5907ea46396cf3f685481e476b69868d271902dc805088d81dc856397e9206d
+Page 4: 2026-12-30T18:10:20.074Z to 2026-12-30T18:10:20.337Z, HTTP 200, SHA-256 7d8a2a38390f46db932bda510f707e7cfa2e5b9b31640323223f49aca20f3388
+Private snapshot SHA-256 (uncompressed): f1afb9f511f2c5a9e0e693dc5a4016fc27224cc3756b64206a1b3e9a8d098462
