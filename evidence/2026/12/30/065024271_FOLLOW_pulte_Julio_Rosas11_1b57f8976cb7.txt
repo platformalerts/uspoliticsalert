@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 065024271_FOLLOW_pulte_Julio_Rosas11_1b57f8976cb7
+Change: FOLLOW (inferred from account IDs)
+Source: @pulte (ID 25029495) https://x.com/pulte
+Target: @Julio_Rosas11 (ID 1110434154) https://x.com/Julio_Rosas11
+X account fields (JSON extract): {"id":"1110434154","name":"Julio Rosas","username":"Julio_Rosas11"}
+Observed at (UTC): 2026-12-30T06:50:24.271Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1384
+GET https://api.twitter.com/2/users/25029495/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-29T23:57:17.571Z to 2026-12-29T23:57:18.257Z, HTTP 200, SHA-256 dbf02752a46b19ce89ba801a8e0b7a77a63d868dcb23b370d220a64f1fff4771
+Page 2: 2026-12-29T23:57:18.265Z to 2026-12-29T23:57:18.549Z, HTTP 200, SHA-256 74c7d8917418a815b10a1e667c405683e5e34087ab9fef632785e228c3520bbe
+Private snapshot SHA-256 (uncompressed): f9fa4e20cecb29e788cbf55afee0645023313e726cd5d1956b939d6122ad6a70
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1386
+GET https://api.twitter.com/2/users/25029495/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-30T06:50:23.607Z to 2026-12-30T06:50:23.964Z, HTTP 200, SHA-256 d05f47a0771fdd03219c5940b1adb9a593f14221c43b7f88733dac8df092e655
+Page 2: 2026-12-30T06:50:23.967Z to 2026-12-30T06:50:24.271Z, HTTP 200, SHA-256 206231324008d95fae63a7c791c7e54b6c4f66253b1bef4840407ba3ca21eee6
+Private snapshot SHA-256 (uncompressed): 47f7c1ff533a4e99686ccadacc8d31017582f6695b08aa2719732a5cc34af312
