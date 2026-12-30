@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 065712637_UNFOLLOW_sarahemcbride_miodysphoria_6e433823308e.txt
+Original SHA-256: 04e416b84bd320cf5509cdd0d809313458b99be4c8fc69e30b9ff9f4fb322d6c
+Change: UNFOLLOW @sarahemcbride (ID 272191896) -> @miodysphoria (ID 1995114402786484226)
+Original observation (UTC): 2026-12-30T06:57:12.637Z
+Verified at (UTC): 2026-12-30T07:27:24.497Z
+Elapsed seconds: 1812
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-30T06:57:13.216Z
+Profile response SHA-256: 7f1e321e15f88ca49cb31c45ee9e723c1e2120c839e0aaad9beca7d3be16e968
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 3925
+GET https://api.twitter.com/2/users/272191896/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-30T07:27:22.843Z to 2026-12-30T07:27:23.228Z, HTTP 200, SHA-256 7a5cd34d52d9cf57a02f04759f080831025e796bb91bbec6d5136be8e35e517e
+Page 2: 2026-12-30T07:27:23.231Z to 2026-12-30T07:27:23.611Z, HTTP 200, SHA-256 8a2b3caa1d847fd336e0f18e2af8651207e582122d8a14de678a85b053fbcff6
+Page 3: 2026-12-30T07:27:23.616Z to 2026-12-30T07:27:24.106Z, HTTP 200, SHA-256 068885c82ad9b3cf2009debdb0905582c90e61ee6d35613126e2a768cef4d6a1
+Page 4: 2026-12-30T07:27:24.110Z to 2026-12-30T07:27:24.497Z, HTTP 200, SHA-256 c5de0162912f62705d5f0f85b98cf6274a45ce7ad0e77bda1c3d4383451c71ec
+Private snapshot SHA-256 (uncompressed): e7860ea65809da1b9a72f6aef805831c4a28f5dbcdc02eef0cf409f01c32989b
