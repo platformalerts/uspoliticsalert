@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 193524401_UNFOLLOW_natemorris_TheIcahnist_fc59065a869c.txt
+Original SHA-256: b9fe8bfb47aae2bdc85d55ada3422569be1b8e09490b629eae6bd2f0210c627e
+Change: UNFOLLOW @natemorris (ID 18659230) -> @TheIcahnist (ID 1661140531274031105)
+Original observation (UTC): 2026-12-30T19:35:24.401Z
+Verified at (UTC): 2026-12-30T20:05:34.673Z
+Elapsed seconds: 1810
+Result: not confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: suspended
+Checked at (UTC): 2026-12-30T19:35:26.054Z
+Profile response SHA-256: 9f9b2af0063b9844ca138a7e71c899aa7795a099305a6c679755ca010f1bf364
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1141
+GET https://api.twitter.com/2/users/18659230/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-30T20:05:33.848Z to 2026-12-30T20:05:34.438Z, HTTP 200, SHA-256 a5f5551eb570343c3ca8a7ed0a23d6896f75422e5795706fe13935d75d49edc3
+Page 2: 2026-12-30T20:05:34.440Z to 2026-12-30T20:05:34.673Z, HTTP 200, SHA-256 d8364c9294113921d9b66eafbc4773623c153494ac0bfa8af4264b82b2311abf
+Private snapshot SHA-256 (uncompressed): 619a390d353586b93ef82b4d2df75ffd708775451bff9da5463c496d8d7802a2
