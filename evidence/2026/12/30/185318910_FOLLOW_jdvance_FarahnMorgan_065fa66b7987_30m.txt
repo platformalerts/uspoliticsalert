@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 185318910_FOLLOW_jdvance_FarahnMorgan_065fa66b7987.txt
+Original SHA-256: bea93f2dcd88f590bb02fb54e702a8d6d4c0522609a467d7265e572d5c6be360
+Change: FOLLOW @jdvance (ID 1542228578) -> @FarahnMorgan (ID 1042094729465409536)
+Original observation (UTC): 2026-12-30T18:53:18.910Z
+Verified at (UTC): 2026-12-30T19:23:27.488Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-30T18:53:22.029Z
+Profile response SHA-256: aac336289529dae3e46278d6f17c0199f5bf150605be8fb804d807a0c040430f
+Latest visible post (UTC): 2026-12-30T18:27:40Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1139
+GET https://api.twitter.com/2/users/1542228578/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-30T19:23:26.817Z to 2026-12-30T19:23:27.247Z, HTTP 200, SHA-256 4b6e0abe7ebe29e15e8b0fbb50ceabd05724d9b120b444d4268328f5060e9d3e
+Page 2: 2026-12-30T19:23:27.249Z to 2026-12-30T19:23:27.488Z, HTTP 200, SHA-256 4f239702f4ffef9c5e4cda6120fd11f7bf87f96fa9c3a466470b57f780a479b4
+Private snapshot SHA-256 (uncompressed): 51afc244a580f37c26639ca69c187c381aac7b9f120d0aaca2529035089b66f3
