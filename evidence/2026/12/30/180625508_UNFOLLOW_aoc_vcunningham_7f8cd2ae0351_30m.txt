@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 180625508_UNFOLLOW_aoc_vcunningham_7f8cd2ae0351.txt
+Original SHA-256: 3b301ea7d894d553d8cedc46c786a39193db903924443a2ccc16b649e1a3a8c6
+Change: UNFOLLOW @aoc (ID 138203134) -> @vcunningham (ID 146929240)
+Original observation (UTC): 2026-12-30T18:06:25.508Z
+Verified at (UTC): 2026-12-30T18:36:32.793Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-30T18:06:32.069Z
+Profile response SHA-256: edee199b1097f9a2e03cc1671c709a4deea274610da6419cab8d877e5abaca84
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 4372
+GET https://api.twitter.com/2/users/138203134/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-30T18:36:30.877Z to 2026-12-30T18:36:31.389Z, HTTP 200, SHA-256 0dedc125aeb4c016044a8e48ef265bf7acbe01282f6c6d38d5f97f3b2927db40
+Page 2: 2026-12-30T18:36:31.393Z to 2026-12-30T18:36:31.801Z, HTTP 200, SHA-256 c3d5d8c7ccc23436ef84c248e1f3144fe2a50bfd56ad91e2c620bc91579c1859
+Page 3: 2026-12-30T18:36:31.803Z to 2026-12-30T18:36:32.147Z, HTTP 200, SHA-256 65650c42117412679e93b4879f5a6286375678acd217799d10efccb818c5cfc4
+Page 4: 2026-12-30T18:36:32.151Z to 2026-12-30T18:36:32.535Z, HTTP 200, SHA-256 7413612c2baee849cd780deca45bce5e01a4389ccb2515e8a259adc8defc5f37
+Page 5: 2026-12-30T18:36:32.541Z to 2026-12-30T18:36:32.793Z, HTTP 200, SHA-256 3eb16045095721dc36c201ae211e638d3863d7afd8c22e32fde3563b588da6f8
+Private snapshot SHA-256 (uncompressed): b3669878d913b0684b1d383db32199d8e1ec0626be1dbbe56ca5138fb6c17ea7
