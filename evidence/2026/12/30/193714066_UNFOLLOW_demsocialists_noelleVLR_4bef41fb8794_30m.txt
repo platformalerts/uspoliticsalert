@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 193714066_UNFOLLOW_demsocialists_noelleVLR_4bef41fb8794.txt
+Original SHA-256: bf3b54bc94365bb905d45225569824f8e785f497c5edf916a091cbc091a516c2
+Change: UNFOLLOW @demsocialists (ID 355591226) -> @noelleVLR (ID 573081643)
+Original observation (UTC): 2026-12-30T19:37:14.066Z
+Verified at (UTC): 2026-12-30T20:07:24.906Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-30T19:37:16.207Z
+Profile response SHA-256: 82360cdfa1ebc92ef55606f463767ac38f26fcb0a9f04f30fb65bbc76a3f009e
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 4638
+GET https://api.twitter.com/2/users/355591226/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-30T20:07:22.846Z to 2026-12-30T20:07:23.221Z, HTTP 200, SHA-256 012d0c205b52523decc1147f37f4ce296e0ac21c0ec83016bafa113c070b373b
+Page 2: 2026-12-30T20:07:23.224Z to 2026-12-30T20:07:23.719Z, HTTP 200, SHA-256 79bb026e823ae38f0ef3e9ef00c0862368dcf32d9f2a4ece53540ed26f5b284f
+Page 3: 2026-12-30T20:07:23.721Z to 2026-12-30T20:07:24.077Z, HTTP 200, SHA-256 9795c070b8fab039dc64377caeabba735b251eb715baee974bf6a0654f6ae31b
+Page 4: 2026-12-30T20:07:24.079Z to 2026-12-30T20:07:24.549Z, HTTP 200, SHA-256 519f672a9436b699921cf3bc0976fc3cdadba83c112bb80f3b23413b6cea75dc
+Page 5: 2026-12-30T20:07:24.551Z to 2026-12-30T20:07:24.906Z, HTTP 200, SHA-256 309cf3ef108feebfe952c2ff5a1165a932bb0829d7fc48c13136d152de3ded88
+Private snapshot SHA-256 (uncompressed): 615940f8eb6300954e7c0cb9a5e9eab76dcf43e8dcd5232696812824122f277e
