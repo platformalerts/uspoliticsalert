@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 103008913_FOLLOW_gop_benjaminluke___8b7fe875955f
+Change: FOLLOW (inferred from account IDs)
+Source: @gop (ID 11134252) https://x.com/gop
+Target: @benjaminluke__ (ID 1005479701996097536) https://x.com/benjaminluke__
+X account fields (JSON extract): {"id":"1005479701996097536","name":"Benjamin Luke","username":"benjaminluke__"}
+Observed at (UTC): 2026-12-30T10:30:08.913Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 996
+GET https://api.twitter.com/2/users/11134252/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-29T10:09:20.369Z to 2026-12-29T10:09:20.831Z, HTTP 200, SHA-256 ad4d8af1974329d569096362db340f7b0ae8880f3b8fd6f36688cf43dcc21290
+Private snapshot SHA-256 (uncompressed): 2ca0d27df4f34c6f03c99bcba64b0dd43a826f87f0665c8f6c09b482af4ae531
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 997
+GET https://api.twitter.com/2/users/11134252/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-30T10:30:08.478Z to 2026-12-30T10:30:08.913Z, HTTP 200, SHA-256 7d928d57347f06583bf4e83f7c1d2addb218a7a16b48a832397c36b8fa2c88bb
+Private snapshot SHA-256 (uncompressed): 5d231de2121adeb78b9e6dbfc8e5879d5e2d307cee570e9d8a3c794b7f55b401
