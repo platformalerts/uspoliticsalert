@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 161418967_UNFOLLOW_repjasmine_RepGolden_1aac168107d1
+Change: UNFOLLOW (inferred from account IDs)
+Source: @repjasmine (ID 1609974443631157248) https://x.com/repjasmine
+Target: @RepGolden (ID 1080891667308298240) https://x.com/RepGolden
+X account fields (JSON extract): {"id":"1080891667308298240","name":"Congressman Jared Golden","username":"RepGolden"}
+Observed at (UTC): 2026-12-30T16:14:18.967Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 838
+GET https://api.twitter.com/2/users/1609974443631157248/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-30T11:56:18.667Z to 2026-12-30T11:56:19.074Z, HTTP 200, SHA-256 a852ac0e1bf5e02368f0fa42f8449992f5b917783ef40d8804c98fae732b40e7
+Private snapshot SHA-256 (uncompressed): addb8dd24bde547342e48f1af4eca3c8e7be82468b8b65c249e859dfe7530eae
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 837
+GET https://api.twitter.com/2/users/1609974443631157248/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-30T16:14:18.595Z to 2026-12-30T16:14:18.967Z, HTTP 200, SHA-256 d654716f755196f7e69e17fbb8b2b68d412990abd62900eab8755770eb0a2189
+Private snapshot SHA-256 (uncompressed): 28db1314694cbfc4124be257c34cadd6fb1ebb4a2a2f40f4dc0fc18ee6ae221e
