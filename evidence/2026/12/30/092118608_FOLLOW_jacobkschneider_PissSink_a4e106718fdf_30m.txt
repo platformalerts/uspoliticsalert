@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 092118608_FOLLOW_jacobkschneider_PissSink_a4e106718fdf.txt
+Original SHA-256: 3329d6beeef6ef25ad4a4f9131e73dc474ea39ab4767f33fb77c5c8435e7f983
+Change: FOLLOW @jacobkschneider (ID 18501983) -> @PissSink (ID 2162023106)
+Original observation (UTC): 2026-12-30T09:21:18.608Z
+Verified at (UTC): 2026-12-30T09:51:24.584Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-30T09:21:21.036Z
+Profile response SHA-256: d4a78ff8ebe6376482f5a24ee11a73f79388aff5eb78913c226e5c8d482dac58
+Latest visible post (UTC): 2026-12-19T18:06:53Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4064
+GET https://api.twitter.com/2/users/18501983/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-30T09:51:22.860Z to 2026-12-30T09:51:23.174Z, HTTP 200, SHA-256 c7148e867ca272b1c7ce8fa65412cc18b6a77212473eae1b11e5faa80f388111
+Page 2: 2026-12-30T09:51:23.177Z to 2026-12-30T09:51:23.625Z, HTTP 200, SHA-256 ac278eb990940bea593eefbaa6ef1f376a28a9f82a60c8b8c8d957ea13c55266
+Page 3: 2026-12-30T09:51:23.630Z to 2026-12-30T09:51:24.028Z, HTTP 200, SHA-256 7f992d64a1b3b787097876c9114e7d26d6f3a2e74c466f02fa5ee2961a2fd4b4
+Page 4: 2026-12-30T09:51:24.033Z to 2026-12-30T09:51:24.355Z, HTTP 200, SHA-256 b3edff14871801be7bf08286d3f3133551f2d65558061a4dcc72802e51ee6154
+Page 5: 2026-12-30T09:51:24.359Z to 2026-12-30T09:51:24.584Z, HTTP 200, SHA-256 62d86cb31718c0ef6a9950c5fbab5084acffc6d2b84d7d08ed8cd5f541caeabd
+Private snapshot SHA-256 (uncompressed): dba08c0d148013f02128d7e609c077501712d8b62e6ade534091bd77274e51e8
