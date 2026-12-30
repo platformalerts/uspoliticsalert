@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 175924225_FOLLOW_rubengallego_MaximLevoshin_01b58374b100.txt
+Original SHA-256: c407fcdb9962d3a595727439bc87650d2141198244ca448e545af79058a73bd0
+Change: FOLLOW @rubengallego (ID 49217025) -> @MaximLevoshin (ID 1553503975)
+Original observation (UTC): 2026-12-30T17:59:24.225Z
+Verified at (UTC): 2026-12-30T18:29:34.065Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-30T17:59:26.097Z
+Profile response SHA-256: 61171a19d3b88888ded122c5da47a3b8cc93579e7dd67290f310778250ce5869
+Latest visible post (UTC): 2026-12-30T17:58:27Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2780
+GET https://api.twitter.com/2/users/49217025/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-30T18:29:32.861Z to 2026-12-30T18:29:33.338Z, HTTP 200, SHA-256 073db027b0af6a940baaccfe2b62d76279cee41aa5e20829cd2a35d7ea231ed4
+Page 2: 2026-12-30T18:29:33.341Z to 2026-12-30T18:29:33.735Z, HTTP 200, SHA-256 4c6035d429dd758889e6a001e62b69651572f6102a25527a236e61385418e51c
+Page 3: 2026-12-30T18:29:33.738Z to 2026-12-30T18:29:34.065Z, HTTP 200, SHA-256 e06b7935598c10f2e7f4fcb587b90e20c93e1bcbdd7ae83b51dbd119614288d3
+Private snapshot SHA-256 (uncompressed): 610807ac21973736e359898a281b1906030a874e4119f1de42ca05b1a91391e3
