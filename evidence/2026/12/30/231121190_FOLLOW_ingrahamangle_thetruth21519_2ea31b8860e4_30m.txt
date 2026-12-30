@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 231121190_FOLLOW_ingrahamangle_thetruth21519_2ea31b8860e4.txt
+Original SHA-256: f026823ac9b28afef6513530f00a6ba5d5f058c947858a3b2c8c161788cb73a6
+Change: FOLLOW @ingrahamangle (ID 50769180) -> @thetruth21519 (ID 1632757619550040065)
+Original observation (UTC): 2026-12-30T23:11:21.190Z
+Verified at (UTC): 2026-12-30T23:41:23.525Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-30T23:11:28.506Z
+Profile response SHA-256: 79362ffbbe7b3f4202ddecf2eff2da3784b8a5b2a8b36950725627d698ba50f1
+Latest visible post (UTC): 2026-12-30T10:36:03Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 910
+GET https://api.twitter.com/2/users/50769180/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-30T23:41:23.013Z to 2026-12-30T23:41:23.525Z, HTTP 200, SHA-256 f362945957f8478648d5d096b8502039f262588dbf182ce80cfb521c93d36627
+Private snapshot SHA-256 (uncompressed): 79dd5ca85ea8ce8f9a8a10a23eb4365f94519114289ba2f36ab4b5978c93514a
