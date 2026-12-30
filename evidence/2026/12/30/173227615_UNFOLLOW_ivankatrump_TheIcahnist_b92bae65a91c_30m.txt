@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 173227615_UNFOLLOW_ivankatrump_TheIcahnist_b92bae65a91c.txt
+Original SHA-256: 2806ceceacf6d413b60aec5ee9dd3f0cee366468b5a15473d5b64ba027dce294
+Change: UNFOLLOW @ivankatrump (ID 52544275) -> @TheIcahnist (ID 1661140531274031105)
+Original observation (UTC): 2026-12-30T17:32:27.615Z
+Verified at (UTC): 2026-12-30T18:02:31.988Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: suspended
+Checked at (UTC): 2026-12-30T17:32:32.831Z
+Profile response SHA-256: 9f9b2af0063b9844ca138a7e71c899aa7795a099305a6c679755ca010f1bf364
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1832
+GET https://api.twitter.com/2/users/52544275/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-30T18:02:31.254Z to 2026-12-30T18:02:31.607Z, HTTP 200, SHA-256 604139b10ddb0063cb1fa226f2690bf4438f800afb93a5ac520ff43cfd51f6b3
+Page 2: 2026-12-30T18:02:31.609Z to 2026-12-30T18:02:31.988Z, HTTP 200, SHA-256 c70ffa2eea8c828094ffaaa2f10406ec96fc577dca79a3749e37418e5c92932a
+Private snapshot SHA-256 (uncompressed): c0e3a4c8cbb3ab8f132d6a76bae93aeedca97536573554be398b9f65b5633bda
