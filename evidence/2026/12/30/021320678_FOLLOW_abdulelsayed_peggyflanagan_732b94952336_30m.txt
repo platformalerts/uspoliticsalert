@@ -1,0 +1,29 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 021320678_FOLLOW_abdulelsayed_peggyflanagan_732b94952336.txt
+Original SHA-256: 6e36192ac88153c14eb3ce30787a5f2a50b5f8a95f8b796a45d9179f81ae77c2
+Change: FOLLOW @abdulelsayed (ID 35516339) -> @peggyflanagan (ID 15059667)
+Original observation (UTC): 2026-12-30T02:13:20.678Z
+Verified at (UTC): 2026-12-30T02:43:31.668Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-30T02:13:28.556Z
+Profile response SHA-256: 8956d3c608c7f3457b44732ba43fd0ea023d93890523c5a204535b72969f6a90
+Latest visible post (UTC): 2026-12-29T17:36:57Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 5903
+GET https://api.twitter.com/2/users/35516339/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2026-12-30T02:43:29.067Z to 2026-12-30T02:43:29.425Z, HTTP 200, SHA-256 e9d63e40a4fbb48f891c7bd5a36d03674b9c4c46111fece7618985d1db91fefc
+Page 2: 2026-12-30T02:43:29.430Z to 2026-12-30T02:43:29.820Z, HTTP 200, SHA-256 1c50139d175ec49d82745cf642c05e72e7c7b7bd0e636b400372454181c72b85
+Page 3: 2026-12-30T02:43:29.827Z to 2026-12-30T02:43:30.182Z, HTTP 200, SHA-256 89eca1f9cf4a3f1c0e4048cb0f7444a59005e6a132609cf58228e11e2c103f32
+Page 4: 2026-12-30T02:43:30.187Z to 2026-12-30T02:43:30.741Z, HTTP 200, SHA-256 b76c56d3886c107656736b97d418862533d4b993119958962ba523a935aa4b35
+Page 5: 2026-12-30T02:43:30.746Z to 2026-12-30T02:43:31.157Z, HTTP 200, SHA-256 a9693a477e412c81791de139b0a95ded5768b54e0032b7b00626bea414eccf6e
+Page 6: 2026-12-30T02:43:31.163Z to 2026-12-30T02:43:31.668Z, HTTP 200, SHA-256 aa200d25cd6cd30cdd83c47865fec5d2528a504d3fe1e6e9b4075f6dd25a5b4b
+Private snapshot SHA-256 (uncompressed): 94a71576270856710fd2616191cb89a611dbd2c7d35c2d28b5b30f66178012e3
