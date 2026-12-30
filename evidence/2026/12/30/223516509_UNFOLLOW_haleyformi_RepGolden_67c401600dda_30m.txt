@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 223516509_UNFOLLOW_haleyformi_RepGolden_67c401600dda.txt
+Original SHA-256: 48746fa80bf763e765a0bcf1a465b562aa6b04f78a51650a5bec42d414b83cde
+Change: UNFOLLOW @haleyformi (ID 391445643) -> @RepGolden (ID 1080891667308298240)
+Original observation (UTC): 2026-12-30T22:35:16.509Z
+Verified at (UTC): 2026-12-30T23:05:20.923Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-30T22:35:27.047Z
+Profile response SHA-256: 925b4bcd09f2152ef59aadbe8862848fb8f9de60fa74df210cff2b38c2a81ad5
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2668
+GET https://api.twitter.com/2/users/391445643/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-30T23:05:19.854Z to 2026-12-30T23:05:20.291Z, HTTP 200, SHA-256 c7c2ca7a6859cf80153f686bd25e7658cf686b186dfb2ace4717a4df331a566f
+Page 2: 2026-12-30T23:05:20.293Z to 2026-12-30T23:05:20.628Z, HTTP 200, SHA-256 b52b6911f7715209c472ce03fe237fa15b316b67a25ccdced7b22bcb66b81d74
+Page 3: 2026-12-30T23:05:20.631Z to 2026-12-30T23:05:20.923Z, HTTP 200, SHA-256 dff93042142eefa6ac3f94fd14446514be128e824d17ed4a8ef4680b849cf337
+Private snapshot SHA-256 (uncompressed): 27698d11aacd3e4ea609934d18951c5ddd83c0604dcd2f98922f86b3697ed678
