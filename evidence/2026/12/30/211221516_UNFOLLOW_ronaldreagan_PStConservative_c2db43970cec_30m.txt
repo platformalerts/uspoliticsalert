@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 211221516_UNFOLLOW_ronaldreagan_PStConservative_c2db43970cec.txt
+Original SHA-256: 1d7f73dbd54966a35ddd73beacc01a64b285be47bc25ce657c522e423ecff6a5
+Change: UNFOLLOW @ronaldreagan (ID 26548841) -> @PStConservative (ID 1596578235290193921)
+Original observation (UTC): 2026-12-30T21:12:21.516Z
+Verified at (UTC): 2026-12-30T21:42:33.080Z
+Elapsed seconds: 1812
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: suspended
+Checked at (UTC): 2026-12-30T21:12:33.026Z
+Profile response SHA-256: 6c7fc10f478c2585155dac2951bea0515405aa4ac3e03eeec7bf81e4cb5a7cbc
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 4666
+GET https://api.twitter.com/2/users/26548841/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-30T21:42:31.096Z to 2026-12-30T21:42:31.534Z, HTTP 200, SHA-256 eca8056f6b2104ca3f9b3e9b106810cf440aef8a75626f06ac254b88488e8cf9
+Page 2: 2026-12-30T21:42:31.536Z to 2026-12-30T21:42:31.946Z, HTTP 200, SHA-256 46a189d6ed23c0d44d3eb8851fb250c5b7a3c2a1b9e0ac87f03a4339e79d2988
+Page 3: 2026-12-30T21:42:31.951Z to 2026-12-30T21:42:32.355Z, HTTP 200, SHA-256 850bf0ca20d4cea96d4b90576eadadf54c7160b9c2ad884b2ea3b36b134b63f9
+Page 4: 2026-12-30T21:42:32.362Z to 2026-12-30T21:42:32.771Z, HTTP 200, SHA-256 9001d72dc4ffbbc4b3d1d573604eb93609ca82642e39c989f47f2e9446e34128
+Page 5: 2026-12-30T21:42:32.774Z to 2026-12-30T21:42:33.080Z, HTTP 200, SHA-256 6ec2d58e479b74ae4dff1944f45911c92b409f22b74c8b266d9be907a25910be
+Private snapshot SHA-256 (uncompressed): e414c9093df143416b65f4c3b5c0c8ea1ba24808466ced6666480673b566a456
