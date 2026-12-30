@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 175924225_FOLLOW_rubengallego_MaximLevoshin_01b58374b100
+Change: FOLLOW (inferred from account IDs)
+Source: @rubengallego (ID 49217025) https://x.com/rubengallego
+Target: @MaximLevoshin (ID 1553503975) https://x.com/MaximLevoshin
+X account fields (JSON extract): {"id":"1553503975","name":"Max Levoshin","username":"MaximLevoshin"}
+Observed at (UTC): 2026-12-30T17:59:24.225Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2779
+GET https://api.twitter.com/2/users/49217025/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-29T22:21:23.030Z to 2026-12-29T22:21:23.492Z, HTTP 200, SHA-256 6a952de07f72b9854b838612f453cb06da3b55219e3dfdc1ca07061690541179
+Page 2: 2026-12-29T22:21:23.494Z to 2026-12-29T22:21:23.910Z, HTTP 200, SHA-256 cde4b55d2d80dcb6ac14220322056c6af016d2fd3c1ef0be0c5946fd07dbf29f
+Page 3: 2026-12-29T22:21:23.912Z to 2026-12-29T22:21:24.309Z, HTTP 200, SHA-256 77567dce7319ea1e2ede9ec65be7a893300d63ac0e2b6572bb8ee6c6c2c5ba07
+Private snapshot SHA-256 (uncompressed): 3ba6a40f78de2e9710faafc56341e2356a038dd5dcfd879bc924bddf5b3ace08
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2780
+GET https://api.twitter.com/2/users/49217025/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-30T17:59:22.887Z to 2026-12-30T17:59:23.494Z, HTTP 200, SHA-256 073db027b0af6a940baaccfe2b62d76279cee41aa5e20829cd2a35d7ea231ed4
+Page 2: 2026-12-30T17:59:23.495Z to 2026-12-30T17:59:23.864Z, HTTP 200, SHA-256 4c6035d429dd758889e6a001e62b69651572f6102a25527a236e61385418e51c
+Page 3: 2026-12-30T17:59:23.865Z to 2026-12-30T17:59:24.225Z, HTTP 200, SHA-256 e06b7935598c10f2e7f4fcb587b90e20c93e1bcbdd7ae83b51dbd119614288d3
+Private snapshot SHA-256 (uncompressed): 02611a3c2a0eab5d879661a7adee355bfa6df3e694dcc4451e38637d4ae2c64c
