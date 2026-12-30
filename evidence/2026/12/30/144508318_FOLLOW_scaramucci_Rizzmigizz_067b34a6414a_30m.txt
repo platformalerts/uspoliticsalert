@@ -1,0 +1,29 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 144508318_FOLLOW_scaramucci_Rizzmigizz_067b34a6414a.txt
+Original SHA-256: 30929da4fc52a463f8fe1c19ad9312bb5b31801cd5561c3cbfcff4800fe81f70
+Change: FOLLOW @scaramucci (ID 24578794) -> @Rizzmigizz (ID 24967439)
+Original observation (UTC): 2026-12-30T14:45:08.318Z
+Verified at (UTC): 2026-12-30T15:15:20.966Z
+Elapsed seconds: 1812
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: reactivated?
+Checked at (UTC): 2026-12-30T14:45:16.217Z
+Profile response SHA-256: e0aa52e1c9f21d40a66d2c2baa32d57f6787586be65f58d31aba02bfbe757356
+Latest visible post (UTC): 2018-10-06T02:22:48Z
+Post date derived from the most recent post ID returned by X.
+Possible reactivation only. No visible post in over 180 days does not establish reactivation.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4198
+GET https://api.twitter.com/2/users/24578794/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-30T15:15:18.862Z to 2026-12-30T15:15:19.410Z, HTTP 200, SHA-256 d7075a396c5d545b39f7fd420f891d4c0dae4880030ac51510b95c9d5d46bb71
+Page 2: 2026-12-30T15:15:19.413Z to 2026-12-30T15:15:19.833Z, HTTP 200, SHA-256 20f366576a13553e70500bdcf234fe9c857306b9246a9034ff4019a19dfcdfb1
+Page 3: 2026-12-30T15:15:19.840Z to 2026-12-30T15:15:20.224Z, HTTP 200, SHA-256 c7796532dd7d141f74a10666e19f2e3d82c5c36b3f8df3062165aeb076c9bffa
+Page 4: 2026-12-30T15:15:20.229Z to 2026-12-30T15:15:20.699Z, HTTP 200, SHA-256 400ef100b1ac4bbbdadc5c44dcf1d98a27b6dc92d1e6eecd2f2d7571e034d667
+Page 5: 2026-12-30T15:15:20.706Z to 2026-12-30T15:15:20.966Z, HTTP 200, SHA-256 2bf91cd3b766426081009d0f0d4c234daa96546b148a3f547b2fa4a2fbe9ae0c
+Private snapshot SHA-256 (uncompressed): 371a5c7ea445c4ffbb981b8b2a4f4b86dba64f32180144600010f11a7da4b91c
