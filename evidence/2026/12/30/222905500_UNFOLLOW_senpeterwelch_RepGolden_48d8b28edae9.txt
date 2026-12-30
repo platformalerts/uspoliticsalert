@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 222905500_UNFOLLOW_senpeterwelch_RepGolden_48d8b28edae9
+Change: UNFOLLOW (inferred from account IDs)
+Source: @senpeterwelch (ID 1410590874) https://x.com/senpeterwelch
+Target: @RepGolden (ID 1080891667308298240) https://x.com/RepGolden
+X account fields (JSON extract): {"id":"1080891667308298240","name":"Congressman Jared Golden","username":"RepGolden"}
+Observed at (UTC): 2026-12-30T22:29:05.500Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1413
+GET https://api.twitter.com/2/users/1410590874/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-28T08:27:16.913Z to 2026-12-28T08:27:17.266Z, HTTP 200, SHA-256 9dac1e140221d66bf53d7bdc99670956c74cbdffa3f1c4ad25751700f97a70ea
+Page 2: 2026-12-28T08:27:17.268Z to 2026-12-28T08:27:17.525Z, HTTP 200, SHA-256 3a95770f9b8d6f9eadd711674b7dc38cca3cfc90b94559527a1934135eba5846
+Private snapshot SHA-256 (uncompressed): 10f0ad21b958af96f20d671646811e79c9305af18df43e6d06945fe48a3b2a2b
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1412
+GET https://api.twitter.com/2/users/1410590874/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-30T22:29:04.745Z to 2026-12-30T22:29:05.194Z, HTTP 200, SHA-256 fabf5aff9df5e5ae0fec1ae18df494eb14bb411f858a9fce1e2d4d19acf17a47
+Page 2: 2026-12-30T22:29:05.197Z to 2026-12-30T22:29:05.500Z, HTTP 200, SHA-256 794f236c7d65e4419a617e47efafc22809d714101ad10645e7a58d05b90773e6
+Private snapshot SHA-256 (uncompressed): 3e4b9c7027328e2c6902806aae06e9f340a82cae4dee30a4638e6bd4ad60d79a
