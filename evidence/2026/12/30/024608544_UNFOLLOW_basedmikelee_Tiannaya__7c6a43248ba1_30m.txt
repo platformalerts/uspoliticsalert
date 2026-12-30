@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 024608544_UNFOLLOW_basedmikelee_Tiannaya__7c6a43248ba1.txt
+Original SHA-256: 6b0fb2bb558ff1f99c5d8e4fc631dd68cb1ae1771bdc1427736341974f322bdd
+Change: UNFOLLOW @basedmikelee (ID 1551266822460162051) -> @Tiannaya_ (ID 2061151376831303681)
+Original observation (UTC): 2026-12-30T02:46:08.544Z
+Verified at (UTC): 2026-12-30T03:16:20.731Z
+Elapsed seconds: 1812
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: suspended
+Checked at (UTC): 2026-12-30T02:46:14.030Z
+Profile response SHA-256: fecc59bff495b808c921d8d7cdebc7845444e90baa39face9b390d2c7952b32e
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 4108
+GET https://api.twitter.com/2/users/1551266822460162051/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-30T03:16:18.853Z to 2026-12-30T03:16:19.246Z, HTTP 200, SHA-256 40b6e5d10f858543b06586b81098d05551f66b11d6f109e6e7eec7bd7c0a7fe1
+Page 2: 2026-12-30T03:16:19.249Z to 2026-12-30T03:16:19.604Z, HTTP 200, SHA-256 0c9afbb38ac76aef4c335039095ad8b32f37f847f05a88c05f4817588b1237c2
+Page 3: 2026-12-30T03:16:19.616Z to 2026-12-30T03:16:20.016Z, HTTP 200, SHA-256 039373a258a21bb50da39fdf9509557d6409bf5f9abfad35155f3beb211c4e50
+Page 4: 2026-12-30T03:16:20.025Z to 2026-12-30T03:16:20.451Z, HTTP 200, SHA-256 247fba623d55d00af99744c39bb43563c216ff7afa42dcc8e9befa56e483fd33
+Page 5: 2026-12-30T03:16:20.461Z to 2026-12-30T03:16:20.731Z, HTTP 200, SHA-256 3519fa74a7033b56aa7d6f3abc607e52129ee33f48d4e667863976ea5f6e4654
+Private snapshot SHA-256 (uncompressed): 55d856c63148942296fa589e98603e74a8a54ff53535acc5dd4c1150625a23e4
