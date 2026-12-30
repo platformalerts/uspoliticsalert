@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 224506462_FOLLOW_jackposobiec_EsoShaggy_d9d977a65cbe.txt
+Original SHA-256: 463c2c4af6873e721e195ca8cb3e1ad0ef1e04b1644fbeb686b06b16b5c0863f
+Change: FOLLOW @jackposobiec (ID 592730371) -> @EsoShaggy (ID 1540108905241612288)
+Original observation (UTC): 2026-12-30T22:45:06.462Z
+Verified at (UTC): 2026-12-30T23:15:13.394Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-30T22:45:13.510Z
+Profile response SHA-256: f584e60e2141a1d5e9d2a41cdec61cfd35213be2fbd1e9f749cf03ec1984689d
+Latest visible post (UTC): 2026-12-25T17:17:01Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 987
+GET https://api.twitter.com/2/users/592730371/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-30T23:15:12.987Z to 2026-12-30T23:15:13.394Z, HTTP 200, SHA-256 3c1d9501a80621fffafd3d2be1f156e17e952289297303a74d8d0a6b55360b45
+Private snapshot SHA-256 (uncompressed): 85886d34d1326735010d1140fdf559736617eeb944da30bdd04fdd13924c2e17
