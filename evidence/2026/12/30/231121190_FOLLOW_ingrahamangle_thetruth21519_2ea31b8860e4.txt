@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 231121190_FOLLOW_ingrahamangle_thetruth21519_2ea31b8860e4
+Change: FOLLOW (inferred from account IDs)
+Source: @ingrahamangle (ID 50769180) https://x.com/ingrahamangle
+Target: @thetruth21519 (ID 1632757619550040065) https://x.com/thetruth21519
+X account fields (JSON extract): {"id":"1632757619550040065","name":"AlwaysSussex🇳🇬🇬🇧","username":"thetruth21519"}
+Observed at (UTC): 2026-12-30T23:11:21.190Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 908
+GET https://api.twitter.com/2/users/50769180/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-30T13:28:07.355Z to 2026-12-30T13:28:07.793Z, HTTP 200, SHA-256 3f4b31fcc6d82e3baa4b3178c34ba2dcee58d6d9799c98b05e87eb55f1ac1ce2
+Private snapshot SHA-256 (uncompressed): 0e56e5cb7caff287c572aff055b1f4811bba9d5aea342c761acb158f2e9f436e
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 910
+GET https://api.twitter.com/2/users/50769180/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-30T23:11:20.869Z to 2026-12-30T23:11:21.190Z, HTTP 200, SHA-256 f362945957f8478648d5d096b8502039f262588dbf182ce80cfb521c93d36627
+Private snapshot SHA-256 (uncompressed): 4365c59528248d4fc4dc6841bead35cb4eef29b4ca9d9fdbf6ca0663693fc499
