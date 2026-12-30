@@ -1,0 +1,30 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 195317489_FOLLOW_lpnational_onesimus_day_8082f5fcf9a4.txt
+Original SHA-256: e3cdaf873a8eb03d25156e3b70a8a3a4799483d8367649dcd1f6f6c6af2cf514
+Change: FOLLOW @lpnational (ID 31464977) -> @onesimus_day (ID 1883564702120484865)
+Original observation (UTC): 2026-12-30T19:53:17.489Z
+Verified at (UTC): 2026-12-30T20:23:27.426Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-30T19:53:24.703Z
+Profile response SHA-256: ab3826df40ac85c91ba9aefcf7d454567bd5043cd830ddbbe0490cf7b8473a4b
+Latest visible post (UTC): 2026-12-30T01:03:33Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 6676
+GET https://api.twitter.com/2/users/31464977/following?max_results=1000
+Pages: 7 (no further token)
+Page 1: 2026-12-30T20:23:24.861Z to 2026-12-30T20:23:25.230Z, HTTP 200, SHA-256 448bef081fab6ab991982040effa2ac89e6b0c0dda062553d8f9bf7ca180a472
+Page 2: 2026-12-30T20:23:25.234Z to 2026-12-30T20:23:25.573Z, HTTP 200, SHA-256 864b49357ec173a148d2a63e2dfc85663cadc9af70cd1dc557e482e782d6c1e1
+Page 3: 2026-12-30T20:23:25.576Z to 2026-12-30T20:23:25.990Z, HTTP 200, SHA-256 4f6418963cfa9363bec7900b949014a0d55855ec875eccc26eec85684743dd56
+Page 4: 2026-12-30T20:23:25.995Z to 2026-12-30T20:23:26.355Z, HTTP 200, SHA-256 28a58891b57add5d867ba28606052898e69d20aee997d5c9763b50e1dc086458
+Page 5: 2026-12-30T20:23:26.360Z to 2026-12-30T20:23:26.720Z, HTTP 200, SHA-256 efc96fa85efe045b48423ccf7e5ac4cc2118468ced30fb8c2b09594f52b87921
+Page 6: 2026-12-30T20:23:26.728Z to 2026-12-30T20:23:27.089Z, HTTP 200, SHA-256 6325532790cc64b72eea80d869ee72ef8a3bf973d9fb64b49550b68efac54d57
+Page 7: 2026-12-30T20:23:27.093Z to 2026-12-30T20:23:27.426Z, HTTP 200, SHA-256 a7097edb7ee9e62b62ccf9968203e8fd0a6bc117fb9a554548d915792a8aed10
+Private snapshot SHA-256 (uncompressed): a2e10cab4ae989ceb703c5d60abf12c133ff9904d19f626404f7ddfed0bd4fd1
