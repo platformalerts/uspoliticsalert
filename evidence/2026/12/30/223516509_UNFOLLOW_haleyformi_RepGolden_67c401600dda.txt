@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 223516509_UNFOLLOW_haleyformi_RepGolden_67c401600dda
+Change: UNFOLLOW (inferred from account IDs)
+Source: @haleyformi (ID 391445643) https://x.com/haleyformi
+Target: @RepGolden (ID 1080891667308298240) https://x.com/RepGolden
+X account fields (JSON extract): {"id":"1080891667308298240","name":"Congressman Jared Golden","username":"RepGolden"}
+Observed at (UTC): 2026-12-30T22:35:16.509Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2669
+GET https://api.twitter.com/2/users/391445643/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-30T10:10:15.635Z to 2026-12-30T10:10:15.992Z, HTTP 200, SHA-256 12237977b18db3f5abad5e53ebc2a51a7c9dbd8bfd6d55c12e391e0dcfb5290d
+Page 2: 2026-12-30T10:10:15.994Z to 2026-12-30T10:10:16.379Z, HTTP 200, SHA-256 8acefa962b4b40a48503045e28ff01fecad2ec521a9fd4666bcd0aef7044deb6
+Page 3: 2026-12-30T10:10:16.384Z to 2026-12-30T10:10:16.723Z, HTTP 200, SHA-256 e30d82b89b91fbf3a78e4660d65e53e87b988593b08bba37571b6db292d52b17
+Private snapshot SHA-256 (uncompressed): 1244097012f64a7a57dd69ec62d891c516fa7b33816cf2c8c08db24078f66ee1
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2668
+GET https://api.twitter.com/2/users/391445643/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-30T22:35:15.273Z to 2026-12-30T22:35:15.683Z, HTTP 200, SHA-256 c7c2ca7a6859cf80153f686bd25e7658cf686b186dfb2ace4717a4df331a566f
+Page 2: 2026-12-30T22:35:15.685Z to 2026-12-30T22:35:16.218Z, HTTP 200, SHA-256 b52b6911f7715209c472ce03fe237fa15b316b67a25ccdced7b22bcb66b81d74
+Page 3: 2026-12-30T22:35:16.220Z to 2026-12-30T22:35:16.509Z, HTTP 200, SHA-256 dff93042142eefa6ac3f94fd14446514be128e824d17ed4a8ef4680b849cf337
+Private snapshot SHA-256 (uncompressed): 38680b68d350828fbf2fa9fd02972d857f646ec69f73ece36042d63f3e285e7f
