@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 024608544_FOLLOW_basedmikelee_Joyofthesaints_74233eeca7c7.txt
+Original SHA-256: fe75b3d83b051f2b185d46ee21f42566dcddaf435a10ea15e78125623270df24
+Change: FOLLOW @basedmikelee (ID 1551266822460162051) -> @Joyofthesaints (ID 1806505012421427201)
+Original observation (UTC): 2026-12-30T02:46:08.544Z
+Verified at (UTC): 2026-12-30T03:16:20.731Z
+Elapsed seconds: 1812
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-30T02:46:13.578Z
+Profile response SHA-256: 2cee5b001e31190b9515651c560b02f6bd48762a0101d2a202ec08758de94c56
+Latest visible post (UTC): 2026-12-30T01:01:32Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4108
+GET https://api.twitter.com/2/users/1551266822460162051/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-30T03:16:18.853Z to 2026-12-30T03:16:19.246Z, HTTP 200, SHA-256 40b6e5d10f858543b06586b81098d05551f66b11d6f109e6e7eec7bd7c0a7fe1
+Page 2: 2026-12-30T03:16:19.249Z to 2026-12-30T03:16:19.604Z, HTTP 200, SHA-256 0c9afbb38ac76aef4c335039095ad8b32f37f847f05a88c05f4817588b1237c2
+Page 3: 2026-12-30T03:16:19.616Z to 2026-12-30T03:16:20.016Z, HTTP 200, SHA-256 039373a258a21bb50da39fdf9509557d6409bf5f9abfad35155f3beb211c4e50
+Page 4: 2026-12-30T03:16:20.025Z to 2026-12-30T03:16:20.451Z, HTTP 200, SHA-256 247fba623d55d00af99744c39bb43563c216ff7afa42dcc8e9befa56e483fd33
+Page 5: 2026-12-30T03:16:20.461Z to 2026-12-30T03:16:20.731Z, HTTP 200, SHA-256 3519fa74a7033b56aa7d6f3abc607e52129ee33f48d4e667863976ea5f6e4654
+Private snapshot SHA-256 (uncompressed): 55d856c63148942296fa589e98603e74a8a54ff53535acc5dd4c1150625a23e4
