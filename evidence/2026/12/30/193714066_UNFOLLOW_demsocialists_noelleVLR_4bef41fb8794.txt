@@ -1,0 +1,32 @@
+Platform Alerts | X following list observation
+Evidence ID: 193714066_UNFOLLOW_demsocialists_noelleVLR_4bef41fb8794
+Change: UNFOLLOW (inferred from account IDs)
+Source: @demsocialists (ID 355591226) https://x.com/demsocialists
+Target: @noelleVLR (ID 573081643) https://x.com/noelleVLR
+X account fields (JSON extract): {"id":"573081643","name":"Noelle 🍞","username":"noelleVLR"}
+Observed at (UTC): 2026-12-30T19:37:14.066Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 4639
+GET https://api.twitter.com/2/users/355591226/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-30T07:59:29.626Z to 2026-12-30T07:59:30.075Z, HTTP 200, SHA-256 012d0c205b52523decc1147f37f4ce296e0ac21c0ec83016bafa113c070b373b
+Page 2: 2026-12-30T07:59:30.080Z to 2026-12-30T07:59:30.592Z, HTTP 200, SHA-256 e85d6ed1e447e70728be59118e035e7b32a3ecbd58ecd4d471a3d99c07c7c098
+Page 3: 2026-12-30T07:59:30.598Z to 2026-12-30T07:59:31.005Z, HTTP 200, SHA-256 492dc8d340eb9c61a774809fdbb4661c1a0a99307c1c45237024e3817da90a0d
+Page 4: 2026-12-30T07:59:31.009Z to 2026-12-30T07:59:31.483Z, HTTP 200, SHA-256 81978d0aee216fb1bb662b1cef04bfcaab73757a129a07efb426ae9b7ae04703
+Page 5: 2026-12-30T07:59:31.487Z to 2026-12-30T07:59:31.842Z, HTTP 200, SHA-256 a6f6c0c27457d45712d4611bdb4656c8dbe0fe5932198a6330ebcbf6457cc9d6
+Private snapshot SHA-256 (uncompressed): f0d7bd2b89dda205207c9b58cd5a120211f24a72fcf7639fbae9b40be1a83711
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 4638
+GET https://api.twitter.com/2/users/355591226/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-30T19:37:12.186Z to 2026-12-30T19:37:12.561Z, HTTP 200, SHA-256 012d0c205b52523decc1147f37f4ce296e0ac21c0ec83016bafa113c070b373b
+Page 2: 2026-12-30T19:37:12.566Z to 2026-12-30T19:37:12.911Z, HTTP 200, SHA-256 79bb026e823ae38f0ef3e9ef00c0862368dcf32d9f2a4ece53540ed26f5b284f
+Page 3: 2026-12-30T19:37:12.918Z to 2026-12-30T19:37:13.284Z, HTTP 200, SHA-256 9795c070b8fab039dc64377caeabba735b251eb715baee974bf6a0654f6ae31b
+Page 4: 2026-12-30T19:37:13.286Z to 2026-12-30T19:37:13.729Z, HTTP 200, SHA-256 519f672a9436b699921cf3bc0976fc3cdadba83c112bb80f3b23413b6cea75dc
+Page 5: 2026-12-30T19:37:13.734Z to 2026-12-30T19:37:14.066Z, HTTP 200, SHA-256 309cf3ef108feebfe952c2ff5a1165a932bb0829d7fc48c13136d152de3ded88
+Private snapshot SHA-256 (uncompressed): 8ff79e06b662ff5c0834f8d292a39cec8eae766a5287b56ba4bbf77f0c92afda
