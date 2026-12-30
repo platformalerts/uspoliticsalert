@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 103307377_FOLLOW_zachwitkoff_RonBaronAnalyst_966986ad8d77.txt
+Original SHA-256: 8988447940bcb48f3576088d91cd133500aa6bb2bcdf0bb9790a6a82af536606
+Change: FOLLOW @zachwitkoff (ID 1521842620410089472) -> @RonBaronAnalyst (ID 1579471025850531842)
+Original observation (UTC): 2026-12-30T10:33:07.377Z
+Verified at (UTC): 2026-12-30T11:03:14.173Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-30T10:33:10.055Z
+Profile response SHA-256: dbd92c02a65160841b97fe5dbb31b4b61a8628cff2bbd77767ab6ea27f51bf75
+Latest visible post (UTC): 2026-12-29T20:31:40Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 479
+GET https://api.twitter.com/2/users/1521842620410089472/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-30T11:03:13.850Z to 2026-12-30T11:03:14.173Z, HTTP 200, SHA-256 bb948a03795084309b3274443d7b71f5528f5ae1fa8a5f10fc2b50243453927b
+Private snapshot SHA-256 (uncompressed): 3171d05bef90080b2ae7f9df2da2a0ec4e6327aa48653402d24ed0ea31d758e8
