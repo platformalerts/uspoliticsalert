@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 212011863_FOLLOW_marcorubio_Martiasper_0650fa7ee1d9
+Change: FOLLOW (inferred from account IDs)
+Source: @marcorubio (ID 15745368) https://x.com/marcorubio
+Target: @Martiasper (ID 33683646) https://x.com/Martiasper
+X account fields (JSON extract): {"id":"33683646","name":"Mariaspeep","username":"Martiasper"}
+Observed at (UTC): 2026-12-30T21:20:11.863Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2599
+GET https://api.twitter.com/2/users/15745368/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-30T12:35:15.544Z to 2026-12-30T12:35:15.913Z, HTTP 200, SHA-256 3685f935f4fe68b478655b76bce429d5036dd54580be698cbb5ce6fdc9c2c62c
+Page 2: 2026-12-30T12:35:15.917Z to 2026-12-30T12:35:16.318Z, HTTP 200, SHA-256 b98936fa836ac023a3a528ecbf49c8edc4a1017deccfea78a95e03162ebd51da
+Page 3: 2026-12-30T12:35:16.321Z to 2026-12-30T12:35:16.698Z, HTTP 200, SHA-256 7478b15d6516a9c399cab5122ddc888619568c0714fa92dcbe5f49e323b3767e
+Private snapshot SHA-256 (uncompressed): 9d40dc84f7f0a796b678dcfb3dccc91c6567a6dcbc94dca19faf235483665f84
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2600
+GET https://api.twitter.com/2/users/15745368/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-30T21:20:10.735Z to 2026-12-30T21:20:11.150Z, HTTP 200, SHA-256 3685f935f4fe68b478655b76bce429d5036dd54580be698cbb5ce6fdc9c2c62c
+Page 2: 2026-12-30T21:20:11.154Z to 2026-12-30T21:20:11.502Z, HTTP 200, SHA-256 5d74c7cb91d366992a951b22031e3c18b78d6ef51be9c16bf300d1e04813d622
+Page 3: 2026-12-30T21:20:11.505Z to 2026-12-30T21:20:11.863Z, HTTP 200, SHA-256 d176461d11ac979eee6d764a0ee1a22f7dc2cbc820927ddd00f9fe1b981dd98d
+Private snapshot SHA-256 (uncompressed): 3b9cf253f73e278807c99b9e07d474fbda77a7b211a84c8b2c6d6c6802442a51
