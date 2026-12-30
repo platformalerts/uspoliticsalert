@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 150517147_FOLLOW_basedmikelee_Careerflex2_19d290f23d51.txt
+Original SHA-256: a13f3f2ec8d01c0f8e81c25914149fd6aeb6e376b2cc5d62e09d507e80fbc729
+Change: FOLLOW @basedmikelee (ID 1551266822460162051) -> @Careerflex2 (ID 1953628447152254977)
+Original observation (UTC): 2026-12-30T15:05:17.147Z
+Verified at (UTC): 2026-12-30T15:35:29.099Z
+Elapsed seconds: 1812
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-30T15:05:22.154Z
+Profile response SHA-256: f25d0466c16523f3eff1b85d8f1c78e161f606910699349fbc35f52e4e3cea75
+Latest visible post (UTC): 2026-12-30T14:49:09Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4110
+GET https://api.twitter.com/2/users/1551266822460162051/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-30T15:35:27.115Z to 2026-12-30T15:35:27.463Z, HTTP 200, SHA-256 5b2d7202765cb29abbe59d295a46417cf765d3beb4f68d6eb25b559a2338e1c2
+Page 2: 2026-12-30T15:35:27.467Z to 2026-12-30T15:35:28.032Z, HTTP 200, SHA-256 a4d31804f5bd4cf18b6a2c4b8560da832a15c21564bd4142086f19dbde97c5bc
+Page 3: 2026-12-30T15:35:28.042Z to 2026-12-30T15:35:28.425Z, HTTP 200, SHA-256 b733ed2b58b3e809be2bc6032777bc4ab3986106cebdf06321f20ecb2af95489
+Page 4: 2026-12-30T15:35:28.430Z to 2026-12-30T15:35:28.843Z, HTTP 200, SHA-256 8f762a62d10b02ac4774a5151902cf5651d255c31c3ba6df558c860a81212854
+Page 5: 2026-12-30T15:35:28.849Z to 2026-12-30T15:35:29.099Z, HTTP 200, SHA-256 94f437b2adf69fac4c6869a6456c7bd383ffe95249fc7eae93ab2bf6f894643f
+Private snapshot SHA-256 (uncompressed): b084eaf3bf35b295705691cb2edd8d2a4b053edd5f65c525ebfb2948be05b75f
