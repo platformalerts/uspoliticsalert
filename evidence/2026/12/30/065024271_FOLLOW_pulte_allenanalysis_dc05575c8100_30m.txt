@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 065024271_FOLLOW_pulte_allenanalysis_dc05575c8100.txt
+Original SHA-256: d5c7f5c38440bb933d8081af59d66cb19af3c0a0052c25edd72b00036ed6f617
+Change: FOLLOW @pulte (ID 25029495) -> @allenanalysis (ID 2898790691)
+Original observation (UTC): 2026-12-30T06:50:24.271Z
+Verified at (UTC): 2026-12-30T07:20:33.688Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-30T06:50:31.420Z
+Profile response SHA-256: 271516741ad4620df6de3c345aa1c1fd03e03bbcba1d6c39560ecfb716e0a591
+Latest visible post (UTC): 2026-12-30T05:58:59Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1386
+GET https://api.twitter.com/2/users/25029495/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-30T07:20:32.979Z to 2026-12-30T07:20:33.402Z, HTTP 200, SHA-256 d05f47a0771fdd03219c5940b1adb9a593f14221c43b7f88733dac8df092e655
+Page 2: 2026-12-30T07:20:33.405Z to 2026-12-30T07:20:33.688Z, HTTP 200, SHA-256 206231324008d95fae63a7c791c7e54b6c4f66253b1bef4840407ba3ca21eee6
+Private snapshot SHA-256 (uncompressed): 92f265fb737a6a5131d977ab6a1ab10e1f8d9a224404d3599a67b79f8a66da7d
