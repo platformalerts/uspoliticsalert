@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 234319063_FOLLOW_karolineleavitt_realPTmedia_b242e9c47d7a.txt
+Original SHA-256: eb1be572565ea4f5bc636765fe68813aed144c9168d306f08fb18ab7ec4ae1bf
+Change: FOLLOW @karolineleavitt (ID 844732519966801921) -> @realPTmedia (ID 2129234766364844032)
+Original observation (UTC): 2026-12-29T23:43:19.063Z
+Verified at (UTC): 2026-12-30T00:13:25.352Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-29T23:43:22.070Z
+Profile response SHA-256: 0b478dcf4295dbc51ae0c5a34e156d5ce3207abd76e21d1af4c7a02a618f7743
+Latest visible post (UTC): 2026-12-06T01:17:26Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 3019
+GET https://api.twitter.com/2/users/844732519966801921/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-30T00:13:23.852Z to 2026-12-30T00:13:24.254Z, HTTP 200, SHA-256 25c22f597a4b89925671a33c9f6600cd85f49bbdadb201433022a94875ca26ec
+Page 2: 2026-12-30T00:13:24.259Z to 2026-12-30T00:13:24.706Z, HTTP 200, SHA-256 4445f8da85b96edd6a6e0987dc192b9ee2c9b0dbcee78278f34b8c21d65037fe
+Page 3: 2026-12-30T00:13:24.713Z to 2026-12-30T00:13:25.130Z, HTTP 200, SHA-256 6e6f704b6ce0b94fd7e510627a2f9ddec49f6f65bb143c7a54abddeb027bc6d1
+Page 4: 2026-12-30T00:13:25.133Z to 2026-12-30T00:13:25.352Z, HTTP 200, SHA-256 7afc9b68d962f6f14a92c316e4b37e7596b03a6dbb774c8915e14171cb79e2f0
+Private snapshot SHA-256 (uncompressed): 292a1aea7766da2158c27871e65dd4fb20f7856ffc2b3d1cf37f21526819e3f0
