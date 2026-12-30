@@ -1,0 +1,30 @@
+Platform Alerts | X following list observation
+Evidence ID: 101416608_UNFOLLOW_rokhanna_wolfejosh_68e278b66b96
+Change: UNFOLLOW (inferred from account IDs)
+Source: @rokhanna (ID 771152516) https://x.com/rokhanna
+Target: @wolfejosh (ID 15370019) https://x.com/wolfejosh
+X account fields (JSON extract): {"id":"15370019","name":"Josh Wolfe","username":"wolfejosh"}
+Observed at (UTC): 2026-12-30T10:14:16.608Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 3215
+GET https://api.twitter.com/2/users/771152516/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-29T14:17:04.996Z to 2026-12-29T14:17:05.459Z, HTTP 200, SHA-256 eb6cd8649d1b6d64926170b5e178fa55afc41ff746a0662d24440f82fe30cafd
+Page 2: 2026-12-29T14:17:05.464Z to 2026-12-29T14:17:05.829Z, HTTP 200, SHA-256 081e0760e01f944fcda482b37f20ea38eb334c3f45b91f775cd3175d0c4705fc
+Page 3: 2026-12-29T14:17:05.832Z to 2026-12-29T14:17:06.419Z, HTTP 200, SHA-256 1657e90e1a244763a637e92e0c297ddc93baface29ead6d1e38b3b564c92472a
+Page 4: 2026-12-29T14:17:06.424Z to 2026-12-29T14:17:06.681Z, HTTP 200, SHA-256 279c5b49ba175a7ceb9d4749d59a51889cb19b6b2cf7106cc77fea809fb72227
+Private snapshot SHA-256 (uncompressed): 84d5eb3e47808f45ef432a880cea1b5f408091123e0a7b20418d469e71c2f9bf
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 3214
+GET https://api.twitter.com/2/users/771152516/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-30T10:14:15.194Z to 2026-12-30T10:14:15.547Z, HTTP 200, SHA-256 127ad4fe18915eb66f30e963f5b05fc93a24ae91290c6c7d6164c2d7b2d4415e
+Page 2: 2026-12-30T10:14:15.551Z to 2026-12-30T10:14:15.913Z, HTTP 200, SHA-256 1ede2ad9bc3b1a1858a6a3b36fd2f2fcec2dfab14e70575dc78d40a5309c0ef4
+Page 3: 2026-12-30T10:14:15.917Z to 2026-12-30T10:14:16.362Z, HTTP 200, SHA-256 4910aa040766d1be248236d9e2c9ea927e3a20a99b2d035764a5decd8bae6880
+Page 4: 2026-12-30T10:14:16.365Z to 2026-12-30T10:14:16.608Z, HTTP 200, SHA-256 f04aefad6ea7632867ac0b349e70cdc1270b2477dd13fcff63da48fe6aba93b1
+Private snapshot SHA-256 (uncompressed): dd2af08d7b088d47e7f8a353e52ea69026a17ed8db6d91ef19537cff649e8a80
