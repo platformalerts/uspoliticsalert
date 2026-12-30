@@ -1,0 +1,22 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 052508232_UNFOLLOW_chrislandauusa_tenminutecrafts_cbef1348b25e.txt
+Original SHA-256: d13d2ec56cbb76e1dbb02e646649ff8e56934477475279acc61e5af5332b4ade
+Change: UNFOLLOW @chrislandauusa (ID 816061098231296000) -> @tenminutecrafts (ID 1850004168036990976)
+Original observation (UTC): 2026-12-30T05:25:08.232Z
+Verified at (UTC): 2026-12-30T05:55:15.701Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-30T05:25:09.057Z
+Profile response SHA-256: 9722fb275c96995fc4c6463bb08ef6a4fca7bfaeeed958f5efc179ab201425e9
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 588
+GET https://api.twitter.com/2/users/816061098231296000/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-30T05:55:15.356Z to 2026-12-30T05:55:15.701Z, HTTP 200, SHA-256 fb98ba1a3651aafeeb216ab71b94ad4e7db06475c04f8ffecf127c4ca0f184fe
+Private snapshot SHA-256 (uncompressed): 24794b4dafb7c4f0d478962f3dfe2afc6c33e3705ca77ce4ace3dbf436327bad
