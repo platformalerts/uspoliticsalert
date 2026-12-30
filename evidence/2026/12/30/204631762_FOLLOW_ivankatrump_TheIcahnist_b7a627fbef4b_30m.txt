@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 204631762_FOLLOW_ivankatrump_TheIcahnist_b7a627fbef4b.txt
+Original SHA-256: c0d197d63b889808215433f5e37c320fd5d08ad331e5ab7cfd5aba8246f2c520
+Change: FOLLOW @ivankatrump (ID 52544275) -> @TheIcahnist (ID 1661140531274031105)
+Original observation (UTC): 2026-12-30T20:46:31.762Z
+Verified at (UTC): 2026-12-30T21:16:34.766Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-30T20:46:36.950Z
+Profile response SHA-256: bd5e262cfa021fc1fbdf0152ef4b0e9a47ec1b9fa092fdd4bb178ddec5060562
+Latest visible post (UTC): 2026-12-30T01:52:09Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1833
+GET https://api.twitter.com/2/users/52544275/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-30T21:16:33.932Z to 2026-12-30T21:16:34.318Z, HTTP 200, SHA-256 e4086c7ced57c6d5e5d13a0617b37195089672763b39214fa0ce1390547448b2
+Page 2: 2026-12-30T21:16:34.319Z to 2026-12-30T21:16:34.766Z, HTTP 200, SHA-256 8bb8bf69afc1e2faee73e06dfb462f61438c9f2cfbc2c486f8a9760cdc2442a4
+Private snapshot SHA-256 (uncompressed): 64a755098b9c0e3c395f80ef4170d1ad7ee9da73ae6cab6bd6633cc22ab6fa04
