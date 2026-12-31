@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 004207679_UNFOLLOW_lizshuler_RepGolden_ea2edf65d61c.txt
+Original SHA-256: ecf1a0cc91aa61024bf13ae398fa520a0a2a0f80a025e2fedf9d2552ea20f24a
+Change: UNFOLLOW @lizshuler (ID 62343633) -> @RepGolden (ID 1080891667308298240)
+Original observation (UTC): 2026-12-31T00:42:07.679Z
+Verified at (UTC): 2026-12-31T01:12:10.337Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-31T00:42:09.164Z
+Profile response SHA-256: 925b4bcd09f2152ef59aadbe8862848fb8f9de60fa74df210cff2b38c2a81ad5
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1519
+GET https://api.twitter.com/2/users/62343633/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-31T01:12:09.618Z to 2026-12-31T01:12:09.962Z, HTTP 200, SHA-256 f65ab88a061584e2a91dd4f3bd9e10493aba5e79013799eb2f7365d034b9bea7
+Page 2: 2026-12-31T01:12:09.966Z to 2026-12-31T01:12:10.337Z, HTTP 200, SHA-256 2d45413e030500a64296cba8c2803f113090020630161237eb614b6d66f2c468
+Private snapshot SHA-256 (uncompressed): 8150caaab752a8b9987d490ee7617039ee59c6d649439c8379cab56e6d38fb4c
