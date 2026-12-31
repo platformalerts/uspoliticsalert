@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 201606801_UNFOLLOW_joshshapiropa_tylerpager_eea1677ff6c8.txt
+Original SHA-256: 8e95300ee43decc55c29b59f1592856585d97fa66880c36e01954454d89530b6
+Change: UNFOLLOW @joshshapiropa (ID 24209167) -> @tylerpager (ID 14167059)
+Original observation (UTC): 2026-12-31T20:16:06.801Z
+Verified at (UTC): 2026-12-31T20:46:15.308Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-31T20:16:12.025Z
+Profile response SHA-256: cf955dd0fbcd79517ddfde99415312b3e5b30d2946ad8d75031b816a20e37e70
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 3500
+GET https://api.twitter.com/2/users/24209167/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-31T20:46:13.849Z to 2026-12-31T20:46:14.185Z, HTTP 200, SHA-256 3330bb44d360957d62a549970cc096dbada30a83e2d4e25508db80c1a9655495
+Page 2: 2026-12-31T20:46:14.188Z to 2026-12-31T20:46:14.547Z, HTTP 200, SHA-256 7593ecddf10deaff5f3d1247d224c6f571233cb21aa56c33ac2ea125781a6882
+Page 3: 2026-12-31T20:46:14.550Z to 2026-12-31T20:46:14.994Z, HTTP 200, SHA-256 c53ab9203ae92754132020e2e8b38afcd54f312a73cc29304f592e115bf426ba
+Page 4: 2026-12-31T20:46:14.997Z to 2026-12-31T20:46:15.308Z, HTTP 200, SHA-256 1332713782a55df8f008f1bfe558468541a5042bd8c3bace0dc194ec486748b9
+Private snapshot SHA-256 (uncompressed): f09b7242cea02b800322c943393532df8a0e0bfc31549d03980d67ee2fdec9c7
