@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 210206168_UNFOLLOW_haleyformi_golden4congress_99c8b674866e.txt
+Original SHA-256: 9964d2a03a303013d203d1d980c1c04ff4f9bbab0f7360eb90ecb775980e2d82
+Change: UNFOLLOW @haleyformi (ID 391445643) -> @golden4congress (ID 900516768032202752)
+Original observation (UTC): 2026-12-31T21:02:06.168Z
+Verified at (UTC): 2026-12-31T21:32:08.104Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-31T21:02:11.733Z
+Profile response SHA-256: 2b149b41a55b77cf529ae464ec08de469616875d033bd4cf840d7ca722d8a349
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2667
+GET https://api.twitter.com/2/users/391445643/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-31T21:32:06.846Z to 2026-12-31T21:32:07.228Z, HTTP 200, SHA-256 e93400377790d38fdbbdd63f84c226175e38ce4448cb475d18dbf12342c5b440
+Page 2: 2026-12-31T21:32:07.231Z to 2026-12-31T21:32:07.717Z, HTTP 200, SHA-256 744b4711209c521fc991610d0503bd817c34cd4ea0935b435c368f67ec6c18be
+Page 3: 2026-12-31T21:32:07.720Z to 2026-12-31T21:32:08.104Z, HTTP 200, SHA-256 2e3681006d615da2df0a425e3a1393cafadc86f4aa66ece46e8259f982c3d0e5
+Private snapshot SHA-256 (uncompressed): b9152f3b804d0ded0bd8cb74df239da83da650108fd66f973ff61a0a4a824530
