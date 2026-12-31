@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 152130268_FOLLOW_natemorris_TheAcquisitor_80aff19426f2.txt
+Original SHA-256: 287275e0619839fb846ee447f32723afa40b27fd1766df5ba4d4f73ffd16f458
+Change: FOLLOW @natemorris (ID 18659230) -> @TheAcquisitor (ID 1661140531274031105)
+Original observation (UTC): 2026-12-31T15:21:30.268Z
+Verified at (UTC): 2026-12-31T15:51:35.658Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-31T15:21:35.131Z
+Profile response SHA-256: 899a54adc13d2ec56aa6521d29fa7144f131967aeffbfd0e7191e53a02227618
+Latest visible post (UTC): 2026-12-31T14:43:59Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1141
+GET https://api.twitter.com/2/users/18659230/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-31T15:51:34.871Z to 2026-12-31T15:51:35.406Z, HTTP 200, SHA-256 0b6db6d814df60d3e5b533111c01cb8f4c93f652ea20712f1697b58a68015c53
+Page 2: 2026-12-31T15:51:35.408Z to 2026-12-31T15:51:35.658Z, HTTP 200, SHA-256 d8364c9294113921d9b66eafbc4773623c153494ac0bfa8af4264b82b2311abf
+Private snapshot SHA-256 (uncompressed): ee523a07bb20642ad24acdd6d8fa204958e5d444cba65745018b6a6ea28b7e15
