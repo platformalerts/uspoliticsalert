@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 234416698_UNFOLLOW_senrandpaul_DrNealDunnFL2_325a81e4fcfa
+Change: UNFOLLOW (inferred from account IDs)
+Source: @senrandpaul (ID 1298624375692894210) https://x.com/senrandpaul
+Target: @DrNealDunnFL2 (ID 815952318487298048) https://x.com/DrNealDunnFL2
+X account fields (JSON extract): {"id":"815952318487298048","name":"Archive Dr. Neal Dunn","username":"DrNealDunnFL2"}
+Observed at (UTC): 2026-12-31T23:44:16.698Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 466
+GET https://api.twitter.com/2/users/1298624375692894210/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-31T19:36:14.183Z to 2026-12-31T19:36:14.467Z, HTTP 200, SHA-256 054c7981414c488d7d92109792a30be34121a2617698ac1ca7c3111faa9ec6f6
+Private snapshot SHA-256 (uncompressed): 8847d5aa67560d5b7442c20cec4ebd42107f6ddcf0db0cb36bd92a6b8113e5fa
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 465
+GET https://api.twitter.com/2/users/1298624375692894210/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-31T23:44:16.399Z to 2026-12-31T23:44:16.698Z, HTTP 200, SHA-256 6117df647cef39d9b88523ff9b20cf147d1ad80d20c42d2e0f89245ae8679a24
+Private snapshot SHA-256 (uncompressed): 8c77268ad910d46ced47ec68130651ad2300314138ceb50e0aca8d80719d2379
