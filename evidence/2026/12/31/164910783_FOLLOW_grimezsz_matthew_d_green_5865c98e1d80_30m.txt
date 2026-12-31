@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 164910783_FOLLOW_grimezsz_matthew_d_green_5865c98e1d80.txt
+Original SHA-256: 059462b456c8bf290ab60925f1e5e62bc8e467a68829f6cd638b16c0c2fd88ea
+Change: FOLLOW @grimezsz (ID 276540738) -> @matthew_d_green (ID 106234268)
+Original observation (UTC): 2026-12-31T16:49:10.783Z
+Verified at (UTC): 2026-12-31T17:19:18.178Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-31T16:49:20.262Z
+Profile response SHA-256: aa90c39607e646df80c9564c95055a3413dcfaaaba40813c85f7572f8df2276c
+Latest visible post (UTC): 2026-12-31T14:14:42Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 3910
+GET https://api.twitter.com/2/users/276540738/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-31T17:19:16.461Z to 2026-12-31T17:19:16.851Z, HTTP 200, SHA-256 151f7cc32483abf17067d9856426909d9f4fe6f4ba9e0a7d26abb737a98ab6d3
+Page 2: 2026-12-31T17:19:16.854Z to 2026-12-31T17:19:17.349Z, HTTP 200, SHA-256 7b16b1f11fb68213257656dbd9c41821eeecec4f1881439a4e0c4a528b926653
+Page 3: 2026-12-31T17:19:17.355Z to 2026-12-31T17:19:17.775Z, HTTP 200, SHA-256 ceb32f7b1bf60a6801f9692ca7d461414b87835375cc203e71a0840c640956b9
+Page 4: 2026-12-31T17:19:17.783Z to 2026-12-31T17:19:18.178Z, HTTP 200, SHA-256 76055e9544c1eadcd36e0e43e17a6ad47a182426ec14accb140d990523347a63
+Private snapshot SHA-256 (uncompressed): c23ce43d7bad3ae82d0f5144ba928f4762b2e8196a29f2b73094ad72444c5994
