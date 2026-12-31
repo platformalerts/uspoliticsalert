@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 194332604_FOLLOW_adl_GovKathyHochul_4dbbeb535827.txt
+Original SHA-256: 561602c4c239e413066b9e6161254ddca085dbd78bad22cf5a83bf0b3cd185d6
+Change: FOLLOW @adl (ID 19670226) -> @GovKathyHochul (ID 2977083957)
+Original observation (UTC): 2026-12-31T19:43:32.604Z
+Verified at (UTC): 2026-12-31T20:13:41.353Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-31T19:43:40.026Z
+Profile response SHA-256: 06c161b49818f810dc1d5a007e152ddea6de0c1c612d09990c3be3cf68dd8f0c
+Latest visible post (UTC): 2026-12-31T18:58:17Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 3821
+GET https://api.twitter.com/2/users/19670226/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-31T20:13:39.878Z to 2026-12-31T20:13:40.333Z, HTTP 200, SHA-256 3849667fa3df6f4ddf31b44d06297d36b8abf94cdef1c8a8e8a355141988c286
+Page 2: 2026-12-31T20:13:40.336Z to 2026-12-31T20:13:40.691Z, HTTP 200, SHA-256 e1034426d4969b532ec42bb6e15485dc29cc8d1a7defeff4ddbf87b2d08ed97a
+Page 3: 2026-12-31T20:13:40.695Z to 2026-12-31T20:13:41.038Z, HTTP 200, SHA-256 bafb1a7dced3cfac15d56d5e254aa872c50edba816e8b2b9c2ea8a2847aa82d9
+Page 4: 2026-12-31T20:13:41.040Z to 2026-12-31T20:13:41.353Z, HTTP 200, SHA-256 e24e3f580e83e9b4f004896bcc1e22dfbf0b6254110eb295e9cb537dde444cae
+Private snapshot SHA-256 (uncompressed): 31415ac706bd088ba1e8fe45388e85ad0c2540c96b96b706a6444547d431917c
