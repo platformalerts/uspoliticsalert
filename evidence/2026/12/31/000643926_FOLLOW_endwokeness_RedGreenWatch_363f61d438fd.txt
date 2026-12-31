@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 000643926_FOLLOW_endwokeness_RedGreenWatch_363f61d438fd
+Change: FOLLOW (inferred from account IDs)
+Source: @endwokeness (ID 1552795969959636992) https://x.com/endwokeness
+Target: @RedGreenWatch (ID 1945142662442475521) https://x.com/RedGreenWatch
+X account fields (JSON extract): {"id":"1945142662442475521","name":"Red-Green Alliance Watch","username":"RedGreenWatch"}
+Observed at (UTC): 2026-12-31T00:06:43.926Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1451
+GET https://api.twitter.com/2/users/1552795969959636992/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-29T16:17:16.081Z to 2026-12-29T16:17:16.514Z, HTTP 200, SHA-256 71cc2af440e0b417c2b6faf720d434bac49129b58ae57fe1dbe8c3f86f5032b1
+Page 2: 2026-12-29T16:17:16.517Z to 2026-12-29T16:17:16.834Z, HTTP 200, SHA-256 ee6b8a28ad288e6e861301c041871fe6fcabb45778dd4e0c41b015e9e2e76441
+Private snapshot SHA-256 (uncompressed): dd23e3552cd79c3db095d5c0c75ff7e5ea3df1af548ded558d307ab5318c67a6
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1452
+GET https://api.twitter.com/2/users/1552795969959636992/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-31T00:06:43.239Z to 2026-12-31T00:06:43.623Z, HTTP 200, SHA-256 41a0894707b1405265bd93c30ff0039b5f09555850761668b55d9181d408638f
+Page 2: 2026-12-31T00:06:43.627Z to 2026-12-31T00:06:43.926Z, HTTP 200, SHA-256 ba7117538228b0500fca84e29b67ef0b4a8d568cc13f994550fcf6671e200c4d
+Private snapshot SHA-256 (uncompressed): 80bac87c5152104ef525477cb7468c1e19818b2732c27a90777ebdd1cb15c74f
