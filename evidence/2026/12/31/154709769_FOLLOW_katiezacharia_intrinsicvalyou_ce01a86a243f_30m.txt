@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 154709769_FOLLOW_katiezacharia_intrinsicvalyou_ce01a86a243f.txt
+Original SHA-256: 6c3a95d1929b45db8b851129ebd797633971f01186c07b6264858d7720cea828
+Change: FOLLOW @katiezacharia (ID 1589725007189458947) -> @intrinsicvalyou (ID 1323869257407614977)
+Original observation (UTC): 2026-12-31T15:47:09.769Z
+Verified at (UTC): 2026-12-31T16:17:13.187Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-31T15:47:12.355Z
+Profile response SHA-256: b8c0234ee07de492ff04c1eedffe1c330c47ba71bdf36a72121b92ce5d05f17b
+Latest visible post (UTC): 2026-12-31T15:14:14Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2646
+GET https://api.twitter.com/2/users/1589725007189458947/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-31T16:17:11.873Z to 2026-12-31T16:17:12.323Z, HTTP 200, SHA-256 990ac32989f6a0fd58136cfd4ad29f6bb3612c0f178bf0d2fb8e72d37b005081
+Page 2: 2026-12-31T16:17:12.326Z to 2026-12-31T16:17:12.755Z, HTTP 200, SHA-256 1fa96c9de562ea980936fc8dab3f9f1ba38a9fe59040f8822dc5432d0ee7e7c0
+Page 3: 2026-12-31T16:17:12.763Z to 2026-12-31T16:17:13.187Z, HTTP 200, SHA-256 5a0cc51a3e473353798fc18aa86237d76eef1d05a4ece49219d7f90bc4fe8458
+Private snapshot SHA-256 (uncompressed): e31fa87cf4a32261cec99a7bff1311e48aa24301d1ebbedc40e6d358015faeae
