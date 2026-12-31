@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 180808588_UNFOLLOW_dbongino_eduneret_50e69dfbc4c9.txt
+Original SHA-256: f5d775daed3c6a76caccc5ec7bac7207844241c7e63b35c1ce283f20b9e0bbd6
+Change: UNFOLLOW @dbongino (ID 232901331) -> @eduneret (ID 816210054)
+Original observation (UTC): 2026-12-31T18:08:08.588Z
+Verified at (UTC): 2026-12-31T18:38:12.961Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-31T18:08:09.037Z
+Profile response SHA-256: bf839246f3194e99a95ee459a4a5c5f43fd6f5cc08ec3f0313e5ba859cac232d
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2760
+GET https://api.twitter.com/2/users/232901331/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-31T18:38:11.845Z to 2026-12-31T18:38:12.186Z, HTTP 200, SHA-256 91469a7d1f50fe488c68fcc427eb7a06c2052369a9d3fa215324b711d3cc289b
+Page 2: 2026-12-31T18:38:12.190Z to 2026-12-31T18:38:12.623Z, HTTP 200, SHA-256 f3c1b36e933d85d47fdabc83d65eb1d4036a23a62bdfb3ae204655f1dbad1829
+Page 3: 2026-12-31T18:38:12.631Z to 2026-12-31T18:38:12.961Z, HTTP 200, SHA-256 bfd8e5f1f3e2c997de021175132468d1dfda50dd489334b874c5f57fdf8a9dda
+Private snapshot SHA-256 (uncompressed): 545e63cc882b97892dcd0011c3d951a58f1379e99dfcd9bb675aabbcead5127a
