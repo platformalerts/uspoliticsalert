@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 152130268_FOLLOW_natemorris_TheAcquisitor_80aff19426f2
+Change: FOLLOW (inferred from account IDs)
+Source: @natemorris (ID 18659230) https://x.com/natemorris
+Target: @TheAcquisitor (ID 1661140531274031105) https://x.com/TheAcquisitor
+X account fields (JSON extract): {"id":"1661140531274031105","name":"The Acquisitor","username":"TheAcquisitor"}
+Observed at (UTC): 2026-12-31T15:21:30.268Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1140
+GET https://api.twitter.com/2/users/18659230/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-30T19:35:23.828Z to 2026-12-30T19:35:24.147Z, HTTP 200, SHA-256 e7e233fbab8414c926e2414de618ed365fa07bec70bd80912e40ee450460a4c4
+Page 2: 2026-12-30T19:35:24.148Z to 2026-12-30T19:35:24.401Z, HTTP 200, SHA-256 5cab4ef18685c5aa289827dfbc38adba846c978c26ecb9641ceaf144f05a4fd5
+Private snapshot SHA-256 (uncompressed): 6fe0015e7ce789d13c5cf0c50b932109787d65393d8e85f25e64e4534c7c2555
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1141
+GET https://api.twitter.com/2/users/18659230/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-31T15:21:29.649Z to 2026-12-31T15:21:29.971Z, HTTP 200, SHA-256 0b6db6d814df60d3e5b533111c01cb8f4c93f652ea20712f1697b58a68015c53
+Page 2: 2026-12-31T15:21:29.976Z to 2026-12-31T15:21:30.268Z, HTTP 200, SHA-256 d8364c9294113921d9b66eafbc4773623c153494ac0bfa8af4264b82b2311abf
+Private snapshot SHA-256 (uncompressed): ae854f2d9e70e30006e063fd405d9ae5cef08b801f6b9ad0076d1623d5cbe500
