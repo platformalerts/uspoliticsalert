@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 171527315_FOLLOW_jamesblairusa_honestly_daniel_ee2f839fc738
+Change: FOLLOW (inferred from account IDs)
+Source: @jamesblairusa (ID 1061762696) https://x.com/jamesblairusa
+Target: @honestly_daniel (ID 1594257583677865985) https://x.com/honestly_daniel
+X account fields (JSON extract): {"id":"1594257583677865985","name":"𝐃𝐀𝐍𝐈𝐄𝐋","username":"honestly_daniel"}
+Observed at (UTC): 2026-12-31T17:15:27.315Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2092
+GET https://api.twitter.com/2/users/1061762696/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-31T04:58:19.988Z to 2026-12-31T04:58:20.538Z, HTTP 200, SHA-256 490696aafe76c618adb39faa6484b77fedc167cd27d82ec9c2b71cafe20d75b6
+Page 2: 2026-12-31T04:58:20.539Z to 2026-12-31T04:58:20.932Z, HTTP 200, SHA-256 300e1a42cbc1f698cda9b4691f907f8476fe93b7af98c35adcfe29e69810189b
+Page 3: 2026-12-31T04:58:20.936Z to 2026-12-31T04:58:21.163Z, HTTP 200, SHA-256 87400513096a0273b67567b7539ee999bbc9f682274aa43f18bae4b611c08745
+Private snapshot SHA-256 (uncompressed): 1f3d6a9480a60b7747b13db23d08f8b744da8df41682905a27513957d80fd9cf
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2094
+GET https://api.twitter.com/2/users/1061762696/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-31T17:15:26.274Z to 2026-12-31T17:15:26.707Z, HTTP 200, SHA-256 c7e83df75e958fd53fcadf30179dd994d92ef47f3ce83ae878204ab880e000cb
+Page 2: 2026-12-31T17:15:26.715Z to 2026-12-31T17:15:27.075Z, HTTP 200, SHA-256 cd47e97b1b7251c9d3fd8db44d7d7e30bb7d82830ea7d7aeceb2d94d586d073d
+Page 3: 2026-12-31T17:15:27.080Z to 2026-12-31T17:15:27.315Z, HTTP 200, SHA-256 14f8dd9e950f94c135e990675787f1d7584677541c7dc67a2e0f0f04484bdd12
+Private snapshot SHA-256 (uncompressed): 0ce7317d3f5440a23ccaa9195741287faceac37a5ed6b8976cd0246d7bb705fb
