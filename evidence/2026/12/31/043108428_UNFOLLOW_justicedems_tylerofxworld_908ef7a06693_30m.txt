@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 043108428_UNFOLLOW_justicedems_tylerofxworld_908ef7a06693.txt
+Original SHA-256: 67714f9ee3eec126f9f39445189164aeaba62bcdd73c9e7f5e8fc2f7c5f7dd4e
+Change: UNFOLLOW @justicedems (ID 820705814906339328) -> @tylerofxworld (ID 143601713)
+Original observation (UTC): 2026-12-31T04:31:08.428Z
+Verified at (UTC): 2026-12-31T05:01:17.506Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: suspended
+Checked at (UTC): 2026-12-31T04:31:14.213Z
+Profile response SHA-256: d5b75a7e95d084009939e4c62cc40c3e7579a3bdae7e1e7099639cf6224cac56
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1038
+GET https://api.twitter.com/2/users/820705814906339328/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-31T05:01:16.855Z to 2026-12-31T05:01:17.288Z, HTTP 200, SHA-256 2f550c8d3d63b5037aa29c598b97ee26dc46d8242106c72647a3fd741cee3d3c
+Page 2: 2026-12-31T05:01:17.290Z to 2026-12-31T05:01:17.506Z, HTTP 200, SHA-256 3ba7e66f35f963dd0e520f4c3eee27c1c8b3608bf0da25e58757aad3980cfad9
+Private snapshot SHA-256 (uncompressed): 9d9f0da421e1ca9cf33006b8d21d1ef9119491d642f130ef6774aa2fd2700b2a
