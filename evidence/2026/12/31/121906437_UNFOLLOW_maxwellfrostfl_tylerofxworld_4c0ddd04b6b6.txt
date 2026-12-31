@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 121906437_UNFOLLOW_maxwellfrostfl_tylerofxworld_4c0ddd04b6b6
+Change: UNFOLLOW (inferred from account IDs)
+Source: @maxwellfrostfl (ID 67309671) https://x.com/maxwellfrostfl
+Target: @tylerofxworld (ID 143601713) https://x.com/tylerofxworld
+X account fields (JSON extract): {"id":"143601713","name":"tyler","username":"tylerofxworld"}
+Observed at (UTC): 2026-12-31T12:19:06.437Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2983
+GET https://api.twitter.com/2/users/67309671/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-30T15:35:14.392Z to 2026-12-30T15:35:14.774Z, HTTP 200, SHA-256 ecb7388274c0ac1fee726e4674e175145ddc005e1cb96d76e8aa8eefe91b0401
+Page 2: 2026-12-30T15:35:14.777Z to 2026-12-30T15:35:15.190Z, HTTP 200, SHA-256 a975677f2eb6bb29a54b998abb22d7517ac4c833c221a067771dfe901bddb6dd
+Page 3: 2026-12-30T15:35:15.193Z to 2026-12-30T15:35:15.594Z, HTTP 200, SHA-256 a6d26295babf48b4664ffc6c28b09e2e2de19d987c6159ac87b82565e6ccb99e
+Private snapshot SHA-256 (uncompressed): c2287185cab0423445088dffd76d893eea6ff25a7696dcba5b74e9c6cf86ddc8
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2982
+GET https://api.twitter.com/2/users/67309671/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-31T12:19:05.397Z to 2026-12-31T12:19:05.733Z, HTTP 200, SHA-256 3fa73684c6c2d63516676af032f2e88f0c72ad54da99a908cc2375daf78247ec
+Page 2: 2026-12-31T12:19:05.736Z to 2026-12-31T12:19:06.054Z, HTTP 200, SHA-256 cf49252f3ffb8d7a34553b5b13e008e9b1e9445dd1484abe62b033852c3f8644
+Page 3: 2026-12-31T12:19:06.058Z to 2026-12-31T12:19:06.437Z, HTTP 200, SHA-256 83e9a423a64fad9086720a984cf81d37a90782f01820772ea1e54794a662d2e4
+Private snapshot SHA-256 (uncompressed): 154e98fa0ee7a6778d0d89a66cf8d50aad111a834ff4db26d3ada3ecfe85fab0
