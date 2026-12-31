@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 011711746_FOLLOW_ourrevolution_CNN_Oppmann_9da1cfa13ce8
+Change: FOLLOW (inferred from account IDs)
+Source: @ourrevolution (ID 753623149929869312) https://x.com/ourrevolution
+Target: @CNN_Oppmann (ID 17911562) https://x.com/CNN_Oppmann
+X account fields (JSON extract): {"id":"17911562","name":"Patrick Oppmann CNN","username":"CNN_Oppmann"}
+Observed at (UTC): 2026-12-31T01:17:11.746Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2778
+GET https://api.twitter.com/2/users/753623149929869312/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-30T02:51:09.505Z to 2026-12-30T02:51:10.028Z, HTTP 200, SHA-256 51d84268e70f909381c149cfc21200526231c881a3407f8ded156ac263f7758d
+Page 2: 2026-12-30T02:51:10.034Z to 2026-12-30T02:51:10.395Z, HTTP 200, SHA-256 15de7288a05ab3162fcfa47dabceec0b8e92f6a4dbe65488ce67dfe00544a2b0
+Page 3: 2026-12-30T02:51:10.401Z to 2026-12-30T02:51:10.756Z, HTTP 200, SHA-256 2b5cced1ad74837a69ef77877906d3338ea3989c3708cc04119128428e75aae5
+Private snapshot SHA-256 (uncompressed): 4a37a4f2edd3c70b9b16fd84495881374b2a5a2fdbe8b675549c516a19e6834e
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2781
+GET https://api.twitter.com/2/users/753623149929869312/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-31T01:17:10.587Z to 2026-12-31T01:17:10.918Z, HTTP 200, SHA-256 26276a10153ca912cff97bf69f3fcc49aea3062a5284f34e5799132dca2ee743
+Page 2: 2026-12-31T01:17:10.921Z to 2026-12-31T01:17:11.419Z, HTTP 200, SHA-256 859cf71d7db96ecdf996fc24824a6b464a51e2cf0111c154ac60f56cfffcd65d
+Page 3: 2026-12-31T01:17:11.425Z to 2026-12-31T01:17:11.746Z, HTTP 200, SHA-256 722091cf4f73fc53354fb5483ac6147e702f716428aa465b48b4fcb70f856542
+Private snapshot SHA-256 (uncompressed): 612b5db060f2d2419f3f7e5ab8f387c88cc7749e97e84ff6e65a8d718c57762b
