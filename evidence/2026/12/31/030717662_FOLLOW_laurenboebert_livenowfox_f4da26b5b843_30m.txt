@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 030717662_FOLLOW_laurenboebert_livenowfox_f4da26b5b843.txt
+Original SHA-256: 652cb261148e1f066b8d812e67f937ccb27e726e100e288a669d7fe31064d199
+Change: FOLLOW @laurenboebert (ID 1201670995435646976) -> @livenowfox (ID 1291027746324279299)
+Original observation (UTC): 2026-12-31T03:07:17.662Z
+Verified at (UTC): 2026-12-31T03:37:23.879Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-31T03:07:20.310Z
+Profile response SHA-256: 322a1386722f70e9bb98f2b186ffe5ddae7333b4a58132748a98e4b502e7be07
+Latest visible post (UTC): 2026-12-31T03:00:06Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2042
+GET https://api.twitter.com/2/users/1201670995435646976/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-31T03:37:22.849Z to 2026-12-31T03:37:23.315Z, HTTP 200, SHA-256 dd9c9dbcaa94af0da55d0bdb0bc8416de1aa1a134f87d1d83b980ff6b0ad5a75
+Page 2: 2026-12-31T03:37:23.317Z to 2026-12-31T03:37:23.669Z, HTTP 200, SHA-256 b487d22ea5b0bed41f6ba23564beb81a2fed4839acc5d2cae8b8b50089a58359
+Page 3: 2026-12-31T03:37:23.672Z to 2026-12-31T03:37:23.879Z, HTTP 200, SHA-256 e518c1ebcf8ad9f42a4458072ad4c06931187ed2bedd737f34bb2a0d675015e5
+Private snapshot SHA-256 (uncompressed): ac11afdf0f26eb577d417530d20909bd19f518cd1bb3321a6ff9a73a62b16806
