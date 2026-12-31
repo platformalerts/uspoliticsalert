@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 043108428_UNFOLLOW_justicedems_tylerofxworld_908ef7a06693
+Change: UNFOLLOW (inferred from account IDs)
+Source: @justicedems (ID 820705814906339328) https://x.com/justicedems
+Target: @tylerofxworld (ID 143601713) https://x.com/tylerofxworld
+X account fields (JSON extract): {"id":"143601713","name":"tyler","username":"tylerofxworld"}
+Observed at (UTC): 2026-12-31T04:31:08.428Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1039
+GET https://api.twitter.com/2/users/820705814906339328/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-30T16:31:05.062Z to 2026-12-30T16:31:05.495Z, HTTP 200, SHA-256 46b8eb4fc956f904867c79879f5ccbcd772c88a6077b3c305b772d58878a6c94
+Page 2: 2026-12-30T16:31:05.500Z to 2026-12-30T16:31:05.742Z, HTTP 200, SHA-256 1961a5c25bf5c018a27a5fec1ddde184b85de036be9fe291ec230893d95f57f3
+Private snapshot SHA-256 (uncompressed): ccc5c12c023254024a650891f0d203a3caae6d0ca5844111c314477a3f7b71d0
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1038
+GET https://api.twitter.com/2/users/820705814906339328/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-31T04:31:07.810Z to 2026-12-31T04:31:08.209Z, HTTP 200, SHA-256 2f550c8d3d63b5037aa29c598b97ee26dc46d8242106c72647a3fd741cee3d3c
+Page 2: 2026-12-31T04:31:08.215Z to 2026-12-31T04:31:08.428Z, HTTP 200, SHA-256 3ba7e66f35f963dd0e520f4c3eee27c1c8b3608bf0da25e58757aad3980cfad9
+Private snapshot SHA-256 (uncompressed): 96783d6e49fe525c2d2a2939cdf4e42b4d3227a833acd7849c395f3213e5d2c4
