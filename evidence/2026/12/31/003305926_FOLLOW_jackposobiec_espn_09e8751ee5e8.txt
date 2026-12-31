@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 003305926_FOLLOW_jackposobiec_espn_09e8751ee5e8
+Change: FOLLOW (inferred from account IDs)
+Source: @jackposobiec (ID 592730371) https://x.com/jackposobiec
+Target: @espn (ID 2557521) https://x.com/espn
+X account fields (JSON extract): {"id":"2557521","name":"ESPN","username":"espn"}
+Observed at (UTC): 2026-12-31T00:33:05.926Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 987
+GET https://api.twitter.com/2/users/592730371/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-30T22:45:05.953Z to 2026-12-30T22:45:06.462Z, HTTP 200, SHA-256 3c1d9501a80621fffafd3d2be1f156e17e952289297303a74d8d0a6b55360b45
+Private snapshot SHA-256 (uncompressed): e65875973f4f4804b8555a353655fa11ad8fa2b4bf02553f947756628b923214
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 988
+GET https://api.twitter.com/2/users/592730371/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-31T00:33:05.552Z to 2026-12-31T00:33:05.926Z, HTTP 200, SHA-256 8fe579904a7facddf62bc7d2e0fb7b0589b071d174d694ce04d8ccadfa857bac
+Private snapshot SHA-256 (uncompressed): 89004e1e27e8eed0f60dcf1ba3491c95b925dfb1488c224eec5cc581fe912327
