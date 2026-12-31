@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 232607630_UNFOLLOW_repjasmine_AlDiaDallas_3cc26b59cedd
+Change: UNFOLLOW (inferred from account IDs)
+Source: @repjasmine (ID 1609974443631157248) https://x.com/repjasmine
+Target: @AlDiaDallas (ID 26591584) https://x.com/AlDiaDallas
+X account fields (JSON extract): {"id":"26591584","name":"Al Día Dallas","username":"AlDiaDallas"}
+Observed at (UTC): 2026-12-31T23:26:07.630Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 837
+GET https://api.twitter.com/2/users/1609974443631157248/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-31T15:25:28.364Z to 2026-12-31T15:25:28.741Z, HTTP 200, SHA-256 5dc0469cb39ac09cf05c2d3176f1a9f1567b3ca24ea42e79ccf9702ea7ec31b8
+Private snapshot SHA-256 (uncompressed): 1115a9246e07dc0ac18b58d737b6103027663dcdc91dd8b6dc2f067ddce0eb31
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 836
+GET https://api.twitter.com/2/users/1609974443631157248/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-31T23:26:07.247Z to 2026-12-31T23:26:07.630Z, HTTP 200, SHA-256 c5792770d620e66519658b01a734430ada081e0982d7dc511ba46cbe0c5af777
+Private snapshot SHA-256 (uncompressed): f34df30c0ccd1bc3875ae9c23746d71a56fb2552403f86811a9c398a5cc7616c
