@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 015539103_UNFOLLOW_housedemocrats_RepGolden_e72e815bb2c3
+Change: UNFOLLOW (inferred from account IDs)
+Source: @housedemocrats (ID 43963249) https://x.com/housedemocrats
+Target: @RepGolden (ID 1080891667308298240) https://x.com/RepGolden
+X account fields (JSON extract): {"id":"1080891667308298240","name":"Congressman Jared Golden","username":"RepGolden"}
+Observed at (UTC): 2026-12-31T01:55:39.103Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 677
+GET https://api.twitter.com/2/users/43963249/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-30T13:25:23.015Z to 2026-12-30T13:25:23.417Z, HTTP 200, SHA-256 ba9b9e69a021987ce59828a7acafef058b098cf2fc6eda2858e187fdd5f1e22b
+Private snapshot SHA-256 (uncompressed): 5c2f392ac910573e683f0094c4cbab3b759609c62b5856ef57f89cfcb86f24b6
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 676
+GET https://api.twitter.com/2/users/43963249/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-31T01:55:38.771Z to 2026-12-31T01:55:39.103Z, HTTP 200, SHA-256 a71c5aa9a17480bc17f2f51fcb878a47102d541abe2fff5e8e4e066ce7709074
+Private snapshot SHA-256 (uncompressed): 3666d8d79365ea9dd9140326e5070dfc164a81de6181f3144ab54b05d2f2764a
