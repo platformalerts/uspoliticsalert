@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 000514380_FOLLOW_jasonmiller_KevinTober1776_fe8e4d170cd4.txt
+Original SHA-256: d5923169a8ea82391292b43a1a2f1053c8ab9407df3cb94fcd10f6ad95c57bac
+Change: FOLLOW @jasonmiller (ID 1084375028) -> @KevinTober1776 (ID 2512671896)
+Original observation (UTC): 2026-12-31T00:05:14.380Z
+Verified at (UTC): 2026-12-31T00:35:25.086Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-31T00:05:24.566Z
+Profile response SHA-256: 6230d3a9200f89e63db3ac7282c84ad847aec970f665caa699664d8cd95d1640
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 5545
+GET https://api.twitter.com/2/users/1084375028/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2026-12-31T00:35:22.856Z to 2026-12-31T00:35:23.188Z, HTTP 200, SHA-256 5c00e5f89b1c19ad7f7fab563819e840509b47480cc4903e0b5b5156d1ec52d5
+Page 2: 2026-12-31T00:35:23.192Z to 2026-12-31T00:35:23.559Z, HTTP 200, SHA-256 0419643fb1bd8d157ff768daa06a14a175f25bf3ab3adbd1468fda0844e2049b
+Page 3: 2026-12-31T00:35:23.563Z to 2026-12-31T00:35:23.941Z, HTTP 200, SHA-256 fd5092ddb6c2f8aeff95fb484f28b71af61ab596fae75dc738c9f9402e6511eb
+Page 4: 2026-12-31T00:35:23.943Z to 2026-12-31T00:35:24.335Z, HTTP 200, SHA-256 430bb3dfe050a1f8672629b9fb915fae5e380714212ed007913ae0444de34233
+Page 5: 2026-12-31T00:35:24.342Z to 2026-12-31T00:35:24.741Z, HTTP 200, SHA-256 05598062281a4b6944925746106b1712cb24c0b3ba44e43573a2b6f354a54874
+Page 6: 2026-12-31T00:35:24.743Z to 2026-12-31T00:35:25.086Z, HTTP 200, SHA-256 de57d750a50ef14f7ed9792856341d46260ab1d9344db95f4a1b23385365299e
+Private snapshot SHA-256 (uncompressed): c8a64360bcc2489b4fc2e2a745a05c50cf19b9545003115f18be64e8fabd2198
