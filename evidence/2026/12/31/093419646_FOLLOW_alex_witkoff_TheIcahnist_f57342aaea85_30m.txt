@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 093419646_FOLLOW_alex_witkoff_TheIcahnist_f57342aaea85.txt
+Original SHA-256: c534aff68c9742a60a2872662f91af0302ca878533be0b39994b2dd8847038b4
+Change: FOLLOW @alex_witkoff (ID 1813196080848265217) -> @TheIcahnist (ID 1661140531274031105)
+Original observation (UTC): 2026-12-31T09:34:19.646Z
+Verified at (UTC): 2026-12-31T10:04:30.269Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-31T09:34:23.047Z
+Profile response SHA-256: cdf9d2c5b930b52a075c9750d2ab5303012cb55bd9045e3f6dd5aa1d71b3d9cb
+Latest visible post (UTC): 2026-12-30T23:11:21Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 691
+GET https://api.twitter.com/2/users/1813196080848265217/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-31T10:04:29.982Z to 2026-12-31T10:04:30.269Z, HTTP 200, SHA-256 cd11170dd02cad67d7540d489e715122d7283c23adcb102e77ec0b1f9365ac22
+Private snapshot SHA-256 (uncompressed): 5ac276cabe98b428d1719fc403c44e8ef172dc2f09024af1e811c9d09fe40f89
