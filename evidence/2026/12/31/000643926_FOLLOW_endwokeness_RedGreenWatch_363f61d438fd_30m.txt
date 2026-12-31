@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 000643926_FOLLOW_endwokeness_RedGreenWatch_363f61d438fd.txt
+Original SHA-256: 71bcfcfd2c556891cc15e1cd3f10833158016b6ee8026e7e9aa7903b59e3d6ca
+Change: FOLLOW @endwokeness (ID 1552795969959636992) -> @RedGreenWatch (ID 1945142662442475521)
+Original observation (UTC): 2026-12-31T00:06:43.926Z
+Verified at (UTC): 2026-12-31T00:36:52.703Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-31T00:06:51.927Z
+Profile response SHA-256: 4b37af1373e810ab1ad98d2f835854c008335f366530249f041381daa72c86da
+Latest visible post (UTC): 2026-12-30T22:00:01Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1452
+GET https://api.twitter.com/2/users/1552795969959636992/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-31T00:36:52.062Z to 2026-12-31T00:36:52.423Z, HTTP 200, SHA-256 41a0894707b1405265bd93c30ff0039b5f09555850761668b55d9181d408638f
+Page 2: 2026-12-31T00:36:52.425Z to 2026-12-31T00:36:52.703Z, HTTP 200, SHA-256 ba7117538228b0500fca84e29b67ef0b4a8d568cc13f994550fcf6671e200c4d
+Private snapshot SHA-256 (uncompressed): 25aa17644e5c12d466ab146fe8fc49f528b2b609e5a0b3307a0f53e079a6b404
