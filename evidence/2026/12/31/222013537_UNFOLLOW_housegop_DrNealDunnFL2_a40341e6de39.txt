@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 222013537_UNFOLLOW_housegop_DrNealDunnFL2_a40341e6de39
+Change: UNFOLLOW (inferred from account IDs)
+Source: @housegop (ID 15207668) https://x.com/housegop
+Target: @DrNealDunnFL2 (ID 815952318487298048) https://x.com/DrNealDunnFL2
+X account fields (JSON extract): {"id":"815952318487298048","name":"Dr. Neal Dunn","username":"DrNealDunnFL2"}
+Observed at (UTC): 2026-12-31T22:20:13.537Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 673
+GET https://api.twitter.com/2/users/15207668/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-31T08:55:08.883Z to 2026-12-31T08:55:09.183Z, HTTP 200, SHA-256 d856bcacc4ef00fdff852e1acf0ca2356203eafc954afe5201defc08dd2d581e
+Private snapshot SHA-256 (uncompressed): a4611ba3377c33429085688dffc370f982087aa0313c1d4800a17a5d768187c7
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 673
+GET https://api.twitter.com/2/users/15207668/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-31T22:20:13.243Z to 2026-12-31T22:20:13.537Z, HTTP 200, SHA-256 840419507f12bc17661030a542a0cfae0ded7d1ebdef8799ab76eb4ce8a0bcd8
+Private snapshot SHA-256 (uncompressed): 7ea997c172b7234b96c44aa8b76b66c85c2753786364ebdff00c663ce484c79d
