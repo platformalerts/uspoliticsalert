@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 021645798_FOLLOW_dbongino_DrJeffGunter_fd84e5aec04d.txt
+Original SHA-256: b5aab47cd23c7870632a2f2050a076cee3e7f3b78e9417544718414d30abf3b9
+Change: FOLLOW @dbongino (ID 232901331) -> @DrJeffGunter (ID 1685009278179106816)
+Original observation (UTC): 2026-12-31T02:16:45.798Z
+Verified at (UTC): 2026-12-31T02:46:55.603Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-31T02:16:57.845Z
+Profile response SHA-256: f2c01582f990417237aa3895a52f9c5c613cfb0f0a041adfd5d506297267c4c2
+Latest visible post (UTC): 2026-12-30T16:21:14Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2762
+GET https://api.twitter.com/2/users/232901331/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-31T02:46:54.495Z to 2026-12-31T02:46:54.910Z, HTTP 200, SHA-256 e20f55dac8b364dcda32febe28ab02a2f3068c8249549721aedc30277da5f0be
+Page 2: 2026-12-31T02:46:54.913Z to 2026-12-31T02:46:55.296Z, HTTP 200, SHA-256 3e8f78674d4f8f691a0ba249b4da1a7b84f3257a099dd3b42cdec81717573fc5
+Page 3: 2026-12-31T02:46:55.299Z to 2026-12-31T02:46:55.603Z, HTTP 200, SHA-256 cee9c3f531283ad74cd73b8faf61dedb9104ab5e38004bba51ef9a2ad8e667d6
+Private snapshot SHA-256 (uncompressed): f7f72c68387b7101cf5db4157584dac878706ce675c2d6671ad6cbaaef072e36
