@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 171527315_FOLLOW_jamesblairusa_honestly_daniel_ee2f839fc738.txt
+Original SHA-256: a2bbd4b2f7cb5a92e1613ad1ea42d6c6ba3e44c32e4cb41f20f39ac778a855d6
+Change: FOLLOW @jamesblairusa (ID 1061762696) -> @honestly_daniel (ID 1594257583677865985)
+Original observation (UTC): 2026-12-31T17:15:27.315Z
+Verified at (UTC): 2026-12-31T17:45:39.105Z
+Elapsed seconds: 1812
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-31T17:15:28.499Z
+Profile response SHA-256: a18e558621717c72c1301322ffb7db06bc454a1cbacd7ab8725111c2eb4a508c
+Latest visible post (UTC): 2026-12-31T12:43:36Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2094
+GET https://api.twitter.com/2/users/1061762696/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-31T17:45:37.843Z to 2026-12-31T17:45:38.357Z, HTTP 200, SHA-256 c7e83df75e958fd53fcadf30179dd994d92ef47f3ce83ae878204ab880e000cb
+Page 2: 2026-12-31T17:45:38.361Z to 2026-12-31T17:45:38.862Z, HTTP 200, SHA-256 cd47e97b1b7251c9d3fd8db44d7d7e30bb7d82830ea7d7aeceb2d94d586d073d
+Page 3: 2026-12-31T17:45:38.865Z to 2026-12-31T17:45:39.105Z, HTTP 200, SHA-256 14f8dd9e950f94c135e990675787f1d7584677541c7dc67a2e0f0f04484bdd12
+Private snapshot SHA-256 (uncompressed): e0e056517883c70dd881bd203c1c048dbdec5be9d6bce2116b5a3ae80e16d5b4
