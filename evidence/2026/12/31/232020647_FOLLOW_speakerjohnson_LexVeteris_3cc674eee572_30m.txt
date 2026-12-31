@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 232020647_FOLLOW_speakerjohnson_LexVeteris_3cc674eee572.txt
+Original SHA-256: 3c6360c0ca1e163ab175a6e579ba1e7bda4c0f05d3936c22789bd9c994611d98
+Change: FOLLOW @speakerjohnson (ID 827279765287559171) -> @LexVeteris (ID 1741492853547683840)
+Original observation (UTC): 2026-12-31T23:20:20.647Z
+Verified at (UTC): 2026-12-31T23:50:24.190Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-31T23:20:23.332Z
+Profile response SHA-256: ab9abd038c913fc6dc9ed6ee75428d727c279f79354875d439d4392e9980ab2e
+Latest visible post (UTC): 2026-12-31T22:26:17Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 754
+GET https://api.twitter.com/2/users/827279765287559171/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-31T23:50:23.846Z to 2026-12-31T23:50:24.190Z, HTTP 200, SHA-256 98622bd60a848567b03be2cfa2f5817ce86a99ac63c9dbedfbb249a312425f62
+Private snapshot SHA-256 (uncompressed): ec79978bb63f8ccec6207973685975e7a2a07086fbf4460aa742610755a6275c
