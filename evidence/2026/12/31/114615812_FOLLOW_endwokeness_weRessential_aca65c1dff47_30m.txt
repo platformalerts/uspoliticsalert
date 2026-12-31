@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 114615812_FOLLOW_endwokeness_weRessential_aca65c1dff47.txt
+Original SHA-256: fea22edd141ae4f86d5b264c6f2d7fa07d434faf81fb468746f41014d4230395
+Change: FOLLOW @endwokeness (ID 1552795969959636992) -> @weRessential (ID 802564004971421696)
+Original observation (UTC): 2026-12-31T11:46:15.812Z
+Verified at (UTC): 2026-12-31T12:16:22.621Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-31T11:46:21.943Z
+Profile response SHA-256: c67a2d60e15a740801fa392cc0606dba94509672af39977c4014bd70f77de787
+Latest visible post (UTC): 2026-12-31T04:53:40Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1453
+GET https://api.twitter.com/2/users/1552795969959636992/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-31T12:16:21.868Z to 2026-12-31T12:16:22.298Z, HTTP 200, SHA-256 833c15358d71af754e0d0c4457887426823c57c4fb0aea3fa1c193e97b1c5038
+Page 2: 2026-12-31T12:16:22.301Z to 2026-12-31T12:16:22.621Z, HTTP 200, SHA-256 3d12268f846be1fa43974bb0d2b9717b8736ad98f3a984e3d18f9d8cc644f94b
+Private snapshot SHA-256 (uncompressed): cf633ca7f3f93808b988b86999d2b926528cd068b109bf1e2e722ab7bb699da0
