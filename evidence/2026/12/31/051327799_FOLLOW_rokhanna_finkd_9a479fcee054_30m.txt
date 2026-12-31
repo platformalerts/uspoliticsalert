@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 051327799_FOLLOW_rokhanna_finkd_9a479fcee054.txt
+Original SHA-256: 87de00949a23bf945874e26fb1067b99c72ef12c9c43335bb125f443740898aa
+Change: FOLLOW @rokhanna (ID 771152516) -> @finkd (ID 20749410)
+Original observation (UTC): 2026-12-31T05:13:27.799Z
+Verified at (UTC): 2026-12-31T05:43:35.422Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-31T05:13:40.045Z
+Profile response SHA-256: 429d91a3af4b09939341d28faf26771a5d03cae6b6ba0dd8942996a034691832
+Latest visible post (UTC): 2026-12-17T20:08:15Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 3216
+GET https://api.twitter.com/2/users/771152516/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-31T05:43:33.845Z to 2026-12-31T05:43:34.219Z, HTTP 200, SHA-256 291a752d26964a41f76734589545528cfb85144127fb0de2d6a5d3171a0eee89
+Page 2: 2026-12-31T05:43:34.222Z to 2026-12-31T05:43:34.606Z, HTTP 200, SHA-256 64f3edeb1e782ccc0959e432b23ef4783e5ccb1cf666d85346d9cd4d496fa5f0
+Page 3: 2026-12-31T05:43:34.610Z to 2026-12-31T05:43:35.175Z, HTTP 200, SHA-256 609e25ddd38118bab00ab3427014c9f36e8a434733daaa7d2c6909433a08f431
+Page 4: 2026-12-31T05:43:35.178Z to 2026-12-31T05:43:35.422Z, HTTP 200, SHA-256 3eb7b06acb2fc6433cc95b6c3bbe48bf3982604f26ed80b30cdaf3437badbaa0
+Private snapshot SHA-256 (uncompressed): 89b6a462d4e8106c48f5ae08b39911e2b273539ed9ab5c8c5ee38cd3604453f1
