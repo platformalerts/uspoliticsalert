@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 054007004_FOLLOW_aaron_reitz_JarrodGriffin__215a341cc957
+Change: FOLLOW (inferred from account IDs)
+Source: @aaron_reitz (ID 2697193014) https://x.com/aaron_reitz
+Target: @JarrodGriffin_ (ID 1414290648757379075) https://x.com/JarrodGriffin_
+X account fields (JSON extract): {"id":"1414290648757379075","name":"Jarrod Griffin","username":"JarrodGriffin_"}
+Observed at (UTC): 2026-12-31T05:40:07.004Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2996
+GET https://api.twitter.com/2/users/2697193014/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-31T03:45:58.082Z to 2026-12-31T03:45:58.447Z, HTTP 200, SHA-256 02e6a3f745eee6dcb0424215ed234b35efcc05189d6c20cdb6b8a9b53d9dd057
+Page 2: 2026-12-31T03:45:58.452Z to 2026-12-31T03:45:58.832Z, HTTP 200, SHA-256 1a4e293b76c6c64b0d0b4024e7a6162c007a5b7484c6425b39d8435097fb5811
+Page 3: 2026-12-31T03:45:58.836Z to 2026-12-31T03:45:59.199Z, HTTP 200, SHA-256 6ded1367e3b5dd5409b41b749943329c89cb8d481d3e50e26c2bdfe065c8db32
+Private snapshot SHA-256 (uncompressed): 825a6e709ade8085f87210be32fe481fe93128f1ea5d530f0dded23adb80393d
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2997
+GET https://api.twitter.com/2/users/2697193014/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-31T05:40:05.638Z to 2026-12-31T05:40:06.068Z, HTTP 200, SHA-256 9ada3c1c60e6dce30c2b521a75a34a4c63420305138c063c6637b21fec4207f3
+Page 2: 2026-12-31T05:40:06.075Z to 2026-12-31T05:40:06.640Z, HTTP 200, SHA-256 d732dd0a5a61dc3a75dd1bd15f0818e6124509ca149b9167e3b45c772cdda1a3
+Page 3: 2026-12-31T05:40:06.646Z to 2026-12-31T05:40:07.004Z, HTTP 200, SHA-256 2bd6b83f7d9256d70de2bf3c226006ec691fb52662afc902d4c0f3f0210846c8
+Private snapshot SHA-256 (uncompressed): 705af15af3f4d3b671e5632c984ec6da8664455e1b6211455f234b2f5f772f57
