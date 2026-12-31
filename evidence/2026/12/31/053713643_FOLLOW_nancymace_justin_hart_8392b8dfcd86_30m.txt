@@ -1,0 +1,29 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 053713643_FOLLOW_nancymace_justin_hart_8392b8dfcd86.txt
+Original SHA-256: a1aee4356b98dc81b8728736367e072f5d68e8be3c8399cd0d95d6563bc1bc3a
+Change: FOLLOW @nancymace (ID 914815520842616834) -> @justin_hart (ID 8349572)
+Original observation (UTC): 2026-12-31T05:37:13.643Z
+Verified at (UTC): 2026-12-31T06:07:25.041Z
+Elapsed seconds: 1812
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-31T05:37:18.306Z
+Profile response SHA-256: 58a91a76504a82b7aa8639ae6cc061dff15634c1921d238ea79187e57578b4b6
+Latest visible post (UTC): 2026-12-31T03:55:56Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 5319
+GET https://api.twitter.com/2/users/914815520842616834/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2026-12-31T06:07:22.849Z to 2026-12-31T06:07:23.270Z, HTTP 200, SHA-256 50a69af09106408a570851658e52ab32f0660b022fa30e3068bf8b7cfb2d22ca
+Page 2: 2026-12-31T06:07:23.273Z to 2026-12-31T06:07:23.612Z, HTTP 200, SHA-256 e82ff50aaf8ae5e1e3e5dea48c237639379273a51517451432b743936e049285
+Page 3: 2026-12-31T06:07:23.617Z to 2026-12-31T06:07:23.984Z, HTTP 200, SHA-256 77a2f765f6697b97018b4f9dd52dd7b447da45845533ccb58739f9a84b79cb6f
+Page 4: 2026-12-31T06:07:23.993Z to 2026-12-31T06:07:24.369Z, HTTP 200, SHA-256 b7a5872d7537a3750f7d950122562a2542b082008df3b514c302d39badd1d276
+Page 5: 2026-12-31T06:07:24.375Z to 2026-12-31T06:07:24.729Z, HTTP 200, SHA-256 4965790aa35d260a430419e013503f664a6e4382336d911f6817a6e713db4587
+Page 6: 2026-12-31T06:07:24.734Z to 2026-12-31T06:07:25.041Z, HTTP 200, SHA-256 03946d83f22ca2e9348823344aeaabbff7712496153d7897914f5488e8fd662a
+Private snapshot SHA-256 (uncompressed): decae7dea16c7de67fe476563f13b91e1cbc7333d9f840d620d0a9d91ba1a6a4
