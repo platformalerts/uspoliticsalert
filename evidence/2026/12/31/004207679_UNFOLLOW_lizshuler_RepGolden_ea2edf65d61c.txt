@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 004207679_UNFOLLOW_lizshuler_RepGolden_ea2edf65d61c
+Change: UNFOLLOW (inferred from account IDs)
+Source: @lizshuler (ID 62343633) https://x.com/lizshuler
+Target: @RepGolden (ID 1080891667308298240) https://x.com/RepGolden
+X account fields (JSON extract): {"id":"1080891667308298240","name":"Congressman Jared Golden","username":"RepGolden"}
+Observed at (UTC): 2026-12-31T00:42:07.679Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1520
+GET https://api.twitter.com/2/users/62343633/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-30T11:17:04.861Z to 2026-12-30T11:17:05.232Z, HTTP 200, SHA-256 f6b59c124ce7dd1456e5113967cba153b388161bab545d04da317c2124dafbad
+Page 2: 2026-12-30T11:17:05.235Z to 2026-12-30T11:17:05.561Z, HTTP 200, SHA-256 dbcef615b83e019088058cf5e9e7b055fe6762f9a728e3b5731497c977b45b89
+Private snapshot SHA-256 (uncompressed): 2edb1ba9c609f428e2a92c7698fc0fb9d5b15327bff2c0296c35b55fb221bc69
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1519
+GET https://api.twitter.com/2/users/62343633/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-31T00:42:06.989Z to 2026-12-31T00:42:07.367Z, HTTP 200, SHA-256 f65ab88a061584e2a91dd4f3bd9e10493aba5e79013799eb2f7365d034b9bea7
+Page 2: 2026-12-31T00:42:07.374Z to 2026-12-31T00:42:07.679Z, HTTP 200, SHA-256 2d45413e030500a64296cba8c2803f113090020630161237eb614b6d66f2c468
+Private snapshot SHA-256 (uncompressed): eb591568af3543804bd4d4740d0e53747d7de42db2e5f10b7f42dabd57ea6cf0
