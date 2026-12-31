@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 195305055_FOLLOW_drozcms_foxnewspolitics_20d24a63e4dc.txt
+Original SHA-256: 2a9f76a6537d4228632b1ed944820256580324993c7b670fa65962db90af4d46
+Change: FOLLOW @drozcms (ID 1879946117544128512) -> @foxnewspolitics (ID 16032925)
+Original observation (UTC): 2026-12-31T19:53:05.055Z
+Verified at (UTC): 2026-12-31T20:23:15.093Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-31T19:53:15.065Z
+Profile response SHA-256: 487d069a51340181221302ef773eb59e71d5a3b9cc1c3f58fcc1837d021d6648
+Latest visible post (UTC): 2026-12-31T19:47:46Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 129
+GET https://api.twitter.com/2/users/1879946117544128512/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-31T20:23:14.856Z to 2026-12-31T20:23:15.093Z, HTTP 200, SHA-256 b3694fccff2f8e0f8aded13898fc0a3b2858edc55c8b5b565e5db79e69f510ce
+Private snapshot SHA-256 (uncompressed): 1d12c9fe7f3b16d8b384d17e0cb9242d4195db12229af0831884ca3fa2cabc7d
