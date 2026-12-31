@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 200824182_FOLLOW_scaramucci_livinghistory60_725c4ed60144.txt
+Original SHA-256: 0c7969c902ee2b43eff827ebe6e97b2cf5485442890b2060de052e3b1e6eef2a
+Change: FOLLOW @scaramucci (ID 24578794) -> @livinghistory60 (ID 2136938686356840448)
+Original observation (UTC): 2026-12-31T20:08:24.182Z
+Verified at (UTC): 2026-12-31T20:38:31.648Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-31T20:08:25.822Z
+Profile response SHA-256: e4dfabff4b6d5b7a346d092ec645c1a373d22f721157188d3cb25b781883c65b
+Latest visible post (UTC): 2026-12-31T10:28:53Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4201
+GET https://api.twitter.com/2/users/24578794/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-31T20:38:29.876Z to 2026-12-31T20:38:30.305Z, HTTP 200, SHA-256 efb374d648048e9fd5340b6f4d00909e98d8e01af9af91bc191020d1e3323375
+Page 2: 2026-12-31T20:38:30.307Z to 2026-12-31T20:38:30.662Z, HTTP 200, SHA-256 400764709657721142c3155e7f6f1ed6ff80463cf8ebd5f0b8e9b6644af6ce0a
+Page 3: 2026-12-31T20:38:30.669Z to 2026-12-31T20:38:31.015Z, HTTP 200, SHA-256 4a4ffec7d17384a0043bba67ce88110f11747fa550cf824c6524ae67ee57fe6b
+Page 4: 2026-12-31T20:38:31.018Z to 2026-12-31T20:38:31.366Z, HTTP 200, SHA-256 09c5d7cf3c86a6a9e87a5c2ab0a97f6ee8af715ed312d5ace9a6a5e1bbee62d2
+Page 5: 2026-12-31T20:38:31.375Z to 2026-12-31T20:38:31.648Z, HTTP 200, SHA-256 3b58072deef156bcc720219f71125843a0af2fb7c214fbf394b89417e788a9cc
+Private snapshot SHA-256 (uncompressed): 4a46467997a701e6735db4af1ff8e69fd6426bc7e4c36ae3357f9028d2311487
