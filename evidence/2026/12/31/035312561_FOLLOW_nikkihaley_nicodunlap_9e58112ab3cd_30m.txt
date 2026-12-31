@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 035312561_FOLLOW_nikkihaley_nicodunlap_9e58112ab3cd.txt
+Original SHA-256: cdceedf582c6b838ccf63adb063b71d42a5ab4bcf51b4739bd7bbc4a64e7aa98
+Change: FOLLOW @nikkihaley (ID 1079776144524754944) -> @nicodunlap (ID 2027930417844858880)
+Original observation (UTC): 2026-12-31T03:53:12.561Z
+Verified at (UTC): 2026-12-31T04:23:17.214Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-31T03:53:14.816Z
+Profile response SHA-256: f1f78c93c33ab103193b4d47c6fa10cedfa23f188c0886bd70d975693f89e0eb
+Latest visible post (UTC): 2026-12-31T03:41:05Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 840
+GET https://api.twitter.com/2/users/1079776144524754944/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-31T04:23:16.851Z to 2026-12-31T04:23:17.214Z, HTTP 200, SHA-256 99797c6e587f248474cd1ac49d2255c1ef1d5403124ad0dbdf2d5ad07427b87c
+Private snapshot SHA-256 (uncompressed): 21d62262a8bfd0cf90a3b0bd7929a7227a7c31125e13ef539e6ffb157f5049be
