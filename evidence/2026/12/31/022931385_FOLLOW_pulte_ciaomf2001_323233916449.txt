@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 022931385_FOLLOW_pulte_ciaomf2001_323233916449
+Change: FOLLOW (inferred from account IDs)
+Source: @pulte (ID 25029495) https://x.com/pulte
+Target: @ciaomf2001 (ID 938956821930397696) https://x.com/ciaomf2001
+X account fields (JSON extract): {"id":"938956821930397696","name":"CIA Officers Memorial Foundation","username":"ciaomf2001"}
+Observed at (UTC): 2026-12-31T02:29:31.385Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1386
+GET https://api.twitter.com/2/users/25029495/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-30T09:42:17.408Z to 2026-12-30T09:42:17.765Z, HTTP 200, SHA-256 d05f47a0771fdd03219c5940b1adb9a593f14221c43b7f88733dac8df092e655
+Page 2: 2026-12-30T09:42:17.768Z to 2026-12-30T09:42:18.039Z, HTTP 200, SHA-256 206231324008d95fae63a7c791c7e54b6c4f66253b1bef4840407ba3ca21eee6
+Private snapshot SHA-256 (uncompressed): 389e1d2713b951c4779a62ad843d480934a91d5609d6aebd91adcb5c765df206
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1387
+GET https://api.twitter.com/2/users/25029495/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-31T02:29:30.653Z to 2026-12-31T02:29:31.112Z, HTTP 200, SHA-256 7de8d4354174ccef63ab257b2d130d50663d78a1372722a1eeac906ef6d19578
+Page 2: 2026-12-31T02:29:31.117Z to 2026-12-31T02:29:31.385Z, HTTP 200, SHA-256 e51a0f469225508b7529223118026ed11bb67c69d8e6c88fabd0742208edd313
+Private snapshot SHA-256 (uncompressed): bc0854119d4fa211283bc40128725464bb1eb984fe264e8e4483cc1e6551a808
