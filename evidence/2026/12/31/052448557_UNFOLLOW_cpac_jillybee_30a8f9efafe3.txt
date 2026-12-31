@@ -1,0 +1,32 @@
+Platform Alerts | X following list observation
+Evidence ID: 052448557_UNFOLLOW_cpac_jillybee_30a8f9efafe3
+Change: UNFOLLOW (inferred from account IDs)
+Source: @cpac (ID 120295432) https://x.com/cpac
+Target: @jillybee (ID 14229390) https://x.com/jillybee
+X account fields (JSON extract): {"id":"14229390","name":"jillybee","username":"jillybee"}
+Observed at (UTC): 2026-12-31T05:24:48.557Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 4999
+GET https://api.twitter.com/2/users/120295432/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-30T14:33:07.130Z to 2026-12-30T14:33:07.547Z, HTTP 200, SHA-256 effd5ba08bb7b866bafbdbe384b3a16e06bc1e9f76a1ad3b779921ddc8017068
+Page 2: 2026-12-30T14:33:07.553Z to 2026-12-30T14:33:07.952Z, HTTP 200, SHA-256 0c094e96ad5017fc0e8f0faa31860ade12418d13646bea69c6fec57ea66ac4b3
+Page 3: 2026-12-30T14:33:07.957Z to 2026-12-30T14:33:08.370Z, HTTP 200, SHA-256 1511eaedce31c96a6e8532a0ada06231a3a11b19de544c160f978e1c8da1ae7a
+Page 4: 2026-12-30T14:33:08.374Z to 2026-12-30T14:33:08.768Z, HTTP 200, SHA-256 5976370a7380e675a9cca24276d1ed3ef97428b4bfb89faf5c9ca96f32eafdf8
+Page 5: 2026-12-30T14:33:08.772Z to 2026-12-30T14:33:09.242Z, HTTP 200, SHA-256 642395af4ce5ce5024653b375eda831abae4b0b0356b65b39baef73e1925569e
+Private snapshot SHA-256 (uncompressed): 1b914d8bdc60b326885e460fd80863e66f79ba6ac09f0e9eca5608040cf771a6
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 4998
+GET https://api.twitter.com/2/users/120295432/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-31T05:24:46.521Z to 2026-12-31T05:24:46.924Z, HTTP 200, SHA-256 0477e612162626b38e7f41feb705816dc9fa3942c561b7852c197fb2f8ba08fe
+Page 2: 2026-12-31T05:24:46.927Z to 2026-12-31T05:24:47.268Z, HTTP 200, SHA-256 0c094e96ad5017fc0e8f0faa31860ade12418d13646bea69c6fec57ea66ac4b3
+Page 3: 2026-12-31T05:24:47.269Z to 2026-12-31T05:24:47.649Z, HTTP 200, SHA-256 1511eaedce31c96a6e8532a0ada06231a3a11b19de544c160f978e1c8da1ae7a
+Page 4: 2026-12-31T05:24:47.651Z to 2026-12-31T05:24:48.092Z, HTTP 200, SHA-256 04d844eb4e403ec4d2260c023f029686483f99e28d6595af26449d81c25b00ac
+Page 5: 2026-12-31T05:24:48.094Z to 2026-12-31T05:24:48.557Z, HTTP 200, SHA-256 7c62dc45db34b2b24050af1fa387e25cade65bb4a1ebb97e0d289416cd2f607b
+Private snapshot SHA-256 (uncompressed): 3bcf3f968d5c417e8bfa07f791bbe6dcc0c5e4edbd4412c177c55bcd7fdf214f
