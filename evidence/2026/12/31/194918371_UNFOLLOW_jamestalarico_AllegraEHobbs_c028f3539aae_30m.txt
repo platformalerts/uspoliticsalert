@@ -1,0 +1,29 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 194918371_UNFOLLOW_jamestalarico_AllegraEHobbs_c028f3539aae.txt
+Original SHA-256: 408693e3178e29c9ef1883ae1b67118e1d3780797efa9ffd3222091ead8a01a5
+Change: UNFOLLOW @jamestalarico (ID 77098233) -> @AllegraEHobbs (ID 711928331940274176)
+Original observation (UTC): 2026-12-31T19:49:18.371Z
+Verified at (UTC): 2026-12-31T20:19:29.489Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-31T19:49:27.071Z
+Profile response SHA-256: 0b841f8b3fd1ba65842cd0b560a6f0576487658f32e13b3be584e7bcc23353c0
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 6154
+GET https://api.twitter.com/2/users/77098233/following?max_results=1000
+Pages: 7 (no further token)
+Page 1: 2026-12-31T20:19:26.879Z to 2026-12-31T20:19:27.266Z, HTTP 200, SHA-256 c1309c8e311562e7a8b1c1fbfa11b4432c78d872f536960f6cf69438fe23b1b5
+Page 2: 2026-12-31T20:19:27.273Z to 2026-12-31T20:19:27.633Z, HTTP 200, SHA-256 b01b130f68d9eba44e5b0c6d16e01f88f134c2e006fa9b76458953413a41d31a
+Page 3: 2026-12-31T20:19:27.635Z to 2026-12-31T20:19:27.998Z, HTTP 200, SHA-256 3cc3b5d7429078f78188848cfcb3aa661e639a17ea5ddd420edc8d09c0640fff
+Page 4: 2026-12-31T20:19:28.002Z to 2026-12-31T20:19:28.432Z, HTTP 200, SHA-256 ac00ae58d35c66ef0123efe487bf1a2daaffed0aef246877548f7bb70a50a58a
+Page 5: 2026-12-31T20:19:28.438Z to 2026-12-31T20:19:28.785Z, HTTP 200, SHA-256 856c5dcd80ed9c8c51c5a41f304cb95ea0a6dfdb95f5343e80d3e33b4bea113e
+Page 6: 2026-12-31T20:19:28.791Z to 2026-12-31T20:19:29.222Z, HTTP 200, SHA-256 bd9ea6a8bf3b09dbc136ecaa9311c54d81e1188cb87889e01122e7bb6c582456
+Page 7: 2026-12-31T20:19:29.228Z to 2026-12-31T20:19:29.489Z, HTTP 200, SHA-256 6685339ce60bc70274da5cb3729a97abf9cf77151c7d19100e0c97823a1d2964
+Private snapshot SHA-256 (uncompressed): 563baa024645c947c965572bbc576135ddef3bb0f742bd433241fb325796e247
