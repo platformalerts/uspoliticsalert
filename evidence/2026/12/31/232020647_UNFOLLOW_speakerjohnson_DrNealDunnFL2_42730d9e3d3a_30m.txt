@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 232020647_UNFOLLOW_speakerjohnson_DrNealDunnFL2_42730d9e3d3a.txt
+Original SHA-256: d7b7a0b2b8ca0b6c75e7bacd3b01a0e3e0f75fe64d386f7f9513746cfad70b64
+Change: UNFOLLOW @speakerjohnson (ID 827279765287559171) -> @DrNealDunnFL2 (ID 815952318487298048)
+Original observation (UTC): 2026-12-31T23:20:20.647Z
+Verified at (UTC): 2026-12-31T23:50:24.190Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-31T23:20:23.707Z
+Profile response SHA-256: 4cf4974f28d84847fdbe2376feec800f4c76cc939dd75a8b50197be7905b5994
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 754
+GET https://api.twitter.com/2/users/827279765287559171/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-31T23:50:23.846Z to 2026-12-31T23:50:24.190Z, HTTP 200, SHA-256 98622bd60a848567b03be2cfa2f5817ce86a99ac63c9dbedfbb249a312425f62
+Private snapshot SHA-256 (uncompressed): ec79978bb63f8ccec6207973685975e7a2a07086fbf4460aa742610755a6275c
