@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 115607086_FOLLOW_katiezacharia_MaxBlumenthal_af25ed5e5740.txt
+Original SHA-256: 841c99bc04e0188c391865a88422a0c8ba8b345bd9c3ad37d78d4f36830341ae
+Change: FOLLOW @katiezacharia (ID 1589725007189458947) -> @MaxBlumenthal (ID 53789862)
+Original observation (UTC): 2026-12-31T11:56:07.086Z
+Verified at (UTC): 2026-12-31T12:26:17.122Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-31T11:56:15.917Z
+Profile response SHA-256: e78872bf4cbe19cf195c5488d0e02253ece6feb9d784b216ec858006218ea00f
+Latest visible post (UTC): 2026-12-30T22:16:59Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2645
+GET https://api.twitter.com/2/users/1589725007189458947/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-31T12:26:15.867Z to 2026-12-31T12:26:16.456Z, HTTP 200, SHA-256 3f21eee76d8d3bb25324c763f22cb0ab839566940f95882de88c607fcb647fcb
+Page 2: 2026-12-31T12:26:16.459Z to 2026-12-31T12:26:16.794Z, HTTP 200, SHA-256 58683012db19d924a3bd36c54b43fd89be9505c4d507f339db8c17014ceac77e
+Page 3: 2026-12-31T12:26:16.797Z to 2026-12-31T12:26:17.122Z, HTTP 200, SHA-256 918c726e002e3983b916351231b67575deed885ee89cacc08ea0530e2bbb8480
+Private snapshot SHA-256 (uncompressed): 833880734965821a0b41ff3d462a623c96ed0f218249f2f950e2b5d6d158d711
