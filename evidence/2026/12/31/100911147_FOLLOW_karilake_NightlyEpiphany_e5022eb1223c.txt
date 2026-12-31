@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 100911147_FOLLOW_karilake_NightlyEpiphany_e5022eb1223c
+Change: FOLLOW (inferred from account IDs)
+Source: @karilake (ID 1082197856) https://x.com/karilake
+Target: @NightlyEpiphany (ID 2035452119025946624) https://x.com/NightlyEpiphany
+X account fields (JSON extract): {"id":"2035452119025946624","name":"Titi ‎ᖭི༏ᖫྀ⋆˖⁺‧｡.:♡･:.｡","username":"NightlyEpiphany"}
+Observed at (UTC): 2026-12-31T10:09:11.147Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1074
+GET https://api.twitter.com/2/users/1082197856/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-30T13:27:15.579Z to 2026-12-30T13:27:16.003Z, HTTP 200, SHA-256 608bd50bcb4f99808efd714353d0b5b0d654a9fb857b6c9028f9ef0e41fc7921
+Page 2: 2026-12-30T13:27:16.005Z to 2026-12-30T13:27:16.252Z, HTTP 200, SHA-256 c61f64e5b91cd16754deb97038e9bf08678b9e41a3e5a93fcf369f1930ca1c4d
+Private snapshot SHA-256 (uncompressed): 5f783c33412bc1714fde1d05747c3906e0b749044ee50b9029c242a572fedb9d
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1075
+GET https://api.twitter.com/2/users/1082197856/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-31T10:09:10.483Z to 2026-12-31T10:09:10.891Z, HTTP 200, SHA-256 c91a0f249a8c412b3eefc6a5cd6d98317beceabc63419808e09c84d14bae54e7
+Page 2: 2026-12-31T10:09:10.898Z to 2026-12-31T10:09:11.147Z, HTTP 200, SHA-256 c9b4abab14a2cc8451c35393cb05479fb8567daf764b283e4c4cf8f63c7c8084
+Private snapshot SHA-256 (uncompressed): 0a67e32d718f2e2651f5e24a0bd04ed2ad799127510b101c4a26db1f20da99a6
