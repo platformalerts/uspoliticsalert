@@ -1,0 +1,22 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 222013537_FOLLOW_housegop_GOPLeader_b5f36806785c.txt
+Original SHA-256: cd69f0dc54acdfe6d592e5e5b63ff426b98da320aa1a1c0738753e447a8d0c6f
+Change: FOLLOW @housegop (ID 15207668) -> @GOPLeader (ID 2128500543609847810)
+Original observation (UTC): 2026-12-31T22:20:13.537Z
+Verified at (UTC): 2026-12-31T22:50:15.146Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-31T22:20:18.079Z
+Profile response SHA-256: c48ea8ec551ebb5deb7df4456ea484b02058623d4d956d3e1c621d9d8cd2e333
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 673
+GET https://api.twitter.com/2/users/15207668/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-31T22:50:14.854Z to 2026-12-31T22:50:15.146Z, HTTP 200, SHA-256 840419507f12bc17661030a542a0cfae0ded7d1ebdef8799ab76eb4ce8a0bcd8
+Private snapshot SHA-256 (uncompressed): 5b40ed046e256f7400149fc399c5a8a9dd56f871a924d9ab6e226848eacce2e9
