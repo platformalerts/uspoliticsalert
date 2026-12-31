@@ -1,0 +1,30 @@
+Platform Alerts | X following list observation
+Evidence ID: 194332604_FOLLOW_adl_GovKathyHochul_4dbbeb535827
+Change: FOLLOW (inferred from account IDs)
+Source: @adl (ID 19670226) https://x.com/adl
+Target: @GovKathyHochul (ID 2977083957) https://x.com/GovKathyHochul
+X account fields (JSON extract): {"id":"2977083957","name":"Governor Kathy Hochul","username":"GovKathyHochul"}
+Observed at (UTC): 2026-12-31T19:43:32.604Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 3820
+GET https://api.twitter.com/2/users/19670226/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-31T07:06:53.241Z to 2026-12-31T07:06:53.573Z, HTTP 200, SHA-256 531ff875f865ad9c52f922651c47ca1a9e9918ead852d860cba9a541c44b5480
+Page 2: 2026-12-31T07:06:53.576Z to 2026-12-31T07:06:53.936Z, HTTP 200, SHA-256 cfb312eeabdaf420e9db08d3b74ca655253085a46ce0cea436c48dd773b39a09
+Page 3: 2026-12-31T07:06:53.939Z to 2026-12-31T07:06:54.335Z, HTTP 200, SHA-256 69cc648d9b88f2e826211302e5184dc2cec632ea164b0e47560a688cc505a993
+Page 4: 2026-12-31T07:06:54.337Z to 2026-12-31T07:06:54.757Z, HTTP 200, SHA-256 8e30912372513d0e88a8e81ea63e2eefea100a1155c405a11ee5f22f54496190
+Private snapshot SHA-256 (uncompressed): 582b609bfe46d39355d9be8226c296133cd3586a8a7b1a870b1d9f0f1574fc37
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 3821
+GET https://api.twitter.com/2/users/19670226/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-31T19:43:31.052Z to 2026-12-31T19:43:31.432Z, HTTP 200, SHA-256 3849667fa3df6f4ddf31b44d06297d36b8abf94cdef1c8a8e8a355141988c286
+Page 2: 2026-12-31T19:43:31.435Z to 2026-12-31T19:43:31.861Z, HTTP 200, SHA-256 e1034426d4969b532ec42bb6e15485dc29cc8d1a7defeff4ddbf87b2d08ed97a
+Page 3: 2026-12-31T19:43:31.866Z to 2026-12-31T19:43:32.244Z, HTTP 200, SHA-256 bafb1a7dced3cfac15d56d5e254aa872c50edba816e8b2b9c2ea8a2847aa82d9
+Page 4: 2026-12-31T19:43:32.248Z to 2026-12-31T19:43:32.604Z, HTTP 200, SHA-256 e24e3f580e83e9b4f004896bcc1e22dfbf0b6254110eb295e9cb537dde444cae
+Private snapshot SHA-256 (uncompressed): a9810035965d789c91646fad892a33528c45895fc8a56d71555637c81fdce8cc
