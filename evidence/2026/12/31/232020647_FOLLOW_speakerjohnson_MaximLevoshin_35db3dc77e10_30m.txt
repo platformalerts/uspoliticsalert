@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 232020647_FOLLOW_speakerjohnson_MaximLevoshin_35db3dc77e10.txt
+Original SHA-256: 345be3267a419e51902b4c1b3223593e926396b0d1bb94c91cdfdc80cf6232a8
+Change: FOLLOW @speakerjohnson (ID 827279765287559171) -> @MaximLevoshin (ID 1553503975)
+Original observation (UTC): 2026-12-31T23:20:20.647Z
+Verified at (UTC): 2026-12-31T23:50:24.190Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-31T23:20:23.518Z
+Profile response SHA-256: c8d70c2ea5fd7eb6fd24b6df9298494c29ce3f2c5fd5b06cb8b90b8c111feec0
+Latest visible post (UTC): 2026-12-31T23:19:46Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 754
+GET https://api.twitter.com/2/users/827279765287559171/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-31T23:50:23.846Z to 2026-12-31T23:50:24.190Z, HTTP 200, SHA-256 98622bd60a848567b03be2cfa2f5817ce86a99ac63c9dbedfbb249a312425f62
+Private snapshot SHA-256 (uncompressed): ec79978bb63f8ccec6207973685975e7a2a07086fbf4460aa742610755a6275c
