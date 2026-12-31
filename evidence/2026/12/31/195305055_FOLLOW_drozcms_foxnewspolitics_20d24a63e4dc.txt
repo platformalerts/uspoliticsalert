@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 195305055_FOLLOW_drozcms_foxnewspolitics_20d24a63e4dc
+Change: FOLLOW (inferred from account IDs)
+Source: @drozcms (ID 1879946117544128512) https://x.com/drozcms
+Target: @foxnewspolitics (ID 16032925) https://x.com/foxnewspolitics
+X account fields (JSON extract): {"id":"16032925","name":"Fox News Politics","username":"foxnewspolitics"}
+Observed at (UTC): 2026-12-31T19:53:05.055Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 128
+GET https://api.twitter.com/2/users/1879946117544128512/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-31T11:43:12.020Z to 2026-12-31T11:43:12.259Z, HTTP 200, SHA-256 588afbadf21951c4881888da8b1415392a02424961410d953628b4383cb1da38
+Private snapshot SHA-256 (uncompressed): 1c245cb5c99600539627eb8311fc850382ab07c1772045e2f35a53ae1ff0303a
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 129
+GET https://api.twitter.com/2/users/1879946117544128512/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-31T19:53:04.813Z to 2026-12-31T19:53:05.055Z, HTTP 200, SHA-256 b3694fccff2f8e0f8aded13898fc0a3b2858edc55c8b5b565e5db79e69f510ce
+Private snapshot SHA-256 (uncompressed): 519c6419424f7f687663119a73b638dcb8182930b7187d07a1c907332b5193ee
