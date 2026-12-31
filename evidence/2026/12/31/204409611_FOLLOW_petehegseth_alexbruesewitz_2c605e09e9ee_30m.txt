@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 204409611_FOLLOW_petehegseth_alexbruesewitz_2c605e09e9ee.txt
+Original SHA-256: cbbbd468dd54b343c895fdbbc7a04d05546a5d42e6027cb6d460f818f0f1bc63
+Change: FOLLOW @petehegseth (ID 1518709627927633920) -> @alexbruesewitz (ID 499154896)
+Original observation (UTC): 2026-12-31T20:44:09.611Z
+Verified at (UTC): 2026-12-31T21:14:17.215Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-31T20:44:14.146Z
+Profile response SHA-256: 4c87ffaaa9b1bfa5d1e93838fa76a992e56a1c3de7557ff2bc42b0a5782fd557
+Latest visible post (UTC): 2026-12-31T20:30:16Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 551
+GET https://api.twitter.com/2/users/1518709627927633920/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-31T21:14:16.869Z to 2026-12-31T21:14:17.215Z, HTTP 200, SHA-256 48cd7ba439a205eaae0f91d021ff6558a3a2209f2ed89a7b16378fef3ce3e22f
+Private snapshot SHA-256 (uncompressed): bd71c4e4ea6c3adb0eed256405909367cb3430329db8083920af9254a9980444
