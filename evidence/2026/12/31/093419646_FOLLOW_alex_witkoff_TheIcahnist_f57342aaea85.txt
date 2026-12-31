@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 093419646_FOLLOW_alex_witkoff_TheIcahnist_f57342aaea85
+Change: FOLLOW (inferred from account IDs)
+Source: @alex_witkoff (ID 1813196080848265217) https://x.com/alex_witkoff
+Target: @TheIcahnist (ID 1661140531274031105) https://x.com/TheIcahnist
+X account fields (JSON extract): {"id":"1661140531274031105","name":"Commentary | The Icahnist (Unaffiliated)","username":"TheIcahnist"}
+Observed at (UTC): 2026-12-31T09:34:19.646Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 690
+GET https://api.twitter.com/2/users/1813196080848265217/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-30T19:33:09.824Z to 2026-12-30T19:33:10.153Z, HTTP 200, SHA-256 152c1b0e40599c585f0e0d20395f25f294040ad18163dde198498e5416d10c8f
+Private snapshot SHA-256 (uncompressed): e7aa77e50dec6fffede457d3463ac7286df1a54c47ca134769472b4091cd7a9f
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 691
+GET https://api.twitter.com/2/users/1813196080848265217/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-31T09:34:19.277Z to 2026-12-31T09:34:19.646Z, HTTP 200, SHA-256 cd11170dd02cad67d7540d489e715122d7283c23adcb102e77ec0b1f9365ac22
+Private snapshot SHA-256 (uncompressed): 917c7a0e4cbec11e21cbbc336b41fc36ae0d9d16554ebe96f874b4b9e23075f0
