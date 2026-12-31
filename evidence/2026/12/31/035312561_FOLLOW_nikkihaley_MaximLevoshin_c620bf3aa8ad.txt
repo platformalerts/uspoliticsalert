@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 035312561_FOLLOW_nikkihaley_MaximLevoshin_c620bf3aa8ad
+Change: FOLLOW (inferred from account IDs)
+Source: @nikkihaley (ID 1079776144524754944) https://x.com/nikkihaley
+Target: @MaximLevoshin (ID 1553503975) https://x.com/MaximLevoshin
+X account fields (JSON extract): {"id":"1553503975","name":"Max Levoshin","username":"MaximLevoshin"}
+Observed at (UTC): 2026-12-31T03:53:12.561Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 838
+GET https://api.twitter.com/2/users/1079776144524754944/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-30T21:10:14.564Z to 2026-12-30T21:10:14.907Z, HTTP 200, SHA-256 08b60c3ae9fb000184e6f3943608895eaaa56eaaf0507e9510133a4a938a83d5
+Private snapshot SHA-256 (uncompressed): 0a27e445d35b2c46c4118819aff5b29904c0da42fe75cb7d999d408bf08d8424
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 840
+GET https://api.twitter.com/2/users/1079776144524754944/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-31T03:53:12.217Z to 2026-12-31T03:53:12.561Z, HTTP 200, SHA-256 99797c6e587f248474cd1ac49d2255c1ef1d5403124ad0dbdf2d5ad07427b87c
+Private snapshot SHA-256 (uncompressed): df6d983797c670bbf767b0978bc5785a24cba50fc4f416dd2b3f4f1c6a06ca90
