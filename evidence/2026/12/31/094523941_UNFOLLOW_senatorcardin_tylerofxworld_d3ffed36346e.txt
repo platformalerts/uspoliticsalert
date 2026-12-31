@@ -1,0 +1,30 @@
+Platform Alerts | X following list observation
+Evidence ID: 094523941_UNFOLLOW_senatorcardin_tylerofxworld_d3ffed36346e
+Change: UNFOLLOW (inferred from account IDs)
+Source: @senatorcardin (ID 109071031) https://x.com/senatorcardin
+Target: @tylerofxworld (ID 143601713) https://x.com/tylerofxworld
+X account fields (JSON extract): {"id":"143601713","name":"tyler","username":"tylerofxworld"}
+Observed at (UTC): 2026-12-31T09:45:23.941Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 3412
+GET https://api.twitter.com/2/users/109071031/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-30T16:21:18.052Z to 2026-12-30T16:21:18.456Z, HTTP 200, SHA-256 81341e9bfa7a4377f9638a5cbfabbeb968dd99dd1a0702417073edf7158cd272
+Page 2: 2026-12-30T16:21:18.460Z to 2026-12-30T16:21:18.856Z, HTTP 200, SHA-256 992c14048bb462af99923fdaf1b462b73e44ad85a562a75e5e1bf35c0e07fcf3
+Page 3: 2026-12-30T16:21:18.859Z to 2026-12-30T16:21:19.272Z, HTTP 200, SHA-256 c535d023a1febb48fd3ec104244668100ccd64883217085c234736839de9083b
+Page 4: 2026-12-30T16:21:19.276Z to 2026-12-30T16:21:19.596Z, HTTP 200, SHA-256 226dbf0ba6f6246c2c97e3b546344198ba04b5ce17a786a054ddb3957659f0b8
+Private snapshot SHA-256 (uncompressed): 0385aa5a762d6b0bbfb8182d36859bbef8e32bcaeda87f7e56af8adaba0ed64d
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 3411
+GET https://api.twitter.com/2/users/109071031/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-31T09:45:22.465Z to 2026-12-31T09:45:22.955Z, HTTP 200, SHA-256 81341e9bfa7a4377f9638a5cbfabbeb968dd99dd1a0702417073edf7158cd272
+Page 2: 2026-12-31T09:45:22.957Z to 2026-12-31T09:45:23.300Z, HTTP 200, SHA-256 79a38abb93dab7dc43f90697755648a7c15a088f883ddbb8dafe949895834bfd
+Page 3: 2026-12-31T09:45:23.303Z to 2026-12-31T09:45:23.655Z, HTTP 200, SHA-256 b0c3b7910e2bdb320d6bd29cec8af2d955c4f7a8e9ccc31fe9e8067069c888ed
+Page 4: 2026-12-31T09:45:23.657Z to 2026-12-31T09:45:23.941Z, HTTP 200, SHA-256 b1a6b2fff689eeb65332ff1c21f265d0ebabd0cb831417d8756bba0a6614aab4
+Private snapshot SHA-256 (uncompressed): e98c7969a7d9e24374d396efc66f63852b5a0a1df743cf3ea0f83ae57ac27c70
