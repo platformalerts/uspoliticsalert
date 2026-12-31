@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 232020647_FOLLOW_speakerjohnson_LexVeteris_3cc674eee572
+Change: FOLLOW (inferred from account IDs)
+Source: @speakerjohnson (ID 827279765287559171) https://x.com/speakerjohnson
+Target: @LexVeteris (ID 1741492853547683840) https://x.com/LexVeteris
+X account fields (JSON extract): {"id":"1741492853547683840","name":"Lex Veteris","username":"LexVeteris"}
+Observed at (UTC): 2026-12-31T23:20:20.647Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 752
+GET https://api.twitter.com/2/users/827279765287559171/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-31T12:53:06.186Z to 2026-12-31T12:53:06.554Z, HTTP 200, SHA-256 53a73df351b0fc9fb8379f9ad26b87909693e7c29e4754382de5b5e9f2aa7a56
+Private snapshot SHA-256 (uncompressed): f1397fa2bdfecf640df5681807b92e03664dd11ce44eac8ac9db2f935b04daba
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 754
+GET https://api.twitter.com/2/users/827279765287559171/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-31T23:20:20.306Z to 2026-12-31T23:20:20.647Z, HTTP 200, SHA-256 98622bd60a848567b03be2cfa2f5817ce86a99ac63c9dbedfbb249a312425f62
+Private snapshot SHA-256 (uncompressed): 33ccefac3a1c37772e00150a898c4d7ecc39f928b5db2c46c1d452f5d3bb3edf
