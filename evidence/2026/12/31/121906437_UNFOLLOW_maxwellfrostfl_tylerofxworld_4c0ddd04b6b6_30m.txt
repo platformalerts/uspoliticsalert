@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 121906437_UNFOLLOW_maxwellfrostfl_tylerofxworld_4c0ddd04b6b6.txt
+Original SHA-256: 46fae6dd708b9e34d7ca8ec282393c76e885dfdc95c3362eab2faeb16cb872fb
+Change: UNFOLLOW @maxwellfrostfl (ID 67309671) -> @tylerofxworld (ID 143601713)
+Original observation (UTC): 2026-12-31T12:19:06.437Z
+Verified at (UTC): 2026-12-31T12:49:14.336Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: suspended
+Checked at (UTC): 2026-12-31T12:19:14.685Z
+Profile response SHA-256: d5b75a7e95d084009939e4c62cc40c3e7579a3bdae7e1e7099639cf6224cac56
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2982
+GET https://api.twitter.com/2/users/67309671/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-31T12:49:13.064Z to 2026-12-31T12:49:13.467Z, HTTP 200, SHA-256 3fa73684c6c2d63516676af032f2e88f0c72ad54da99a908cc2375daf78247ec
+Page 2: 2026-12-31T12:49:13.471Z to 2026-12-31T12:49:13.957Z, HTTP 200, SHA-256 cf49252f3ffb8d7a34553b5b13e008e9b1e9445dd1484abe62b033852c3f8644
+Page 3: 2026-12-31T12:49:13.960Z to 2026-12-31T12:49:14.336Z, HTTP 200, SHA-256 83e9a423a64fad9086720a984cf81d37a90782f01820772ea1e54794a662d2e4
+Private snapshot SHA-256 (uncompressed): 34dca8979d821118dd188cc2ae21b60d48b62091830a6e55a76da40d5905457c
