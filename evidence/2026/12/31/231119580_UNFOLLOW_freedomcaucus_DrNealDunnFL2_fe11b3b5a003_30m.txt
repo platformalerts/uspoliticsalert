@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 231119580_UNFOLLOW_freedomcaucus_DrNealDunnFL2_fe11b3b5a003.txt
+Original SHA-256: c05cc91b5cd64201da5a0887edbc807787dcdff2743ab33bb8e442d855108925
+Change: UNFOLLOW @freedomcaucus (ID 2990729241) -> @DrNealDunnFL2 (ID 815952318487298048)
+Original observation (UTC): 2026-12-31T23:11:19.580Z
+Verified at (UTC): 2026-12-31T23:41:22.645Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-31T23:11:20.232Z
+Profile response SHA-256: 4cf4974f28d84847fdbe2376feec800f4c76cc939dd75a8b50197be7905b5994
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1179
+GET https://api.twitter.com/2/users/2990729241/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-31T23:41:22.032Z to 2026-12-31T23:41:22.379Z, HTTP 200, SHA-256 aaf13982c8f78b16a658e77befc2f7b984a7d4745fb943ca64d0d2f83b8f6d4f
+Page 2: 2026-12-31T23:41:22.381Z to 2026-12-31T23:41:22.645Z, HTTP 200, SHA-256 1aac02512b82abde0b691284949ff3d53be3dfc8a2b1927750e31889b8fa6ecf
+Private snapshot SHA-256 (uncompressed): 81d40deee481d3c0ea64e81e9a549ce8610ae4c04492799c75a74df1c070bce5
