@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 011711746_FOLLOW_ourrevolution_CNN_Oppmann_9da1cfa13ce8.txt
+Original SHA-256: c4429d44324def88f29d87780fc874492364ebb55b312180a2d16f76a541c85c
+Change: FOLLOW @ourrevolution (ID 753623149929869312) -> @CNN_Oppmann (ID 17911562)
+Original observation (UTC): 2026-12-31T01:17:11.746Z
+Verified at (UTC): 2026-12-31T01:47:17.775Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-31T01:17:19.318Z
+Profile response SHA-256: cfab515359a155a05ad79ecb01676b030eb701657d142b1888586ee54becc8d7
+Latest visible post (UTC): 2026-12-30T23:41:38Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2781
+GET https://api.twitter.com/2/users/753623149929869312/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-31T01:47:16.267Z to 2026-12-31T01:47:16.595Z, HTTP 200, SHA-256 26276a10153ca912cff97bf69f3fcc49aea3062a5284f34e5799132dca2ee743
+Page 2: 2026-12-31T01:47:16.599Z to 2026-12-31T01:47:16.986Z, HTTP 200, SHA-256 859cf71d7db96ecdf996fc24824a6b464a51e2cf0111c154ac60f56cfffcd65d
+Page 3: 2026-12-31T01:47:16.993Z to 2026-12-31T01:47:17.775Z, HTTP 200, SHA-256 722091cf4f73fc53354fb5483ac6147e702f716428aa465b48b4fcb70f856542
+Private snapshot SHA-256 (uncompressed): 39e163e7c38c72e8c3cdbcba50b73a6a71191ff3a0f55d5936edd63ab2513b42
