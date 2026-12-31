@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 232607630_UNFOLLOW_repjasmine_AlDiaDallas_3cc26b59cedd.txt
+Original SHA-256: a126a35a7c36ca97d9b81c67e984441eceb75e6fddb36799ada07e2ea1c6fcb1
+Change: UNFOLLOW @repjasmine (ID 1609974443631157248) -> @AlDiaDallas (ID 26591584)
+Original observation (UTC): 2026-12-31T23:26:07.630Z
+Verified at (UTC): 2026-12-31T23:56:17.205Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-31T23:26:12.033Z
+Profile response SHA-256: 505335ad6f9f63f81af3cc5882a284a8bb7090b573f5e4a16bcc910e97d72e69
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 836
+GET https://api.twitter.com/2/users/1609974443631157248/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-31T23:56:16.851Z to 2026-12-31T23:56:17.205Z, HTTP 200, SHA-256 c5792770d620e66519658b01a734430ada081e0982d7dc511ba46cbe0c5af777
+Private snapshot SHA-256 (uncompressed): 10f4cf7b34b3fc9f893776f80095ddfb70aa48c85e69fb2f749f5c2c0aa7275b
