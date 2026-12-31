@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 054706856_FOLLOW_basedmikelee_TheShoshon_63ec2fb26b4e.txt
+Original SHA-256: 56914d2b93e7f1527142362daaf6f6d585642bcef7bdce9bb8a7fb481c3ed124
+Change: FOLLOW @basedmikelee (ID 1551266822460162051) -> @TheShoshon (ID 1562473114285379584)
+Original observation (UTC): 2026-12-31T05:47:06.856Z
+Verified at (UTC): 2026-12-31T06:17:13.664Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-31T05:47:11.434Z
+Profile response SHA-256: d7b8d119ee2a26a7c295110f152e92e36817b041b9f120e441b828435bac271b
+Latest visible post (UTC): 2026-12-30T13:58:02Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4111
+GET https://api.twitter.com/2/users/1551266822460162051/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-31T06:17:11.844Z to 2026-12-31T06:17:12.222Z, HTTP 200, SHA-256 f137cd0e57e22f105d1ff2a833cb290ff95508af5a799689a6ac2df8b6dedbd4
+Page 2: 2026-12-31T06:17:12.225Z to 2026-12-31T06:17:12.577Z, HTTP 200, SHA-256 fcb89ea34ccff79cfbd809e7efe76637c80fa9c64514a3893ef43d5aa24657b3
+Page 3: 2026-12-31T06:17:12.581Z to 2026-12-31T06:17:12.961Z, HTTP 200, SHA-256 76d4a6536d6ffd7dca415d1154b2d6193b1bf3d26510515a99abb1699dbe6140
+Page 4: 2026-12-31T06:17:12.969Z to 2026-12-31T06:17:13.414Z, HTTP 200, SHA-256 db0add1105267c9d90098dd854d764697bb0711e60b6153c964f26852d7651b6
+Page 5: 2026-12-31T06:17:13.420Z to 2026-12-31T06:17:13.664Z, HTTP 200, SHA-256 444355160c68207efb05ad68f92df3308b5fb9712857067f57d6fd9cbde500c0
+Private snapshot SHA-256 (uncompressed): 1c908a53ac0ca5003113d44f670729dca3b0a6c9949b2a57283c013320844c46
