@@ -1,0 +1,30 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 225311346_FOLLOW_lpnational_johnbald__eef525490d77.txt
+Original SHA-256: 34294a51d7bec1158180aff866c25eba6d48a945483aa9e39146a6e0444bc70a
+Change: FOLLOW @lpnational (ID 31464977) -> @johnbald_ (ID 1550636088682856448)
+Original observation (UTC): 2026-12-31T22:53:11.346Z
+Verified at (UTC): 2026-12-31T23:23:19.594Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-31T22:53:13.957Z
+Profile response SHA-256: d143ddf95619aa3c0248f0e320b6aa6f428c95c1596dbd03bcb37724da317e42
+Latest visible post (UTC): 2026-12-31T15:47:26Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 6680
+GET https://api.twitter.com/2/users/31464977/following?max_results=1000
+Pages: 7 (no further token)
+Page 1: 2026-12-31T23:23:16.857Z to 2026-12-31T23:23:17.232Z, HTTP 200, SHA-256 4ea731b70b200a82f805915130fbc6b17e8a302417638d66834f95a31b144bb8
+Page 2: 2026-12-31T23:23:17.235Z to 2026-12-31T23:23:17.676Z, HTTP 200, SHA-256 4daf22125390b6ada3faf3687238d2bf11d245654c66f4f4532578d83c89bd61
+Page 3: 2026-12-31T23:23:17.680Z to 2026-12-31T23:23:18.119Z, HTTP 200, SHA-256 d63ca8cdaa40d56ae63efc7c67eae1920a29bf8e2757559154b3fe77f0e9e60d
+Page 4: 2026-12-31T23:23:18.123Z to 2026-12-31T23:23:18.484Z, HTTP 200, SHA-256 32f49441360640936605bcfeba853ebd6db9c6ead1d9e25eb9663337db39b35c
+Page 5: 2026-12-31T23:23:18.495Z to 2026-12-31T23:23:18.868Z, HTTP 200, SHA-256 ba7b41a42e4a36fc49ab8b0235c1be14b1b31df1321f306c8b135e262539a058
+Page 6: 2026-12-31T23:23:18.879Z to 2026-12-31T23:23:19.275Z, HTTP 200, SHA-256 e5e39bf887e32d69a245deb63914cd37e866cb59b9c1afc457b98d94e428b804
+Page 7: 2026-12-31T23:23:19.280Z to 2026-12-31T23:23:19.594Z, HTTP 200, SHA-256 b207ac558bd01c977e4c59c1b9d115098cda38e16ad2c6577321797203d7cdda
+Private snapshot SHA-256 (uncompressed): 2b9d71359b46a59f7ec3bedd91ab69baeabcd7bce7dc967754f7643ec2fca65b
