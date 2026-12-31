@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 154709769_FOLLOW_katiezacharia_intrinsicvalyou_ce01a86a243f
+Change: FOLLOW (inferred from account IDs)
+Source: @katiezacharia (ID 1589725007189458947) https://x.com/katiezacharia
+Target: @intrinsicvalyou (ID 1323869257407614977) https://x.com/intrinsicvalyou
+X account fields (JSON extract): {"id":"1323869257407614977","name":"Intrinsic","username":"intrinsicvalyou"}
+Observed at (UTC): 2026-12-31T15:47:09.769Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2645
+GET https://api.twitter.com/2/users/1589725007189458947/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-31T11:56:05.525Z to 2026-12-31T11:56:05.963Z, HTTP 200, SHA-256 3f21eee76d8d3bb25324c763f22cb0ab839566940f95882de88c607fcb647fcb
+Page 2: 2026-12-31T11:56:05.969Z to 2026-12-31T11:56:06.537Z, HTTP 200, SHA-256 58683012db19d924a3bd36c54b43fd89be9505c4d507f339db8c17014ceac77e
+Page 3: 2026-12-31T11:56:06.543Z to 2026-12-31T11:56:07.086Z, HTTP 200, SHA-256 918c726e002e3983b916351231b67575deed885ee89cacc08ea0530e2bbb8480
+Private snapshot SHA-256 (uncompressed): 9daa5d0a10db591e339a458f78786502947aac7c4edcf9f1a72640f37dcefd7e
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2646
+GET https://api.twitter.com/2/users/1589725007189458947/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-31T15:47:08.637Z to 2026-12-31T15:47:09.054Z, HTTP 200, SHA-256 990ac32989f6a0fd58136cfd4ad29f6bb3612c0f178bf0d2fb8e72d37b005081
+Page 2: 2026-12-31T15:47:09.056Z to 2026-12-31T15:47:09.408Z, HTTP 200, SHA-256 1fa96c9de562ea980936fc8dab3f9f1ba38a9fe59040f8822dc5432d0ee7e7c0
+Page 3: 2026-12-31T15:47:09.413Z to 2026-12-31T15:47:09.769Z, HTTP 200, SHA-256 5a0cc51a3e473353798fc18aa86237d76eef1d05a4ece49219d7f90bc4fe8458
+Private snapshot SHA-256 (uncompressed): b43033a8c690e590bfb8f20158801d8cc0b5271eaa8de43e4f4d5cebb2e717a4
