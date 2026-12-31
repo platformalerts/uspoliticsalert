@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 052448557_UNFOLLOW_cpac_jillybee_30a8f9efafe3.txt
+Original SHA-256: f309f6d242c91baf78585d981fe3f7f3d2ff4296e399558604036f94a321da8b
+Change: UNFOLLOW @cpac (ID 120295432) -> @jillybee (ID 14229390)
+Original observation (UTC): 2026-12-31T05:24:48.557Z
+Verified at (UTC): 2026-12-31T05:55:00.750Z
+Elapsed seconds: 1812
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-31T05:24:58.403Z
+Profile response SHA-256: 96f3b899cf2b43c26b0870092c6facfe244b434422a72eef95e640c296f1ed96
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 4998
+GET https://api.twitter.com/2/users/120295432/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-31T05:54:58.877Z to 2026-12-31T05:54:59.233Z, HTTP 200, SHA-256 0477e612162626b38e7f41feb705816dc9fa3942c561b7852c197fb2f8ba08fe
+Page 2: 2026-12-31T05:54:59.236Z to 2026-12-31T05:54:59.622Z, HTTP 200, SHA-256 0c094e96ad5017fc0e8f0faa31860ade12418d13646bea69c6fec57ea66ac4b3
+Page 3: 2026-12-31T05:54:59.624Z to 2026-12-31T05:55:00.008Z, HTTP 200, SHA-256 1511eaedce31c96a6e8532a0ada06231a3a11b19de544c160f978e1c8da1ae7a
+Page 4: 2026-12-31T05:55:00.013Z to 2026-12-31T05:55:00.352Z, HTTP 200, SHA-256 04d844eb4e403ec4d2260c023f029686483f99e28d6595af26449d81c25b00ac
+Page 5: 2026-12-31T05:55:00.354Z to 2026-12-31T05:55:00.750Z, HTTP 200, SHA-256 7c62dc45db34b2b24050af1fa387e25cade65bb4a1ebb97e0d289416cd2f607b
+Private snapshot SHA-256 (uncompressed): 3f4f8839bdaaae9ff65b00dedeb5bdbeedce21601aeef3ce06ac5b2e2df21c4b
