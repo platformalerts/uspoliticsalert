@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 190329395_UNFOLLOW_tedcruz_TeamThead_Old_c57eab20c1f9.txt
+Original SHA-256: da9d8d6117353d59079921eb07a56f13bd624a5cd578b6bf03f800b68536aa81
+Change: UNFOLLOW @tedcruz (ID 23022687) -> @TeamThead_Old (ID 29597581)
+Original observation (UTC): 2026-12-31T19:03:29.395Z
+Verified at (UTC): 2026-12-31T19:33:34.120Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-31T19:03:34.332Z
+Profile response SHA-256: 695c1f9fa9404a49e66980a6c1f95cd09cc90780e2b4d287d64e1b56a7467354
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 5425
+GET https://api.twitter.com/2/users/23022687/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2026-12-31T19:33:31.852Z to 2026-12-31T19:33:32.296Z, HTTP 200, SHA-256 2b0d6a3ee1fc24344080062e87e00f9b79fe66fd8735393b5094d2d7bb6413f8
+Page 2: 2026-12-31T19:33:32.298Z to 2026-12-31T19:33:32.719Z, HTTP 200, SHA-256 7fac9dd7f07a01e6647f9b877f973364092ef5ce5304ad79d93586e984d452df
+Page 3: 2026-12-31T19:33:32.723Z to 2026-12-31T19:33:33.077Z, HTTP 200, SHA-256 589c15c0b5ccaaa3e2d9a6e0b8274548e875ac0e4118e405de90714bfee2a70d
+Page 4: 2026-12-31T19:33:33.081Z to 2026-12-31T19:33:33.462Z, HTTP 200, SHA-256 305a800c4ef686a8859adf53dc7c16acf3bdab39c9587c258a5b1146f04cf5bc
+Page 5: 2026-12-31T19:33:33.464Z to 2026-12-31T19:33:33.848Z, HTTP 200, SHA-256 753cdb54ae2716252acc1dd13ebe0866c3ea8bf8a6bd873c0ca0bc67cd04db09
+Page 6: 2026-12-31T19:33:33.851Z to 2026-12-31T19:33:34.120Z, HTTP 200, SHA-256 b8ca6e583d1eedea18b8ae7cad9a982fdd6ed856721dea7fb74cfb4175e2c8af
+Private snapshot SHA-256 (uncompressed): 700b3690bb62311898b4a26ed52fb68ee4f77d94bdf9921b54a33035b75b3fae
