@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 020355546_FOLLOW_hasanthehun_mattdinniman_e5171a9640fe
+Change: FOLLOW (inferred from account IDs)
+Source: @hasanthehun (ID 326756275) https://x.com/hasanthehun
+Target: @mattdinniman (ID 32825910) https://x.com/mattdinniman
+X account fields (JSON extract): {"id":"32825910","name":"Dungeon Crawler Matt","username":"mattdinniman"}
+Observed at (UTC): 2026-12-31T02:03:55.546Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2680
+GET https://api.twitter.com/2/users/326756275/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-30T18:13:14.715Z to 2026-12-30T18:13:15.198Z, HTTP 200, SHA-256 cace00aa747fedb5e6b3d3b7ea0f72b4fb5d2b2d7b1d6b2b57cf83c88fe67c74
+Page 2: 2026-12-30T18:13:15.201Z to 2026-12-30T18:13:15.529Z, HTTP 200, SHA-256 30773dffd2badad843b2cb424d417cdbe603aa6f18556588c17c06022f744023
+Page 3: 2026-12-30T18:13:15.537Z to 2026-12-30T18:13:15.888Z, HTTP 200, SHA-256 602b556a5ce32da94249e4b1262cdfffb77629595ea706468adbb511eef834cb
+Private snapshot SHA-256 (uncompressed): f40acf9a87f30cf66940a9bf5620b28d5901c786398f49fea7fede783e5a7eb1
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2680
+GET https://api.twitter.com/2/users/326756275/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-31T02:03:54.355Z to 2026-12-31T02:03:54.753Z, HTTP 200, SHA-256 79ee12045b4b9f17cc737ef11e3b6fab54c58cd3f6a7cd6a2de6d4dd8240232c
+Page 2: 2026-12-31T02:03:54.760Z to 2026-12-31T02:03:55.228Z, HTTP 200, SHA-256 674606c54472cd663b32e4b11a203b37e679e738f1cb13fddf22197a2a4caa86
+Page 3: 2026-12-31T02:03:55.230Z to 2026-12-31T02:03:55.546Z, HTTP 200, SHA-256 602b556a5ce32da94249e4b1262cdfffb77629595ea706468adbb511eef834cb
+Private snapshot SHA-256 (uncompressed): fcc5c04cca21b4db08e8a28e8eb8cd3afd9b06b7effe17061a8ce9ca8b97d475
