@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 173214654_FOLLOW_laurenboebert_DaJooosh_ae195e82623a.txt
+Original SHA-256: 3136728d34c76d2640c0ab255c203951cb41cbfc4f93131d126fd75587171c67
+Change: FOLLOW @laurenboebert (ID 1201670995435646976) -> @DaJooosh (ID 786912642)
+Original observation (UTC): 2026-12-31T17:32:14.654Z
+Verified at (UTC): 2026-12-31T18:02:15.858Z
+Elapsed seconds: 1801
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-31T17:32:19.150Z
+Profile response SHA-256: 21d78b3a05f511f95d983ea0fdd9d7a676f20e4c03be9d2c35e56b462bbfabc9
+Latest visible post (UTC): 2026-12-31T04:43:33Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2047
+GET https://api.twitter.com/2/users/1201670995435646976/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-31T18:02:14.838Z to 2026-12-31T18:02:15.171Z, HTTP 200, SHA-256 1ee7f70369c8d160979afbcaf5bdda5dfecec90aaae297f721928890c5cf3320
+Page 2: 2026-12-31T18:02:15.174Z to 2026-12-31T18:02:15.626Z, HTTP 200, SHA-256 117d5fb3beac5d9ff738bbb98d4d23b6f4dfc0f42010f67590d3338cf80a7033
+Page 3: 2026-12-31T18:02:15.633Z to 2026-12-31T18:02:15.858Z, HTTP 200, SHA-256 7c073c7ff53713d56931731d8f7f72e15174a9c48176f478171955bb61ef076c
+Private snapshot SHA-256 (uncompressed): 872cd2204335d961074bd36ef71fe40326edd2542d4d6242ba715005facc4be8
