@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 231119580_UNFOLLOW_freedomcaucus_DrNealDunnFL2_fe11b3b5a003
+Change: UNFOLLOW (inferred from account IDs)
+Source: @freedomcaucus (ID 2990729241) https://x.com/freedomcaucus
+Target: @DrNealDunnFL2 (ID 815952318487298048) https://x.com/DrNealDunnFL2
+X account fields (JSON extract): {"id":"815952318487298048","name":"Dr. Neal Dunn","username":"DrNealDunnFL2"}
+Observed at (UTC): 2026-12-31T23:11:19.580Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1180
+GET https://api.twitter.com/2/users/2990729241/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-31T11:14:15.128Z to 2026-12-31T11:14:15.734Z, HTTP 200, SHA-256 ef70c97b83a8f63866eb382161403734d2e7a4f42f0e45eb8823b0d1fb620f12
+Page 2: 2026-12-31T11:14:15.737Z to 2026-12-31T11:14:15.999Z, HTTP 200, SHA-256 bad5ebee34dfe80888fe5927fbfc525959ad927d67e77e160a693c0068e16119
+Private snapshot SHA-256 (uncompressed): ef8ebd25d1c98b9ccf841e41f47fa5c0cac79126f3b948898445e1bd26d7040d
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1179
+GET https://api.twitter.com/2/users/2990729241/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-31T23:11:18.844Z to 2026-12-31T23:11:19.274Z, HTTP 200, SHA-256 aaf13982c8f78b16a658e77befc2f7b984a7d4745fb943ca64d0d2f83b8f6d4f
+Page 2: 2026-12-31T23:11:19.279Z to 2026-12-31T23:11:19.580Z, HTTP 200, SHA-256 1aac02512b82abde0b691284949ff3d53be3dfc8a2b1927750e31889b8fa6ecf
+Private snapshot SHA-256 (uncompressed): 719f05b6f9aa1cc10f53453d0d5b474578529e69b1df7acbc9917aecb6267f06
