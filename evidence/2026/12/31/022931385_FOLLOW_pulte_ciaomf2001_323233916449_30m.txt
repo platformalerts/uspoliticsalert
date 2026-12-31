@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 022931385_FOLLOW_pulte_ciaomf2001_323233916449.txt
+Original SHA-256: 2a434b092c2436e71cf695346540ad832db8f06ba77ad24ab4c8bc51761b7261
+Change: FOLLOW @pulte (ID 25029495) -> @ciaomf2001 (ID 938956821930397696)
+Original observation (UTC): 2026-12-31T02:29:31.385Z
+Verified at (UTC): 2026-12-31T02:59:37.081Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-31T02:29:38.076Z
+Profile response SHA-256: 638f020c2e8c0bfe7b1c2a5bb34837f250c1b128fd612edf0c3ed4f9eb093ad1
+Latest visible post (UTC): 2026-12-30T13:03:01Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1387
+GET https://api.twitter.com/2/users/25029495/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-31T02:59:36.311Z to 2026-12-31T02:59:36.701Z, HTTP 200, SHA-256 7de8d4354174ccef63ab257b2d130d50663d78a1372722a1eeac906ef6d19578
+Page 2: 2026-12-31T02:59:36.704Z to 2026-12-31T02:59:37.081Z, HTTP 200, SHA-256 e51a0f469225508b7529223118026ed11bb67c69d8e6c88fabd0742208edd313
+Private snapshot SHA-256 (uncompressed): 5a69eb4266801b869b8de5382d86f83728ed549fb2c41e97453bc6f8a6a1df02
