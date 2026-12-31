@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 173214654_FOLLOW_laurenboebert_FelicityKay_db4d1a54d416.txt
+Original SHA-256: 99687e4ebf8b2d76545b6f15277c0834a82fa85ec5cb51dc252820cfc9bbba54
+Change: FOLLOW @laurenboebert (ID 1201670995435646976) -> @FelicityKay (ID 30553657)
+Original observation (UTC): 2026-12-31T17:32:14.654Z
+Verified at (UTC): 2026-12-31T18:02:15.858Z
+Elapsed seconds: 1801
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-31T17:32:19.562Z
+Profile response SHA-256: 801765369f8f2663688c4783a9ad80ad884c09bd63abe6df4ed4d8bd570815d2
+Latest visible post (UTC): 2026-12-31T13:53:01Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2047
+GET https://api.twitter.com/2/users/1201670995435646976/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-31T18:02:14.838Z to 2026-12-31T18:02:15.171Z, HTTP 200, SHA-256 1ee7f70369c8d160979afbcaf5bdda5dfecec90aaae297f721928890c5cf3320
+Page 2: 2026-12-31T18:02:15.174Z to 2026-12-31T18:02:15.626Z, HTTP 200, SHA-256 117d5fb3beac5d9ff738bbb98d4d23b6f4dfc0f42010f67590d3338cf80a7033
+Page 3: 2026-12-31T18:02:15.633Z to 2026-12-31T18:02:15.858Z, HTTP 200, SHA-256 7c073c7ff53713d56931731d8f7f72e15174a9c48176f478171955bb61ef076c
+Private snapshot SHA-256 (uncompressed): 872cd2204335d961074bd36ef71fe40326edd2542d4d6242ba715005facc4be8
