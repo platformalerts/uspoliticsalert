@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 043419757_UNFOLLOW_mtgreenee_SchmStephen_2e6998d070a1
+Change: UNFOLLOW (inferred from account IDs)
+Source: @mtgreenee (ID 826065164504006657) https://x.com/mtgreenee
+Target: @SchmStephen (ID 833003794069803008) https://x.com/SchmStephen
+X account fields (JSON extract): {"id":"833003794069803008","name":"Gilman","username":"SchmStephen"}
+Observed at (UTC): 2026-12-31T04:34:19.757Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1952
+GET https://api.twitter.com/2/users/826065164504006657/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-30T19:23:11.234Z to 2026-12-30T19:23:11.563Z, HTTP 200, SHA-256 8931fbc9fa2fce170da6606dbe5b192bd4809e009867ce306ab3b1dbe75792b8
+Page 2: 2026-12-30T19:23:11.565Z to 2026-12-30T19:23:11.932Z, HTTP 200, SHA-256 d717d462497739556b7f4bcef6861ec26709937119710abef7d4ea1a4a62f97d
+Private snapshot SHA-256 (uncompressed): 92772d55854ba771cd6643973d5e88e4abaaa835cf27a3adee73fd61812179ec
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1950
+GET https://api.twitter.com/2/users/826065164504006657/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-31T04:34:18.988Z to 2026-12-31T04:34:19.392Z, HTTP 200, SHA-256 8931fbc9fa2fce170da6606dbe5b192bd4809e009867ce306ab3b1dbe75792b8
+Page 2: 2026-12-31T04:34:19.396Z to 2026-12-31T04:34:19.757Z, HTTP 200, SHA-256 2493c2a7eb0e3a074a12fa04a44a999e27a1f3e168404d80bf64d7fd4a840a6e
+Private snapshot SHA-256 (uncompressed): 5ad741f5e8437d0cd71332967d2028fb47406fa3a260132e7b79ce028ee87c96
