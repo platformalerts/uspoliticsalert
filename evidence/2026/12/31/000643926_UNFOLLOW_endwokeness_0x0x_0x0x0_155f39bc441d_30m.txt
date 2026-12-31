@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 000643926_UNFOLLOW_endwokeness_0x0x_0x0x0_155f39bc441d.txt
+Original SHA-256: 81975ce4b622682d729466ecbfc3cd5f8ed9eeea54de37e750762a3d4f20740f
+Change: UNFOLLOW @endwokeness (ID 1552795969959636992) -> @0x0x_0x0x0 (ID 854746255431315456)
+Original observation (UTC): 2026-12-31T00:06:43.926Z
+Verified at (UTC): 2026-12-31T00:36:52.703Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-31T00:06:52.141Z
+Profile response SHA-256: 40ab3c8bf3e6364597324594318e8cb673ab3010c87d0e0a2cc2e9cf22b08834
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1452
+GET https://api.twitter.com/2/users/1552795969959636992/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-31T00:36:52.062Z to 2026-12-31T00:36:52.423Z, HTTP 200, SHA-256 41a0894707b1405265bd93c30ff0039b5f09555850761668b55d9181d408638f
+Page 2: 2026-12-31T00:36:52.425Z to 2026-12-31T00:36:52.703Z, HTTP 200, SHA-256 ba7117538228b0500fca84e29b67ef0b4a8d568cc13f994550fcf6671e200c4d
+Private snapshot SHA-256 (uncompressed): 25aa17644e5c12d466ab146fe8fc49f528b2b609e5a0b3307a0f53e079a6b404
