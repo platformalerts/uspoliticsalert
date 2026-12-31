@@ -1,0 +1,22 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 183413514_UNFOLLOW_katiemiller_MattMackowiak_85ee948d338b.txt
+Original SHA-256: 04f4c4eab5b68a084ac90e0b9843beca9dc30c7bdf06b6e1ce6a62199f6fe0e6
+Change: UNFOLLOW @katiemiller (ID 240504013) -> @MattMackowiak (ID 1759181)
+Original observation (UTC): 2026-12-31T18:34:13.514Z
+Verified at (UTC): 2026-12-31T19:04:17.530Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-31T18:34:24.019Z
+Profile response SHA-256: cec44cdbef0db7a9ba39e2daaaa7d58a2d05eb77a2fbe73d13f51eea8f7c4d01
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 928
+GET https://api.twitter.com/2/users/240504013/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-31T19:04:17.099Z to 2026-12-31T19:04:17.530Z, HTTP 200, SHA-256 8077a37c88b847fed74ed92c0b2b277c9e16bd4906968020b8d272881ce4cbb3
+Private snapshot SHA-256 (uncompressed): 470270871bcaa35f11762df81428b80f0389e22e8acedcaddd0ae88738eb52c8
