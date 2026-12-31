@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 004750610_FOLLOW_sarahemcbride_AshleyBloomed_17642aa43a1c.txt
+Original SHA-256: 72ea776dc408d386331b8d258de7a4cf766a2eab997f1a9775a4ad9896345d47
+Change: FOLLOW @sarahemcbride (ID 272191896) -> @AshleyBloomed (ID 1800548188245352448)
+Original observation (UTC): 2026-12-31T00:47:50.610Z
+Verified at (UTC): 2026-12-31T01:17:54.446Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-31T00:47:57.678Z
+Profile response SHA-256: 63dbe88874fbc23a69c8478ced13f2de9f542d479511dd8d2b8840216e03953b
+Latest visible post (UTC): 2026-12-31T00:30:50Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 3926
+GET https://api.twitter.com/2/users/272191896/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-31T01:17:52.852Z to 2026-12-31T01:17:53.363Z, HTTP 200, SHA-256 7e0a2f449b95a5d4a71cb0b620b038df40ff2ee1c05de4b4d8e9388c2eb244ad
+Page 2: 2026-12-31T01:17:53.366Z to 2026-12-31T01:17:53.765Z, HTTP 200, SHA-256 d61c559dceeff8feb6ffc98253695b2aa570d4b9ee5675ddd61f6a6a69da1a9c
+Page 3: 2026-12-31T01:17:53.768Z to 2026-12-31T01:17:54.102Z, HTTP 200, SHA-256 e2a8b4ddd5ccc8ccabd4736528fd1e2dacd4dda998ce5a712e44803c29389094
+Page 4: 2026-12-31T01:17:54.104Z to 2026-12-31T01:17:54.446Z, HTTP 200, SHA-256 935319deba1a6395ed98d083a50daa38a62a219281b217374cb71486e8e0179b
+Private snapshot SHA-256 (uncompressed): ee4ead455a8a209765405b7f65ffa838f83f0def9b03108d6030a534994c1aa8
