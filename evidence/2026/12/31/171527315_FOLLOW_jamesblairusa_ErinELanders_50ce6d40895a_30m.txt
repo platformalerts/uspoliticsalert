@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 171527315_FOLLOW_jamesblairusa_ErinELanders_50ce6d40895a.txt
+Original SHA-256: 86184cea6d9c1ad849e7a777f6e2ed4e4397fcd6d27da892e3a8fbda4d2c7c88
+Change: FOLLOW @jamesblairusa (ID 1061762696) -> @ErinELanders (ID 917312257)
+Original observation (UTC): 2026-12-31T17:15:27.315Z
+Verified at (UTC): 2026-12-31T17:45:39.105Z
+Elapsed seconds: 1812
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-31T17:15:28.296Z
+Profile response SHA-256: 40e23533d36ed328911ea6c7f20b2a4e22d44101a6c550c58430f55e09c06635
+Latest visible post (UTC): 2026-08-10T20:33:55Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2094
+GET https://api.twitter.com/2/users/1061762696/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-31T17:45:37.843Z to 2026-12-31T17:45:38.357Z, HTTP 200, SHA-256 c7e83df75e958fd53fcadf30179dd994d92ef47f3ce83ae878204ab880e000cb
+Page 2: 2026-12-31T17:45:38.361Z to 2026-12-31T17:45:38.862Z, HTTP 200, SHA-256 cd47e97b1b7251c9d3fd8db44d7d7e30bb7d82830ea7d7aeceb2d94d586d073d
+Page 3: 2026-12-31T17:45:38.865Z to 2026-12-31T17:45:39.105Z, HTTP 200, SHA-256 14f8dd9e950f94c135e990675787f1d7584677541c7dc67a2e0f0f04484bdd12
+Private snapshot SHA-256 (uncompressed): e0e056517883c70dd881bd203c1c048dbdec5be9d6bce2116b5a3ae80e16d5b4
