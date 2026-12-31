@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 043419757_UNFOLLOW_mtgreenee_SchmStephen_2e6998d070a1.txt
+Original SHA-256: 333245a668c5866a3f9429ee28eacfa876a529bf87c531bd823741cdf558a457
+Change: UNFOLLOW @mtgreenee (ID 826065164504006657) -> @SchmStephen (ID 833003794069803008)
+Original observation (UTC): 2026-12-31T04:34:19.757Z
+Verified at (UTC): 2026-12-31T05:04:20.614Z
+Elapsed seconds: 1801
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-31T04:34:29.335Z
+Profile response SHA-256: 9489bbc6a638b97fa2c098c0a147682f5ad8564c9be1c3401aa6c7c51eaf1df0
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1950
+GET https://api.twitter.com/2/users/826065164504006657/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-31T05:04:19.857Z to 2026-12-31T05:04:20.208Z, HTTP 200, SHA-256 8931fbc9fa2fce170da6606dbe5b192bd4809e009867ce306ab3b1dbe75792b8
+Page 2: 2026-12-31T05:04:20.211Z to 2026-12-31T05:04:20.614Z, HTTP 200, SHA-256 2493c2a7eb0e3a074a12fa04a44a999e27a1f3e168404d80bf64d7fd4a840a6e
+Private snapshot SHA-256 (uncompressed): 0128e40cdcc132a597ca02071c5740bffa2dd500da6e3507e516b7836f7a0c03
