@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 073120196_FOLLOW_scaramucci_DrJStrategy_5d37e57c8ad9.txt
+Original SHA-256: 8c63ba0ea00d63d433e585731546b71272ae709fc66daedfc638623bc2775782
+Change: FOLLOW @scaramucci (ID 24578794) -> @DrJStrategy (ID 1197943937089982464)
+Original observation (UTC): 2026-12-31T07:31:20.196Z
+Verified at (UTC): 2026-12-31T08:01:29.748Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-31T07:31:28.382Z
+Profile response SHA-256: f354d6618022a717e77437171c354ab4ef5d143815320ca976b5c7075778c114
+Latest visible post (UTC): 2026-12-31T02:36:00Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4200
+GET https://api.twitter.com/2/users/24578794/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-31T08:01:27.838Z to 2026-12-31T08:01:28.184Z, HTTP 200, SHA-256 4ca200064dd551d36d06f8427c36ef2ebc09b80151cba17302c03b2f8ae4a3a9
+Page 2: 2026-12-31T08:01:28.187Z to 2026-12-31T08:01:28.625Z, HTTP 200, SHA-256 691b092fe74a32b58d7c42ae243d7064b1bbc035e5dfb0531f309dce86322432
+Page 3: 2026-12-31T08:01:28.629Z to 2026-12-31T08:01:28.998Z, HTTP 200, SHA-256 0ac6c8f865012e5edc50b625c541d3980cabd806b66e33bc585c28c8d26139e2
+Page 4: 2026-12-31T08:01:29.001Z to 2026-12-31T08:01:29.479Z, HTTP 200, SHA-256 c6ac56f98db911753ba3dafb98dff7eb5662cdc0bcb4543e963a52dd4f5ab37f
+Page 5: 2026-12-31T08:01:29.485Z to 2026-12-31T08:01:29.748Z, HTTP 200, SHA-256 ee7f7f35584f4015441d3aae5a8b9f316f29d598603f97845a33866d26164262
+Private snapshot SHA-256 (uncompressed): f879c1237b9c8ca2c3d1aaf20ed71b53c6dd0c2dd01e5b07a7d22a33d19299a3
