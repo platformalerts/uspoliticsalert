@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 094523941_UNFOLLOW_senatorcardin_tylerofxworld_d3ffed36346e.txt
+Original SHA-256: 10a7246bb31c0163a199e495fca8956e9a5133185a5a8159f2846e1ef757e66f
+Change: UNFOLLOW @senatorcardin (ID 109071031) -> @tylerofxworld (ID 143601713)
+Original observation (UTC): 2026-12-31T09:45:23.941Z
+Verified at (UTC): 2026-12-31T10:15:32.182Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: suspended
+Checked at (UTC): 2026-12-31T09:45:32.046Z
+Profile response SHA-256: d5b75a7e95d084009939e4c62cc40c3e7579a3bdae7e1e7099639cf6224cac56
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 3411
+GET https://api.twitter.com/2/users/109071031/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-31T10:15:30.847Z to 2026-12-31T10:15:31.249Z, HTTP 200, SHA-256 81341e9bfa7a4377f9638a5cbfabbeb968dd99dd1a0702417073edf7158cd272
+Page 2: 2026-12-31T10:15:31.252Z to 2026-12-31T10:15:31.578Z, HTTP 200, SHA-256 79a38abb93dab7dc43f90697755648a7c15a088f883ddbb8dafe949895834bfd
+Page 3: 2026-12-31T10:15:31.583Z to 2026-12-31T10:15:31.901Z, HTTP 200, SHA-256 b0c3b7910e2bdb320d6bd29cec8af2d955c4f7a8e9ccc31fe9e8067069c888ed
+Page 4: 2026-12-31T10:15:31.905Z to 2026-12-31T10:15:32.182Z, HTTP 200, SHA-256 b1a6b2fff689eeb65332ff1c21f265d0ebabd0cb831417d8756bba0a6614aab4
+Private snapshot SHA-256 (uncompressed): 678692cc245e08dbd0e78e46d27372b5e4c433500706d2e29850a62fdf6c8d14
