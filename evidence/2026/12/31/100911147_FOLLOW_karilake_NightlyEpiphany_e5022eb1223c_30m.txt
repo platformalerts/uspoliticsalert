@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 100911147_FOLLOW_karilake_NightlyEpiphany_e5022eb1223c.txt
+Original SHA-256: d17469bda81d382f3cb1d72bfe7de6d5f9a7aea4a999de540fbb789524f7e134
+Change: FOLLOW @karilake (ID 1082197856) -> @NightlyEpiphany (ID 2035452119025946624)
+Original observation (UTC): 2026-12-31T10:09:11.147Z
+Verified at (UTC): 2026-12-31T10:39:15.577Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-31T10:09:19.450Z
+Profile response SHA-256: 3ac0b6ea9a0b4c8d387bbffd6bab1f894c6567ca6c2aa6be0ee857a51c0ed3a1
+Latest visible post (UTC): 2026-12-31T01:33:10Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1075
+GET https://api.twitter.com/2/users/1082197856/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-31T10:39:14.859Z to 2026-12-31T10:39:15.352Z, HTTP 200, SHA-256 c91a0f249a8c412b3eefc6a5cd6d98317beceabc63419808e09c84d14bae54e7
+Page 2: 2026-12-31T10:39:15.355Z to 2026-12-31T10:39:15.577Z, HTTP 200, SHA-256 c9b4abab14a2cc8451c35393cb05479fb8567daf764b283e4c4cf8f63c7c8084
+Private snapshot SHA-256 (uncompressed): d943510399e65f2dc782c4c09d96591abddc4f3107055ebf15325c79e08c42b4
