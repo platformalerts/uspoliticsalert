@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 144223874_UNFOLLOW_dbongino_KevinTober1776_bb5ba66db8cb
+Change: UNFOLLOW (inferred from account IDs)
+Source: @dbongino (ID 232901331) https://x.com/dbongino
+Target: @KevinTober1776 (ID 2512671896) https://x.com/KevinTober1776
+X account fields (JSON extract): {"id":"2512671896","name":"Kevin Tober","username":"KevinTober1776"}
+Observed at (UTC): 2026-12-31T14:42:23.874Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2762
+GET https://api.twitter.com/2/users/232901331/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-31T04:49:09.394Z to 2026-12-31T04:49:09.812Z, HTTP 200, SHA-256 e20f55dac8b364dcda32febe28ab02a2f3068c8249549721aedc30277da5f0be
+Page 2: 2026-12-31T04:49:09.816Z to 2026-12-31T04:49:10.213Z, HTTP 200, SHA-256 3e8f78674d4f8f691a0ba249b4da1a7b84f3257a099dd3b42cdec81717573fc5
+Page 3: 2026-12-31T04:49:10.217Z to 2026-12-31T04:49:10.548Z, HTTP 200, SHA-256 cee9c3f531283ad74cd73b8faf61dedb9104ab5e38004bba51ef9a2ad8e667d6
+Private snapshot SHA-256 (uncompressed): 0e15985e526bb59adc33dc5fe435dd5edc62528559e6be093a139be76cec1160
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2761
+GET https://api.twitter.com/2/users/232901331/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-31T14:42:22.578Z to 2026-12-31T14:42:23.082Z, HTTP 200, SHA-256 e7abc28f3f1cde86bceca8924a753fb2a4589d609b39caa2572946454d3c6787
+Page 2: 2026-12-31T14:42:23.085Z to 2026-12-31T14:42:23.521Z, HTTP 200, SHA-256 ea05922c5f7b02cdbfd171d7577797513aed8e6b789b3cb3002962e2021b5777
+Page 3: 2026-12-31T14:42:23.524Z to 2026-12-31T14:42:23.874Z, HTTP 200, SHA-256 37c5efddc0069c8c95489c63c26c8aa3c74bd710cacce47c2fa3ad6dff6a2c06
+Private snapshot SHA-256 (uncompressed): a33c0d42e1176271dec2b0921a244bf3aa4cd0321eeb489bd9e536065f62aa0b
