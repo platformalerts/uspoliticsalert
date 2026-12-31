@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 183413514_UNFOLLOW_katiemiller_MattMackowiak_85ee948d338b
+Change: UNFOLLOW (inferred from account IDs)
+Source: @katiemiller (ID 240504013) https://x.com/katiemiller
+Target: @MattMackowiak (ID 1759181) https://x.com/MattMackowiak
+X account fields (JSON extract): {"id":"1759181","name":"Matt Mackowiak","username":"MattMackowiak"}
+Observed at (UTC): 2026-12-31T18:34:13.514Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 929
+GET https://api.twitter.com/2/users/240504013/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-31T16:27:05.495Z to 2026-12-31T16:27:05.913Z, HTTP 200, SHA-256 3ad4b21872975fe08db88ce6becd3986b23988696ba82d99e9cc5ad18be23d28
+Private snapshot SHA-256 (uncompressed): a669f86e2e3fc2a2711843675efa66fb77928a548c3537a0bbdfe70ea6838076
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 928
+GET https://api.twitter.com/2/users/240504013/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-31T18:34:13.081Z to 2026-12-31T18:34:13.514Z, HTTP 200, SHA-256 8077a37c88b847fed74ed92c0b2b277c9e16bd4906968020b8d272881ce4cbb3
+Private snapshot SHA-256 (uncompressed): 611a8fefa3ca592d36fe8d0c47662b46bb208795cac2161a67ccd01b9a2decc0
