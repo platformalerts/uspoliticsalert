@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 115607086_UNFOLLOW_katiezacharia_ReichlinMelnick_181d3e8f8ad8
+Change: UNFOLLOW (inferred from account IDs)
+Source: @katiezacharia (ID 1589725007189458947) https://x.com/katiezacharia
+Target: @ReichlinMelnick (ID 1034469513385963521) https://x.com/ReichlinMelnick
+X account fields (JSON extract): {"id":"1034469513385963521","name":"Aaron Reichlin-Melnick","username":"ReichlinMelnick"}
+Observed at (UTC): 2026-12-31T11:56:07.086Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2645
+GET https://api.twitter.com/2/users/1589725007189458947/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-30T20:56:17.492Z to 2026-12-30T20:56:17.852Z, HTTP 200, SHA-256 b06dc5b78cf38ee65f6a9d8ab356ad35ded73eff28b50f985e60e4b7edea6e9a
+Page 2: 2026-12-30T20:56:17.859Z to 2026-12-30T20:56:18.289Z, HTTP 200, SHA-256 37f94b5907881379d36b6106087e5ee4bfbbd60b68de64b8fdf7028c07e56f5c
+Page 3: 2026-12-30T20:56:18.300Z to 2026-12-30T20:56:18.638Z, HTTP 200, SHA-256 918c726e002e3983b916351231b67575deed885ee89cacc08ea0530e2bbb8480
+Private snapshot SHA-256 (uncompressed): 942cc6c10c9cb45d7cec4a4f621c577e9e081dc2222e9a61482e39cfb0f5efbf
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2645
+GET https://api.twitter.com/2/users/1589725007189458947/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-31T11:56:05.525Z to 2026-12-31T11:56:05.963Z, HTTP 200, SHA-256 3f21eee76d8d3bb25324c763f22cb0ab839566940f95882de88c607fcb647fcb
+Page 2: 2026-12-31T11:56:05.969Z to 2026-12-31T11:56:06.537Z, HTTP 200, SHA-256 58683012db19d924a3bd36c54b43fd89be9505c4d507f339db8c17014ceac77e
+Page 3: 2026-12-31T11:56:06.543Z to 2026-12-31T11:56:07.086Z, HTTP 200, SHA-256 918c726e002e3983b916351231b67575deed885ee89cacc08ea0530e2bbb8480
+Private snapshot SHA-256 (uncompressed): 9daa5d0a10db591e339a458f78786502947aac7c4edcf9f1a72640f37dcefd7e
