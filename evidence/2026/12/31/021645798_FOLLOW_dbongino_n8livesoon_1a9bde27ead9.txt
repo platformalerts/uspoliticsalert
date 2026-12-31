@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 021645798_FOLLOW_dbongino_n8livesoon_1a9bde27ead9
+Change: FOLLOW (inferred from account IDs)
+Source: @dbongino (ID 232901331) https://x.com/dbongino
+Target: @n8livesoon (ID 2077278156982259712) https://x.com/n8livesoon
+X account fields (JSON extract): {"id":"2077278156982259712","name":"n8","username":"n8livesoon"}
+Observed at (UTC): 2026-12-31T02:16:45.798Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2759
+GET https://api.twitter.com/2/users/232901331/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-29T15:31:24.408Z to 2026-12-29T15:31:24.758Z, HTTP 200, SHA-256 d315cb0cc754482ab542ca8e7fb95dcc88d3630641d0ce518851943ae4733e48
+Page 2: 2026-12-29T15:31:24.762Z to 2026-12-29T15:31:25.157Z, HTTP 200, SHA-256 91e50adb1604c2e1d2f33c45d5f78e4954e4185db5948264e801c12d1dedffa3
+Page 3: 2026-12-29T15:31:25.161Z to 2026-12-29T15:31:25.622Z, HTTP 200, SHA-256 63cfd578d66377cd8461fe9df3da236fa1b49381a0951d57c31c50d9bc0b0383
+Private snapshot SHA-256 (uncompressed): 7d0bd1af2e205273c004b39d016bdba38cd083ebe26567c2349d48bccbe0816f
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2762
+GET https://api.twitter.com/2/users/232901331/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-31T02:16:44.512Z to 2026-12-31T02:16:44.884Z, HTTP 200, SHA-256 e20f55dac8b364dcda32febe28ab02a2f3068c8249549721aedc30277da5f0be
+Page 2: 2026-12-31T02:16:44.886Z to 2026-12-31T02:16:45.395Z, HTTP 200, SHA-256 3e8f78674d4f8f691a0ba249b4da1a7b84f3257a099dd3b42cdec81717573fc5
+Page 3: 2026-12-31T02:16:45.398Z to 2026-12-31T02:16:45.798Z, HTTP 200, SHA-256 cee9c3f531283ad74cd73b8faf61dedb9104ab5e38004bba51ef9a2ad8e667d6
+Private snapshot SHA-256 (uncompressed): 04d6b7892806bb1a85f5d9764af6cb322c2cb480a9bf16f30720fbdfea2e0d52
