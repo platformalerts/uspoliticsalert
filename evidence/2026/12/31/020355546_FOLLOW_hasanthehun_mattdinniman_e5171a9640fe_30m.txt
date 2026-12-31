@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 020355546_FOLLOW_hasanthehun_mattdinniman_e5171a9640fe.txt
+Original SHA-256: 1980aec14cd4055167c2896f8008d54ad88c2ea478599ed0f80bb0fe1aa16443
+Change: FOLLOW @hasanthehun (ID 326756275) -> @mattdinniman (ID 32825910)
+Original observation (UTC): 2026-12-31T02:03:55.546Z
+Verified at (UTC): 2026-12-31T02:34:04.971Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: reactivated?
+Checked at (UTC): 2026-12-31T02:04:03.292Z
+Profile response SHA-256: 5978b8c7eb101ac68d34c9cc889f9bc0d4d52ac4bc21e2862cdb5cf98178c678
+Latest visible post (UTC): 2026-03-22T14:00:20Z
+Post date derived from the most recent post ID returned by X.
+Possible reactivation only. No visible post in over 180 days does not establish reactivation.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2680
+GET https://api.twitter.com/2/users/326756275/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-31T02:34:03.853Z to 2026-12-31T02:34:04.233Z, HTTP 200, SHA-256 79ee12045b4b9f17cc737ef11e3b6fab54c58cd3f6a7cd6a2de6d4dd8240232c
+Page 2: 2026-12-31T02:34:04.235Z to 2026-12-31T02:34:04.634Z, HTTP 200, SHA-256 674606c54472cd663b32e4b11a203b37e679e738f1cb13fddf22197a2a4caa86
+Page 3: 2026-12-31T02:34:04.640Z to 2026-12-31T02:34:04.971Z, HTTP 200, SHA-256 602b556a5ce32da94249e4b1262cdfffb77629595ea706468adbb511eef834cb
+Private snapshot SHA-256 (uncompressed): 5b3c6c2d4e0c4684c0ecfc68f715e1ff1e5d0e50db9580bf8e8463383caf0520
