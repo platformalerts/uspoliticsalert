@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 030717662_FOLLOW_laurenboebert_livenowfox_f4da26b5b843
+Change: FOLLOW (inferred from account IDs)
+Source: @laurenboebert (ID 1201670995435646976) https://x.com/laurenboebert
+Target: @livenowfox (ID 1291027746324279299) https://x.com/livenowfox
+X account fields (JSON extract): {"id":"1291027746324279299","name":"LiveNOW from FOX","username":"livenowfox"}
+Observed at (UTC): 2026-12-31T03:07:17.662Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2041
+GET https://api.twitter.com/2/users/1201670995435646976/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-30T21:09:10.115Z to 2026-12-30T21:09:10.462Z, HTTP 200, SHA-256 66f11760045bdadea99b516d57d70cbba06b8edf440d235b87dee30fa868c61d
+Page 2: 2026-12-30T21:09:10.465Z to 2026-12-30T21:09:10.856Z, HTTP 200, SHA-256 a20f753fd4471c7d4d67e6412e7d018b95771ea2130d613b741e5ec19cfaacd7
+Page 3: 2026-12-30T21:09:10.859Z to 2026-12-30T21:09:11.117Z, HTTP 200, SHA-256 5c146ba8388b5fdd7ec8b67207d56cff75a0916e03221ea2a1809ac44cc6ed6c
+Private snapshot SHA-256 (uncompressed): 1edcb91e9835279f6d4411b5427388f1c5d6af7186bff1eb0fcd4954ef53bee3
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2042
+GET https://api.twitter.com/2/users/1201670995435646976/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-31T03:07:16.732Z to 2026-12-31T03:07:17.070Z, HTTP 200, SHA-256 dd9c9dbcaa94af0da55d0bdb0bc8416de1aa1a134f87d1d83b980ff6b0ad5a75
+Page 2: 2026-12-31T03:07:17.072Z to 2026-12-31T03:07:17.432Z, HTTP 200, SHA-256 b487d22ea5b0bed41f6ba23564beb81a2fed4839acc5d2cae8b8b50089a58359
+Page 3: 2026-12-31T03:07:17.435Z to 2026-12-31T03:07:17.662Z, HTTP 200, SHA-256 e518c1ebcf8ad9f42a4458072ad4c06931187ed2bedd737f34bb2a0d675015e5
+Private snapshot SHA-256 (uncompressed): a9145fb1eda9eebc086476b95c5df12cd888c53c3699a0c2960fc2b116f8e4aa
