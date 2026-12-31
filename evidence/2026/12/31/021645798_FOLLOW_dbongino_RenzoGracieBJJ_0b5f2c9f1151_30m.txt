@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 021645798_FOLLOW_dbongino_RenzoGracieBJJ_0b5f2c9f1151.txt
+Original SHA-256: 55e6ebd7749177da44fa00da4db06869052468de5eb29a90dd3aa403c5298de6
+Change: FOLLOW @dbongino (ID 232901331) -> @RenzoGracieBJJ (ID 60211263)
+Original observation (UTC): 2026-12-31T02:16:45.798Z
+Verified at (UTC): 2026-12-31T02:46:55.603Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-31T02:16:58.099Z
+Profile response SHA-256: 2fa07f3a85fdf879f0ae00a5ab88de2991aa8e466c593a4a0c02f2aea27cdae0
+Latest visible post (UTC): 2026-12-30T15:02:38Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2762
+GET https://api.twitter.com/2/users/232901331/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-31T02:46:54.495Z to 2026-12-31T02:46:54.910Z, HTTP 200, SHA-256 e20f55dac8b364dcda32febe28ab02a2f3068c8249549721aedc30277da5f0be
+Page 2: 2026-12-31T02:46:54.913Z to 2026-12-31T02:46:55.296Z, HTTP 200, SHA-256 3e8f78674d4f8f691a0ba249b4da1a7b84f3257a099dd3b42cdec81717573fc5
+Page 3: 2026-12-31T02:46:55.299Z to 2026-12-31T02:46:55.603Z, HTTP 200, SHA-256 cee9c3f531283ad74cd73b8faf61dedb9104ab5e38004bba51ef9a2ad8e667d6
+Private snapshot SHA-256 (uncompressed): f7f72c68387b7101cf5db4157584dac878706ce675c2d6671ad6cbaaef072e36
