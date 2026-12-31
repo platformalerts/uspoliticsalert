@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 225311346_FOLLOW_lpnational_LewAyotte_b05910fd1519.txt
+Original SHA-256: a2f9d79604ce93d4b3a54c8990049759b6759bc8c7e653993782edba4ae76428
+Change: FOLLOW @lpnational (ID 31464977) -> @LewAyotte (ID 23948902)
+Original observation (UTC): 2026-12-31T22:53:11.346Z
+Verified at (UTC): 2026-12-31T23:23:19.594Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-31T22:53:13.243Z
+Profile response SHA-256: 7c6fad6dcdf6bd1cc959ab4a50be581738245b7b6934d00f6a013cc2e4d0d5ec
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 6680
+GET https://api.twitter.com/2/users/31464977/following?max_results=1000
+Pages: 7 (no further token)
+Page 1: 2026-12-31T23:23:16.857Z to 2026-12-31T23:23:17.232Z, HTTP 200, SHA-256 4ea731b70b200a82f805915130fbc6b17e8a302417638d66834f95a31b144bb8
+Page 2: 2026-12-31T23:23:17.235Z to 2026-12-31T23:23:17.676Z, HTTP 200, SHA-256 4daf22125390b6ada3faf3687238d2bf11d245654c66f4f4532578d83c89bd61
+Page 3: 2026-12-31T23:23:17.680Z to 2026-12-31T23:23:18.119Z, HTTP 200, SHA-256 d63ca8cdaa40d56ae63efc7c67eae1920a29bf8e2757559154b3fe77f0e9e60d
+Page 4: 2026-12-31T23:23:18.123Z to 2026-12-31T23:23:18.484Z, HTTP 200, SHA-256 32f49441360640936605bcfeba853ebd6db9c6ead1d9e25eb9663337db39b35c
+Page 5: 2026-12-31T23:23:18.495Z to 2026-12-31T23:23:18.868Z, HTTP 200, SHA-256 ba7b41a42e4a36fc49ab8b0235c1be14b1b31df1321f306c8b135e262539a058
+Page 6: 2026-12-31T23:23:18.879Z to 2026-12-31T23:23:19.275Z, HTTP 200, SHA-256 e5e39bf887e32d69a245deb63914cd37e866cb59b9c1afc457b98d94e428b804
+Page 7: 2026-12-31T23:23:19.280Z to 2026-12-31T23:23:19.594Z, HTTP 200, SHA-256 b207ac558bd01c977e4c59c1b9d115098cda38e16ad2c6577321797203d7cdda
+Private snapshot SHA-256 (uncompressed): 2b9d71359b46a59f7ec3bedd91ab69baeabcd7bce7dc967754f7643ec2fca65b
