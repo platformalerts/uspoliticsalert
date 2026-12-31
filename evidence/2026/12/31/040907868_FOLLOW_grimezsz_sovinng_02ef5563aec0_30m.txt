@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 040907868_FOLLOW_grimezsz_sovinng_02ef5563aec0.txt
+Original SHA-256: 8e8aabe8a4851b72a4b9ad0a30eb12c55fc5a77a52f756134e51e5bb9766b13f
+Change: FOLLOW @grimezsz (ID 276540738) -> @sovinng (ID 927668560406765568)
+Original observation (UTC): 2026-12-31T04:09:07.868Z
+Verified at (UTC): 2026-12-31T04:39:11.468Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-31T04:09:20.882Z
+Profile response SHA-256: 6907531a7bc5d302ec2766204fac649d21784598f074b797dffc48006e7d8b67
+Latest visible post (UTC): 2026-12-09T21:21:02Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 3909
+GET https://api.twitter.com/2/users/276540738/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-31T04:39:09.849Z to 2026-12-31T04:39:10.196Z, HTTP 200, SHA-256 da88584fe045e643c5a3bcece93951d302707d68e2a94b44897233564bee3af8
+Page 2: 2026-12-31T04:39:10.202Z to 2026-12-31T04:39:10.553Z, HTTP 200, SHA-256 5b6ef04b6979a2203526ae4d757068615ebfdf46cb1a70caf6118475125f0e7e
+Page 3: 2026-12-31T04:39:10.566Z to 2026-12-31T04:39:10.966Z, HTTP 200, SHA-256 6e312fa8863c49515285eb7f7712f8e0927921217bdfd34aed26823f2ca1d0dd
+Page 4: 2026-12-31T04:39:10.974Z to 2026-12-31T04:39:11.468Z, HTTP 200, SHA-256 458481e711831115839cc91ad0823183db522d52ade457cdf2dc097811c1949a
+Private snapshot SHA-256 (uncompressed): 0afe0b92a22036b1a8245c39eced22e26e342ec5563466a0da3718e45d4d69c0
