@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 230509417_FOLLOW_tulsigabbard_thebeardedbryan_601492fa1d75.txt
+Original SHA-256: 7d0c0798db690e878052ac81d9c8e8b9d9c28a98045c27510c993a302b0227e0
+Change: FOLLOW @tulsigabbard (ID 26637348) -> @thebeardedbryan (ID 570633279)
+Original observation (UTC): 2027-01-01T23:05:09.417Z
+Verified at (UTC): 2027-01-01T23:35:18.575Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-01T23:05:10.354Z
+Profile response SHA-256: 0a39530e7aa9fdf02b1850f7aa9bae2184c6cedc3efcbd4fc9431d8df2977bf9
+Latest visible post (UTC): 2026-12-31T21:46:14Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1230
+GET https://api.twitter.com/2/users/26637348/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2027-01-01T23:35:17.854Z to 2027-01-01T23:35:18.313Z, HTTP 200, SHA-256 6d3502c9bd1c027bb71b056f4075b62df9f6e46324dfdd7b1d407ce068874ea8
+Page 2: 2027-01-01T23:35:18.316Z to 2027-01-01T23:35:18.575Z, HTTP 200, SHA-256 edec950f44dedeed4a28c5dca7736f098e3db0426e8f89fbd9d0374d3a590963
+Private snapshot SHA-256 (uncompressed): 1c54fc978d2a24f370fad9a4b9f833bf6575554244b822413d03983d9db208e6
