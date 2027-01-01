@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 123319944_FOLLOW_basedmikelee_iDueProcess_59b2a968ad77.txt
+Original SHA-256: ab2fc2bafd99f11fa16866031bf81886401f43762c88457266c86c4a1edb25bc
+Change: FOLLOW @basedmikelee (ID 1551266822460162051) -> @iDueProcess (ID 917067652497117184)
+Original observation (UTC): 2027-01-01T12:33:19.944Z
+Verified at (UTC): 2027-01-01T13:03:29.578Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-01T12:33:28.463Z
+Profile response SHA-256: d6390a096184fe5c4a235f1d149f3b9b3745aafd25bc1eada573c9b8065bcd6a
+Latest visible post (UTC): 2026-12-31T01:49:14Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4112
+GET https://api.twitter.com/2/users/1551266822460162051/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2027-01-01T13:03:27.851Z to 2027-01-01T13:03:28.168Z, HTTP 200, SHA-256 6a5414c4659a4076acd7b1f9413a752205e62ce7cd2056fe39e24299f8f3e1d8
+Page 2: 2027-01-01T13:03:28.171Z to 2027-01-01T13:03:28.500Z, HTTP 200, SHA-256 4c99b4dc8ec269257a15d4ffeb84bd264da08dc53e222624050460818821f840
+Page 3: 2027-01-01T13:03:28.511Z to 2027-01-01T13:03:28.936Z, HTTP 200, SHA-256 334c26bd5ea72ed5626cef2841e763417e41e2de16383ad8b536f347fc936d16
+Page 4: 2027-01-01T13:03:28.946Z to 2027-01-01T13:03:29.313Z, HTTP 200, SHA-256 eafb5b02bd65909f8915acf1fff04eacf17cb9d0acf00477e97ee0faaa4bdac5
+Page 5: 2027-01-01T13:03:29.323Z to 2027-01-01T13:03:29.578Z, HTTP 200, SHA-256 97a659919dde2c438a254c02049d2b6d671817b938da81999caf6d4fdfa01556
+Private snapshot SHA-256 (uncompressed): 6fb0b0c16659e11a4dac5577e5ad86173500b804134990ec041b00af295e1a42
