@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 120111124_FOLLOW_chrislandauusa_Will_Tanner_1_c11d56d12b00
+Change: FOLLOW (inferred from account IDs)
+Source: @chrislandauusa (ID 816061098231296000) https://x.com/chrislandauusa
+Target: @Will_Tanner_1 (ID 1504181287468339208) https://x.com/Will_Tanner_1
+X account fields (JSON extract): {"id":"1504181287468339208","name":"Will Tanner","username":"Will_Tanner_1"}
+Observed at (UTC): 2027-01-01T12:01:11.124Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 588
+GET https://api.twitter.com/2/users/816061098231296000/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-31T09:43:05.431Z to 2026-12-31T09:43:05.717Z, HTTP 200, SHA-256 ba1a36d5eb4394d2f30f19600ebdfd410dfe4cc459d3cb15ea614a2aef2a26e6
+Private snapshot SHA-256 (uncompressed): 1804cd8b8492e5b2828d4ecc5e9f3514aa29860d03ac31fb527beeaeeabaefe6
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 589
+GET https://api.twitter.com/2/users/816061098231296000/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2027-01-01T12:01:10.781Z to 2027-01-01T12:01:11.124Z, HTTP 200, SHA-256 2405ead96b2762a3761098764217dd9deceebf468fa643608e6e8db6010ec522
+Private snapshot SHA-256 (uncompressed): 235508501a4fa0650c9bbd12512ee4e5d5d93fd404071e200753b272a26a1bca
