@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 033022202_FOLLOW_glennbeck_SBMowing_d4db46965bd5
+Change: FOLLOW (inferred from account IDs)
+Source: @glennbeck (ID 17454769) https://x.com/glennbeck
+Target: @SBMowing (ID 1431852199735345152) https://x.com/SBMowing
+X account fields (JSON extract): {"id":"1431852199735345152","name":"SB Mowing","username":"SBMowing"}
+Observed at (UTC): 2027-01-01T03:30:22.202Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 898
+GET https://api.twitter.com/2/users/17454769/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-31T16:01:07.904Z to 2026-12-31T16:01:08.361Z, HTTP 200, SHA-256 90ccaead28696cf121900b69d7844a9b66067e19941f59d291770cf14f3b6c1f
+Private snapshot SHA-256 (uncompressed): fb1483edddc12499415ffd10c97cced1447d0f8cc990288ce6a6ef833ba99574
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 899
+GET https://api.twitter.com/2/users/17454769/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2027-01-01T03:30:21.742Z to 2027-01-01T03:30:22.202Z, HTTP 200, SHA-256 e109713190aaf3f4b751977c73b699badf1f63127cdeb2f618618c29c55e33c9
+Private snapshot SHA-256 (uncompressed): d5c69eee0542981356a029169e280fd84365c4256ebd8c5a84733a43382105c2
