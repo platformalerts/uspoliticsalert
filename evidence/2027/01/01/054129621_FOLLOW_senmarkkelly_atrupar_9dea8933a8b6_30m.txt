@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 054129621_FOLLOW_senmarkkelly_atrupar_9dea8933a8b6.txt
+Original SHA-256: abf91118465f4782cbe60f27d240eac283218f9d540793c2dc3acd7ec36b90f4
+Change: FOLLOW @senmarkkelly (ID 1324926274888888320) -> @atrupar (ID 288277167)
+Original observation (UTC): 2027-01-01T05:41:29.621Z
+Verified at (UTC): 2027-01-01T06:11:39.077Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-01T05:41:34.081Z
+Profile response SHA-256: eee383142ec77c1c0a0696134ce317d59d3eb87cd48e4577e1e1884697b3150a
+Latest visible post (UTC): 2027-01-01T05:02:46Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2
+GET https://api.twitter.com/2/users/1324926274888888320/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2027-01-01T06:11:38.876Z to 2027-01-01T06:11:39.077Z, HTTP 200, SHA-256 6ff0ee04610c9c88467f58ca645064507920746807eff1ea11e31237f6efe13c
+Private snapshot SHA-256 (uncompressed): 1d07037b3f9598f3da8028fdc0ddeae7a1054b8b86ffc2383a8af9342c1d0ff8
