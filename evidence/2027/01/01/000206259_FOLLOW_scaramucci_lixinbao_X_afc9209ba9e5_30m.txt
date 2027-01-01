@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 000206259_FOLLOW_scaramucci_lixinbao_X_afc9209ba9e5.txt
+Original SHA-256: 5fa24f6ea1987328faab555f953064df447e82a192c1c0a529c52119ae6612cd
+Change: FOLLOW @scaramucci (ID 24578794) -> @lixinbao_X (ID 1672419552666460160)
+Original observation (UTC): 2027-01-01T00:02:06.259Z
+Verified at (UTC): 2027-01-01T00:32:18.804Z
+Elapsed seconds: 1812
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-01T00:02:07.022Z
+Profile response SHA-256: c7868d23f21f3874071846661a43abc3d0c1ba90368f382a35535f18c24fdca1
+Latest visible post (UTC): 2026-12-31T23:00:06Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4202
+GET https://api.twitter.com/2/users/24578794/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2027-01-01T00:32:16.851Z to 2027-01-01T00:32:17.212Z, HTTP 200, SHA-256 019779bbfa1e0d8cd7c1d24b5e63cd492ec5277fa02e6edd7aa31ee37af09291
+Page 2: 2027-01-01T00:32:17.214Z to 2027-01-01T00:32:17.569Z, HTTP 200, SHA-256 7a7ac72aae23de764a9910fe1f5345e53ec0d0809b591818f0a3d610ce70ecc5
+Page 3: 2027-01-01T00:32:17.571Z to 2027-01-01T00:32:18.148Z, HTTP 200, SHA-256 c94565c18303124c2e46aada732d9682d0c0779ebb166bd684058d592f2e27ee
+Page 4: 2027-01-01T00:32:18.154Z to 2027-01-01T00:32:18.537Z, HTTP 200, SHA-256 0f2d2ebcf7e46336da11d2fa42b1bbe3750cee67b5a6e14732ab6d2064a6e701
+Page 5: 2027-01-01T00:32:18.544Z to 2027-01-01T00:32:18.804Z, HTTP 200, SHA-256 c11ed011f30a5096161accd7f7f6a34e0c93e8b681af771852cc5f8f77f1d2ca
+Private snapshot SHA-256 (uncompressed): 6321b249d66b4aa75dde49a4d65de830b0739b70de3db8982af166598053cb0c
