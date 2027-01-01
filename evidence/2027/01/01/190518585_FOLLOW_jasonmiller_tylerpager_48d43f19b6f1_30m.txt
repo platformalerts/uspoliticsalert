@@ -1,0 +1,29 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 190518585_FOLLOW_jasonmiller_tylerpager_48d43f19b6f1.txt
+Original SHA-256: a57f6371794116c0b8d04e741ec2bcf77e23bcd757c3c1a6b40c6c07529bdbb8
+Change: FOLLOW @jasonmiller (ID 1084375028) -> @tylerpager (ID 14167059)
+Original observation (UTC): 2027-01-01T19:05:18.585Z
+Verified at (UTC): 2027-01-01T19:35:23.358Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-01T19:05:24.062Z
+Profile response SHA-256: 723c9f624b05821f98c402ab9a863cabfb94f39326b0c6b45581a81d0a59cabf
+Latest visible post (UTC): 2026-12-29T19:47:27Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 5555
+GET https://api.twitter.com/2/users/1084375028/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2027-01-01T19:35:20.968Z to 2027-01-01T19:35:21.388Z, HTTP 200, SHA-256 9d8a477172d7dd3578b918346aeab22b8d3d2d2891e189a6e596ab3982c046f1
+Page 2: 2027-01-01T19:35:21.390Z to 2027-01-01T19:35:21.746Z, HTTP 200, SHA-256 d3cc675b2adbd4573c05a204098db278701186f2ee32c9d5bbff892968b7ac1a
+Page 3: 2027-01-01T19:35:21.750Z to 2027-01-01T19:35:22.168Z, HTTP 200, SHA-256 f0e4cd8b7c9346d577c42b5cbf56069bfcabd2dc206d900a7f1ccf94d8d59f13
+Page 4: 2027-01-01T19:35:22.175Z to 2027-01-01T19:35:22.561Z, HTTP 200, SHA-256 08bec8b9fe5cc2bbf9b19f37bd9a04c44dc4241db3dce601dda10c49296595a9
+Page 5: 2027-01-01T19:35:22.567Z to 2027-01-01T19:35:23.018Z, HTTP 200, SHA-256 efcbc77a0bc2217ab2ffafd1f1c2f338d6ca1a23b6a6e4e9b2a98a8ddcf88243
+Page 6: 2027-01-01T19:35:23.019Z to 2027-01-01T19:35:23.358Z, HTTP 200, SHA-256 b8d27756993507383360a8563865a560aa89afc160db348738bb0eb0ddbb4022
+Private snapshot SHA-256 (uncompressed): 5e76c1012c6a8384fedcac6c6a17f0feb7d9b067822bab591ca349bcc1017786
