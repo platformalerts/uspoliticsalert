@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 181815638_FOLLOW_pulte_ChapoCapital_9ff5c6eb4deb.txt
+Original SHA-256: 8d7f78f46263f07a20c811f10a38249168699d13cb15c97d3d43acf6bf2301f1
+Change: FOLLOW @pulte (ID 25029495) -> @ChapoCapital (ID 1792229122544218112)
+Original observation (UTC): 2027-01-01T18:18:15.638Z
+Verified at (UTC): 2027-01-01T18:48:22.544Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-01T18:18:23.081Z
+Profile response SHA-256: ff06ebe10c83ceb91d921ae492f45fbb84c9b215f3a065697d38109015ed138f
+Latest visible post (UTC): 2027-01-01T17:41:07Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1392
+GET https://api.twitter.com/2/users/25029495/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2027-01-01T18:48:21.858Z to 2027-01-01T18:48:22.276Z, HTTP 200, SHA-256 f667c913f03632d14489c033b5109bee413382fe4da98b27d760455b1d76c045
+Page 2: 2027-01-01T18:48:22.281Z to 2027-01-01T18:48:22.544Z, HTTP 200, SHA-256 f591e6cc80892e632b4cd60ec251c70f952c5376cd84e0f1a343a648410efacc
+Private snapshot SHA-256 (uncompressed): eb063eaa9a47dd41d8dd55c48edf4616630bb469f2118d18d4ec8ca2ce03eed7
