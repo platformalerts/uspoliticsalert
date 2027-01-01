@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 012908053_UNFOLLOW_aipac_DrNealDunnFL2_2505848c1b1f.txt
+Original SHA-256: 57704d9c3c5fe14e1abe42500bb61f7c7321c3f8bc9dfd84b5c26662aa48ff69
+Change: UNFOLLOW @aipac (ID 15987296) -> @DrNealDunnFL2 (ID 815952318487298048)
+Original observation (UTC): 2027-01-01T01:29:08.053Z
+Verified at (UTC): 2027-01-01T01:59:16.990Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2027-01-01T01:29:09.971Z
+Profile response SHA-256: 4cf4974f28d84847fdbe2376feec800f4c76cc939dd75a8b50197be7905b5994
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2859
+GET https://api.twitter.com/2/users/15987296/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2027-01-01T01:59:15.881Z to 2027-01-01T01:59:16.232Z, HTTP 200, SHA-256 05dd9fa1cb63e191a2e0038e6303ee87ba627c741e060e54c9c2f7a519198915
+Page 2: 2027-01-01T01:59:16.235Z to 2027-01-01T01:59:16.645Z, HTTP 200, SHA-256 7db5211c4d3044b8fcb0e56d4b67080a44bbbe6b4ef3bae59f94ccafd41a56ad
+Page 3: 2027-01-01T01:59:16.650Z to 2027-01-01T01:59:16.990Z, HTTP 200, SHA-256 0d1f493c980454c550adfb8768485a271d62b35cd70721bc121dc4e53f736086
+Private snapshot SHA-256 (uncompressed): 0d82aa927f941fe1556887d080f0f7448742e93cfc9c86d970211b1ef94ec041
