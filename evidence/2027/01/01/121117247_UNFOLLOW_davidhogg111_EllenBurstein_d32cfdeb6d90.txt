@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 121117247_UNFOLLOW_davidhogg111_EllenBurstein_d32cfdeb6d90
+Change: UNFOLLOW (inferred from account IDs)
+Source: @davidhogg111 (ID 1915033663) https://x.com/davidhogg111
+Target: @EllenBurstein (ID 1064712418549526528) https://x.com/EllenBurstein
+X account fields (JSON extract): {"id":"1064712418549526528","name":"Ellen Burstein","username":"EllenBurstein"}
+Observed at (UTC): 2027-01-01T12:11:17.247Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2814
+GET https://api.twitter.com/2/users/1915033663/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-31T22:32:09.310Z to 2026-12-31T22:32:09.682Z, HTTP 200, SHA-256 488da37c49f03e4796db7b7375d8ce2416369f081e8cf763fdfbde6e1d5eb381
+Page 2: 2026-12-31T22:32:09.686Z to 2026-12-31T22:32:10.128Z, HTTP 200, SHA-256 478547fd58d6914b3e7d25351b365fc6263cdf961978493e8824c4de154f77a5
+Page 3: 2026-12-31T22:32:10.132Z to 2026-12-31T22:32:10.438Z, HTTP 200, SHA-256 8bc8e7d3884a124d731d4e527b9b6753f8dcf3514bf177fdb8adbd13710b4a46
+Private snapshot SHA-256 (uncompressed): b2c79a496dea5d44e32810de3cea3c8bbf281538688228dd6ca6ebfcf17d58c6
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2813
+GET https://api.twitter.com/2/users/1915033663/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2027-01-01T12:11:16.108Z to 2027-01-01T12:11:16.468Z, HTTP 200, SHA-256 707933e053039c7bb20cb6b3bb43db2b944d8cdf7cd5b76e7d483877c8c54765
+Page 2: 2027-01-01T12:11:16.473Z to 2027-01-01T12:11:16.876Z, HTTP 200, SHA-256 338a8578459ceb3da315df52c5214592dfa6860b062ce77672a6c7f201a26e63
+Page 3: 2027-01-01T12:11:16.883Z to 2027-01-01T12:11:17.247Z, HTTP 200, SHA-256 33fa9a39487f88a0405dba0b6d5dae055f9b0980e4ec47a3ea9b486ae2b34b71
+Private snapshot SHA-256 (uncompressed): 3b05b50a135957131bde58aedf8a181acb28331c0c0e5aa78f20d1028f327327
