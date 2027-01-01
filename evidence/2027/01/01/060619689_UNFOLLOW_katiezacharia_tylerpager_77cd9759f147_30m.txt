@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 060619689_UNFOLLOW_katiezacharia_tylerpager_77cd9759f147.txt
+Original SHA-256: 2d4686cfe8a0d9bc992087d00efcb67a7d60487aae574b3c211c8dc002c5a097
+Change: UNFOLLOW @katiezacharia (ID 1589725007189458947) -> @tylerpager (ID 14167059)
+Original observation (UTC): 2027-01-01T06:06:19.689Z
+Verified at (UTC): 2027-01-01T06:36:27.927Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-01T06:06:21.043Z
+Profile response SHA-256: cf955dd0fbcd79517ddfde99415312b3e5b30d2946ad8d75031b816a20e37e70
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2645
+GET https://api.twitter.com/2/users/1589725007189458947/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2027-01-01T06:36:26.865Z to 2027-01-01T06:36:27.212Z, HTTP 200, SHA-256 2d126dd0c280044b97cdc4447b89fd0ceab9bca91282eecb8e9c37027360efea
+Page 2: 2027-01-01T06:36:27.215Z to 2027-01-01T06:36:27.567Z, HTTP 200, SHA-256 29d18c1e7981444982bad61b4fe01a77ec79a7f29bf7cbfedfdee1b85c277898
+Page 3: 2027-01-01T06:36:27.577Z to 2027-01-01T06:36:27.927Z, HTTP 200, SHA-256 74048fc5a73dccbc772cc0c2655c74dbd473846391fb1a0ece1f180ebcdeb9bd
+Private snapshot SHA-256 (uncompressed): 538d45a4eb5b6e24d5841e2abb61333773e8e830084c2e4979f2d1eebd51b6e0
