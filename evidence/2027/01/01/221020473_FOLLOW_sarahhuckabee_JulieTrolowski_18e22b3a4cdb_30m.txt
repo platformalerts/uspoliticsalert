@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 221020473_FOLLOW_sarahhuckabee_JulieTrolowski_18e22b3a4cdb.txt
+Original SHA-256: 09344df90da9e54bad2196345abba48763b1cc444d30e5909c2b63a60fc0373e
+Change: FOLLOW @sarahhuckabee (ID 5509762) -> @JulieTrolowski (ID 116319448)
+Original observation (UTC): 2027-01-01T22:10:20.473Z
+Verified at (UTC): 2027-01-01T22:40:31.086Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-01T22:10:27.757Z
+Profile response SHA-256: c6f9152213bf4bc564e63d7b2a22344b8dc43303eceb2a204fe8636c8fdaf509
+Latest visible post (UTC): 2027-01-01T22:09:39Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 3342
+GET https://api.twitter.com/2/users/5509762/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2027-01-01T22:40:29.496Z to 2027-01-01T22:40:30.010Z, HTTP 200, SHA-256 39b4b0ee8ab03dc5bf85c3687c3612088f87447215fab33e2b3d3874ec1ef11f
+Page 2: 2027-01-01T22:40:30.012Z to 2027-01-01T22:40:30.420Z, HTTP 200, SHA-256 7d01c13a1f066597906ea3405faef368219b1b84f7825a5343a2d19fa448675e
+Page 3: 2027-01-01T22:40:30.426Z to 2027-01-01T22:40:30.809Z, HTTP 200, SHA-256 e9899a0dfe2aad0a47ca5b61a90cda52d0707b3768d2bba3e2f317e645ee6225
+Page 4: 2027-01-01T22:40:30.812Z to 2027-01-01T22:40:31.086Z, HTTP 200, SHA-256 5006cf2f6e7413e826b4e05a2b7d1dbaddd37b740926499069b687b4bf1f22f6
+Private snapshot SHA-256 (uncompressed): f321cb5dc0517e07ae476fe522a5f68de1ab6fd358b52ddc637cd54fa5328704
