@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 034224476_UNFOLLOW_nancymace_DNewton52943_0cbad4f6966a.txt
+Original SHA-256: 6c129294ccc70bb65335ee853904cb3c9785a5ab076ebc2cf65519a949ed10a0
+Change: UNFOLLOW @nancymace (ID 914815520842616834) -> @DNewton52943 (ID 1797425060979875840)
+Original observation (UTC): 2027-01-01T03:42:24.476Z
+Verified at (UTC): 2027-01-01T04:12:30.104Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2027-01-01T03:42:33.773Z
+Profile response SHA-256: 171c857c17f2f8ca12ab8f6d210525f518d391e39a3ec109ad59561c3cab84da
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 5316
+GET https://api.twitter.com/2/users/914815520842616834/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2027-01-01T04:12:27.870Z to 2027-01-01T04:12:28.274Z, HTTP 200, SHA-256 ce846d3d59124ebdb619609cbd44c1d7679cc50569739f9099e46019671aae59
+Page 2: 2027-01-01T04:12:28.278Z to 2027-01-01T04:12:28.658Z, HTTP 200, SHA-256 aca14650cb3512d18f7974fee5c442288b2cb09e1ce2144d93563a04eb2625a8
+Page 3: 2027-01-01T04:12:28.669Z to 2027-01-01T04:12:29.045Z, HTTP 200, SHA-256 d58030617ab8450e56553c7beb747c53fd3841521a696811a9fd4d74baa7cac3
+Page 4: 2027-01-01T04:12:29.049Z to 2027-01-01T04:12:29.437Z, HTTP 200, SHA-256 7aa31d564304f942f98dccbe93f62b5529739f5602e5941c10368bc1e4a3ee36
+Page 5: 2027-01-01T04:12:29.443Z to 2027-01-01T04:12:29.859Z, HTTP 200, SHA-256 c4ae398ec222e4742396192bf1f478d1db1bf7379d6bf0cac740dd835ee7ed84
+Page 6: 2027-01-01T04:12:29.862Z to 2027-01-01T04:12:30.104Z, HTTP 200, SHA-256 09c2e4aa6f895a33327434fa36c0d9b3de45530d0039beb738ef288a74e74801
+Private snapshot SHA-256 (uncompressed): 142dddbaec58a2f40db8cf696bfd85720d3b4ae99b29ea7a221c796eaa64cc7e
