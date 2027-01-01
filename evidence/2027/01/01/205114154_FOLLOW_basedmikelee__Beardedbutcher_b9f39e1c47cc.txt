@@ -1,0 +1,32 @@
+Platform Alerts | X following list observation
+Evidence ID: 205114154_FOLLOW_basedmikelee__Beardedbutcher_b9f39e1c47cc
+Change: FOLLOW (inferred from account IDs)
+Source: @basedmikelee (ID 1551266822460162051) https://x.com/basedmikelee
+Target: @_Beardedbutcher (ID 3303972154) https://x.com/_Beardedbutcher
+X account fields (JSON extract): {"id":"3303972154","name":"The Bearded Butchers","username":"_Beardedbutcher"}
+Observed at (UTC): 2027-01-01T20:51:14.154Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 4112
+GET https://api.twitter.com/2/users/1551266822460162051/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2027-01-01T15:33:16.509Z to 2027-01-01T15:33:16.952Z, HTTP 200, SHA-256 6a5414c4659a4076acd7b1f9413a752205e62ce7cd2056fe39e24299f8f3e1d8
+Page 2: 2027-01-01T15:33:16.957Z to 2027-01-01T15:33:17.332Z, HTTP 200, SHA-256 4c99b4dc8ec269257a15d4ffeb84bd264da08dc53e222624050460818821f840
+Page 3: 2027-01-01T15:33:17.337Z to 2027-01-01T15:33:17.769Z, HTTP 200, SHA-256 334c26bd5ea72ed5626cef2841e763417e41e2de16383ad8b536f347fc936d16
+Page 4: 2027-01-01T15:33:17.778Z to 2027-01-01T15:33:18.228Z, HTTP 200, SHA-256 9b300dd9c92aa6c0065cfe7692fd091d04df9094e48d1cdbeed540e1fcef332a
+Page 5: 2027-01-01T15:33:18.233Z to 2027-01-01T15:33:18.471Z, HTTP 200, SHA-256 97a659919dde2c438a254c02049d2b6d671817b938da81999caf6d4fdfa01556
+Private snapshot SHA-256 (uncompressed): 7286bad9b6a4e5dd24d64a2e14031b72125c8e1586b3de6b74b89a36498282b1
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 4113
+GET https://api.twitter.com/2/users/1551266822460162051/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2027-01-01T20:51:12.310Z to 2027-01-01T20:51:12.710Z, HTTP 200, SHA-256 c7b5f3b936a9baf820df85c431cff2ee78d8319e8ced772c88b12b6b02a5854b
+Page 2: 2027-01-01T20:51:12.715Z to 2027-01-01T20:51:13.120Z, HTTP 200, SHA-256 6469ab16bcb1062b2f0fb62d660d7b42e5e55a57b343707fe430991516f88ec2
+Page 3: 2027-01-01T20:51:13.136Z to 2027-01-01T20:51:13.523Z, HTTP 200, SHA-256 b8bba68b7d6cc32a47df5ca15c5502fa824ddff2d2f6676f9cdc3d7ee92eedaa
+Page 4: 2027-01-01T20:51:13.527Z to 2027-01-01T20:51:13.885Z, HTTP 200, SHA-256 aa86f7e4f35fb206c7525ba084d00a900440afec81701388d8b94526f1ef8939
+Page 5: 2027-01-01T20:51:13.895Z to 2027-01-01T20:51:14.154Z, HTTP 200, SHA-256 3bdd83d31d432fe20d17f90191d89b411f25ad7d712bf67cd32b808aad9bae47
+Private snapshot SHA-256 (uncompressed): af0679cb5024e2b6cb28aa38faae1bd3528f7c8bd880992e0902a35f395f93ba
