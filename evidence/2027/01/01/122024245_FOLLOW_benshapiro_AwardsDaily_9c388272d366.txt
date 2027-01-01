@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 122024245_FOLLOW_benshapiro_AwardsDaily_9c388272d366
+Change: FOLLOW (inferred from account IDs)
+Source: @benshapiro (ID 17995040) https://x.com/benshapiro
+Target: @AwardsDaily (ID 3940871) https://x.com/AwardsDaily
+X account fields (JSON extract): {"id":"3940871","name":"Awards Daily","username":"AwardsDaily"}
+Observed at (UTC): 2027-01-01T12:20:24.245Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 552
+GET https://api.twitter.com/2/users/17995040/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-31T21:10:11.178Z to 2026-12-31T21:10:11.487Z, HTTP 200, SHA-256 a4c14d8b4a6d1a5e470b932850dc58f335b5f9fd7723d8e17510a281accb3ae5
+Private snapshot SHA-256 (uncompressed): d46012d7b5a55b80f4b4a80cdb222943238d8e6268aae2d6968cb32b4bc480c6
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 553
+GET https://api.twitter.com/2/users/17995040/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2027-01-01T12:20:23.963Z to 2027-01-01T12:20:24.245Z, HTTP 200, SHA-256 eb3f73d32664c908e1651108967d708c6430637bb5100a05b009580337015cc2
+Private snapshot SHA-256 (uncompressed): dbcc7fdf8efe4d5f69b8a3113a4120431116cd8d2ccb1dcdbde13629ca324041
