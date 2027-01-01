@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 133226771_UNFOLLOW_floridagop_josephbharding_76fa2593e0e7
+Change: UNFOLLOW (inferred from account IDs)
+Source: @floridagop (ID 15444711) https://x.com/floridagop
+Target: @josephbharding (ID 804122446794211332) https://x.com/josephbharding
+X account fields (JSON extract): {"id":"804122446794211332","name":"Joe Harding","username":"josephbharding"}
+Observed at (UTC): 2027-01-01T13:32:26.771Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2514
+GET https://api.twitter.com/2/users/15444711/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-31T13:15:14.790Z to 2026-12-31T13:15:15.115Z, HTTP 200, SHA-256 6deae4b8fdf94b53e5fc112a9b42859813b56a127f2c9f176cf19518b8963653
+Page 2: 2026-12-31T13:15:15.118Z to 2026-12-31T13:15:15.547Z, HTTP 200, SHA-256 c2b4c5acff540ea06eac71c0ad7bf1f73c35920cd9f111f26990b20f55e9f248
+Page 3: 2026-12-31T13:15:15.550Z to 2026-12-31T13:15:15.872Z, HTTP 200, SHA-256 cafdf354dcf66e32e59e154dec55670ba7701a45040ff58adf130164ab2e5107
+Private snapshot SHA-256 (uncompressed): 39254a92616c91585fc74d1ad9a3f8018e17a3167d112705b1a09b14e279e855
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2512
+GET https://api.twitter.com/2/users/15444711/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2027-01-01T13:32:25.596Z to 2027-01-01T13:32:26.071Z, HTTP 200, SHA-256 21ba2fa00f14f2fdb6ffdf07339851dbc8227189ac04763544e368f9476fb6e2
+Page 2: 2027-01-01T13:32:26.072Z to 2027-01-01T13:32:26.463Z, HTTP 200, SHA-256 b48094851aee9f2afe595d82ccc0d38dbf9ac5976ede9ad081e4d5daa40a2d99
+Page 3: 2027-01-01T13:32:26.467Z to 2027-01-01T13:32:26.771Z, HTTP 200, SHA-256 6e7969be18ac93836e383dd4f56f3ec038ce138f9a624b9ab740cfa7ca009820
+Private snapshot SHA-256 (uncompressed): 5063070b0b803b4940a1098372e4bc39945d4e757fbb765e39f3aa4cad93e291
