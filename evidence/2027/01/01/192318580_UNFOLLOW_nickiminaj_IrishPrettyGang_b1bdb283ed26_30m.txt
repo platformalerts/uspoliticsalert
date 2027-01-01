@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 192318580_UNFOLLOW_nickiminaj_IrishPrettyGang_b1bdb283ed26.txt
+Original SHA-256: 156f2ca931b8e7fad31c5924200703d01698e89d8ff9fee5b9f1c45aa42a3bf6
+Change: UNFOLLOW @nickiminaj (ID 35787166) -> @IrishPrettyGang (ID 528492159)
+Original observation (UTC): 2027-01-01T19:23:18.580Z
+Verified at (UTC): 2027-01-01T19:53:23.769Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-01T19:23:27.521Z
+Profile response SHA-256: f5c7e04a86420f26c51e26317d3cf3c5a2bca0fa457307eb3d2e78acae45e05b
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 6910
+GET https://api.twitter.com/2/users/35787166/following?max_results=1000
+Pages: 7 (no further token)
+Page 1: 2027-01-01T19:53:20.863Z to 2027-01-01T19:53:21.253Z, HTTP 200, SHA-256 d1f27a6a3b02d5311fbdef4b2154fc28bc1b0ccd77cea9c73a6822141bccba4e
+Page 2: 2027-01-01T19:53:21.256Z to 2027-01-01T19:53:21.676Z, HTTP 200, SHA-256 a5c48aeefee4e0d705c51a0bec682cc10bca75a0c3a184438d3888e925242add
+Page 3: 2027-01-01T19:53:21.688Z to 2027-01-01T19:53:22.057Z, HTTP 200, SHA-256 23e42d3fc077af3f9c01ef426d0e9a3a7d15bf76ff938d64cd9c475db5ae0dea
+Page 4: 2027-01-01T19:53:22.072Z to 2027-01-01T19:53:22.591Z, HTTP 200, SHA-256 591e9268fec67569cccdca6de3ce64be5d371176e76f908863e020ae4b860daa
+Page 5: 2027-01-01T19:53:22.605Z to 2027-01-01T19:53:22.997Z, HTTP 200, SHA-256 2936592bedee0c6706e35b504adec39ea42fd4d93f1c33821901e1e79a003fd4
+Page 6: 2027-01-01T19:53:23.003Z to 2027-01-01T19:53:23.422Z, HTTP 200, SHA-256 5c1ad91850db53d75e2c24846e5904cf41e1525f0c9ed5334d525ceb34814eb4
+Page 7: 2027-01-01T19:53:23.426Z to 2027-01-01T19:53:23.769Z, HTTP 200, SHA-256 fc2e22cceb8d44bfc8f22997a5d4fe84f05d6e660dfcb8d544544fc4b3e58f38
+Private snapshot SHA-256 (uncompressed): 317f3f29acc1d2db39738f1d406b076d972bb115e83e7bcf26b9a43115aeef18
