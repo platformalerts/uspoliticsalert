@@ -1,0 +1,30 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 125808816_FOLLOW_jamestalarico_AllegraEHobbs_9328b665ae79.txt
+Original SHA-256: 9fc17503e44b366135e6207e27ab351a674b3ad5d6cd99da3cdfb15261c4cc21
+Change: FOLLOW @jamestalarico (ID 77098233) -> @AllegraEHobbs (ID 711928331940274176)
+Original observation (UTC): 2027-01-01T12:58:08.816Z
+Verified at (UTC): 2027-01-01T13:28:20.607Z
+Elapsed seconds: 1812
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-01T12:58:16.295Z
+Profile response SHA-256: 7a48751bdaeb0856062dd5519343505cf03839d4bec49039a449731a7915658b
+Latest visible post (UTC): 2027-01-01T04:33:02Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 6155
+GET https://api.twitter.com/2/users/77098233/following?max_results=1000
+Pages: 7 (no further token)
+Page 1: 2027-01-01T13:28:18.177Z to 2027-01-01T13:28:18.528Z, HTTP 200, SHA-256 c7f22791f35b8a0d6d89ec603c8e733d2833cd12738c9610201e837216b9d8eb
+Page 2: 2027-01-01T13:28:18.530Z to 2027-01-01T13:28:18.903Z, HTTP 200, SHA-256 4cdc094515dd5f2e70229b60141fbc449713c2b8d7aa42a760c6e254e1a90701
+Page 3: 2027-01-01T13:28:18.905Z to 2027-01-01T13:28:19.243Z, HTTP 200, SHA-256 bb856cbbde5d120f7dffed20337fac0130758e10bbb4095d082858ce58b0b4e2
+Page 4: 2027-01-01T13:28:19.248Z to 2027-01-01T13:28:19.557Z, HTTP 200, SHA-256 2a6b7280592254ca76f7a482f1a703db3a84bc96cc76eec3b2102f531ef8822e
+Page 5: 2027-01-01T13:28:19.564Z to 2027-01-01T13:28:20.000Z, HTTP 200, SHA-256 894a14a371dab78d72d2d0b67684246ab220c18ad87d5882881115b8cc05b445
+Page 6: 2027-01-01T13:28:20.006Z to 2027-01-01T13:28:20.364Z, HTTP 200, SHA-256 d026a5f57092263e58d53193920d382d941fb41aab6405b127d9a5584078b71e
+Page 7: 2027-01-01T13:28:20.367Z to 2027-01-01T13:28:20.607Z, HTTP 200, SHA-256 3e777c5e43bb48e5122e890af476f4e10599ad60c1e38687b141f4f91e0f6a47
+Private snapshot SHA-256 (uncompressed): c03f8e974923deb1ec1940703dbaf3670c22e7fff804b56430f64d9d74340dec
