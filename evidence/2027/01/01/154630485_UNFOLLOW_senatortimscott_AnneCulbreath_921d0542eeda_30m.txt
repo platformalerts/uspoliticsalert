@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 154630485_UNFOLLOW_senatortimscott_AnneCulbreath_921d0542eeda.txt
+Original SHA-256: 19cd12eaf4d7eada7d2e6cdbc45186c46eba0dce0e56f448b2618907b587ef0f
+Change: UNFOLLOW @senatortimscott (ID 217543151) -> @AnneCulbreath (ID 595452776)
+Original observation (UTC): 2027-01-01T15:46:30.485Z
+Verified at (UTC): 2027-01-01T16:16:39.506Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2027-01-01T15:46:39.037Z
+Profile response SHA-256: 440a02078587259c9f767ed313f5ec6d316514e20a8cce77ed9ca2d9c33f724b
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 3615
+GET https://api.twitter.com/2/users/217543151/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2027-01-01T16:16:37.864Z to 2027-01-01T16:16:38.413Z, HTTP 200, SHA-256 a1f7b8d9f3ba03634db4d53dcab663c72c2f6c0eacbf382da45d8e09bfc5137b
+Page 2: 2027-01-01T16:16:38.416Z to 2027-01-01T16:16:38.769Z, HTTP 200, SHA-256 686b72c0959a85fcae3ffb8b8a6809f1dbf73dbc6b66b8270b86925a7d7d2586
+Page 3: 2027-01-01T16:16:38.774Z to 2027-01-01T16:16:39.198Z, HTTP 200, SHA-256 9dfbd39429e5debe736e9541996b21874924d4be11187a76b2db845e255cf338
+Page 4: 2027-01-01T16:16:39.202Z to 2027-01-01T16:16:39.506Z, HTTP 200, SHA-256 98cc19a5c99faf62d6dac36016861bf2005c939ae8b504a59747bade57c5493e
+Private snapshot SHA-256 (uncompressed): 8587057786ad26f8fc04b65c5c465c4c879b663a022deae6879db24b3a9509e2
