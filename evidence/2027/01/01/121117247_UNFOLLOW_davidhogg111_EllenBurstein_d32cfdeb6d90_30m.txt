@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 121117247_UNFOLLOW_davidhogg111_EllenBurstein_d32cfdeb6d90.txt
+Original SHA-256: 3faf7b6d679be765d7954e05e7d8bd6dfda5f9a0c24bf0f6af1c55af8d5b6a4f
+Change: UNFOLLOW @davidhogg111 (ID 1915033663) -> @EllenBurstein (ID 1064712418549526528)
+Original observation (UTC): 2027-01-01T12:11:17.247Z
+Verified at (UTC): 2027-01-01T12:41:23.301Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2027-01-01T12:11:18.031Z
+Profile response SHA-256: d9f3214d84e7e9ffe8ac8be2e2c0e99f9d07d10c7003260c1258510eedb63907
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2813
+GET https://api.twitter.com/2/users/1915033663/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2027-01-01T12:41:21.982Z to 2027-01-01T12:41:22.350Z, HTTP 200, SHA-256 707933e053039c7bb20cb6b3bb43db2b944d8cdf7cd5b76e7d483877c8c54765
+Page 2: 2027-01-01T12:41:22.356Z to 2027-01-01T12:41:22.934Z, HTTP 200, SHA-256 338a8578459ceb3da315df52c5214592dfa6860b062ce77672a6c7f201a26e63
+Page 3: 2027-01-01T12:41:22.940Z to 2027-01-01T12:41:23.301Z, HTTP 200, SHA-256 33fa9a39487f88a0405dba0b6d5dae055f9b0980e4ec47a3ea9b486ae2b34b71
+Private snapshot SHA-256 (uncompressed): 135d3067045ef256b43bde21bec9baa34fb2bec8184c509d6e330008fcbe581f
