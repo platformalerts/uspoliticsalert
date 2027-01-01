@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 120111124_FOLLOW_chrislandauusa_Will_Tanner_1_c11d56d12b00.txt
+Original SHA-256: 98ddb7c09f558c3a5641ac458c1b11f6f0671df51c23dc0e44f46655a022ac39
+Change: FOLLOW @chrislandauusa (ID 816061098231296000) -> @Will_Tanner_1 (ID 1504181287468339208)
+Original observation (UTC): 2027-01-01T12:01:11.124Z
+Verified at (UTC): 2027-01-01T12:31:21.227Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-01T12:01:16.120Z
+Profile response SHA-256: 608bd672c8004bff44a8f3eb053328ccff06c9d1b11d13ada88362148e4159c9
+Latest visible post (UTC): 2027-01-01T06:20:24Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 589
+GET https://api.twitter.com/2/users/816061098231296000/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2027-01-01T12:31:20.872Z to 2027-01-01T12:31:21.227Z, HTTP 200, SHA-256 2405ead96b2762a3761098764217dd9deceebf468fa643608e6e8db6010ec522
+Private snapshot SHA-256 (uncompressed): 13b3c6e395d0cf1f6938f6a29cd73446bbd2619315c288da1b1c9f78dea311f2
