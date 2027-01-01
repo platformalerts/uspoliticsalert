@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 164907519_FOLLOW_joshshapiropa_tylerpager_112baebc1338.txt
+Original SHA-256: 923d6565b9803609fb30fe5723c2b8f225c435908c7bbb8950127fb389ac5f73
+Change: FOLLOW @joshshapiropa (ID 24209167) -> @tylerpager (ID 14167059)
+Original observation (UTC): 2027-01-01T16:49:07.519Z
+Verified at (UTC): 2027-01-01T17:19:09.609Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-01T16:49:12.078Z
+Profile response SHA-256: 723c9f624b05821f98c402ab9a863cabfb94f39326b0c6b45581a81d0a59cabf
+Latest visible post (UTC): 2026-12-29T19:47:27Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 3501
+GET https://api.twitter.com/2/users/24209167/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2027-01-01T17:19:07.848Z to 2027-01-01T17:19:08.346Z, HTTP 200, SHA-256 a19a4bebcbabe108c1eb932984d135b3d6e2ea7d3a105e53265f612f1cb7a829
+Page 2: 2027-01-01T17:19:08.353Z to 2027-01-01T17:19:08.756Z, HTTP 200, SHA-256 aabfe9ea08add4a68488ace4b224e3c3ef8eff9aee8fdba4c26058c047ea151a
+Page 3: 2027-01-01T17:19:08.759Z to 2027-01-01T17:19:09.254Z, HTTP 200, SHA-256 7659cdc39ceecdf73aa48bd5cea653e58a77908b9826f3404c847074cdb65051
+Page 4: 2027-01-01T17:19:09.256Z to 2027-01-01T17:19:09.609Z, HTTP 200, SHA-256 73288ebf66641cc8b96971345e0ef66e2730c444e4b847cd79c2f64b7292f288
+Private snapshot SHA-256 (uncompressed): 0b9aa1fb221a8350142a5c4b7b6f68cb8950a02a68b113598533b44d9475cccb
