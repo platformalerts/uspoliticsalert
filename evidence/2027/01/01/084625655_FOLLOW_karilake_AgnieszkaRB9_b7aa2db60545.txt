@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 084625655_FOLLOW_karilake_AgnieszkaRB9_b7aa2db60545
+Change: FOLLOW (inferred from account IDs)
+Source: @karilake (ID 1082197856) https://x.com/karilake
+Target: @AgnieszkaRB9 (ID 1055629810700087296) https://x.com/AgnieszkaRB9
+X account fields (JSON extract): {"id":"1055629810700087296","name":"American_By_Choice","username":"AgnieszkaRB9"}
+Observed at (UTC): 2027-01-01T08:46:25.655Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1075
+GET https://api.twitter.com/2/users/1082197856/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-31T22:39:15.525Z to 2026-12-31T22:39:16.005Z, HTTP 200, SHA-256 c91a0f249a8c412b3eefc6a5cd6d98317beceabc63419808e09c84d14bae54e7
+Page 2: 2026-12-31T22:39:16.009Z to 2026-12-31T22:39:16.242Z, HTTP 200, SHA-256 c9b4abab14a2cc8451c35393cb05479fb8567daf764b283e4c4cf8f63c7c8084
+Private snapshot SHA-256 (uncompressed): ce31e33d6e1d525c3680a624d4fb5982fdd5b90b3444082f84e39e8090d54041
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1076
+GET https://api.twitter.com/2/users/1082197856/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2027-01-01T08:46:25.004Z to 2027-01-01T08:46:25.384Z, HTTP 200, SHA-256 e5b893d1654a9337a386a1f3d78accb5de6f1d9ee318b9c25375962150dab8e7
+Page 2: 2027-01-01T08:46:25.388Z to 2027-01-01T08:46:25.655Z, HTTP 200, SHA-256 67ece17cb6679b8e852d4fe2e0e019f8199cd7c51d24ec822523f3ad8c1d8168
+Private snapshot SHA-256 (uncompressed): e4db66b0414b2276815771e63b0bd6679e3064e6b79ba18c0a9c89a429d0ad91
