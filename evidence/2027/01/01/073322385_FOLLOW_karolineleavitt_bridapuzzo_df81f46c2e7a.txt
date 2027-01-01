@@ -1,0 +1,30 @@
+Platform Alerts | X following list observation
+Evidence ID: 073322385_FOLLOW_karolineleavitt_bridapuzzo_df81f46c2e7a
+Change: FOLLOW (inferred from account IDs)
+Source: @karolineleavitt (ID 844732519966801921) https://x.com/karolineleavitt
+Target: @bridapuzzo (ID 1443594931356979200) https://x.com/bridapuzzo
+X account fields (JSON extract): {"id":"1443594931356979200","name":"Brianna Dapuzzo","username":"bridapuzzo"}
+Observed at (UTC): 2027-01-01T07:33:22.385Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 3019
+GET https://api.twitter.com/2/users/844732519966801921/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-31T11:48:05.121Z to 2026-12-31T11:48:05.517Z, HTTP 200, SHA-256 eca0f750191b56550094181f41ff380c8ba2b1c79e7a790f900907eb9ce2b7bd
+Page 2: 2026-12-31T11:48:05.522Z to 2026-12-31T11:48:06.031Z, HTTP 200, SHA-256 4445f8da85b96edd6a6e0987dc192b9ee2c9b0dbcee78278f34b8c21d65037fe
+Page 3: 2026-12-31T11:48:06.038Z to 2026-12-31T11:48:06.422Z, HTTP 200, SHA-256 545c16d77de7c74003256cb52ef63bd7837630f18212f9d5114a6eb26cee8890
+Page 4: 2026-12-31T11:48:06.425Z to 2026-12-31T11:48:06.670Z, HTTP 200, SHA-256 7afc9b68d962f6f14a92c316e4b37e7596b03a6dbb774c8915e14171cb79e2f0
+Private snapshot SHA-256 (uncompressed): 734543d0098df8d9633ee7398e6bbcb56b2ebcf5af41cd48d9aa3d422db91814
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 3019
+GET https://api.twitter.com/2/users/844732519966801921/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2027-01-01T07:33:21.022Z to 2027-01-01T07:33:21.374Z, HTTP 200, SHA-256 4adee156a0c268922d6dedab2cd0f67d7fe045711b5ce84a1e7bb2f063ab88dc
+Page 2: 2027-01-01T07:33:21.378Z to 2027-01-01T07:33:21.774Z, HTTP 200, SHA-256 34738733cb0947ba9992ba5cfbb9e992113c04152a6df5912e270d4a6ed885b5
+Page 3: 2027-01-01T07:33:21.777Z to 2027-01-01T07:33:22.180Z, HTTP 200, SHA-256 d836d016de84d15eedcd1d07758390556aad4e199f3e50773fcf31e21cd1e13d
+Page 4: 2027-01-01T07:33:22.183Z to 2027-01-01T07:33:22.385Z, HTTP 200, SHA-256 7afc9b68d962f6f14a92c316e4b37e7596b03a6dbb774c8915e14171cb79e2f0
+Private snapshot SHA-256 (uncompressed): 3c63557bf405b232ae41f011e9aa469ac6ba88ad921f295d9b431a9f8433e08c
