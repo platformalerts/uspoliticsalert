@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 023744624_FOLLOW_rubengallego_Sqorbnj_ebea8316ce9e
+Change: FOLLOW (inferred from account IDs)
+Source: @rubengallego (ID 49217025) https://x.com/rubengallego
+Target: @Sqorbnj (ID 2626735755) https://x.com/Sqorbnj
+X account fields (JSON extract): {"id":"2626735755","name":"VV","username":"Sqorbnj"}
+Observed at (UTC): 2027-01-01T02:37:44.624Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2780
+GET https://api.twitter.com/2/users/49217025/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-31T00:44:22.210Z to 2026-12-31T00:44:22.552Z, HTTP 200, SHA-256 073db027b0af6a940baaccfe2b62d76279cee41aa5e20829cd2a35d7ea231ed4
+Page 2: 2026-12-31T00:44:22.559Z to 2026-12-31T00:44:22.914Z, HTTP 200, SHA-256 4c6035d429dd758889e6a001e62b69651572f6102a25527a236e61385418e51c
+Page 3: 2026-12-31T00:44:22.916Z to 2026-12-31T00:44:23.245Z, HTTP 200, SHA-256 e06b7935598c10f2e7f4fcb587b90e20c93e1bcbdd7ae83b51dbd119614288d3
+Private snapshot SHA-256 (uncompressed): 826c01a482cbd1530d850afdbdc11e8e90bc0dfb3c7f420df15451b80da807ff
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2781
+GET https://api.twitter.com/2/users/49217025/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2027-01-01T02:37:43.412Z to 2027-01-01T02:37:43.854Z, HTTP 200, SHA-256 49e187299d8dc7a3c90ea1425c46bdd82aef7bf86602fb7170e0a16e0d7b7ebd
+Page 2: 2027-01-01T02:37:43.859Z to 2027-01-01T02:37:44.260Z, HTTP 200, SHA-256 2524007f90152101319d75ef69dfcddc07b33a529da532ebc0ebe81c3b54c309
+Page 3: 2027-01-01T02:37:44.265Z to 2027-01-01T02:37:44.624Z, HTTP 200, SHA-256 bec62cdb75e2cd8469b20f9cbfaa93647c8ef3e07229364380b7e2f506712f5f
+Private snapshot SHA-256 (uncompressed): 8dea74731a36827b8b295e6f60d81417da67c06fa7484925ed00267bf25f3e02
