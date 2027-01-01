@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 091213016_UNFOLLOW_marypeltola_golden4congress_b6aad74d9e88
+Change: UNFOLLOW (inferred from account IDs)
+Source: @marypeltola (ID 1514353565510164482) https://x.com/marypeltola
+Target: @golden4congress (ID 900516768032202752) https://x.com/golden4congress
+X account fields (JSON extract): {"id":"900516768032202752","name":"Jared Golden for Congress","username":"golden4congress"}
+Observed at (UTC): 2027-01-01T09:12:13.016Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 233
+GET https://api.twitter.com/2/users/1514353565510164482/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-31T14:39:07.303Z to 2026-12-31T14:39:07.558Z, HTTP 200, SHA-256 2f4f9ae5bfd4274b0e3ecb6806256531c3b896aeac2924296c6fa6060f6e81c1
+Private snapshot SHA-256 (uncompressed): 21fdbc16104143c0451dba7e4d87c01acc04520c9b75de0d4b3fd959ef0f2c37
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 232
+GET https://api.twitter.com/2/users/1514353565510164482/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2027-01-01T09:12:12.754Z to 2027-01-01T09:12:13.016Z, HTTP 200, SHA-256 4252e20d3482f2c64135a544e5db7e5fe5ba45942971610c6ddd6a7054f2347a
+Private snapshot SHA-256 (uncompressed): 6374ab640ab91273763b1900d379275cfc0363332b1e24476a8be3eb97b34692
