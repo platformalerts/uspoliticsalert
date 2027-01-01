@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 022911905_FOLLOW_aaron_reitz_3SeveralDays_21ee56d334f5
+Change: FOLLOW (inferred from account IDs)
+Source: @aaron_reitz (ID 2697193014) https://x.com/aaron_reitz
+Target: @3SeveralDays (ID 1389425919400546305) https://x.com/3SeveralDays
+X account fields (JSON extract): {"id":"1389425919400546305","name":"3 SEVERAL DAZE","username":"3SeveralDays"}
+Observed at (UTC): 2027-01-01T02:29:11.905Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2997
+GET https://api.twitter.com/2/users/2697193014/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2027-01-01T00:14:05.174Z to 2027-01-01T00:14:05.559Z, HTTP 200, SHA-256 9ada3c1c60e6dce30c2b521a75a34a4c63420305138c063c6637b21fec4207f3
+Page 2: 2027-01-01T00:14:05.562Z to 2027-01-01T00:14:05.920Z, HTTP 200, SHA-256 e85f188a7ae192bdf7ea8a092962a377297335fe34ef1e5a86ae3795339bc927
+Page 3: 2027-01-01T00:14:05.930Z to 2027-01-01T00:14:06.262Z, HTTP 200, SHA-256 bb63dd9335ca4adbc5597fb5ef15d6010c509b96b50f79c36cd1b83af031d4ab
+Private snapshot SHA-256 (uncompressed): 66ed7f8d64662526a36ae29b5d9eb98cc22df8acea21159530546a93aa2e892d
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2998
+GET https://api.twitter.com/2/users/2697193014/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2027-01-01T02:29:10.784Z to 2027-01-01T02:29:11.139Z, HTTP 200, SHA-256 c087e7c7189b125cf676c376f23caa1da48c1f03760329622fd44df89119fd92
+Page 2: 2027-01-01T02:29:11.143Z to 2027-01-01T02:29:11.495Z, HTTP 200, SHA-256 849d738ffd71648b775f8ed0c99201974aaf44f22a90475b9793a973f6de3f93
+Page 3: 2027-01-01T02:29:11.502Z to 2027-01-01T02:29:11.905Z, HTTP 200, SHA-256 ccb3060ad2a9be8fe55f2035f2dc99abfabd6d4f5319be9d55b2cfcdfe1590a2
+Private snapshot SHA-256 (uncompressed): c1bc24e425ed346942d802af1df7bce2ef6bc32fbef29663fb5a9099ca7fb752
