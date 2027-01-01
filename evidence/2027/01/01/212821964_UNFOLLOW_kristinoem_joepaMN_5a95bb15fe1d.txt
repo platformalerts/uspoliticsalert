@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 212821964_UNFOLLOW_kristinoem_joepaMN_5a95bb15fe1d
+Change: UNFOLLOW (inferred from account IDs)
+Source: @kristinoem (ID 114388293) https://x.com/kristinoem
+Target: @joepaMN (ID 385653767) https://x.com/joepaMN
+X account fields (JSON extract): {"id":"385653767","name":"Joe Parks","username":"joepaMN"}
+Observed at (UTC): 2027-01-01T21:28:21.964Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2921
+GET https://api.twitter.com/2/users/114388293/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2027-01-01T02:17:17.554Z to 2027-01-01T02:17:17.984Z, HTTP 200, SHA-256 bc828d2b5498fa7745b5b5c0f76ec706cfd25c79bf4e3de4e9086ae4e17e0633
+Page 2: 2027-01-01T02:17:17.988Z to 2027-01-01T02:17:18.455Z, HTTP 200, SHA-256 8511dfa005b8fe26abe787bdab05fa69204e13df84dc7c7f58e395bc24e7d323
+Page 3: 2027-01-01T02:17:18.460Z to 2027-01-01T02:17:18.809Z, HTTP 200, SHA-256 03bf199d7529e0e0778b109fbf8b9d21eab5d4abed9fccc93a68dac0f0d4366e
+Private snapshot SHA-256 (uncompressed): b9a0cbbd3574f49e9384a311a84894be45fd377fe98da025c4c4d0257130c11e
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2920
+GET https://api.twitter.com/2/users/114388293/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2027-01-01T21:28:20.822Z to 2027-01-01T21:28:21.212Z, HTTP 200, SHA-256 bc828d2b5498fa7745b5b5c0f76ec706cfd25c79bf4e3de4e9086ae4e17e0633
+Page 2: 2027-01-01T21:28:21.216Z to 2027-01-01T21:28:21.598Z, HTTP 200, SHA-256 38780785766037e6c4c1385c6a52ebb1879e2d9c225a7b12257f6925a14a6c8a
+Page 3: 2027-01-01T21:28:21.601Z to 2027-01-01T21:28:21.964Z, HTTP 200, SHA-256 756272c4cb30cdda1143168b0c8a3ecec6163645c7c666c30cf80704380e77a1
+Private snapshot SHA-256 (uncompressed): 71b8cd1ba4d61c18a760ec50463bf83da8ff407fdb3966703dc8be9de48e2451
