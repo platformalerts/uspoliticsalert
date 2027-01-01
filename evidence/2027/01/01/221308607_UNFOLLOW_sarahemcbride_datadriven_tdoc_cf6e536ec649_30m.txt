@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 221308607_UNFOLLOW_sarahemcbride_datadriven_tdoc_cf6e536ec649.txt
+Original SHA-256: 2fc3960f66c9ff32859ccd15339ec5cf051ad3d839af6086fc5b9559cdcc5910
+Change: UNFOLLOW @sarahemcbride (ID 272191896) -> @datadriven_tdoc (ID 1086516333540446208)
+Original observation (UTC): 2027-01-01T22:13:08.607Z
+Verified at (UTC): 2027-01-01T22:43:12.092Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2027-01-01T22:13:10.111Z
+Profile response SHA-256: 0f9692c15658694507fcf701e6a0a9d7dc7201432f5b48b505cb31fa8c221d28
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 3926
+GET https://api.twitter.com/2/users/272191896/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2027-01-01T22:43:10.233Z to 2027-01-01T22:43:10.690Z, HTTP 200, SHA-256 e9cd3038a4c06b2edb31b65e251b3304406a4b42518abdf611f6f98c442868ec
+Page 2: 2027-01-01T22:43:10.693Z to 2027-01-01T22:43:11.033Z, HTTP 200, SHA-256 7bf1400219fadf1a13853c7dd00657f0b71922426ccd51b4358060f9d89e8b4c
+Page 3: 2027-01-01T22:43:11.035Z to 2027-01-01T22:43:11.455Z, HTTP 200, SHA-256 e2a8b4ddd5ccc8ccabd4736528fd1e2dacd4dda998ce5a712e44803c29389094
+Page 4: 2027-01-01T22:43:11.459Z to 2027-01-01T22:43:12.092Z, HTTP 200, SHA-256 935319deba1a6395ed98d083a50daa38a62a219281b217374cb71486e8e0179b
+Private snapshot SHA-256 (uncompressed): 12fd61e2549d61d8eef3765e0bb1e4681d8f30b6dec27cb9b248b2711f19fa85
