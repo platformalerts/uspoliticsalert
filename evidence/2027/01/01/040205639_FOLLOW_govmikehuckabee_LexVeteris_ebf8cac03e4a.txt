@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 040205639_FOLLOW_govmikehuckabee_LexVeteris_ebf8cac03e4a
+Change: FOLLOW (inferred from account IDs)
+Source: @govmikehuckabee (ID 15416505) https://x.com/govmikehuckabee
+Target: @LexVeteris (ID 1741492853547683840) https://x.com/LexVeteris
+X account fields (JSON extract): {"id":"1741492853547683840","name":"Lex Veteris","username":"LexVeteris"}
+Observed at (UTC): 2027-01-01T04:02:05.639Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 649
+GET https://api.twitter.com/2/users/15416505/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-31T01:06:11.065Z to 2026-12-31T01:06:11.371Z, HTTP 200, SHA-256 c06e239a1f452db43f1253c6f1e9b8617df26deb09c65dee99d9f2c20024402c
+Private snapshot SHA-256 (uncompressed): 43b8ae3ce295efaff91cc310b55f014ac72bd60a26dd8583d8ebdb4c51fee1f9
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 650
+GET https://api.twitter.com/2/users/15416505/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2027-01-01T04:02:05.255Z to 2027-01-01T04:02:05.639Z, HTTP 200, SHA-256 6ef506852d646242d5ba69312fcf59f088ba64a75674fffad73d96a4b02d5de4
+Private snapshot SHA-256 (uncompressed): 62ec08b48a437e0bfc710a48c963181eaadea9f585f773a5c8785aca1346385b
