@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 130618360_UNFOLLOW_fmrrepmtg_DanteTheDon_82d0b6544ffb
+Change: UNFOLLOW (inferred from account IDs)
+Source: @fmrrepmtg (ID 1344356576786866176) https://x.com/fmrrepmtg
+Target: @DanteTheDon (ID 43913978) https://x.com/DanteTheDon
+X account fields (JSON extract): {"id":"43913978","name":"Dante 🇺🇸","username":"DanteTheDon"}
+Observed at (UTC): 2027-01-01T13:06:18.360Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1023
+GET https://api.twitter.com/2/users/1344356576786866176/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2027-01-01T03:05:09.708Z to 2027-01-01T03:05:10.098Z, HTTP 200, SHA-256 9f7f300637a7be7e37378132d577992d492e561c9b3178c8852b8a28a1c6b4f2
+Page 2: 2027-01-01T03:05:10.104Z to 2027-01-01T03:05:10.368Z, HTTP 200, SHA-256 fb6ed676ff774cbf2c25d36d78bb4c62970b76e85eba2f2c5c04ddd10c26b39a
+Private snapshot SHA-256 (uncompressed): 35a7f3cc42cc4c97df476aa2fcf713fa049428419cf97c3b63c4dc8d50dc4840
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1022
+GET https://api.twitter.com/2/users/1344356576786866176/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2027-01-01T13:06:17.609Z to 2027-01-01T13:06:18.133Z, HTTP 200, SHA-256 c6921ae00f94169fcf1853cc9c6880edda37276eef1aae4d79b3e155651ee861
+Page 2: 2027-01-01T13:06:18.138Z to 2027-01-01T13:06:18.360Z, HTTP 200, SHA-256 c72cae7e93682c9e2f52ca9124be45bdacc4c2c287edd3f262864f824ebf50b4
+Private snapshot SHA-256 (uncompressed): 2c3461c8a03d9e63de25a583967cc65dda6eea75b8c7985489217e78d54af287
