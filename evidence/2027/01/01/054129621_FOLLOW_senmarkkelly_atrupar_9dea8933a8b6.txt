@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 054129621_FOLLOW_senmarkkelly_atrupar_9dea8933a8b6
+Change: FOLLOW (inferred from account IDs)
+Source: @senmarkkelly (ID 1324926274888888320) https://x.com/senmarkkelly
+Target: @atrupar (ID 288277167) https://x.com/atrupar
+X account fields (JSON extract): {"id":"288277167","name":"Aaron Rupar","username":"atrupar"}
+Observed at (UTC): 2027-01-01T05:41:29.621Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1
+GET https://api.twitter.com/2/users/1324926274888888320/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-31T20:18:08.966Z to 2026-12-31T20:18:09.190Z, HTTP 200, SHA-256 b07a11a23c051b548fae028d6930448836d238818df61d869eac680fcdfe8fdd
+Private snapshot SHA-256 (uncompressed): 42613ac93f7deb6d08396990954fb790f369c97c7c44c66e712d517959a18718
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2
+GET https://api.twitter.com/2/users/1324926274888888320/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2027-01-01T05:41:29.419Z to 2027-01-01T05:41:29.621Z, HTTP 200, SHA-256 6ff0ee04610c9c88467f58ca645064507920746807eff1ea11e31237f6efe13c
+Private snapshot SHA-256 (uncompressed): 6c2a891a7003ff0be43b83632238df08ad5c2091fbc33d6fde68db992d357a58
