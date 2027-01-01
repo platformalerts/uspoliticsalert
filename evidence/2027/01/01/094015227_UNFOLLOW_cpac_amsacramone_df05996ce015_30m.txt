@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 094015227_UNFOLLOW_cpac_amsacramone_df05996ce015.txt
+Original SHA-256: 04711d29f56013a8f8d447c4b9250a3578b91f8e2b7e1e7f65e5dc096ff2f83c
+Change: UNFOLLOW @cpac (ID 120295432) -> @amsacramone (ID 717340973752254464)
+Original observation (UTC): 2027-01-01T09:40:15.227Z
+Verified at (UTC): 2027-01-01T10:10:22.838Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2027-01-01T09:40:16.039Z
+Profile response SHA-256: 98ba7f0cf0c67000cafdf19ac0fcef202a545d362ad10ffa069bb812acde5d30
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 4997
+GET https://api.twitter.com/2/users/120295432/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2027-01-01T10:10:20.852Z to 2027-01-01T10:10:21.197Z, HTTP 200, SHA-256 0477e612162626b38e7f41feb705816dc9fa3942c561b7852c197fb2f8ba08fe
+Page 2: 2027-01-01T10:10:21.200Z to 2027-01-01T10:10:21.615Z, HTTP 200, SHA-256 922058b7a06dd7df6643ec0deb4a4f9cca2f7172030c25dd9bd547cac61c5eb4
+Page 3: 2027-01-01T10:10:21.621Z to 2027-01-01T10:10:22.041Z, HTTP 200, SHA-256 9aad0485e14c5f5ed2e4c8273419c0cbd21ab30c6ad3770b4a41e1a59583ef47
+Page 4: 2027-01-01T10:10:22.046Z to 2027-01-01T10:10:22.461Z, HTTP 200, SHA-256 29f0f5b8838171307437cd9608055dda566047b4ea8f1de8ad78812d96100b7f
+Page 5: 2027-01-01T10:10:22.465Z to 2027-01-01T10:10:22.838Z, HTTP 200, SHA-256 432821ea7140ff60206e67ac0827acf530ef6dcf11efb68942d5762d56c87389
+Private snapshot SHA-256 (uncompressed): ea1fbc54f90b04c7838ddbacc2026212a907303a091b115a9ad33c5611bfa3ed
