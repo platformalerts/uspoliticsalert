@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 004138739_FOLLOW_fbidirectorkash_ArynneWexler_985ae4f94b8c.txt
+Original SHA-256: 86f5a9842b41e0b5d17fc9b1cad59195291d98df308750ce0d22fbbc80701e1b
+Change: FOLLOW @fbidirectorkash (ID 1892594777075417088) -> @ArynneWexler (ID 860963254998323200)
+Original observation (UTC): 2027-01-01T00:41:38.739Z
+Verified at (UTC): 2027-01-01T01:11:41.155Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-01T00:41:46.124Z
+Profile response SHA-256: 6ac91cdbafb3c6bb3ee638152a72c12a02a2d6b23d0da1418511eb62053a1dc1
+Latest visible post (UTC): 2026-12-31T15:15:21Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 328
+GET https://api.twitter.com/2/users/1892594777075417088/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2027-01-01T01:11:40.853Z to 2027-01-01T01:11:41.155Z, HTTP 200, SHA-256 18953bfdb47803156925000b825a7ea57bb93c0be872daacae9a5efeae66b6c7
+Private snapshot SHA-256 (uncompressed): 2699a78244ede0c41771f744579adb3b3acf04ef537fb2484431f20d189e1624
