@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 091213016_UNFOLLOW_marypeltola_golden4congress_b6aad74d9e88.txt
+Original SHA-256: 7f142be4ea4fdb9867890cc87c1250f0df1b6fe783cdbb114d761ab9a78530fa
+Change: UNFOLLOW @marypeltola (ID 1514353565510164482) -> @golden4congress (ID 900516768032202752)
+Original observation (UTC): 2027-01-01T09:12:13.016Z
+Verified at (UTC): 2027-01-01T09:42:15.093Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2027-01-01T09:12:22.455Z
+Profile response SHA-256: 2b149b41a55b77cf529ae464ec08de469616875d033bd4cf840d7ca722d8a349
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 232
+GET https://api.twitter.com/2/users/1514353565510164482/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2027-01-01T09:42:14.851Z to 2027-01-01T09:42:15.093Z, HTTP 200, SHA-256 4252e20d3482f2c64135a544e5db7e5fe5ba45942971610c6ddd6a7054f2347a
+Private snapshot SHA-256 (uncompressed): d9ca3d6ee4d716b491af44a96f3b49972f3e93c93ca235afb201902040087312
