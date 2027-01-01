@@ -1,0 +1,29 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 155835095_FOLLOW_scaramucci_oceanlover998_480bd526fd6c.txt
+Original SHA-256: 6edb63e42fdda903533b20a3bee1ef5892313b5b281c6c61db061573189c5d31
+Change: FOLLOW @scaramucci (ID 24578794) -> @oceanlover998 (ID 915662686721110018)
+Original observation (UTC): 2027-01-01T15:58:35.095Z
+Verified at (UTC): 2027-01-01T16:28:39.966Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: reactivated?
+Checked at (UTC): 2027-01-01T15:58:36.030Z
+Profile response SHA-256: abb10a3baab13064480191a3068316adfc5e87a17428efe7d78d579cd7e69b08
+Latest visible post (UTC): 2018-05-29T11:50:08Z
+Post date derived from the most recent post ID returned by X.
+Possible reactivation only. No visible post in over 180 days does not establish reactivation.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4203
+GET https://api.twitter.com/2/users/24578794/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2027-01-01T16:28:37.866Z to 2027-01-01T16:28:38.404Z, HTTP 200, SHA-256 cdd3b07e0922a76023e66db2f398fc6c443d959aac20b6b530554b6b93ff5ebe
+Page 2: 2027-01-01T16:28:38.408Z to 2027-01-01T16:28:38.752Z, HTTP 200, SHA-256 7a7ac72aae23de764a9910fe1f5345e53ec0d0809b591818f0a3d610ce70ecc5
+Page 3: 2027-01-01T16:28:38.761Z to 2027-01-01T16:28:39.296Z, HTTP 200, SHA-256 7105ec211a0031722e5b2e3e15cf9df959b6e4e2bb493b1cf825c6d3421bf0fd
+Page 4: 2027-01-01T16:28:39.300Z to 2027-01-01T16:28:39.697Z, HTTP 200, SHA-256 056e68a062a86ea67b4f34275f56022da2dfc993e878743ebf814ce4964b0508
+Page 5: 2027-01-01T16:28:39.706Z to 2027-01-01T16:28:39.966Z, HTTP 200, SHA-256 1fca23aea386c6c847129434733af150b402be17e3350b697daf7e818df4f629
+Private snapshot SHA-256 (uncompressed): 6e945e12005548ff0228861c20442dce04f6bccf0eea63c5530146ff4c4d70fb
