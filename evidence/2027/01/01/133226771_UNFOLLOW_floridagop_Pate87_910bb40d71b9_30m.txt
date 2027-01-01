@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 133226771_UNFOLLOW_floridagop_Pate87_910bb40d71b9.txt
+Original SHA-256: 4a2a9715d55e822704feb080d47403c460217ea0f074cea6a0479fca15e82813
+Change: UNFOLLOW @floridagop (ID 15444711) -> @Pate87 (ID 194711804)
+Original observation (UTC): 2027-01-01T13:32:26.771Z
+Verified at (UTC): 2027-01-01T14:02:33.178Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2027-01-01T13:32:31.035Z
+Profile response SHA-256: 8c30d400b6c7aec4dfc6daf2dea914e60911fd3542ff0f1843d20d1d29b93ce2
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2512
+GET https://api.twitter.com/2/users/15444711/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2027-01-01T14:02:31.967Z to 2027-01-01T14:02:32.305Z, HTTP 200, SHA-256 21ba2fa00f14f2fdb6ffdf07339851dbc8227189ac04763544e368f9476fb6e2
+Page 2: 2027-01-01T14:02:32.307Z to 2027-01-01T14:02:32.869Z, HTTP 200, SHA-256 b48094851aee9f2afe595d82ccc0d38dbf9ac5976ede9ad081e4d5daa40a2d99
+Page 3: 2027-01-01T14:02:32.871Z to 2027-01-01T14:02:33.178Z, HTTP 200, SHA-256 6e7969be18ac93836e383dd4f56f3ec038ce138f9a624b9ab740cfa7ca009820
+Private snapshot SHA-256 (uncompressed): 8908a96ffeb3e9f73c2a6bf5eec39033f8cd5c90b8491b1fcfadebb9c4803e28
