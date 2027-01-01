@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 210420502_FOLLOW_rokhanna_tylerpager_c929cdac7bae.txt
+Original SHA-256: a95627a71287e6d146ee0e3d9d2d0e4572dbc65f9e9a4ff71adf77d47a2b2d94
+Change: FOLLOW @rokhanna (ID 771152516) -> @tylerpager (ID 14167059)
+Original observation (UTC): 2027-01-01T21:04:20.502Z
+Verified at (UTC): 2027-01-01T21:34:29.651Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-01T21:04:29.655Z
+Profile response SHA-256: 723c9f624b05821f98c402ab9a863cabfb94f39326b0c6b45581a81d0a59cabf
+Latest visible post (UTC): 2026-12-29T19:47:27Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 3216
+GET https://api.twitter.com/2/users/771152516/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2027-01-01T21:34:28.091Z to 2027-01-01T21:34:28.417Z, HTTP 200, SHA-256 291a752d26964a41f76734589545528cfb85144127fb0de2d6a5d3171a0eee89
+Page 2: 2027-01-01T21:34:28.419Z to 2027-01-01T21:34:28.789Z, HTTP 200, SHA-256 64f3edeb1e782ccc0959e432b23ef4783e5ccb1cf666d85346d9cd4d496fa5f0
+Page 3: 2027-01-01T21:34:28.792Z to 2027-01-01T21:34:29.194Z, HTTP 200, SHA-256 609e25ddd38118bab00ab3427014c9f36e8a434733daaa7d2c6909433a08f431
+Page 4: 2027-01-01T21:34:29.199Z to 2027-01-01T21:34:29.651Z, HTTP 200, SHA-256 3eb7b06acb2fc6433cc95b6c3bbe48bf3982604f26ed80b30cdaf3437badbaa0
+Private snapshot SHA-256 (uncompressed): 4fd0f46b64597dd86f9f7a4aa483b7933982f94f109ae99446d9c8ccf4b70b2d
