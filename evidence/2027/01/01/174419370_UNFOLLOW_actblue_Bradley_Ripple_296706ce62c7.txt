@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 174419370_UNFOLLOW_actblue_Bradley_Ripple_296706ce62c7
+Change: UNFOLLOW (inferred from account IDs)
+Source: @actblue (ID 8223542) https://x.com/actblue
+Target: @Bradley_Ripple (ID 22964792) https://x.com/Bradley_Ripple
+X account fields (JSON extract): {"id":"22964792","name":"Bradley Ripple","username":"Bradley_Ripple"}
+Observed at (UTC): 2027-01-01T17:44:19.370Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1511
+GET https://api.twitter.com/2/users/8223542/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2027-01-01T13:47:44.113Z to 2027-01-01T13:47:44.539Z, HTTP 200, SHA-256 cc00dcf3af2e5348b41fea2995c88e1f17469bb043dc9391af45bba5a0ad9a2b
+Page 2: 2027-01-01T13:47:44.543Z to 2027-01-01T13:47:44.819Z, HTTP 200, SHA-256 8b0a393b50f94d592c3f2f9d2faed19972b65d08be52c2a468f6c55668935872
+Private snapshot SHA-256 (uncompressed): d2c92ea932d5f605ec05c327d45aae8ddc8d9e009790d06f1dd1f2a3f1775e4e
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1510
+GET https://api.twitter.com/2/users/8223542/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2027-01-01T17:44:18.348Z to 2027-01-01T17:44:18.843Z, HTTP 200, SHA-256 6f103d81ad4ec6f285ed5e561349623dee0ca8803d5ee3cbd971881a77472e4f
+Page 2: 2027-01-01T17:44:18.847Z to 2027-01-01T17:44:19.370Z, HTTP 200, SHA-256 2f5ca92f9576fbe93d59228a8b7fe4d1e9f7f88542216698797559a3f05295f2
+Private snapshot SHA-256 (uncompressed): 571982874112c94e71c9de0f15664819cee25b7df0c38c08447af80aaf91d5c0
