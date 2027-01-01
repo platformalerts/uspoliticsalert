@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 145911935_FOLLOW_danscavino_tylerpager_3c0417b66a23
+Change: FOLLOW (inferred from account IDs)
+Source: @danscavino (ID 620571475) https://x.com/danscavino
+Target: @tylerpager (ID 14167059) https://x.com/tylerpager
+X account fields (JSON extract): {"id":"14167059","name":"Tyler Pager","username":"tylerpager"}
+Observed at (UTC): 2027-01-01T14:59:11.935Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1007
+GET https://api.twitter.com/2/users/620571475/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2027-01-01T09:35:09.857Z to 2027-01-01T09:35:10.370Z, HTTP 200, SHA-256 a7e51ee0e13b652c1acafb0d7b9588676486df4401de80f5af2f4e13b7f789df
+Page 2: 2027-01-01T09:35:10.375Z to 2027-01-01T09:35:10.580Z, HTTP 200, SHA-256 8bfcb3b02944b1e58d30985fd7c2389719b5dc7695f38515d19ddf790b9f5cfe
+Private snapshot SHA-256 (uncompressed): 7680fdfbaa74cbd9b4ba6954a19d58fa93c85dd14b6978bff137543ab6027965
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1008
+GET https://api.twitter.com/2/users/620571475/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2027-01-01T14:59:11.383Z to 2027-01-01T14:59:11.746Z, HTTP 200, SHA-256 5f7e35b6c0b875853ee6a7e67ad30704a23cf212dc89aaf47d676606876114dc
+Page 2: 2027-01-01T14:59:11.748Z to 2027-01-01T14:59:11.935Z, HTTP 200, SHA-256 53e167e2ff6a946cb6aec0ea7b62f5881ea989dc5c83a84b186a3d388511696f
+Private snapshot SHA-256 (uncompressed): 3f769dd91f0721e21032ba1b344b596d6cdb0a99b4325e2d6f7d42d7d9960bd5
