@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 073322385_UNFOLLOW_karolineleavitt_tylerpager_f06e0a899a5c.txt
+Original SHA-256: 40f24fbabe5a3fdced5975fb87d3ad0396e261304c2a076278dbd43562e9a5d9
+Change: UNFOLLOW @karolineleavitt (ID 844732519966801921) -> @tylerpager (ID 14167059)
+Original observation (UTC): 2027-01-01T07:33:22.385Z
+Verified at (UTC): 2027-01-01T08:03:24.097Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-01T07:33:27.305Z
+Profile response SHA-256: cf955dd0fbcd79517ddfde99415312b3e5b30d2946ad8d75031b816a20e37e70
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 3019
+GET https://api.twitter.com/2/users/844732519966801921/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2027-01-01T08:03:22.866Z to 2027-01-01T08:03:23.184Z, HTTP 200, SHA-256 4adee156a0c268922d6dedab2cd0f67d7fe045711b5ce84a1e7bb2f063ab88dc
+Page 2: 2027-01-01T08:03:23.187Z to 2027-01-01T08:03:23.549Z, HTTP 200, SHA-256 34738733cb0947ba9992ba5cfbb9e992113c04152a6df5912e270d4a6ed885b5
+Page 3: 2027-01-01T08:03:23.552Z to 2027-01-01T08:03:23.882Z, HTTP 200, SHA-256 d836d016de84d15eedcd1d07758390556aad4e199f3e50773fcf31e21cd1e13d
+Page 4: 2027-01-01T08:03:23.887Z to 2027-01-01T08:03:24.097Z, HTTP 200, SHA-256 7afc9b68d962f6f14a92c316e4b37e7596b03a6dbb774c8915e14171cb79e2f0
+Private snapshot SHA-256 (uncompressed): 5513b39458bf1032503bac2195c4f2920f4ba8317acd8c9d4a22f256c58a333c
