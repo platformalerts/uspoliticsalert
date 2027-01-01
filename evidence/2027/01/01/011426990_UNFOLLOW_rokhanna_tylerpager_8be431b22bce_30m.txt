@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 011426990_UNFOLLOW_rokhanna_tylerpager_8be431b22bce.txt
+Original SHA-256: 7fda54db9c9cf8b305a7138d5cee59811d342a6185fefa93d68e30bb58e942ea
+Change: UNFOLLOW @rokhanna (ID 771152516) -> @tylerpager (ID 14167059)
+Original observation (UTC): 2027-01-01T01:14:26.990Z
+Verified at (UTC): 2027-01-01T01:44:37.237Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-01T01:14:35.099Z
+Profile response SHA-256: cf955dd0fbcd79517ddfde99415312b3e5b30d2946ad8d75031b816a20e37e70
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 3215
+GET https://api.twitter.com/2/users/771152516/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2027-01-01T01:44:35.864Z to 2027-01-01T01:44:36.257Z, HTTP 200, SHA-256 0a072d40349b02d2bb07fa58aec3451b93fea9bd5f5d075526ea77fb5d936f53
+Page 2: 2027-01-01T01:44:36.260Z to 2027-01-01T01:44:36.645Z, HTTP 200, SHA-256 3d09abd6bc18cee79a6ec9ffb225eb5b3299e4f3107a22cec0688b39dd288fb1
+Page 3: 2027-01-01T01:44:36.652Z to 2027-01-01T01:44:36.994Z, HTTP 200, SHA-256 9697f69de153c777196a8e2c5b6d8338c33d12fea5aca829e51bfef5fc617a3d
+Page 4: 2027-01-01T01:44:37.000Z to 2027-01-01T01:44:37.237Z, HTTP 200, SHA-256 279c5b49ba175a7ceb9d4749d59a51889cb19b6b2cf7106cc77fea809fb72227
+Private snapshot SHA-256 (uncompressed): d83b30afa89eb292d3fd8af212e7a218d38de77cffeba389ecdbf9e4eed7e569
