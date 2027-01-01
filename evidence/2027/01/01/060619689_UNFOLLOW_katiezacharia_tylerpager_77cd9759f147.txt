@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 060619689_UNFOLLOW_katiezacharia_tylerpager_77cd9759f147
+Change: UNFOLLOW (inferred from account IDs)
+Source: @katiezacharia (ID 1589725007189458947) https://x.com/katiezacharia
+Target: @tylerpager (ID 14167059) https://x.com/tylerpager
+X account fields (JSON extract): {"id":"14167059","name":"Tyler Pager","username":"tylerpager"}
+Observed at (UTC): 2027-01-01T06:06:19.689Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2646
+GET https://api.twitter.com/2/users/1589725007189458947/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-31T15:47:08.637Z to 2026-12-31T15:47:09.054Z, HTTP 200, SHA-256 990ac32989f6a0fd58136cfd4ad29f6bb3612c0f178bf0d2fb8e72d37b005081
+Page 2: 2026-12-31T15:47:09.056Z to 2026-12-31T15:47:09.408Z, HTTP 200, SHA-256 1fa96c9de562ea980936fc8dab3f9f1ba38a9fe59040f8822dc5432d0ee7e7c0
+Page 3: 2026-12-31T15:47:09.413Z to 2026-12-31T15:47:09.769Z, HTTP 200, SHA-256 5a0cc51a3e473353798fc18aa86237d76eef1d05a4ece49219d7f90bc4fe8458
+Private snapshot SHA-256 (uncompressed): b43033a8c690e590bfb8f20158801d8cc0b5271eaa8de43e4f4d5cebb2e717a4
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2645
+GET https://api.twitter.com/2/users/1589725007189458947/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2027-01-01T06:06:18.597Z to 2027-01-01T06:06:19.021Z, HTTP 200, SHA-256 2d126dd0c280044b97cdc4447b89fd0ceab9bca91282eecb8e9c37027360efea
+Page 2: 2027-01-01T06:06:19.024Z to 2027-01-01T06:06:19.370Z, HTTP 200, SHA-256 29d18c1e7981444982bad61b4fe01a77ec79a7f29bf7cbfedfdee1b85c277898
+Page 3: 2027-01-01T06:06:19.374Z to 2027-01-01T06:06:19.689Z, HTTP 200, SHA-256 74048fc5a73dccbc772cc0c2655c74dbd473846391fb1a0ece1f180ebcdeb9bd
+Private snapshot SHA-256 (uncompressed): 55b9ccb1cd2eb8b035d22ffc2ad1f632c1ac61435770af00e592478afbe07c7d
