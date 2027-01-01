@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 165517206_FOLLOW_rubengallego_LexVeteris_22b96b539f5a.txt
+Original SHA-256: 4a1c5f3b51f7ff5a4b036b752977e42a713491f8416144f4d21285aa9618f191
+Change: FOLLOW @rubengallego (ID 49217025) -> @LexVeteris (ID 1741492853547683840)
+Original observation (UTC): 2027-01-01T16:55:17.206Z
+Verified at (UTC): 2027-01-01T17:25:19.234Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-01T16:55:18.067Z
+Profile response SHA-256: 1cdeb2fb774af44983cbbfa8ad928277a3b9d61d26fb60a822c9fc6bed85d78f
+Latest visible post (UTC): 2027-01-01T16:31:21Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2782
+GET https://api.twitter.com/2/users/49217025/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2027-01-01T17:25:17.989Z to 2027-01-01T17:25:18.358Z, HTTP 200, SHA-256 541f5d9e4d744f0c5b216940bdf19f624d3bb9e2183f04c9eb7eca59aa973ea3
+Page 2: 2027-01-01T17:25:18.360Z to 2027-01-01T17:25:18.791Z, HTTP 200, SHA-256 74521bfb94fe34a6d2a469389427474953a4f37e97062a4fbd1db87703d86c23
+Page 3: 2027-01-01T17:25:18.796Z to 2027-01-01T17:25:19.234Z, HTTP 200, SHA-256 17c1ebb87d4f7da8dbe514b7560a1e8ba770ed0493f9f898afcc9b8f5d787d7e
+Private snapshot SHA-256 (uncompressed): e36e13dd7c3b776306aa348fc1f8654c8de76864f56d6522a8ba266c9ef0c908
