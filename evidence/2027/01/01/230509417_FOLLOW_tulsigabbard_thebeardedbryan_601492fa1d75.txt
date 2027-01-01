@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 230509417_FOLLOW_tulsigabbard_thebeardedbryan_601492fa1d75
+Change: FOLLOW (inferred from account IDs)
+Source: @tulsigabbard (ID 26637348) https://x.com/tulsigabbard
+Target: @thebeardedbryan (ID 570633279) https://x.com/thebeardedbryan
+X account fields (JSON extract): {"id":"570633279","name":"Bryan Myers","username":"thebeardedbryan"}
+Observed at (UTC): 2027-01-01T23:05:09.417Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1228
+GET https://api.twitter.com/2/users/26637348/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-31T01:37:38.810Z to 2026-12-31T01:37:39.232Z, HTTP 200, SHA-256 24aacf2231840d276e5eddbdfda06dd34b0182e8db1a6956a0d34955fcdda832
+Page 2: 2026-12-31T01:37:39.235Z to 2026-12-31T01:37:39.494Z, HTTP 200, SHA-256 d1975717f5993f8608e3a718035399cbe7cb1868bd90df09b50a82356750d886
+Private snapshot SHA-256 (uncompressed): c50d674a7255debcd3109465c0842f1a6ee44e910e98b5493526e907faa73d51
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1230
+GET https://api.twitter.com/2/users/26637348/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2027-01-01T23:05:08.736Z to 2027-01-01T23:05:09.152Z, HTTP 200, SHA-256 6d3502c9bd1c027bb71b056f4075b62df9f6e46324dfdd7b1d407ce068874ea8
+Page 2: 2027-01-01T23:05:09.154Z to 2027-01-01T23:05:09.417Z, HTTP 200, SHA-256 edec950f44dedeed4a28c5dca7736f098e3db0426e8f89fbd9d0374d3a590963
+Private snapshot SHA-256 (uncompressed): f307d2ca859c0492dafa78c0978770b9db3388578f39da0c29f9d6d0dea703d7
