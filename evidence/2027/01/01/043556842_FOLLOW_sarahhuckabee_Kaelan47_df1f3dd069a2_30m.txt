@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 043556842_FOLLOW_sarahhuckabee_Kaelan47_df1f3dd069a2.txt
+Original SHA-256: cb2a4623c44432ecdceb8f22e6800319bb97bc713105fb914736146e3d440dff
+Change: FOLLOW @sarahhuckabee (ID 5509762) -> @Kaelan47 (ID 1881478226884853760)
+Original observation (UTC): 2027-01-01T04:35:56.842Z
+Verified at (UTC): 2027-01-01T05:06:07.293Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-01T04:36:02.314Z
+Profile response SHA-256: f6040d1b28ef09ae056aeba1acbfe540726d4d99d70b2b7ea032f8543bc7ef94
+Latest visible post (UTC): 2026-12-31T22:58:52Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 3341
+GET https://api.twitter.com/2/users/5509762/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2027-01-01T05:06:05.853Z to 2027-01-01T05:06:06.240Z, HTTP 200, SHA-256 40288937c22f8d40d3780a293100064faa2ec20d4cc8bce32dd27ad2bbdc6918
+Page 2: 2027-01-01T05:06:06.243Z to 2027-01-01T05:06:06.616Z, HTTP 200, SHA-256 a4ed40d819e5ae8a0ea320b9c1099ede9e3ad463015fe4bb2c59fa6f4da8f64d
+Page 3: 2027-01-01T05:06:06.620Z to 2027-01-01T05:06:07.031Z, HTTP 200, SHA-256 d8734f88afe0622e5401b52dc7a311ad0df8f2716247c0bafa09023879e628d2
+Page 4: 2027-01-01T05:06:07.033Z to 2027-01-01T05:06:07.293Z, HTTP 200, SHA-256 6b9ac51936ce80d7cbe74eea01106aa992de10dd0439bd4ac2eb12894be44647
+Private snapshot SHA-256 (uncompressed): 3883f636a80fb3f2034a5610ff646471b1d419b6fb2dddab338cf4c0456eb57b
