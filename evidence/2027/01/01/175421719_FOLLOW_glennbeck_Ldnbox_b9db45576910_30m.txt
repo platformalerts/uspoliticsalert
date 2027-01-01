@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 175421719_FOLLOW_glennbeck_Ldnbox_b9db45576910.txt
+Original SHA-256: 4a6c8f122141942015f3257ac2c33e31b4e00ded5e0ad904e86d7c0a6750a071
+Change: FOLLOW @glennbeck (ID 17454769) -> @Ldnbox (ID 54639282)
+Original observation (UTC): 2027-01-01T17:54:21.719Z
+Verified at (UTC): 2027-01-01T18:24:29.316Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-01T17:54:27.330Z
+Profile response SHA-256: 08e0fea4eb1c5c97df186c9fa8cd0ed4dedb6094725025a30a809a47f6bfabe3
+Latest visible post (UTC): 2027-01-01T15:52:08Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 901
+GET https://api.twitter.com/2/users/17454769/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2027-01-01T18:24:28.852Z to 2027-01-01T18:24:29.316Z, HTTP 200, SHA-256 394de97cf06394053807d382577728d7beaef3753bb4a0d2957e3f666fbeb129
+Private snapshot SHA-256 (uncompressed): 4ba6e7a19ec2d1bbacfceec0ec7e531a8d3f86ce707b1e1758cc41954e6916ec
