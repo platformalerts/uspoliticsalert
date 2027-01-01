@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 085521544_UNFOLLOW_marshablackburn_DrNealDunnFL2_d1362f537700
+Change: UNFOLLOW (inferred from account IDs)
+Source: @marshablackburn (ID 278145569) https://x.com/marshablackburn
+Target: @DrNealDunnFL2 (ID 815952318487298048) https://x.com/DrNealDunnFL2
+X account fields (JSON extract): {"id":"815952318487298048","name":"Dr. Neal Dunn","username":"DrNealDunnFL2"}
+Observed at (UTC): 2027-01-01T08:55:21.544Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2044
+GET https://api.twitter.com/2/users/278145569/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-31T11:15:10.320Z to 2026-12-31T11:15:10.745Z, HTTP 200, SHA-256 f37ae02b3a0ba69aeddea0ffbb2bcfb365342f59d8b56149e2a7215969cb2858
+Page 2: 2026-12-31T11:15:10.748Z to 2026-12-31T11:15:11.103Z, HTTP 200, SHA-256 05020e3f48e55ed9a3b29c4ce7750e0788311b0f2ffbfada4dbbb2a0380ff77f
+Page 3: 2026-12-31T11:15:11.106Z to 2026-12-31T11:15:11.336Z, HTTP 200, SHA-256 e30f72da378d13f3e471b73a96d7de7355bc12b9507bbd1db8bf8c949635d378
+Private snapshot SHA-256 (uncompressed): b7d5ac189deb6f7939bf9d44e03245f6174f16c4bf1b2be028d13d76d65ee6ae
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2043
+GET https://api.twitter.com/2/users/278145569/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2027-01-01T08:55:20.349Z to 2027-01-01T08:55:20.738Z, HTTP 200, SHA-256 6861d1d6b107395975796d42abb0fb6cc8f8e6e1495e577e561661bccb9b332a
+Page 2: 2027-01-01T08:55:20.743Z to 2027-01-01T08:55:21.318Z, HTTP 200, SHA-256 0d4f2f75f77b504a7390060e908c31795d7ee4cb6b6fbe54d381ce1078b011f9
+Page 3: 2027-01-01T08:55:21.322Z to 2027-01-01T08:55:21.544Z, HTTP 200, SHA-256 772e5ba14e3a035e7525f0f33a33bbfacad136c76c219560af50dc3857dcad30
+Private snapshot SHA-256 (uncompressed): 85fd145b7f53c68fd597df84a8b4c6d07b8065d0348f0912b0f10c418a2ce863
