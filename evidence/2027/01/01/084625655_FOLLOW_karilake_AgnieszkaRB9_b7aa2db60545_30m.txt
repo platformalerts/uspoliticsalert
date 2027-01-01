@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 084625655_FOLLOW_karilake_AgnieszkaRB9_b7aa2db60545.txt
+Original SHA-256: 83ee5549efd7e2acd2005f25217506f49cfca9e64083db71db2dc98279dfd0d1
+Change: FOLLOW @karilake (ID 1082197856) -> @AgnieszkaRB9 (ID 1055629810700087296)
+Original observation (UTC): 2027-01-01T08:46:25.655Z
+Verified at (UTC): 2027-01-01T09:16:32.450Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-01T08:46:27.103Z
+Profile response SHA-256: f6ac2c7ca4bfcb523182d6301f376aaeec8881a144690330186e434c33e26267
+Latest visible post (UTC): 2027-01-01T00:33:28Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1076
+GET https://api.twitter.com/2/users/1082197856/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2027-01-01T09:16:31.850Z to 2027-01-01T09:16:32.221Z, HTTP 200, SHA-256 e5b893d1654a9337a386a1f3d78accb5de6f1d9ee318b9c25375962150dab8e7
+Page 2: 2027-01-01T09:16:32.224Z to 2027-01-01T09:16:32.450Z, HTTP 200, SHA-256 67ece17cb6679b8e852d4fe2e0e019f8199cd7c51d24ec822523f3ad8c1d8168
+Private snapshot SHA-256 (uncompressed): e525dee8c9a62bdbf8845305238ced82373142f7845c53ea269c20c06a7e14b7
