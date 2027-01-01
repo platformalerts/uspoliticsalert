@@ -1,0 +1,29 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 215936920_FOLLOW_nancymace_Rockandbrock_4596fb432ccf.txt
+Original SHA-256: ac40a9e076281365f94df546f4f4dae41cb29a30f0e299a78c6fed0e4acc3671
+Change: FOLLOW @nancymace (ID 914815520842616834) -> @Rockandbrock (ID 101350696)
+Original observation (UTC): 2027-01-01T21:59:36.920Z
+Verified at (UTC): 2027-01-01T22:29:49.175Z
+Elapsed seconds: 1813
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-01T21:59:39.061Z
+Profile response SHA-256: a1add1605a28f33a9bd72ef6a1779424d8aaf5de2c39ff48808ce377b1a07bfb
+Latest visible post (UTC): 2026-12-29T15:55:20Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 5315
+GET https://api.twitter.com/2/users/914815520842616834/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2027-01-01T22:29:46.867Z to 2027-01-01T22:29:47.267Z, HTTP 200, SHA-256 259bf59887f2a928d290b8747ee4f985c9ace693323bf5c2a9ac2197d37ccba0
+Page 2: 2027-01-01T22:29:47.269Z to 2027-01-01T22:29:47.674Z, HTTP 200, SHA-256 cd2327e0ea864634e5059a59966b7ad3f010ac5d5b5ed95add956ae8ef138394
+Page 3: 2027-01-01T22:29:47.685Z to 2027-01-01T22:29:48.061Z, HTTP 200, SHA-256 85a778328a9e325167bea0a9b0775e8326c0d33dc4a3caf64b4016ba618f18ee
+Page 4: 2027-01-01T22:29:48.066Z to 2027-01-01T22:29:48.480Z, HTTP 200, SHA-256 1ec95695006c33ece3e0f2484e775c755c1d3cac19cc368acef03bbef74a0024
+Page 5: 2027-01-01T22:29:48.482Z to 2027-01-01T22:29:48.883Z, HTTP 200, SHA-256 b2b800ac873f5970e190b52f7fda75a44d3f911d25e5a401cd16de3d684c2ca1
+Page 6: 2027-01-01T22:29:48.889Z to 2027-01-01T22:29:49.175Z, HTTP 200, SHA-256 730284cfdfd329d171ec42258a2d5222d101759d33a5c3393b4fb9d09452e28f
+Private snapshot SHA-256 (uncompressed): 3bb66e30017547a1962029cc6a8f81050742bacfde51ce3ef6597ae5571329e2
