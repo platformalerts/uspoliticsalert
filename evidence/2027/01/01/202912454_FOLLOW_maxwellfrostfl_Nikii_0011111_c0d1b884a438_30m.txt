@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 202912454_FOLLOW_maxwellfrostfl_Nikii_0011111_c0d1b884a438.txt
+Original SHA-256: 19a43228f2c83d0aad40ed1cbdf3f2c9c09bd25452e0f7423c486e9704f05144
+Change: FOLLOW @maxwellfrostfl (ID 67309671) -> @Nikii_0011111 (ID 1403306885948743685)
+Original observation (UTC): 2027-01-01T20:29:12.454Z
+Verified at (UTC): 2027-01-01T20:59:17.165Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-01T20:29:22.084Z
+Profile response SHA-256: 2fcbd632f14ad9eef65350ea883fb4369b2d502ed5af9cb477be0be1bb32bef5
+Latest visible post (UTC): 2027-01-01T18:35:32Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2983
+GET https://api.twitter.com/2/users/67309671/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2027-01-01T20:59:15.871Z to 2027-01-01T20:59:16.284Z, HTTP 200, SHA-256 2de1c8655e4584dce33c3a2711576a645e97cc60d45aac49ee95aab8ab9a0559
+Page 2: 2027-01-01T20:59:16.287Z to 2027-01-01T20:59:16.737Z, HTTP 200, SHA-256 4eac3e4aabb4965b921ea359f515c36e229830aefe488d462e435f5e8739911f
+Page 3: 2027-01-01T20:59:16.743Z to 2027-01-01T20:59:17.165Z, HTTP 200, SHA-256 a6d26295babf48b4664ffc6c28b09e2e2de19d987c6159ac87b82565e6ccb99e
+Private snapshot SHA-256 (uncompressed): a7d7d43257aeb9fa9f16a3d4e77d0e5f6496d8d74803ffa16f57aaf6205d10db
