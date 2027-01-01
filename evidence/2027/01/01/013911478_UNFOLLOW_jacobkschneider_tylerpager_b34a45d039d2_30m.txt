@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 013911478_UNFOLLOW_jacobkschneider_tylerpager_b34a45d039d2.txt
+Original SHA-256: cdbaca521b004995f773947e1326f6be365ef4a7e5d5fdde80367e7a90971185
+Change: UNFOLLOW @jacobkschneider (ID 18501983) -> @tylerpager (ID 14167059)
+Original observation (UTC): 2027-01-01T01:39:11.478Z
+Verified at (UTC): 2027-01-01T02:09:13.525Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-01T01:39:20.151Z
+Profile response SHA-256: cf955dd0fbcd79517ddfde99415312b3e5b30d2946ad8d75031b816a20e37e70
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 4063
+GET https://api.twitter.com/2/users/18501983/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2027-01-01T02:09:11.854Z to 2027-01-01T02:09:12.178Z, HTTP 200, SHA-256 702a38258149c23ff93deb16df9459f807dda7c5922f0e0ff57ee539efa49a70
+Page 2: 2027-01-01T02:09:12.181Z to 2027-01-01T02:09:12.600Z, HTTP 200, SHA-256 1b00eb6cd710458190bc986c1d8255aa5c75fba83160a8f958422665b316e78d
+Page 3: 2027-01-01T02:09:12.605Z to 2027-01-01T02:09:12.950Z, HTTP 200, SHA-256 991c84707af78126992a67922c2544c5ab2feb0684c7b58eeb3be3ddbb463983
+Page 4: 2027-01-01T02:09:12.956Z to 2027-01-01T02:09:13.290Z, HTTP 200, SHA-256 fa84007698ef24b790abb8fda78c43d4bd774dc0c00b7b1ed55bedb7e5bc7fa0
+Page 5: 2027-01-01T02:09:13.295Z to 2027-01-01T02:09:13.525Z, HTTP 200, SHA-256 feb400fb72675b631b7c1b499fee527d81a0167df3f0723a2d785ab7e1bc85c3
+Private snapshot SHA-256 (uncompressed): c447f2c029bc781dc7810a8247b8fa4d5d821de43d100268a356737bb91add22
