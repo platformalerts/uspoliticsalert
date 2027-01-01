@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 031208160_UNFOLLOW_jamesblairusa_tylerpager_c272a5c6a4e9
+Change: UNFOLLOW (inferred from account IDs)
+Source: @jamesblairusa (ID 1061762696) https://x.com/jamesblairusa
+Target: @tylerpager (ID 14167059) https://x.com/tylerpager
+X account fields (JSON extract): {"id":"14167059","name":"Tyler Pager","username":"tylerpager"}
+Observed at (UTC): 2027-01-01T03:12:08.160Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2094
+GET https://api.twitter.com/2/users/1061762696/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-31T19:01:07.370Z to 2026-12-31T19:01:07.791Z, HTTP 200, SHA-256 c7e83df75e958fd53fcadf30179dd994d92ef47f3ce83ae878204ab880e000cb
+Page 2: 2026-12-31T19:01:07.795Z to 2026-12-31T19:01:08.216Z, HTTP 200, SHA-256 cd47e97b1b7251c9d3fd8db44d7d7e30bb7d82830ea7d7aeceb2d94d586d073d
+Page 3: 2026-12-31T19:01:08.221Z to 2026-12-31T19:01:08.457Z, HTTP 200, SHA-256 14f8dd9e950f94c135e990675787f1d7584677541c7dc67a2e0f0f04484bdd12
+Private snapshot SHA-256 (uncompressed): 4727820dbd0ea4f7d580e88a57e22c388e546ad1b1ee28fc24b58f25f414cbbe
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2095
+GET https://api.twitter.com/2/users/1061762696/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2027-01-01T03:12:07.201Z to 2027-01-01T03:12:07.552Z, HTTP 200, SHA-256 512c82d1d73bdc2386fa25d11f4b97c9869b3b8d419923f79b2bf3b328af32fd
+Page 2: 2027-01-01T03:12:07.555Z to 2027-01-01T03:12:07.919Z, HTTP 200, SHA-256 d7820677b52cb7dfa980dd7fe87c695ce5cdab28a726de41026f45890a1ff9dc
+Page 3: 2027-01-01T03:12:07.921Z to 2027-01-01T03:12:08.160Z, HTTP 200, SHA-256 28fb536e483e7c479d7dd543ae3c48c18881dcadda452769b4e1ea58fff44768
+Private snapshot SHA-256 (uncompressed): a224a864f4f8b0e710251dc5fd587a1894a0d6bcbce0332737342ae69867b321
