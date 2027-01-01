@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 031208160_UNFOLLOW_jamesblairusa_tylerpager_c272a5c6a4e9.txt
+Original SHA-256: b3d1fc6e6747f5ebd583dc5ab4b6590fedf04a0c4414599677d48b025ae2b1b9
+Change: UNFOLLOW @jamesblairusa (ID 1061762696) -> @tylerpager (ID 14167059)
+Original observation (UTC): 2027-01-01T03:12:08.160Z
+Verified at (UTC): 2027-01-01T03:42:19.866Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-01T03:12:12.612Z
+Profile response SHA-256: cf955dd0fbcd79517ddfde99415312b3e5b30d2946ad8d75031b816a20e37e70
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2095
+GET https://api.twitter.com/2/users/1061762696/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2027-01-01T03:42:18.874Z to 2027-01-01T03:42:19.284Z, HTTP 200, SHA-256 512c82d1d73bdc2386fa25d11f4b97c9869b3b8d419923f79b2bf3b328af32fd
+Page 2: 2027-01-01T03:42:19.287Z to 2027-01-01T03:42:19.632Z, HTTP 200, SHA-256 d7820677b52cb7dfa980dd7fe87c695ce5cdab28a726de41026f45890a1ff9dc
+Page 3: 2027-01-01T03:42:19.635Z to 2027-01-01T03:42:19.866Z, HTTP 200, SHA-256 28fb536e483e7c479d7dd543ae3c48c18881dcadda452769b4e1ea58fff44768
+Private snapshot SHA-256 (uncompressed): b6242118cd31c929dc17823128ca1d8d1de085099dbb7f745b129863a1e448b3
