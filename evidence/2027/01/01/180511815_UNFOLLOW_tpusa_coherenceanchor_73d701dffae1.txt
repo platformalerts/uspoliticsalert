@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 180511815_UNFOLLOW_tpusa_coherenceanchor_73d701dffae1
+Change: UNFOLLOW (inferred from account IDs)
+Source: @tpusa (ID 491719838) https://x.com/tpusa
+Target: @coherenceanchor (ID 18730534) https://x.com/coherenceanchor
+X account fields (JSON extract): {"id":"18730534","name":"Coherence Anchor","username":"coherenceanchor"}
+Observed at (UTC): 2027-01-01T18:05:11.815Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1871
+GET https://api.twitter.com/2/users/491719838/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2027-01-01T02:00:41.828Z to 2027-01-01T02:00:42.234Z, HTTP 200, SHA-256 95dcc6a564dcd7be68f1fc91e2c5757d314597bfdacf2492b26de6a1d504d6cd
+Page 2: 2027-01-01T02:00:42.236Z to 2027-01-01T02:00:42.572Z, HTTP 200, SHA-256 d834cbcf7014cda927da7412f234107d51230267d538830ba85b2ba64f590e7a
+Private snapshot SHA-256 (uncompressed): 40bac833613c3a0449f0ac6e3f5e2bc7ec14063005438d1d62fc40f6595c0c02
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1870
+GET https://api.twitter.com/2/users/491719838/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2027-01-01T18:05:10.877Z to 2027-01-01T18:05:11.395Z, HTTP 200, SHA-256 95dcc6a564dcd7be68f1fc91e2c5757d314597bfdacf2492b26de6a1d504d6cd
+Page 2: 2027-01-01T18:05:11.401Z to 2027-01-01T18:05:11.815Z, HTTP 200, SHA-256 9cab936c44d30758aec0315e187a544de71d596cb0edce7bff048e6f40ebcc18
+Private snapshot SHA-256 (uncompressed): 67f62606249e9b1e060e2d6e22b5a8309870e9e8370f4ed3d53ae36979d0316e
