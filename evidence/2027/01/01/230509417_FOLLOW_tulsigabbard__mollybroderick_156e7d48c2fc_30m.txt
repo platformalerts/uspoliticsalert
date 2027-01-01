@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 230509417_FOLLOW_tulsigabbard__mollybroderick_156e7d48c2fc.txt
+Original SHA-256: 6993753c240328b0f46bff0d2c12c95ab1be9c204ff18afcffe03327c3d3f14e
+Change: FOLLOW @tulsigabbard (ID 26637348) -> @_mollybroderick (ID 65459442)
+Original observation (UTC): 2027-01-01T23:05:09.417Z
+Verified at (UTC): 2027-01-01T23:35:18.575Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-01T23:05:10.045Z
+Profile response SHA-256: a96f3c4cc553aec3807e8445ab67eb7c20a0cc76389f3653a184aa28d1e8e4eb
+Latest visible post (UTC): 2027-01-01T01:30:59Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1230
+GET https://api.twitter.com/2/users/26637348/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2027-01-01T23:35:17.854Z to 2027-01-01T23:35:18.313Z, HTTP 200, SHA-256 6d3502c9bd1c027bb71b056f4075b62df9f6e46324dfdd7b1d407ce068874ea8
+Page 2: 2027-01-01T23:35:18.316Z to 2027-01-01T23:35:18.575Z, HTTP 200, SHA-256 edec950f44dedeed4a28c5dca7736f098e3db0426e8f89fbd9d0374d3a590963
+Private snapshot SHA-256 (uncompressed): 1c54fc978d2a24f370fad9a4b9f833bf6575554244b822413d03983d9db208e6
