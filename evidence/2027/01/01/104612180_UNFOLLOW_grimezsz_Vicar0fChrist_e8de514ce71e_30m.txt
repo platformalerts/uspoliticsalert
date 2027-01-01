@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 104612180_UNFOLLOW_grimezsz_Vicar0fChrist_e8de514ce71e.txt
+Original SHA-256: 1ebe3e647fa40ef6d2076407d3f5d55c192393c4b8a7543a4132c812ec3aef5b
+Change: UNFOLLOW @grimezsz (ID 276540738) -> @Vicar0fChrist (ID 1511212492361502720)
+Original observation (UTC): 2027-01-01T10:46:12.180Z
+Verified at (UTC): 2027-01-01T11:16:21.491Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2027-01-01T10:46:22.717Z
+Profile response SHA-256: 020b7bbe4ecd412d0ad361de09e26602c5589f6f66444522a88d38b3a5adf8d7
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 3917
+GET https://api.twitter.com/2/users/276540738/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2027-01-01T11:16:19.849Z to 2027-01-01T11:16:20.226Z, HTTP 200, SHA-256 ee0b917a04bebdf4bf15c2ddfc39407591e8520036bcb9946f672cb50b91ba9d
+Page 2: 2027-01-01T11:16:20.230Z to 2027-01-01T11:16:20.597Z, HTTP 200, SHA-256 0dbff7f04d3003ee4af00f9764becf841265e1b56abb0b5e5e3fefae3711da24
+Page 3: 2027-01-01T11:16:20.610Z to 2027-01-01T11:16:21.081Z, HTTP 200, SHA-256 0e81e93378a5e425e5718704c86c79106f2c4d6e5e7e47f6e0201fd88cfe0a2b
+Page 4: 2027-01-01T11:16:21.085Z to 2027-01-01T11:16:21.491Z, HTTP 200, SHA-256 94fbe270d41a52ca96f0f634265b5652fd49ae04d97bbc5c75a8b0eb6e822c2c
+Private snapshot SHA-256 (uncompressed): afa3ce938ab712fa7ebd290f38a09edfd93309f15b7d108ad5cdfa0c5bca560b
