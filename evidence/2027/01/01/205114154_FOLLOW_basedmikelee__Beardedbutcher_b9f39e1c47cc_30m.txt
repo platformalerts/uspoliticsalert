@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 205114154_FOLLOW_basedmikelee__Beardedbutcher_b9f39e1c47cc.txt
+Original SHA-256: b7f84ec4a41b451f799beec235481ba28a7334425aef0a1536496f1f3682199c
+Change: FOLLOW @basedmikelee (ID 1551266822460162051) -> @_Beardedbutcher (ID 3303972154)
+Original observation (UTC): 2027-01-01T20:51:14.154Z
+Verified at (UTC): 2027-01-01T21:21:16.314Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-01T20:51:20.319Z
+Profile response SHA-256: bd3ce442985f95750bfa0941862ff88437e57b8a67c61ae7f21558c0aab64f96
+Latest visible post (UTC): 2027-01-01T19:48:27Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4113
+GET https://api.twitter.com/2/users/1551266822460162051/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2027-01-01T21:21:14.356Z to 2027-01-01T21:21:14.737Z, HTTP 200, SHA-256 c7b5f3b936a9baf820df85c431cff2ee78d8319e8ced772c88b12b6b02a5854b
+Page 2: 2027-01-01T21:21:14.740Z to 2027-01-01T21:21:15.116Z, HTTP 200, SHA-256 6469ab16bcb1062b2f0fb62d660d7b42e5e55a57b343707fe430991516f88ec2
+Page 3: 2027-01-01T21:21:15.120Z to 2027-01-01T21:21:15.531Z, HTTP 200, SHA-256 b8bba68b7d6cc32a47df5ca15c5502fa824ddff2d2f6676f9cdc3d7ee92eedaa
+Page 4: 2027-01-01T21:21:15.540Z to 2027-01-01T21:21:16.047Z, HTTP 200, SHA-256 aa86f7e4f35fb206c7525ba084d00a900440afec81701388d8b94526f1ef8939
+Page 5: 2027-01-01T21:21:16.054Z to 2027-01-01T21:21:16.314Z, HTTP 200, SHA-256 3bdd83d31d432fe20d17f90191d89b411f25ad7d712bf67cd32b808aad9bae47
+Private snapshot SHA-256 (uncompressed): 7813e9cc3bc48b85433fe52ca771463c51fb1c06d3775ac83d12ef4b65ac4e13
