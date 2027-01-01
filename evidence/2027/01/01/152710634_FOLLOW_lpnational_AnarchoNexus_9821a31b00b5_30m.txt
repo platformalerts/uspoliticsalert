@@ -1,0 +1,30 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 152710634_FOLLOW_lpnational_AnarchoNexus_9821a31b00b5.txt
+Original SHA-256: 5781c849e858053a12a311d8459351360fddad7a9864037474029832f7a58ea6
+Change: FOLLOW @lpnational (ID 31464977) -> @AnarchoNexus (ID 2978749089)
+Original observation (UTC): 2027-01-01T15:27:10.634Z
+Verified at (UTC): 2027-01-01T15:57:17.612Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-01T15:27:16.049Z
+Profile response SHA-256: 283b45e50150d443f57603848c4a1eea89e8829b7f20d09372310c66f4ba1664
+Latest visible post (UTC): 2027-01-01T14:03:32Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 6680
+GET https://api.twitter.com/2/users/31464977/following?max_results=1000
+Pages: 7 (no further token)
+Page 1: 2027-01-01T15:57:14.850Z to 2027-01-01T15:57:15.255Z, HTTP 200, SHA-256 1e2c6f9defa228ed5b2c6d61a173bcf8b2d59b896dac1365e8f674683559405b
+Page 2: 2027-01-01T15:57:15.260Z to 2027-01-01T15:57:15.617Z, HTTP 200, SHA-256 c19f06d4a90a5b935faba67b97d3a05b454efe0ab29b84f3bd653f3a0aede2a9
+Page 3: 2027-01-01T15:57:15.626Z to 2027-01-01T15:57:16.043Z, HTTP 200, SHA-256 a0bec15ee801b2170464c69c1ddfede8e1ed2aa62196487da501b023d4e1df3c
+Page 4: 2027-01-01T15:57:16.050Z to 2027-01-01T15:57:16.461Z, HTTP 200, SHA-256 c595328ac6b313d316e25eae51e8b1ad7fe27b9bd48bce0a6a5a22dad2982829
+Page 5: 2027-01-01T15:57:16.474Z to 2027-01-01T15:57:16.849Z, HTTP 200, SHA-256 c049b28f7dbd42d9ea16e56b95f8a81dcd2b5e2ef30d6f95b7039007cf82364f
+Page 6: 2027-01-01T15:57:16.858Z to 2027-01-01T15:57:17.264Z, HTTP 200, SHA-256 e5e39bf887e32d69a245deb63914cd37e866cb59b9c1afc457b98d94e428b804
+Page 7: 2027-01-01T15:57:17.274Z to 2027-01-01T15:57:17.612Z, HTTP 200, SHA-256 b207ac558bd01c977e4c59c1b9d115098cda38e16ad2c6577321797203d7cdda
+Private snapshot SHA-256 (uncompressed): 9d255d0d32c1ee663b3923e24fbd5612ff9d6b1259db13b74f5aadfad5cf5c76
