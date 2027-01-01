@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 233525272_UNFOLLOW_acyn_TimFullerton_2b166ed48d36.txt
+Original SHA-256: 8581d0bded5f4454df8c7b924f498dd8de6b7565cfab1c51abbff2ff06c80951
+Change: UNFOLLOW @acyn (ID 16635277) -> @TimFullerton (ID 3349241)
+Original observation (UTC): 2026-12-31T23:35:25.272Z
+Verified at (UTC): 2027-01-01T00:05:38.171Z
+Elapsed seconds: 1813
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-31T23:35:32.026Z
+Profile response SHA-256: a3f30eb4df58a128b03842e9ecf06a29ad2c4f02a76e0acea98584a84f4ead9f
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 5477
+GET https://api.twitter.com/2/users/16635277/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2027-01-01T00:05:35.858Z to 2027-01-01T00:05:36.245Z, HTTP 200, SHA-256 f4fc71d48de54686a317c098b316be8a77c08ba436d6926e81d743431c107508
+Page 2: 2027-01-01T00:05:36.247Z to 2027-01-01T00:05:36.606Z, HTTP 200, SHA-256 4bee57ccaad42808c489a8854ac3fb908d2925411aa1ab7dedbaf13811f85d3b
+Page 3: 2027-01-01T00:05:36.612Z to 2027-01-01T00:05:37.022Z, HTTP 200, SHA-256 ef785afb2581184b982d2432cd65ceb8e454a54d5723283a65c2c3dea1309297
+Page 4: 2027-01-01T00:05:37.028Z to 2027-01-01T00:05:37.439Z, HTTP 200, SHA-256 3f8ebefee122a77e368070d93cce99c3cccfc99cae15a68a7f00b32be018f0d1
+Page 5: 2027-01-01T00:05:37.446Z to 2027-01-01T00:05:37.783Z, HTTP 200, SHA-256 53380e592e8afa6c5deb4caf0ec40a10bc5e10dc868fe30260b7ae74f5e57275
+Page 6: 2027-01-01T00:05:37.790Z to 2027-01-01T00:05:38.171Z, HTTP 200, SHA-256 d29d0ec34466d2b7282d311feea3715fb50830e3534a0f8269632c030518d2b9
+Private snapshot SHA-256 (uncompressed): d13716315654b274d8c03b9ffe21c1fbb64f8b8b741978f9c15ef3dcbe1ed3b3
