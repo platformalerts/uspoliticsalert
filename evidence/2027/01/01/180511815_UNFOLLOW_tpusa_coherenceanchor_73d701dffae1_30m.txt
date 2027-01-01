@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 180511815_UNFOLLOW_tpusa_coherenceanchor_73d701dffae1.txt
+Original SHA-256: f4c2f9e9f656f0f794d88f517c3eca8ee805e4d37d40ca1ca6616f412997fbf2
+Change: UNFOLLOW @tpusa (ID 491719838) -> @coherenceanchor (ID 18730534)
+Original observation (UTC): 2027-01-01T18:05:11.815Z
+Verified at (UTC): 2027-01-01T18:35:16.779Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2027-01-01T18:05:14.085Z
+Profile response SHA-256: dd2fc225f71cd97c5ed5305eaed11b49656111143f433d6105b2102366b9e019
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1870
+GET https://api.twitter.com/2/users/491719838/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2027-01-01T18:35:15.847Z to 2027-01-01T18:35:16.228Z, HTTP 200, SHA-256 95dcc6a564dcd7be68f1fc91e2c5757d314597bfdacf2492b26de6a1d504d6cd
+Page 2: 2027-01-01T18:35:16.231Z to 2027-01-01T18:35:16.779Z, HTTP 200, SHA-256 9cab936c44d30758aec0315e187a544de71d596cb0edce7bff048e6f40ebcc18
+Private snapshot SHA-256 (uncompressed): bca55a0042a7dbdb30db0070a3a653a7f245df508f7979dc15acec3b12ab3009
