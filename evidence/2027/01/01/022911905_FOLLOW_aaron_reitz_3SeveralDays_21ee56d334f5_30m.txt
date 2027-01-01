@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 022911905_FOLLOW_aaron_reitz_3SeveralDays_21ee56d334f5.txt
+Original SHA-256: f877a26738c8058092ba3a619b867db7aa8aecd95d7a8d41f379bf95c716e359
+Change: FOLLOW @aaron_reitz (ID 2697193014) -> @3SeveralDays (ID 1389425919400546305)
+Original observation (UTC): 2027-01-01T02:29:11.905Z
+Verified at (UTC): 2027-01-01T02:59:21.128Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-01T02:29:19.971Z
+Profile response SHA-256: 35f6f852e026a3c2474bd1ac50b9287bf1f7fe7dce1a6744dd07638f440cc2db
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2998
+GET https://api.twitter.com/2/users/2697193014/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2027-01-01T02:59:19.849Z to 2027-01-01T02:59:20.434Z, HTTP 200, SHA-256 c087e7c7189b125cf676c376f23caa1da48c1f03760329622fd44df89119fd92
+Page 2: 2027-01-01T02:59:20.438Z to 2027-01-01T02:59:20.798Z, HTTP 200, SHA-256 849d738ffd71648b775f8ed0c99201974aaf44f22a90475b9793a973f6de3f93
+Page 3: 2027-01-01T02:59:20.803Z to 2027-01-01T02:59:21.128Z, HTTP 200, SHA-256 ccb3060ad2a9be8fe55f2035f2dc99abfabd6d4f5319be9d55b2cfcdfe1590a2
+Private snapshot SHA-256 (uncompressed): ff5819e7a019f8a257e78a17e7165bfbb893f63f508395d72a9a7871fbf7ccfd
