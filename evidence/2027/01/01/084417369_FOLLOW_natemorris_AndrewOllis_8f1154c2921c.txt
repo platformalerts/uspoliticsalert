@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 084417369_FOLLOW_natemorris_AndrewOllis_8f1154c2921c
+Change: FOLLOW (inferred from account IDs)
+Source: @natemorris (ID 18659230) https://x.com/natemorris
+Target: @AndrewOllis (ID 34192968) https://x.com/AndrewOllis
+X account fields (JSON extract): {"id":"34192968","name":"Andrew Ollis","username":"AndrewOllis"}
+Observed at (UTC): 2027-01-01T08:44:17.369Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1141
+GET https://api.twitter.com/2/users/18659230/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2027-01-01T02:11:11.523Z to 2027-01-01T02:11:11.907Z, HTTP 200, SHA-256 0b6db6d814df60d3e5b533111c01cb8f4c93f652ea20712f1697b58a68015c53
+Page 2: 2027-01-01T02:11:11.912Z to 2027-01-01T02:11:12.304Z, HTTP 200, SHA-256 d8364c9294113921d9b66eafbc4773623c153494ac0bfa8af4264b82b2311abf
+Private snapshot SHA-256 (uncompressed): 67689aa2bcfbbf68fff484ba4db7851ec419d9ab9e26bb8306115c01d1ecced5
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1142
+GET https://api.twitter.com/2/users/18659230/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2027-01-01T08:44:16.801Z to 2027-01-01T08:44:17.142Z, HTTP 200, SHA-256 cf7e729b546771ab67c0648e571853acb9c05951b7b0a46cf9c4f86c3d0272a4
+Page 2: 2027-01-01T08:44:17.146Z to 2027-01-01T08:44:17.369Z, HTTP 200, SHA-256 5cb183298090c867faa32d4ab06c19f2f328ffcbeb86c8ee550b23a195f9d6a9
+Private snapshot SHA-256 (uncompressed): 7c57c5bf815d1a8060cc63d39462f4b6e1b42f632f5298b3ac94d1b280af0a77
