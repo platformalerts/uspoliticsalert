@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 012908053_UNFOLLOW_aipac_DrNealDunnFL2_2505848c1b1f
+Change: UNFOLLOW (inferred from account IDs)
+Source: @aipac (ID 15987296) https://x.com/aipac
+Target: @DrNealDunnFL2 (ID 815952318487298048) https://x.com/DrNealDunnFL2
+X account fields (JSON extract): {"id":"815952318487298048","name":"Dr. Neal Dunn","username":"DrNealDunnFL2"}
+Observed at (UTC): 2027-01-01T01:29:08.053Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2860
+GET https://api.twitter.com/2/users/15987296/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-31T11:25:05.827Z to 2026-12-31T11:25:06.178Z, HTTP 200, SHA-256 9d1915ce767f57df867965118bef327bb2da37a9f7767deceb03e0c17c43f76c
+Page 2: 2026-12-31T11:25:06.181Z to 2026-12-31T11:25:06.536Z, HTTP 200, SHA-256 53cc12337959bad0ee1827b355add1fd16166405f05a7390525c0bb039d2f8ad
+Page 3: 2026-12-31T11:25:06.543Z to 2026-12-31T11:25:07.045Z, HTTP 200, SHA-256 494f5193609e880940d722bee699d362bc46b54457a1c6bb697a09354c48ba76
+Private snapshot SHA-256 (uncompressed): 31b7c29337082fc77c84928b691f798c3d7f5f931039bc105e75b3b3631d8e6f
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2859
+GET https://api.twitter.com/2/users/15987296/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2027-01-01T01:29:06.995Z to 2027-01-01T01:29:07.351Z, HTTP 200, SHA-256 05dd9fa1cb63e191a2e0038e6303ee87ba627c741e060e54c9c2f7a519198915
+Page 2: 2027-01-01T01:29:07.356Z to 2027-01-01T01:29:07.712Z, HTTP 200, SHA-256 7db5211c4d3044b8fcb0e56d4b67080a44bbbe6b4ef3bae59f94ccafd41a56ad
+Page 3: 2027-01-01T01:29:07.714Z to 2027-01-01T01:29:08.053Z, HTTP 200, SHA-256 0d1f493c980454c550adfb8768485a271d62b35cd70721bc121dc4e53f736086
+Private snapshot SHA-256 (uncompressed): 3b8f7124ddb85f50cfd992058a833199b7b6ce8254bbf94e99ecb90d9b0bec94
