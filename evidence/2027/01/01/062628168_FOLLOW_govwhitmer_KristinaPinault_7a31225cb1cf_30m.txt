@@ -1,0 +1,22 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 062628168_FOLLOW_govwhitmer_KristinaPinault_7a31225cb1cf.txt
+Original SHA-256: c2b1f54c6b504d877526648604dffb768098062b479eab9b55d012dd38fae950
+Change: FOLLOW @govwhitmer (ID 102071743) -> @KristinaPinault (ID 711714193)
+Original observation (UTC): 2027-01-01T06:26:28.168Z
+Verified at (UTC): 2027-01-01T06:56:35.133Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-01T06:26:31.031Z
+Profile response SHA-256: eb4c614fa9897e18ee2138f0b016561ac717f9693f4e8fb22a0439125cca443e
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 509
+GET https://api.twitter.com/2/users/102071743/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2027-01-01T06:56:34.852Z to 2027-01-01T06:56:35.133Z, HTTP 200, SHA-256 cdfb2bf175b9c5fe6cf2c64bd35e289ad3c7432aab593e29f8801ab1ac0665f2
+Private snapshot SHA-256 (uncompressed): b7be366381af0df91a736b0c40530a0015b68fd4f1a28b2fe5a06598ea9f6750
