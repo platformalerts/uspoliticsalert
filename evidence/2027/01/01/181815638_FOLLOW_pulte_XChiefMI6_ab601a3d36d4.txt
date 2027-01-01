@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 181815638_FOLLOW_pulte_XChiefMI6_ab601a3d36d4
+Change: FOLLOW (inferred from account IDs)
+Source: @pulte (ID 25029495) https://x.com/pulte
+Target: @XChiefMI6 (ID 2221096082) https://x.com/XChiefMI6
+X account fields (JSON extract): {"id":"2221096082","name":"Richard Moore","username":"XChiefMI6"}
+Observed at (UTC): 2027-01-01T18:18:15.638Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1387
+GET https://api.twitter.com/2/users/25029495/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-31T12:39:18.509Z to 2026-12-31T12:39:18.897Z, HTTP 200, SHA-256 be59cd9e5ccc246bd8f047ad44a78fb7d6c945c567f3043eb2c35330053f6d95
+Page 2: 2026-12-31T12:39:18.902Z to 2026-12-31T12:39:19.200Z, HTTP 200, SHA-256 181cfc804465461fc5072cc276bbb03ff935b78e806e56b0c45468c2ff55e882
+Private snapshot SHA-256 (uncompressed): 1d4e9964603ed9ce807de0dd456b9435699f50618ecf92729eb03232cd0b9ecc
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1392
+GET https://api.twitter.com/2/users/25029495/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2027-01-01T18:18:15.006Z to 2027-01-01T18:18:15.345Z, HTTP 200, SHA-256 f667c913f03632d14489c033b5109bee413382fe4da98b27d760455b1d76c045
+Page 2: 2027-01-01T18:18:15.351Z to 2027-01-01T18:18:15.638Z, HTTP 200, SHA-256 f591e6cc80892e632b4cd60ec251c70f952c5376cd84e0f1a343a648410efacc
+Private snapshot SHA-256 (uncompressed): 1e6dd50167c8a1f8d39f37ba615a318e900b34d68ba5dfcd843b6e66193c3bc8
