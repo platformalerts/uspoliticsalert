@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 033022202_FOLLOW_glennbeck_SBMowing_d4db46965bd5.txt
+Original SHA-256: 21a47c3e67ca2242c4731c9bef39f2b9ab6fdb97eb77142933212e8eb43f8d46
+Change: FOLLOW @glennbeck (ID 17454769) -> @SBMowing (ID 1431852199735345152)
+Original observation (UTC): 2027-01-01T03:30:22.202Z
+Verified at (UTC): 2027-01-01T04:00:30.262Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-01T03:30:30.470Z
+Profile response SHA-256: c0931733f114d2a3e76d843f16a0ddc37a9cd6403d5dbfa7371c69ee13cea7f0
+Latest visible post (UTC): 2026-12-31T14:00:02Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 899
+GET https://api.twitter.com/2/users/17454769/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2027-01-01T04:00:29.866Z to 2027-01-01T04:00:30.262Z, HTTP 200, SHA-256 e109713190aaf3f4b751977c73b699badf1f63127cdeb2f618618c29c55e33c9
+Private snapshot SHA-256 (uncompressed): 1769790923effd6f7e7ffcf78ae269b3f50241188746c9ec37661a23434a6138
