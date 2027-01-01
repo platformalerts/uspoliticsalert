@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 212821964_UNFOLLOW_kristinoem_joepaMN_5a95bb15fe1d.txt
+Original SHA-256: 2d045bfc99a08e2ae8a2b77bf5fc11742ef290a05fab34ba2d361baa1b2534d2
+Change: UNFOLLOW @kristinoem (ID 114388293) -> @joepaMN (ID 385653767)
+Original observation (UTC): 2027-01-01T21:28:21.964Z
+Verified at (UTC): 2027-01-01T21:58:34.018Z
+Elapsed seconds: 1813
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2027-01-01T21:28:31.048Z
+Profile response SHA-256: eb58ba7773a3775a0cfaa43d7fcd15b2d4d573adaa5e2455f659518634719641
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2920
+GET https://api.twitter.com/2/users/114388293/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2027-01-01T21:58:32.844Z to 2027-01-01T21:58:33.238Z, HTTP 200, SHA-256 bc828d2b5498fa7745b5b5c0f76ec706cfd25c79bf4e3de4e9086ae4e17e0633
+Page 2: 2027-01-01T21:58:33.240Z to 2027-01-01T21:58:33.643Z, HTTP 200, SHA-256 38780785766037e6c4c1385c6a52ebb1879e2d9c225a7b12257f6925a14a6c8a
+Page 3: 2027-01-01T21:58:33.646Z to 2027-01-01T21:58:34.018Z, HTTP 200, SHA-256 756272c4cb30cdda1143168b0c8a3ecec6163645c7c666c30cf80704380e77a1
+Private snapshot SHA-256 (uncompressed): 94ee6e59312c792b391bf7c2d63831b61031ab73c5b81eeb8fef1ec5ae9a80e4
