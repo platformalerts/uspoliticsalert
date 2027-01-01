@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 215936920_UNFOLLOW_nancymace_blueoceangirl1_4f8396739ffd.txt
+Original SHA-256: 6fcf785c5e8a4d00427a62f831b67c8fc7aaf1a3cb19b7f1817297410fe8a25f
+Change: UNFOLLOW @nancymace (ID 914815520842616834) -> @blueoceangirl1 (ID 1122995114)
+Original observation (UTC): 2027-01-01T21:59:36.920Z
+Verified at (UTC): 2027-01-01T22:29:49.175Z
+Elapsed seconds: 1813
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2027-01-01T21:59:39.448Z
+Profile response SHA-256: d8bae40e0dc5f8b4e4005b6132ebcaab31ef19cb030645a7a75915382d42fd7b
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 5315
+GET https://api.twitter.com/2/users/914815520842616834/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2027-01-01T22:29:46.867Z to 2027-01-01T22:29:47.267Z, HTTP 200, SHA-256 259bf59887f2a928d290b8747ee4f985c9ace693323bf5c2a9ac2197d37ccba0
+Page 2: 2027-01-01T22:29:47.269Z to 2027-01-01T22:29:47.674Z, HTTP 200, SHA-256 cd2327e0ea864634e5059a59966b7ad3f010ac5d5b5ed95add956ae8ef138394
+Page 3: 2027-01-01T22:29:47.685Z to 2027-01-01T22:29:48.061Z, HTTP 200, SHA-256 85a778328a9e325167bea0a9b0775e8326c0d33dc4a3caf64b4016ba618f18ee
+Page 4: 2027-01-01T22:29:48.066Z to 2027-01-01T22:29:48.480Z, HTTP 200, SHA-256 1ec95695006c33ece3e0f2484e775c755c1d3cac19cc368acef03bbef74a0024
+Page 5: 2027-01-01T22:29:48.482Z to 2027-01-01T22:29:48.883Z, HTTP 200, SHA-256 b2b800ac873f5970e190b52f7fda75a44d3f911d25e5a401cd16de3d684c2ca1
+Page 6: 2027-01-01T22:29:48.889Z to 2027-01-01T22:29:49.175Z, HTTP 200, SHA-256 730284cfdfd329d171ec42258a2d5222d101759d33a5c3393b4fb9d09452e28f
+Private snapshot SHA-256 (uncompressed): 3bb66e30017547a1962029cc6a8f81050742bacfde51ce3ef6597ae5571329e2
