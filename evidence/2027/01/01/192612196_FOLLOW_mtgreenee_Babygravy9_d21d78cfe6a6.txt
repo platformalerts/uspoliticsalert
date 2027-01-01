@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 192612196_FOLLOW_mtgreenee_Babygravy9_d21d78cfe6a6
+Change: FOLLOW (inferred from account IDs)
+Source: @mtgreenee (ID 826065164504006657) https://x.com/mtgreenee
+Target: @Babygravy9 (ID 1161261376846946305) https://x.com/Babygravy9
+X account fields (JSON extract): {"id":"1161261376846946305","name":"RAW EGG NATIONALIST","username":"Babygravy9"}
+Observed at (UTC): 2027-01-01T19:26:12.196Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1950
+GET https://api.twitter.com/2/users/826065164504006657/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2027-01-01T06:43:55.757Z to 2027-01-01T06:43:56.103Z, HTTP 200, SHA-256 6c3da6788c9778561a0276a0041d409537119282e68e36f183c4960f7f15bade
+Page 2: 2027-01-01T06:43:56.107Z to 2027-01-01T06:43:56.519Z, HTTP 200, SHA-256 1d4e108407ae35fa5faadddfbaebe9083f08709ffc6cee49b8f488f2f73e6436
+Private snapshot SHA-256 (uncompressed): e1fce11cb63dcbb7898e1ceff9570ec48927f81e49b26391b88e8f81dff7b32e
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1951
+GET https://api.twitter.com/2/users/826065164504006657/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2027-01-01T19:26:11.337Z to 2027-01-01T19:26:11.773Z, HTTP 200, SHA-256 eafb949eeadc07e16b6c64e6bc5d7517bd79a5711b53edc0fbd47c468ed8dc30
+Page 2: 2027-01-01T19:26:11.778Z to 2027-01-01T19:26:12.196Z, HTTP 200, SHA-256 c28c7164ed10983a01fe3b90280e328d245dad2aa541dce0a5eb68212b19df7a
+Private snapshot SHA-256 (uncompressed): 479a4c5059582b89d7185325794506c27bef2cad18d6e06d43746136d0a39d30
