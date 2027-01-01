@@ -1,0 +1,30 @@
+Platform Alerts | X following list observation
+Evidence ID: 221308607_UNFOLLOW_sarahemcbride_datadriven_tdoc_cf6e536ec649
+Change: UNFOLLOW (inferred from account IDs)
+Source: @sarahemcbride (ID 272191896) https://x.com/sarahemcbride
+Target: @datadriven_tdoc (ID 1086516333540446208) https://x.com/datadriven_tdoc
+X account fields (JSON extract): {"id":"1086516333540446208","name":"👩‍⚕️ Dr. Laura 👩‍⚕️","username":"datadriven_tdoc"}
+Observed at (UTC): 2027-01-01T22:13:08.607Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 3927
+GET https://api.twitter.com/2/users/272191896/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2027-01-01T12:39:08.367Z to 2027-01-01T12:39:08.796Z, HTTP 200, SHA-256 e1099939a2a0424f13380b25d645acdc0163a6bcf5325b459d88362987459d1b
+Page 2: 2027-01-01T12:39:08.802Z to 2027-01-01T12:39:09.228Z, HTTP 200, SHA-256 0e63997931d5b7a800367b1e57389a74e95b01ec071602b5e25aec416a865e5c
+Page 3: 2027-01-01T12:39:09.233Z to 2027-01-01T12:39:09.713Z, HTTP 200, SHA-256 02962e035055f68ed94961b786ae324ad16f6a1ff9ea5177324589ddabbff449
+Page 4: 2027-01-01T12:39:09.714Z to 2027-01-01T12:39:10.113Z, HTTP 200, SHA-256 5098335812941d15a7e849c6161ab635cfe110699eafa6316bb9e3b223cd343c
+Private snapshot SHA-256 (uncompressed): 41fefd32ccae6e5c3c8f44e0c60f3fa989abad0d7a5499ad6c5d790127fc32ce
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 3926
+GET https://api.twitter.com/2/users/272191896/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2027-01-01T22:13:07.057Z to 2027-01-01T22:13:07.405Z, HTTP 200, SHA-256 b2afc0750a18353544059265912fc392f06aaae50408520fb142a10feb597486
+Page 2: 2027-01-01T22:13:07.407Z to 2027-01-01T22:13:07.895Z, HTTP 200, SHA-256 7bf1400219fadf1a13853c7dd00657f0b71922426ccd51b4358060f9d89e8b4c
+Page 3: 2027-01-01T22:13:07.898Z to 2027-01-01T22:13:08.261Z, HTTP 200, SHA-256 e2a8b4ddd5ccc8ccabd4736528fd1e2dacd4dda998ce5a712e44803c29389094
+Page 4: 2027-01-01T22:13:08.268Z to 2027-01-01T22:13:08.607Z, HTTP 200, SHA-256 935319deba1a6395ed98d083a50daa38a62a219281b217374cb71486e8e0179b
+Private snapshot SHA-256 (uncompressed): 97afe0a9258b8a1662ab09fc5b5b0d8eeef1f297d93c30f75c5db045bcc8f6fa
