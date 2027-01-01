@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 201920906_FOLLOW_grimezsz_MesoAnglic_bbadf1f8ca23.txt
+Original SHA-256: 35fae6ef9fb2f7a49c60660f9e5be988ad6ebb509a54c9fa2e76ab06f5ef2411
+Change: FOLLOW @grimezsz (ID 276540738) -> @MesoAnglic (ID 1846189391674298368)
+Original observation (UTC): 2027-01-01T20:19:20.906Z
+Verified at (UTC): 2027-01-01T20:49:24.018Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-01T20:19:27.125Z
+Profile response SHA-256: 7176c691a9fb1dd663b903e293186f4d38ddd6d4ddd2164e3e9b45500cfe8c99
+Latest visible post (UTC): 2026-12-06T18:09:50Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 3919
+GET https://api.twitter.com/2/users/276540738/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2027-01-01T20:49:22.408Z to 2027-01-01T20:49:22.796Z, HTTP 200, SHA-256 615d42d2dc18ee1bb8b0f1795b3b3ee2ee5c39934b52c4ba621cacc41a451125
+Page 2: 2027-01-01T20:49:22.799Z to 2027-01-01T20:49:23.208Z, HTTP 200, SHA-256 84955f8c4ced5b48ef7135c02d51b342369b55b5fe961cfed7578cb56c6ff3cd
+Page 3: 2027-01-01T20:49:23.222Z to 2027-01-01T20:49:23.596Z, HTTP 200, SHA-256 b6656e4a978ce0380a744b36db68c0d46bd9928fe0edebc1aa0653d902f9dd0a
+Page 4: 2027-01-01T20:49:23.601Z to 2027-01-01T20:49:24.018Z, HTTP 200, SHA-256 ec39b0e9a284db2c6e187ce9d4a59ddc38a2e713e5b736cdfb8cc1fd92d9f536
+Private snapshot SHA-256 (uncompressed): d9925fc90276536363aa50e1cba14f2df097d4bb96d07a37d4dc4cb7414df318
