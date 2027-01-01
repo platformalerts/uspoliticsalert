@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 085521544_UNFOLLOW_marshablackburn_DrNealDunnFL2_d1362f537700.txt
+Original SHA-256: 437d641394b1b3fceadc5c5df208a9143ceff3417940ca2778c9ba36d71bd2f6
+Change: UNFOLLOW @marshablackburn (ID 278145569) -> @DrNealDunnFL2 (ID 815952318487298048)
+Original observation (UTC): 2027-01-01T08:55:21.544Z
+Verified at (UTC): 2027-01-01T09:25:27.875Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2027-01-01T08:55:31.606Z
+Profile response SHA-256: 4cf4974f28d84847fdbe2376feec800f4c76cc939dd75a8b50197be7905b5994
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2043
+GET https://api.twitter.com/2/users/278145569/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2027-01-01T09:25:26.839Z to 2027-01-01T09:25:27.268Z, HTTP 200, SHA-256 6861d1d6b107395975796d42abb0fb6cc8f8e6e1495e577e561661bccb9b332a
+Page 2: 2027-01-01T09:25:27.271Z to 2027-01-01T09:25:27.651Z, HTTP 200, SHA-256 0d4f2f75f77b504a7390060e908c31795d7ee4cb6b6fbe54d381ce1078b011f9
+Page 3: 2027-01-01T09:25:27.653Z to 2027-01-01T09:25:27.875Z, HTTP 200, SHA-256 772e5ba14e3a035e7525f0f33a33bbfacad136c76c219560af50dc3857dcad30
+Private snapshot SHA-256 (uncompressed): 57d38e644040b8e918c31c09c1089e8fc71772c7ea267e967775bf7fcfae5bf2
