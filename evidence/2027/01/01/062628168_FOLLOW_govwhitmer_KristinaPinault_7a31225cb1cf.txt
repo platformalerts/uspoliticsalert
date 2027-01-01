@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 062628168_FOLLOW_govwhitmer_KristinaPinault_7a31225cb1cf
+Change: FOLLOW (inferred from account IDs)
+Source: @govwhitmer (ID 102071743) https://x.com/govwhitmer
+Target: @KristinaPinault (ID 711714193) https://x.com/KristinaPinault
+X account fields (JSON extract): {"id":"711714193","name":"Kristina","username":"KristinaPinault"}
+Observed at (UTC): 2027-01-01T06:26:28.168Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 508
+GET https://api.twitter.com/2/users/102071743/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-31T14:54:24.765Z to 2026-12-31T14:54:25.085Z, HTTP 200, SHA-256 6cbe01ad4d0afbc7e6b2bb4718a1eea4aba8182a0b3808a67567542b5c0e933d
+Private snapshot SHA-256 (uncompressed): 9da66926f69bb8b93ba6f4fb72652480aa79c8bee84afcc79cd3527bb4d8de09
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 509
+GET https://api.twitter.com/2/users/102071743/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2027-01-01T06:26:27.893Z to 2027-01-01T06:26:28.168Z, HTTP 200, SHA-256 cdfb2bf175b9c5fe6cf2c64bd35e289ad3c7432aab593e29f8801ab1ac0665f2
+Private snapshot SHA-256 (uncompressed): 0d22209bf99951a7de8e9501bacdba5fc9aece4e53fc1e68a233912593dcb711
