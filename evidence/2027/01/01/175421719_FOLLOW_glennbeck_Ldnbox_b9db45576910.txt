@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 175421719_FOLLOW_glennbeck_Ldnbox_b9db45576910
+Change: FOLLOW (inferred from account IDs)
+Source: @glennbeck (ID 17454769) https://x.com/glennbeck
+Target: @Ldnbox (ID 54639282) https://x.com/Ldnbox
+X account fields (JSON extract): {"id":"54639282","name":"Alek Asaduryan","username":"Ldnbox"}
+Observed at (UTC): 2027-01-01T17:54:21.719Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 899
+GET https://api.twitter.com/2/users/17454769/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2027-01-01T06:58:20.763Z to 2027-01-01T06:58:21.127Z, HTTP 200, SHA-256 e109713190aaf3f4b751977c73b699badf1f63127cdeb2f618618c29c55e33c9
+Private snapshot SHA-256 (uncompressed): 8a68aadae0f1aa43745dda0f996923bcf4eaf0c6063f1718b84a6b8ba00e5010
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 901
+GET https://api.twitter.com/2/users/17454769/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2027-01-01T17:54:21.373Z to 2027-01-01T17:54:21.719Z, HTTP 200, SHA-256 394de97cf06394053807d382577728d7beaef3753bb4a0d2957e3f666fbeb129
+Private snapshot SHA-256 (uncompressed): 72769295655378eacc8c3f0c2dc5c5ac5fc5d6998b409645d1cea1532a72526b
