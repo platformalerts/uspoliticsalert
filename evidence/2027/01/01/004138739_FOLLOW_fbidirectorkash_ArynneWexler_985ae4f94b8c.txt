@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 004138739_FOLLOW_fbidirectorkash_ArynneWexler_985ae4f94b8c
+Change: FOLLOW (inferred from account IDs)
+Source: @fbidirectorkash (ID 1892594777075417088) https://x.com/fbidirectorkash
+Target: @ArynneWexler (ID 860963254998323200) https://x.com/ArynneWexler
+X account fields (JSON extract): {"id":"860963254998323200","name":"Arynne Wexler","username":"ArynneWexler"}
+Observed at (UTC): 2027-01-01T00:41:38.739Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 327
+GET https://api.twitter.com/2/users/1892594777075417088/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-31T04:37:12.023Z to 2026-12-31T04:37:12.287Z, HTTP 200, SHA-256 3ebe3619690b87493e01f893045457f03c11955d41513d9fa8bb8be3b589ed72
+Private snapshot SHA-256 (uncompressed): 3ed56d66227f71b15b19e0f42c4b353c4d0b2f35648c03687657b05bfa335344
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 328
+GET https://api.twitter.com/2/users/1892594777075417088/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2027-01-01T00:41:38.458Z to 2027-01-01T00:41:38.739Z, HTTP 200, SHA-256 18953bfdb47803156925000b825a7ea57bb93c0be872daacae9a5efeae66b6c7
+Private snapshot SHA-256 (uncompressed): 309240d6f14777c86a6bdfc31898df74fb9a7b9ee939949e4138e62c13cb2782
