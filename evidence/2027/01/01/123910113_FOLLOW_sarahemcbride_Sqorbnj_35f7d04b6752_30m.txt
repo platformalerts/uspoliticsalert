@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 123910113_FOLLOW_sarahemcbride_Sqorbnj_35f7d04b6752.txt
+Original SHA-256: 85c57b1a81f739455c7e34bac3aed90103298d49e2346b166eb8e6bd9d031d1c
+Change: FOLLOW @sarahemcbride (ID 272191896) -> @Sqorbnj (ID 2626735755)
+Original observation (UTC): 2027-01-01T12:39:10.113Z
+Verified at (UTC): 2027-01-01T13:09:17.480Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-01T12:39:12.108Z
+Profile response SHA-256: 9da6cadd748b9751d283ec0836793c09a2484836febe34a0857ed7075d136a31
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 3927
+GET https://api.twitter.com/2/users/272191896/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2027-01-01T13:09:15.826Z to 2027-01-01T13:09:16.207Z, HTTP 200, SHA-256 e1099939a2a0424f13380b25d645acdc0163a6bcf5325b459d88362987459d1b
+Page 2: 2027-01-01T13:09:16.211Z to 2027-01-01T13:09:16.656Z, HTTP 200, SHA-256 0e63997931d5b7a800367b1e57389a74e95b01ec071602b5e25aec416a865e5c
+Page 3: 2027-01-01T13:09:16.661Z to 2027-01-01T13:09:17.065Z, HTTP 200, SHA-256 02962e035055f68ed94961b786ae324ad16f6a1ff9ea5177324589ddabbff449
+Page 4: 2027-01-01T13:09:17.070Z to 2027-01-01T13:09:17.480Z, HTTP 200, SHA-256 5098335812941d15a7e849c6161ab635cfe110699eafa6316bb9e3b223cd343c
+Private snapshot SHA-256 (uncompressed): be4cc4d77fc12ee9ec9fee5ccc49329307bd1b95531199b4e94d51afbd47eceb
