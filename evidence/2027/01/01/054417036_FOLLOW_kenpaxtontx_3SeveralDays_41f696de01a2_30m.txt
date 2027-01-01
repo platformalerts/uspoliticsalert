@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 054417036_FOLLOW_kenpaxtontx_3SeveralDays_41f696de01a2.txt
+Original SHA-256: 310eb5b3155501f87df8bbc29dfca59ff2e0f85e2a0166ebbad14f83f0c27bd2
+Change: FOLLOW @kenpaxtontx (ID 45840174) -> @3SeveralDays (ID 1389425919400546305)
+Original observation (UTC): 2027-01-01T05:44:17.036Z
+Verified at (UTC): 2027-01-01T06:14:22.690Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-01T05:44:26.076Z
+Profile response SHA-256: 35f6f852e026a3c2474bd1ac50b9287bf1f7fe7dce1a6744dd07638f440cc2db
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 3514
+GET https://api.twitter.com/2/users/45840174/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2027-01-01T06:14:21.211Z to 2027-01-01T06:14:21.570Z, HTTP 200, SHA-256 2bedaf41edefac756ddc28f713ef2deb4d09872d57f606dac27ee61bf1d3a8ea
+Page 2: 2027-01-01T06:14:21.572Z to 2027-01-01T06:14:21.947Z, HTTP 200, SHA-256 d0c13627760bb6aeda152493ee2fa0e82827159500d727320e26c504d423aec2
+Page 3: 2027-01-01T06:14:21.957Z to 2027-01-01T06:14:22.401Z, HTTP 200, SHA-256 a8f85bc7f7e6d27067698665a69edfd7cbba2a4ae109d1cc8b3eb48fddd696be
+Page 4: 2027-01-01T06:14:22.406Z to 2027-01-01T06:14:22.690Z, HTTP 200, SHA-256 3faaa881c5f547c6e5a9b9014bf74efb40ca40a6cadfbe3f36e08359befd3e54
+Private snapshot SHA-256 (uncompressed): db87f541302c814f68c73cb2ac030b662b20317714744419cc63df5c556e0d96
