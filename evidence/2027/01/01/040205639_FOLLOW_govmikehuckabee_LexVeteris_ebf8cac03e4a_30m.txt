@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 040205639_FOLLOW_govmikehuckabee_LexVeteris_ebf8cac03e4a.txt
+Original SHA-256: a8d4242429bdd973a875d257fa4223ab168f3af5e109127299d0a40b7ba759c1
+Change: FOLLOW @govmikehuckabee (ID 15416505) -> @LexVeteris (ID 1741492853547683840)
+Original observation (UTC): 2027-01-01T04:02:05.639Z
+Verified at (UTC): 2027-01-01T04:32:13.133Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-01T04:02:09.057Z
+Profile response SHA-256: ab9abd038c913fc6dc9ed6ee75428d727c279f79354875d439d4392e9980ab2e
+Latest visible post (UTC): 2026-12-31T22:26:17Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 650
+GET https://api.twitter.com/2/users/15416505/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2027-01-01T04:32:12.847Z to 2027-01-01T04:32:13.133Z, HTTP 200, SHA-256 6ef506852d646242d5ba69312fcf59f088ba64a75674fffad73d96a4b02d5de4
+Private snapshot SHA-256 (uncompressed): 626016fd8bbeebd2a18f2bab12202606364f6df977c3f0a5d98720226f1587da
