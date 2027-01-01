@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 084417369_FOLLOW_natemorris_AndrewOllis_8f1154c2921c.txt
+Original SHA-256: 4929728944e60f2fe7af0bbb5c646fec5ceb4e0f103063d53d6cd1388361fe81
+Change: FOLLOW @natemorris (ID 18659230) -> @AndrewOllis (ID 34192968)
+Original observation (UTC): 2027-01-01T08:44:17.369Z
+Verified at (UTC): 2027-01-01T09:14:22.953Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-01T08:44:26.323Z
+Profile response SHA-256: ad4d66a315a6160fad89f7aa16fbdaf7bb37fb12899a799e28b722d9e27fb609
+Latest visible post (UTC): 2027-01-01T05:11:30Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1142
+GET https://api.twitter.com/2/users/18659230/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2027-01-01T09:14:22.299Z to 2027-01-01T09:14:22.630Z, HTTP 200, SHA-256 cf7e729b546771ab67c0648e571853acb9c05951b7b0a46cf9c4f86c3d0272a4
+Page 2: 2027-01-01T09:14:22.634Z to 2027-01-01T09:14:22.953Z, HTTP 200, SHA-256 5cb183298090c867faa32d4ab06c19f2f328ffcbeb86c8ee550b23a195f9d6a9
+Private snapshot SHA-256 (uncompressed): 2b075992f137453862cd2a47bd88ac3e3bacebcb533580bd1f91513229c72fe2
