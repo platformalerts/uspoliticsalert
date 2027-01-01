@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 122024245_FOLLOW_benshapiro_AwardsDaily_9c388272d366.txt
+Original SHA-256: 8df4edb860fdba36917cedc1fcd1c1d7c09226a03190bf1fa262f7363a21853e
+Change: FOLLOW @benshapiro (ID 17995040) -> @AwardsDaily (ID 3940871)
+Original observation (UTC): 2027-01-01T12:20:24.245Z
+Verified at (UTC): 2027-01-01T12:50:32.183Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-01T12:20:32.716Z
+Profile response SHA-256: 57a99b0c9e76e1e7a1b12dd2f984cb12e352b30ac3765d46b806a81bf3cbf850
+Latest visible post (UTC): 2026-12-31T18:43:53Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 553
+GET https://api.twitter.com/2/users/17995040/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2027-01-01T12:50:31.859Z to 2027-01-01T12:50:32.183Z, HTTP 200, SHA-256 eb3f73d32664c908e1651108967d708c6430637bb5100a05b009580337015cc2
+Private snapshot SHA-256 (uncompressed): 66275fd785eeb3020f956e3fb8abef874eca8c9562aca1b81de6d16094952784
