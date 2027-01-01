@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 023744624_FOLLOW_rubengallego_Sqorbnj_ebea8316ce9e.txt
+Original SHA-256: def951ed5e8729169c584da72f102ff20a654c792fda095c5272cd9015b82835
+Change: FOLLOW @rubengallego (ID 49217025) -> @Sqorbnj (ID 2626735755)
+Original observation (UTC): 2027-01-01T02:37:44.624Z
+Verified at (UTC): 2027-01-01T03:07:49.118Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-01T02:37:51.288Z
+Profile response SHA-256: 9da6cadd748b9751d283ec0836793c09a2484836febe34a0857ed7075d136a31
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2781
+GET https://api.twitter.com/2/users/49217025/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2027-01-01T03:07:48.011Z to 2027-01-01T03:07:48.464Z, HTTP 200, SHA-256 49e187299d8dc7a3c90ea1425c46bdd82aef7bf86602fb7170e0a16e0d7b7ebd
+Page 2: 2027-01-01T03:07:48.466Z to 2027-01-01T03:07:48.816Z, HTTP 200, SHA-256 2524007f90152101319d75ef69dfcddc07b33a529da532ebc0ebe81c3b54c309
+Page 3: 2027-01-01T03:07:48.819Z to 2027-01-01T03:07:49.118Z, HTTP 200, SHA-256 bec62cdb75e2cd8469b20f9cbfaa93647c8ef3e07229364380b7e2f506712f5f
+Private snapshot SHA-256 (uncompressed): 1070cada1c5da78e5d1f6f5d07ec59e36189348b6fef411f4231ffec489066d8
