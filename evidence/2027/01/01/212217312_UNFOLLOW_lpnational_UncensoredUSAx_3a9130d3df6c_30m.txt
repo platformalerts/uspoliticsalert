@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 212217312_UNFOLLOW_lpnational_UncensoredUSAx_3a9130d3df6c.txt
+Original SHA-256: 9001ff3810224f1154b9d6daa553eec005302145a7575b7c3eb1ad1b09ffcbed
+Change: UNFOLLOW @lpnational (ID 31464977) -> @UncensoredUSAx (ID 2017313474783657984)
+Original observation (UTC): 2027-01-01T21:22:17.312Z
+Verified at (UTC): 2027-01-01T21:52:26.801Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-01T21:22:19.060Z
+Profile response SHA-256: bb24b9464ffebacc83d085c0f296022f3c0bd0d7fde7503267f9158b68646adb
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 6678
+GET https://api.twitter.com/2/users/31464977/following?max_results=1000
+Pages: 7 (no further token)
+Page 1: 2027-01-01T21:52:23.850Z to 2027-01-01T21:52:24.224Z, HTTP 200, SHA-256 1e2c6f9defa228ed5b2c6d61a173bcf8b2d59b896dac1365e8f674683559405b
+Page 2: 2027-01-01T21:52:24.227Z to 2027-01-01T21:52:24.665Z, HTTP 200, SHA-256 4a2c399cfb184f9abae82ad9b17e865602ea866420614d050a49b05a4cbce643
+Page 3: 2027-01-01T21:52:24.676Z to 2027-01-01T21:52:25.088Z, HTTP 200, SHA-256 d63ca8cdaa40d56ae63efc7c67eae1920a29bf8e2757559154b3fe77f0e9e60d
+Page 4: 2027-01-01T21:52:25.097Z to 2027-01-01T21:52:25.475Z, HTTP 200, SHA-256 afe275421dc5760e1359cd9adc2dc81fe6fb9a2ebcf87f11289426a1e580c19a
+Page 5: 2027-01-01T21:52:25.485Z to 2027-01-01T21:52:25.910Z, HTTP 200, SHA-256 808490d0ce8f71ec5fe0e0364a6d7e12ae17225ef18ca48ee4b4c9d82a37e52d
+Page 6: 2027-01-01T21:52:25.918Z to 2027-01-01T21:52:26.471Z, HTTP 200, SHA-256 49b2e8a09490df6af720bcb326df5a80ba89f93279bbc18f7ecf1fb7e6cd7abe
+Page 7: 2027-01-01T21:52:26.476Z to 2027-01-01T21:52:26.801Z, HTTP 200, SHA-256 54370ceda7ee665f571cd492c570b2fe23777dad183888e946acfb289ef3926e
+Private snapshot SHA-256 (uncompressed): ef92b8f9409a6a2b77bf790207a0f73b2cae47d92c2fbcc17b4dcc320bd41e7c
