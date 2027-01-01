@@ -1,0 +1,31 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 195214786_FOLLOW_sebgorka_DCSAgov_b2b3e8995ddc.txt
+Original SHA-256: ccb1ff443b6c0cce0127afe1419a9f55eef3cd3e87fd41e8992bef15f5f20306
+Change: FOLLOW @sebgorka (ID 2417586104) -> @DCSAgov (ID 972589488)
+Original observation (UTC): 2027-01-01T19:52:14.786Z
+Verified at (UTC): 2027-01-01T20:22:20.908Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-01T19:52:16.238Z
+Profile response SHA-256: a3c66c5a855ff665717685915f15cc48fc434021534ce2cec339673ec1c59836
+Latest visible post (UTC): 2026-12-31T13:00:26Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 7544
+GET https://api.twitter.com/2/users/2417586104/following?max_results=1000
+Pages: 8 (no further token)
+Page 1: 2027-01-01T20:22:17.852Z to 2027-01-01T20:22:18.270Z, HTTP 200, SHA-256 7795f50961be1440723a2e4cfa9f1080fd2a5104f74f8f433aa91a5164c778f5
+Page 2: 2027-01-01T20:22:18.275Z to 2027-01-01T20:22:18.658Z, HTTP 200, SHA-256 1be507295e6511a651f1b30bc83b40cf6140ad4d753aa0d32d4b41a825439796
+Page 3: 2027-01-01T20:22:18.668Z to 2027-01-01T20:22:19.004Z, HTTP 200, SHA-256 84fa49eebf56e94d7438b2dbf3f99b41e8de312fcbab57083c54b2dcd686c2c8
+Page 4: 2027-01-01T20:22:19.007Z to 2027-01-01T20:22:19.437Z, HTTP 200, SHA-256 944dc621274ff1de489e06c5f332f5303c98b34fb6d10ede09ff9478d5eeaef9
+Page 5: 2027-01-01T20:22:19.445Z to 2027-01-01T20:22:19.785Z, HTTP 200, SHA-256 6281065d0dc1a9c717683cefdf89f3bc5bea0799e9e9f34f770f9f144b53d28c
+Page 6: 2027-01-01T20:22:19.792Z to 2027-01-01T20:22:20.182Z, HTTP 200, SHA-256 6bf19cd343492c787443b9673aa6d4240313436d3530fcd74f9eb50cf647a2e3
+Page 7: 2027-01-01T20:22:20.184Z to 2027-01-01T20:22:20.586Z, HTTP 200, SHA-256 d583c7b68ba1294f5b277dcf24a37122284e51ce2de75c1d2f185a985caf9143
+Page 8: 2027-01-01T20:22:20.589Z to 2027-01-01T20:22:20.908Z, HTTP 200, SHA-256 2d4c8872dada6bf63e550f78cd455f13c1e2bde3a42b1d64398b5c8cac0ea2b5
+Private snapshot SHA-256 (uncompressed): 06bfbed61da3b5dde0b67fd9451b690596ea0b7497870ad21daebe04fef1f3fe
