@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 104210916_UNFOLLOW_hasanthehun_Sanchovies_aaa17c04de30
+Change: UNFOLLOW (inferred from account IDs)
+Source: @hasanthehun (ID 326756275) https://x.com/hasanthehun
+Target: @Sanchovies (ID 1059882529061187584) https://x.com/Sanchovies
+X account fields (JSON extract): {"id":"1059882529061187584","name":"Sanchovies","username":"Sanchovies"}
+Observed at (UTC): 2027-01-01T10:42:10.916Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2680
+GET https://api.twitter.com/2/users/326756275/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-31T14:21:15.807Z to 2026-12-31T14:21:16.203Z, HTTP 200, SHA-256 79ee12045b4b9f17cc737ef11e3b6fab54c58cd3f6a7cd6a2de6d4dd8240232c
+Page 2: 2026-12-31T14:21:16.206Z to 2026-12-31T14:21:16.590Z, HTTP 200, SHA-256 674606c54472cd663b32e4b11a203b37e679e738f1cb13fddf22197a2a4caa86
+Page 3: 2026-12-31T14:21:16.598Z to 2026-12-31T14:21:16.922Z, HTTP 200, SHA-256 602b556a5ce32da94249e4b1262cdfffb77629595ea706468adbb511eef834cb
+Private snapshot SHA-256 (uncompressed): 573fba06424c42f161e1234dd5b30e63c0f62f94d5a6786fe8f6110942da7ab9
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2679
+GET https://api.twitter.com/2/users/326756275/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2027-01-01T10:42:09.816Z to 2027-01-01T10:42:10.150Z, HTTP 200, SHA-256 7ce8ff5b34d3450704bf81c633870e08db18bb7c6f8e72d2ace9dbd0d8b26f6c
+Page 2: 2027-01-01T10:42:10.155Z to 2027-01-01T10:42:10.539Z, HTTP 200, SHA-256 27cf838b937f93cc0751cfdff14062f3201c75274a094e2872ee4f1d6fabc786
+Page 3: 2027-01-01T10:42:10.545Z to 2027-01-01T10:42:10.916Z, HTTP 200, SHA-256 e78cdb4fdc4ecf3ca88d3032927f708ff161b9744f062c4c467ba5ef604b6dff
+Private snapshot SHA-256 (uncompressed): 4b81c97ce952d4c3d8775532b9b4c24d6bdcfa0452c1e60a8a1c1b4e58866ccf
