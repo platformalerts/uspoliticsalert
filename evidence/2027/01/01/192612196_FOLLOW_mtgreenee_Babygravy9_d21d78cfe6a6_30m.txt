@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 192612196_FOLLOW_mtgreenee_Babygravy9_d21d78cfe6a6.txt
+Original SHA-256: 4d1ef0e0f05150e3d2bd482f9350afd5d93e0d56bdd2122a69547cde437587c9
+Change: FOLLOW @mtgreenee (ID 826065164504006657) -> @Babygravy9 (ID 1161261376846946305)
+Original observation (UTC): 2027-01-01T19:26:12.196Z
+Verified at (UTC): 2027-01-01T19:56:16.628Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-01T19:26:21.053Z
+Profile response SHA-256: e4bd180cfda89d64adedc9b40637d2cc82981d1fcee1b8e113e18bb16c867ae4
+Latest visible post (UTC): 2027-01-01T19:20:03Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1951
+GET https://api.twitter.com/2/users/826065164504006657/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2027-01-01T19:56:15.850Z to 2027-01-01T19:56:16.197Z, HTTP 200, SHA-256 eafb949eeadc07e16b6c64e6bc5d7517bd79a5711b53edc0fbd47c468ed8dc30
+Page 2: 2027-01-01T19:56:16.199Z to 2027-01-01T19:56:16.628Z, HTTP 200, SHA-256 c28c7164ed10983a01fe3b90280e328d245dad2aa541dce0a5eb68212b19df7a
+Private snapshot SHA-256 (uncompressed): 66bfed3aafc06791dd406cfa60b6c1f944f4dbb97235108f6ef2bad5afc3c6b6
