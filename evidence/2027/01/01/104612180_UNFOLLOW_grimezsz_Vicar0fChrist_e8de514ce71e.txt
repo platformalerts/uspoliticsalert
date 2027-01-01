@@ -1,0 +1,30 @@
+Platform Alerts | X following list observation
+Evidence ID: 104612180_UNFOLLOW_grimezsz_Vicar0fChrist_e8de514ce71e
+Change: UNFOLLOW (inferred from account IDs)
+Source: @grimezsz (ID 276540738) https://x.com/grimezsz
+Target: @Vicar0fChrist (ID 1511212492361502720) https://x.com/Vicar0fChrist
+X account fields (JSON extract): {"id":"1511212492361502720","name":"♱ Vicar Øf Christ ♱Fire-Breathing♱Dragon-Master♱","username":"Vicar0fChrist"}
+Observed at (UTC): 2027-01-01T10:46:12.180Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 3917
+GET https://api.twitter.com/2/users/276540738/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2027-01-01T04:00:10.260Z to 2027-01-01T04:00:10.609Z, HTTP 200, SHA-256 755d2d89e7e077168ab9a3555e3e96d505aafc09c889f8fffa3012af75c54aea
+Page 2: 2027-01-01T04:00:10.612Z to 2027-01-01T04:00:10.944Z, HTTP 200, SHA-256 170ae409d030c382ea1f9d6d58cc4bda97da7629d0b2d069a26f94b6da70abdd
+Page 3: 2027-01-01T04:00:10.950Z to 2027-01-01T04:00:11.348Z, HTTP 200, SHA-256 0e81e93378a5e425e5718704c86c79106f2c4d6e5e7e47f6e0201fd88cfe0a2b
+Page 4: 2027-01-01T04:00:11.357Z to 2027-01-01T04:00:11.733Z, HTTP 200, SHA-256 94fbe270d41a52ca96f0f634265b5652fd49ae04d97bbc5c75a8b0eb6e822c2c
+Private snapshot SHA-256 (uncompressed): a1226d2b847dcad055607bfb4dac7b59ba38a0eec65d37bb37349e98bd604a48
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 3917
+GET https://api.twitter.com/2/users/276540738/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2027-01-01T10:46:10.489Z to 2027-01-01T10:46:10.932Z, HTTP 200, SHA-256 ee0b917a04bebdf4bf15c2ddfc39407591e8520036bcb9946f672cb50b91ba9d
+Page 2: 2027-01-01T10:46:10.941Z to 2027-01-01T10:46:11.348Z, HTTP 200, SHA-256 0dbff7f04d3003ee4af00f9764becf841265e1b56abb0b5e5e3fefae3711da24
+Page 3: 2027-01-01T10:46:11.365Z to 2027-01-01T10:46:11.807Z, HTTP 200, SHA-256 0e81e93378a5e425e5718704c86c79106f2c4d6e5e7e47f6e0201fd88cfe0a2b
+Page 4: 2027-01-01T10:46:11.820Z to 2027-01-01T10:46:12.180Z, HTTP 200, SHA-256 94fbe270d41a52ca96f0f634265b5652fd49ae04d97bbc5c75a8b0eb6e822c2c
+Private snapshot SHA-256 (uncompressed): 2e6b76c5a123eed2ee58357bed10b7e0dc6abdc55ed224eb19dcdc29acadac46
