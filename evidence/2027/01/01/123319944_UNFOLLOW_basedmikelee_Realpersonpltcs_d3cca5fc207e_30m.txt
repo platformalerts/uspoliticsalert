@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 123319944_UNFOLLOW_basedmikelee_Realpersonpltcs_d3cca5fc207e.txt
+Original SHA-256: 054158132b4792f06da7541bf6b8d7f04965a3a5c121b0e4163f915a5665bb6b
+Change: UNFOLLOW @basedmikelee (ID 1551266822460162051) -> @Realpersonpltcs (ID 779123918648901632)
+Original observation (UTC): 2027-01-01T12:33:19.944Z
+Verified at (UTC): 2027-01-01T13:03:29.578Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-01T12:33:28.756Z
+Profile response SHA-256: c5eebe6d524863edf71cc2c4326bcb1694ee45dc701294ecd7e81f1aba517544
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 4112
+GET https://api.twitter.com/2/users/1551266822460162051/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2027-01-01T13:03:27.851Z to 2027-01-01T13:03:28.168Z, HTTP 200, SHA-256 6a5414c4659a4076acd7b1f9413a752205e62ce7cd2056fe39e24299f8f3e1d8
+Page 2: 2027-01-01T13:03:28.171Z to 2027-01-01T13:03:28.500Z, HTTP 200, SHA-256 4c99b4dc8ec269257a15d4ffeb84bd264da08dc53e222624050460818821f840
+Page 3: 2027-01-01T13:03:28.511Z to 2027-01-01T13:03:28.936Z, HTTP 200, SHA-256 334c26bd5ea72ed5626cef2841e763417e41e2de16383ad8b536f347fc936d16
+Page 4: 2027-01-01T13:03:28.946Z to 2027-01-01T13:03:29.313Z, HTTP 200, SHA-256 eafb5b02bd65909f8915acf1fff04eacf17cb9d0acf00477e97ee0faaa4bdac5
+Page 5: 2027-01-01T13:03:29.323Z to 2027-01-01T13:03:29.578Z, HTTP 200, SHA-256 97a659919dde2c438a254c02049d2b6d671817b938da81999caf6d4fdfa01556
+Private snapshot SHA-256 (uncompressed): 6fb0b0c16659e11a4dac5577e5ad86173500b804134990ec041b00af295e1a42
