@@ -1,0 +1,29 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 095418823_UNFOLLOW_lpnational_DanteTheDon_8660b3518af4.txt
+Original SHA-256: b5c9e7d368f855cf6a8de6334d09ab85c449d25bfedf2c65fa0368b5b9b98935
+Change: UNFOLLOW @lpnational (ID 31464977) -> @DanteTheDon (ID 43913978)
+Original observation (UTC): 2027-01-01T09:54:18.823Z
+Verified at (UTC): 2027-01-01T10:24:27.732Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2027-01-01T09:54:21.423Z
+Profile response SHA-256: a0248e55d0c1f012cd1968ab04947b900895b3224f863656e75cbb78f2d11563
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 6679
+GET https://api.twitter.com/2/users/31464977/following?max_results=1000
+Pages: 7 (no further token)
+Page 1: 2027-01-01T10:24:24.856Z to 2027-01-01T10:24:25.246Z, HTTP 200, SHA-256 4ea731b70b200a82f805915130fbc6b17e8a302417638d66834f95a31b144bb8
+Page 2: 2027-01-01T10:24:25.249Z to 2027-01-01T10:24:25.639Z, HTTP 200, SHA-256 4daf22125390b6ada3faf3687238d2bf11d245654c66f4f4532578d83c89bd61
+Page 3: 2027-01-01T10:24:25.653Z to 2027-01-01T10:24:26.010Z, HTTP 200, SHA-256 d63ca8cdaa40d56ae63efc7c67eae1920a29bf8e2757559154b3fe77f0e9e60d
+Page 4: 2027-01-01T10:24:26.019Z to 2027-01-01T10:24:26.541Z, HTTP 200, SHA-256 ecd62083a97636a3b776bcb2c17e982767119272d447c34efe69c25175db2a8a
+Page 5: 2027-01-01T10:24:26.552Z to 2027-01-01T10:24:26.949Z, HTTP 200, SHA-256 2a3c05d0a39afcd7f4f8e0d58c8a5c45a836571cede79879bdc346711aa169f3
+Page 6: 2027-01-01T10:24:26.953Z to 2027-01-01T10:24:27.344Z, HTTP 200, SHA-256 1152d6e460b1b9d773f98b5d2b206fe260fe0bd01aa212ab030ec4636dce9277
+Page 7: 2027-01-01T10:24:27.355Z to 2027-01-01T10:24:27.732Z, HTTP 200, SHA-256 fc189f508cb800d7335bb3bf65c53767e5a76c9fb68577ca3a656fec6288c7e2
+Private snapshot SHA-256 (uncompressed): 51ac1b93c38cb0de9fb207f9e60daee45db20289a3c1b805fe08a2709b9358db
