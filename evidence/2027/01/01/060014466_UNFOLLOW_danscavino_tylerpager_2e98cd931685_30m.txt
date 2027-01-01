@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 060014466_UNFOLLOW_danscavino_tylerpager_2e98cd931685.txt
+Original SHA-256: 46e751887d89fdda6100b168c80220b5d42b38b5cd55431482e019042188dfb7
+Change: UNFOLLOW @danscavino (ID 620571475) -> @tylerpager (ID 14167059)
+Original observation (UTC): 2027-01-01T06:00:14.466Z
+Verified at (UTC): 2027-01-01T06:30:19.424Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-01T06:00:21.081Z
+Profile response SHA-256: cf955dd0fbcd79517ddfde99415312b3e5b30d2946ad8d75031b816a20e37e70
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1007
+GET https://api.twitter.com/2/users/620571475/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2027-01-01T06:30:18.853Z to 2027-01-01T06:30:19.226Z, HTTP 200, SHA-256 a7e51ee0e13b652c1acafb0d7b9588676486df4401de80f5af2f4e13b7f789df
+Page 2: 2027-01-01T06:30:19.229Z to 2027-01-01T06:30:19.424Z, HTTP 200, SHA-256 8bfcb3b02944b1e58d30985fd7c2389719b5dc7695f38515d19ddf790b9f5cfe
+Private snapshot SHA-256 (uncompressed): cbee2a5d90a54159333859be178bfe5f4de9d6641abeb4eb5e16b423391606af
