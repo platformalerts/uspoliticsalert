@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 123605069_FOLLOW_meghanmccain_LexVeteris_ecee42bee807
+Change: FOLLOW (inferred from account IDs)
+Source: @meghanmccain (ID 23176276) https://x.com/meghanmccain
+Target: @LexVeteris (ID 1741492853547683840) https://x.com/LexVeteris
+X account fields (JSON extract): {"id":"1741492853547683840","name":"Lex Veteris","username":"LexVeteris"}
+Observed at (UTC): 2027-01-02T12:36:05.069Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 734
+GET https://api.twitter.com/2/users/23176276/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2027-01-01T17:23:06.284Z to 2027-01-01T17:23:06.661Z, HTTP 200, SHA-256 ed571a5a2c9443325fa24c950f376f72a693c52066c316af142d5c307ce9fa76
+Private snapshot SHA-256 (uncompressed): 14d3cc4e56cb54ac6e3e56046e7fcc821822b6b34c07b4c5bf6468c4490a1603
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 735
+GET https://api.twitter.com/2/users/23176276/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2027-01-02T12:36:04.496Z to 2027-01-02T12:36:05.069Z, HTTP 200, SHA-256 d863495d87c4d2bb241b27a32db8580d2439fd9b433f6471b534da64eab581c6
+Private snapshot SHA-256 (uncompressed): 9e477b47cb3ec107f3a215e3a8e5d4b7dc632f57c0ae3c1f271ace9cce43fc1d
