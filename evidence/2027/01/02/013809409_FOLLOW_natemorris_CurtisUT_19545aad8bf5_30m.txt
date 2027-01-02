@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 013809409_FOLLOW_natemorris_CurtisUT_19545aad8bf5.txt
+Original SHA-256: 3fee1d8ae9555e673f28738d71f3cc9e40335cad93e7449fe0142063a454ba42
+Change: FOLLOW @natemorris (ID 18659230) -> @CurtisUT (ID 26057209)
+Original observation (UTC): 2027-01-02T01:38:09.409Z
+Verified at (UTC): 2027-01-02T02:08:10.562Z
+Elapsed seconds: 1801
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: reactivated?
+Checked at (UTC): 2027-01-02T01:38:19.063Z
+Profile response SHA-256: 1866d57ef591e84f50af6413a2ecf90237591da7dd7452d50878a3fbd0b83d57
+Latest visible post (UTC): 2025-12-05T23:27:18Z
+Post date derived from the most recent post ID returned by X.
+Possible reactivation only. No visible post in over 180 days does not establish reactivation.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1142
+GET https://api.twitter.com/2/users/18659230/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2027-01-02T02:08:09.863Z to 2027-01-02T02:08:10.286Z, HTTP 200, SHA-256 e89065b302e7bd8451a5925415264dab893da8cec15469fe91730d8dd2b1f0d4
+Page 2: 2027-01-02T02:08:10.288Z to 2027-01-02T02:08:10.562Z, HTTP 200, SHA-256 5cb183298090c867faa32d4ab06c19f2f328ffcbeb86c8ee550b23a195f9d6a9
+Private snapshot SHA-256 (uncompressed): 206d3c7e5648aac42c15d76bd3d245aa2074986db3d99321973016ed73e0619b
