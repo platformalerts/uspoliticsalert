@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 020009016_FOLLOW_ronaldreagan_zthartman_0581b618cb2d.txt
+Original SHA-256: 2a59b7b13ced08428199f6d08fd00f0f375bce73dfa5a1487454506c0766babd
+Change: FOLLOW @ronaldreagan (ID 26548841) -> @zthartman (ID 24416750)
+Original observation (UTC): 2027-01-02T02:00:09.016Z
+Verified at (UTC): 2027-01-02T02:30:13.065Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-02T02:00:16.072Z
+Profile response SHA-256: 428c5a99280fd0d11f33c979f0f8877204442202e4d3e7657118e7c8bbf1d9c8
+Latest visible post (UTC): 2027-01-02T00:05:04Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4667
+GET https://api.twitter.com/2/users/26548841/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2027-01-02T02:30:10.678Z to 2027-01-02T02:30:11.184Z, HTTP 200, SHA-256 7f7862d40f35ae73b9742910f3a7510d5c6ab4709660bb6964935bfe59eb38ad
+Page 2: 2027-01-02T02:30:11.186Z to 2027-01-02T02:30:11.712Z, HTTP 200, SHA-256 4bf70d6961982e03d219ed5cfe02db359c06d229af47ab5783ecdbb2aea328cf
+Page 3: 2027-01-02T02:30:11.716Z to 2027-01-02T02:30:12.232Z, HTTP 200, SHA-256 cb23e84c6a77c79870e84615395ab696b4d160561f39f73620fe05eeb71a7b59
+Page 4: 2027-01-02T02:30:12.239Z to 2027-01-02T02:30:12.729Z, HTTP 200, SHA-256 b8a6634903573dee1152eb8dcf2cfb0c8ff5080272290024f3fc4264eea130c1
+Page 5: 2027-01-02T02:30:12.738Z to 2027-01-02T02:30:13.065Z, HTTP 200, SHA-256 002e4fe0680595236e6dd44b9f4929512de5533fc027c57040307305f46a907c
+Private snapshot SHA-256 (uncompressed): 8482c505f06dde9f9ae023f6c9d56dab67420c9626a67006303ea2cd01c08cce
