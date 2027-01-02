@@ -1,0 +1,32 @@
+Platform Alerts | X following list observation
+Evidence ID: 063108201_UNFOLLOW_ronaldreagan_trump2024myvote_6edc7b381db2
+Change: UNFOLLOW (inferred from account IDs)
+Source: @ronaldreagan (ID 26548841) https://x.com/ronaldreagan
+Target: @trump2024myvote (ID 1453705141710843909) https://x.com/trump2024myvote
+X account fields (JSON extract): {"id":"1453705141710843909","name":"TRUMP WORLD NEWS","username":"trump2024myvote"}
+Observed at (UTC): 2027-01-02T06:31:08.201Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 4666
+GET https://api.twitter.com/2/users/26548841/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2027-01-02T02:00:07.150Z to 2027-01-02T02:00:07.563Z, HTTP 200, SHA-256 7f7862d40f35ae73b9742910f3a7510d5c6ab4709660bb6964935bfe59eb38ad
+Page 2: 2027-01-02T02:00:07.566Z to 2027-01-02T02:00:07.965Z, HTTP 200, SHA-256 4e6cec30fa7b828bd87013ef905aae4a2c0665d52f56d9c7855a42787cf57e54
+Page 3: 2027-01-02T02:00:07.970Z to 2027-01-02T02:00:08.315Z, HTTP 200, SHA-256 bee9ba9fca89e3ed0371d9404efd5d65a1938decea87a120890eb2d1b48e6ec1
+Page 4: 2027-01-02T02:00:08.319Z to 2027-01-02T02:00:08.703Z, HTTP 200, SHA-256 f7a340b2cc27d1606f35c84bd071fb52cf092e0248f8e1daa0ba2d8b27dc5be2
+Page 5: 2027-01-02T02:00:08.707Z to 2027-01-02T02:00:09.016Z, HTTP 200, SHA-256 6ec2d58e479b74ae4dff1944f45911c92b409f22b74c8b266d9be907a25910be
+Private snapshot SHA-256 (uncompressed): 9bfb6f9053872d5a11f07f47ed74539ccbac959d3cb80a1691c61fab3b70a232
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 4665
+GET https://api.twitter.com/2/users/26548841/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2027-01-02T06:31:06.253Z to 2027-01-02T06:31:06.626Z, HTTP 200, SHA-256 7bfa3d25bfea1cd12b5f93613fbbdbc327110b8dd9cfab79f9de951e2b32caeb
+Page 2: 2027-01-02T06:31:06.632Z to 2027-01-02T06:31:07.036Z, HTTP 200, SHA-256 4e6cec30fa7b828bd87013ef905aae4a2c0665d52f56d9c7855a42787cf57e54
+Page 3: 2027-01-02T06:31:07.040Z to 2027-01-02T06:31:07.485Z, HTTP 200, SHA-256 ce79e894c40e61c3822ac536c46cfa3fe1986b089ff533d1c7d4425fd993d189
+Page 4: 2027-01-02T06:31:07.487Z to 2027-01-02T06:31:07.913Z, HTTP 200, SHA-256 c4a8fbf5f74bf136034463879f310e0e3095d5702c02979b9ac1a583258bbc9c
+Page 5: 2027-01-02T06:31:07.916Z to 2027-01-02T06:31:08.201Z, HTTP 200, SHA-256 4d620bc8ced9f538fc97d46688849a0cde8f37b3561358d716518bd1775b5411
+Private snapshot SHA-256 (uncompressed): 4c6447ec5b13d85e54890330b5a4470ceed7ebddb8725115a2344b16695ff666
