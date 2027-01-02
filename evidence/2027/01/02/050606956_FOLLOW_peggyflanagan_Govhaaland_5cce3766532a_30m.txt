@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 050606956_FOLLOW_peggyflanagan_Govhaaland_5cce3766532a.txt
+Original SHA-256: b73d22a9bf8026eebd129d04dd0cc7a7897ef1ecb59116f58b3d29c397f7bbcf
+Change: FOLLOW @peggyflanagan (ID 15059667) -> @Govhaaland (ID 2138542037666549762)
+Original observation (UTC): 2027-01-02T05:06:06.956Z
+Verified at (UTC): 2027-01-02T05:36:18.601Z
+Elapsed seconds: 1812
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-02T05:06:11.255Z
+Profile response SHA-256: 2d5e6535b94c03e8769e47602cb0511a777c0ede21076da1b6a573bf7dc0b5d5
+Latest visible post (UTC): 2027-01-02T03:35:37Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 3990
+GET https://api.twitter.com/2/users/15059667/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2027-01-02T05:36:16.863Z to 2027-01-02T05:36:17.217Z, HTTP 200, SHA-256 7298d133845de504b477212bbc3d536ec35786a4ea16d1a6854f05f53724d3ec
+Page 2: 2027-01-02T05:36:17.220Z to 2027-01-02T05:36:17.776Z, HTTP 200, SHA-256 163f3929e196b6fbe82be6779c7fcd1cb3754d3a1b9685a458a1d7a22e8be5b5
+Page 3: 2027-01-02T05:36:17.778Z to 2027-01-02T05:36:18.113Z, HTTP 200, SHA-256 a269e5d741fbc89a515bf5dda1f6083c83b6dbb878b8db0291684eb657bc3143
+Page 4: 2027-01-02T05:36:18.114Z to 2027-01-02T05:36:18.601Z, HTTP 200, SHA-256 e9b2d31231907fd39bbb53142b4c378f6981df0858353e755c4627a3a75f8e30
+Private snapshot SHA-256 (uncompressed): 6486bcb3ea1d722528b7827991f441cffefe6b670e9c1c7176195e1b73f57087
