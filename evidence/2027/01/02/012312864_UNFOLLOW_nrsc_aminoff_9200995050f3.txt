@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 012312864_UNFOLLOW_nrsc_aminoff_9200995050f3
+Change: UNFOLLOW (inferred from account IDs)
+Source: @nrsc (ID 5693842) https://x.com/nrsc
+Target: @aminoff (ID 15978475) https://x.com/aminoff
+X account fields (JSON extract): {"id":"15978475","name":"Gary Aminoff","username":"aminoff"}
+Observed at (UTC): 2027-01-02T01:23:12.864Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2884
+GET https://api.twitter.com/2/users/5693842/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-31T07:20:06.165Z to 2026-12-31T07:20:06.628Z, HTTP 200, SHA-256 b4c716ae76ad875e26080d19fb3022bd10c2b1d50e611498e01384854b4a08d7
+Page 2: 2026-12-31T07:20:06.633Z to 2026-12-31T07:20:06.986Z, HTTP 200, SHA-256 fa912246e44d8c6eb5e600d29b928ce931bd1c430b1400db2de2ed5c69edce72
+Page 3: 2026-12-31T07:20:06.989Z to 2026-12-31T07:20:07.378Z, HTTP 200, SHA-256 5b0171ebd1a0aec53064088455613c85abc04575eb9fafb8b7b98742944e4546
+Private snapshot SHA-256 (uncompressed): 3d978ae3b22b2e40c6ec5eb11d4056e57f6de3fedac5dbce4bf641370a192e88
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2883
+GET https://api.twitter.com/2/users/5693842/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2027-01-02T01:23:11.661Z to 2027-01-02T01:23:12.124Z, HTTP 200, SHA-256 b4c716ae76ad875e26080d19fb3022bd10c2b1d50e611498e01384854b4a08d7
+Page 2: 2027-01-02T01:23:12.129Z to 2027-01-02T01:23:12.492Z, HTTP 200, SHA-256 fa912246e44d8c6eb5e600d29b928ce931bd1c430b1400db2de2ed5c69edce72
+Page 3: 2027-01-02T01:23:12.495Z to 2027-01-02T01:23:12.864Z, HTTP 200, SHA-256 a03b3672ea668e8d6d75dcfd96f1a172ba8015d8d7f37b84c6a8601e2cced86e
+Private snapshot SHA-256 (uncompressed): 18bd20af30cb9618cfd6a425d23791c1c3f553c628f200ff46d322cac2d13c33
