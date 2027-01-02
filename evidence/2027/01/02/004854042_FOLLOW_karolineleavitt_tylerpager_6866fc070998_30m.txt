@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 004854042_FOLLOW_karolineleavitt_tylerpager_6866fc070998.txt
+Original SHA-256: ec28669e5b9f1bc04b6c781121e6f15c62a2f35ab07bbdac11524517160c70ae
+Change: FOLLOW @karolineleavitt (ID 844732519966801921) -> @tylerpager (ID 14167059)
+Original observation (UTC): 2027-01-02T00:48:54.042Z
+Verified at (UTC): 2027-01-02T01:19:03.268Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-02T00:48:57.363Z
+Profile response SHA-256: 723c9f624b05821f98c402ab9a863cabfb94f39326b0c6b45581a81d0a59cabf
+Latest visible post (UTC): 2026-12-29T19:47:27Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 3020
+GET https://api.twitter.com/2/users/844732519966801921/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2027-01-02T01:19:01.757Z to 2027-01-02T01:19:02.232Z, HTTP 200, SHA-256 4adee156a0c268922d6dedab2cd0f67d7fe045711b5ce84a1e7bb2f063ab88dc
+Page 2: 2027-01-02T01:19:02.234Z to 2027-01-02T01:19:02.640Z, HTTP 200, SHA-256 34738733cb0947ba9992ba5cfbb9e992113c04152a6df5912e270d4a6ed885b5
+Page 3: 2027-01-02T01:19:02.646Z to 2027-01-02T01:19:03.000Z, HTTP 200, SHA-256 21972e0f6a52a5fcd0841052fe9a222e010338f501d8e4bc1b24111422398970
+Page 4: 2027-01-02T01:19:03.003Z to 2027-01-02T01:19:03.268Z, HTTP 200, SHA-256 ed2aa509f48bf0adfc7695dc14bb56a5997fe743bfdcd848710edbe510aab859
+Private snapshot SHA-256 (uncompressed): b900fadedd51a4e79b4eedf1e5ff3ef9004b4cad8c2deac270795d6734733345
