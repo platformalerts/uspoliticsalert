@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 090242446_FOLLOW_robertkennedyjr_Suedvr_cda214f44bd3.txt
+Original SHA-256: 3c24d05a29ab970e1ec8d55934dcef13bfcc09be63d555b7015a1ca12de696f5
+Change: FOLLOW @robertkennedyjr (ID 337808606) -> @Suedvr (ID 741528148219682816)
+Original observation (UTC): 2027-01-02T09:02:42.446Z
+Verified at (UTC): 2027-01-02T09:32:52.509Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: reactivated?
+Checked at (UTC): 2027-01-02T09:02:53.190Z
+Profile response SHA-256: 0f3e689d5e0fca79b8834be7f44639db6e8259883f14a40881a6395132dd50d8
+Latest visible post (UTC): 2018-12-04T00:03:14Z
+Post date derived from the most recent post ID returned by X.
+Possible reactivation only. No visible post in over 180 days does not establish reactivation.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 960
+GET https://api.twitter.com/2/users/337808606/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2027-01-02T09:32:52.136Z to 2027-01-02T09:32:52.509Z, HTTP 200, SHA-256 526714a94516acda3160ce8d776bbcd2806cd4d7a6daf446d15fa07618d8888f
+Private snapshot SHA-256 (uncompressed): f40758a0c167924dfd6309414985bfa6a455d9b77e3be0c479c86f2302927178
