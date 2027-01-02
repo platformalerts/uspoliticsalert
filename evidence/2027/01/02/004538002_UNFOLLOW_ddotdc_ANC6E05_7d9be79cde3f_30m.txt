@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 004538002_UNFOLLOW_ddotdc_ANC6E05_7d9be79cde3f.txt
+Original SHA-256: 82576708a07445f07433d513263a1d3733b7c377755192b14747459fd16ad420
+Change: UNFOLLOW @ddotdc (ID 21789369) -> @ANC6E05 (ID 1610029145207050243)
+Original observation (UTC): 2027-01-02T00:45:38.002Z
+Verified at (UTC): 2027-01-02T01:15:44.718Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2027-01-02T00:45:43.044Z
+Profile response SHA-256: a8f47fe228edeffd1b0d39c28ffc822b133785a3a8875c8a09d213ec4e8db8cf
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1767
+GET https://api.twitter.com/2/users/21789369/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2027-01-02T01:15:43.966Z to 2027-01-02T01:15:44.370Z, HTTP 200, SHA-256 fb12dff8cc3e42793bb7e45b4c71a00a00004f3e17435c145332feb48a8e3141
+Page 2: 2027-01-02T01:15:44.373Z to 2027-01-02T01:15:44.718Z, HTTP 200, SHA-256 7eacc5e167e4b9f266c51634e5441028d1be3c2a687c0abeb0eefec9cf6e26ab
+Private snapshot SHA-256 (uncompressed): 951882d180ab6057b63a6b64d758650b06d0f955c5b7c7e364d6e73297fc85b0
