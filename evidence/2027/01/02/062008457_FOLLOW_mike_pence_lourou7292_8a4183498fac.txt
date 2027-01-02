@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 062008457_FOLLOW_mike_pence_lourou7292_8a4183498fac
+Change: FOLLOW (inferred from account IDs)
+Source: @mike_pence (ID 22203756) https://x.com/mike_pence
+Target: @lourou7292 (ID 1655482952711831553) https://x.com/lourou7292
+X account fields (JSON extract): {"id":"1655482952711831553","name":"xiayan Lou","username":"lourou7292"}
+Observed at (UTC): 2027-01-02T06:20:08.457Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 84
+GET https://api.twitter.com/2/users/22203756/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2027-01-01T23:21:22.185Z to 2027-01-01T23:21:22.413Z, HTTP 200, SHA-256 377b2674cb6698a6ee11895f52ccd5d8531772ad6661686db11858daa9822907
+Private snapshot SHA-256 (uncompressed): eb7697e49cc6b3c0c253967c7f35e0b68819f8ad8e4a4e729c60092c3c07347c
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 85
+GET https://api.twitter.com/2/users/22203756/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2027-01-02T06:20:08.227Z to 2027-01-02T06:20:08.457Z, HTTP 200, SHA-256 adaf1051bd9505a6080ca460d4747bb6cf58bdc7f17c209a101d43e326212371
+Private snapshot SHA-256 (uncompressed): a46cf0bfc3816440d71f0e3a551ee6c990412903fce1dd6f5db9227e405dc90e
