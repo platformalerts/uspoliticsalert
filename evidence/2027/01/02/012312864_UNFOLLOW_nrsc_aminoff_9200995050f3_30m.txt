@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 012312864_UNFOLLOW_nrsc_aminoff_9200995050f3.txt
+Original SHA-256: 1400950585ed06301ae508d3db8147b2fa6606b9dc338759c2bc69f8102d2d90
+Change: UNFOLLOW @nrsc (ID 5693842) -> @aminoff (ID 15978475)
+Original observation (UTC): 2027-01-02T01:23:12.864Z
+Verified at (UTC): 2027-01-02T01:53:22.059Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2027-01-02T01:23:24.549Z
+Profile response SHA-256: a873c72809f400924d75048b75e8b610a68ff2af580fa0dca26eaff9242e17a1
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2883
+GET https://api.twitter.com/2/users/5693842/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2027-01-02T01:53:20.849Z to 2027-01-02T01:53:21.200Z, HTTP 200, SHA-256 b4c716ae76ad875e26080d19fb3022bd10c2b1d50e611498e01384854b4a08d7
+Page 2: 2027-01-02T01:53:21.203Z to 2027-01-02T01:53:21.567Z, HTTP 200, SHA-256 fa912246e44d8c6eb5e600d29b928ce931bd1c430b1400db2de2ed5c69edce72
+Page 3: 2027-01-02T01:53:21.571Z to 2027-01-02T01:53:22.059Z, HTTP 200, SHA-256 a03b3672ea668e8d6d75dcfd96f1a172ba8015d8d7f37b84c6a8601e2cced86e
+Private snapshot SHA-256 (uncompressed): 343c913a0208ecfc362423e325093f47bf549e199cfa4f555fe0debb24231918
