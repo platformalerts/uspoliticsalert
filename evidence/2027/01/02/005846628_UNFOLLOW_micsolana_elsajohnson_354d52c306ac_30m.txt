@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 005846628_UNFOLLOW_micsolana_elsajohnson_354d52c306ac.txt
+Original SHA-256: 4dbe96a8d23e5971d6f7aa1b2530c0ec86290072885ed3781cc8d76a70a8e582
+Change: UNFOLLOW @micsolana (ID 18989355) -> @elsajohnson (ID 19568229)
+Original observation (UTC): 2027-01-02T00:58:46.628Z
+Verified at (UTC): 2027-01-02T01:28:47.769Z
+Elapsed seconds: 1801
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-02T00:58:56.032Z
+Profile response SHA-256: ff79f9a244529a089f62ed2705adbff29923191e74377468a3a27aa0c4623704
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1548
+GET https://api.twitter.com/2/users/18989355/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2027-01-02T01:28:46.944Z to 2027-01-02T01:28:47.449Z, HTTP 200, SHA-256 aff691ddf777f09701a8f543bd8d9598552e581858eb52bcb2bd139ec34d523e
+Page 2: 2027-01-02T01:28:47.451Z to 2027-01-02T01:28:47.769Z, HTTP 200, SHA-256 b3350efaca005be7f4532ae5f0666213e69f70c6eb524d75ef443f619fa988f7
+Private snapshot SHA-256 (uncompressed): cff0194b1ef6b7313ebcfc0c9da697503e20f38a7b298fcb5283565aa8107de3
