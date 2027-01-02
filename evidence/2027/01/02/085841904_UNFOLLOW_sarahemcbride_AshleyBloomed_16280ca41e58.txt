@@ -1,0 +1,30 @@
+Platform Alerts | X following list observation
+Evidence ID: 085841904_UNFOLLOW_sarahemcbride_AshleyBloomed_16280ca41e58
+Change: UNFOLLOW (inferred from account IDs)
+Source: @sarahemcbride (ID 272191896) https://x.com/sarahemcbride
+Target: @AshleyBloomed (ID 1800548188245352448) https://x.com/AshleyBloomed
+X account fields (JSON extract): {"id":"1800548188245352448","name":"Ashley Wilson","username":"AshleyBloomed"}
+Observed at (UTC): 2027-01-02T08:58:41.904Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 3926
+GET https://api.twitter.com/2/users/272191896/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2027-01-02T02:21:10.101Z to 2027-01-02T02:21:10.557Z, HTTP 200, SHA-256 48eb8a6b9e3e6bf4698392b564fe020d80814959fda73bb1b78f9a185b4a132a
+Page 2: 2027-01-02T02:21:10.562Z to 2027-01-02T02:21:11.026Z, HTTP 200, SHA-256 7bf1400219fadf1a13853c7dd00657f0b71922426ccd51b4358060f9d89e8b4c
+Page 3: 2027-01-02T02:21:11.030Z to 2027-01-02T02:21:11.388Z, HTTP 200, SHA-256 e2a8b4ddd5ccc8ccabd4736528fd1e2dacd4dda998ce5a712e44803c29389094
+Page 4: 2027-01-02T02:21:11.392Z to 2027-01-02T02:21:11.737Z, HTTP 200, SHA-256 935319deba1a6395ed98d083a50daa38a62a219281b217374cb71486e8e0179b
+Private snapshot SHA-256 (uncompressed): 316ab3fbb9eb6b2096cf85cbe62b9784b906686c76d86b88334510da48d1dc93
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 3925
+GET https://api.twitter.com/2/users/272191896/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2027-01-02T08:58:40.409Z to 2027-01-02T08:58:40.790Z, HTTP 200, SHA-256 c331146c8f81a2cee5a1a249e52052ef034238058a188db0fc236a70dc5b8df7
+Page 2: 2027-01-02T08:58:40.792Z to 2027-01-02T08:58:41.167Z, HTTP 200, SHA-256 d4174b2dbaa0902eee9a1ffc6b2fb6b747640461ffc0ecc96653d7591e6ae206
+Page 3: 2027-01-02T08:58:41.169Z to 2027-01-02T08:58:41.543Z, HTTP 200, SHA-256 068885c82ad9b3cf2009debdb0905582c90e61ee6d35613126e2a768cef4d6a1
+Page 4: 2027-01-02T08:58:41.548Z to 2027-01-02T08:58:41.904Z, HTTP 200, SHA-256 c5de0162912f62705d5f0f85b98cf6274a45ce7ad0e77bda1c3d4383451c71ec
+Private snapshot SHA-256 (uncompressed): 0324f538feef4d9616da510a2047749d608df6e4dc4e1fb19369e3dda25cbb83
