@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 063532545_FOLLOW_annieandrewsmd_SenatorAndyKim_60c2065b9583
+Change: FOLLOW (inferred from account IDs)
+Source: @annieandrewsmd (ID 3698187494) https://x.com/annieandrewsmd
+Target: @SenatorAndyKim (ID 1078771848882593793) https://x.com/SenatorAndyKim
+X account fields (JSON extract): {"id":"1078771848882593793","name":"Senator Andy Kim","username":"SenatorAndyKim"}
+Observed at (UTC): 2027-01-02T06:35:32.545Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2375
+GET https://api.twitter.com/2/users/3698187494/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2027-01-01T21:10:07.514Z to 2027-01-01T21:10:07.923Z, HTTP 200, SHA-256 7bd2dc79f86d9995c3513eabe2223f5fccad2323aa327f9e760ef489b7c46a9c
+Page 2: 2027-01-01T21:10:07.925Z to 2027-01-01T21:10:08.380Z, HTTP 200, SHA-256 378fb3fdbbadfda1e4a69377006bc78298528d0cfb57eb11bec08f79d094f767
+Page 3: 2027-01-01T21:10:08.387Z to 2027-01-01T21:10:08.691Z, HTTP 200, SHA-256 c7286183da6985bf8fa29bad4e1007c35261bb32fd539e8d2a771b6bb1034eaf
+Private snapshot SHA-256 (uncompressed): 4f0bc95182802c91d9255ec885380b9d793cf228f5bb2e8f81ac1dd5b74fd0b6
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2376
+GET https://api.twitter.com/2/users/3698187494/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2027-01-02T06:35:31.346Z to 2027-01-02T06:35:31.752Z, HTTP 200, SHA-256 e2da61810366d2d21e377943b28be4719b935a02f2c5d96c10ecb1e46dfd9d55
+Page 2: 2027-01-02T06:35:31.754Z to 2027-01-02T06:35:32.240Z, HTTP 200, SHA-256 5e323d17d66e6e43a62e44864ce2a8a17779f1471809e2a8031fc072cee13f39
+Page 3: 2027-01-02T06:35:32.246Z to 2027-01-02T06:35:32.545Z, HTTP 200, SHA-256 26dfd2c5a87515cee55d2f35ac430ddd643e7f3befa0182e9f350c77b7f63690
+Private snapshot SHA-256 (uncompressed): b21c90bdd01fdbd5e1f9b47ec9083256274ee854df4f0c55830636a09af4cfae
