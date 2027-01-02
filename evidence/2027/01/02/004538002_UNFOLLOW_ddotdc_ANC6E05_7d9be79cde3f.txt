@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 004538002_UNFOLLOW_ddotdc_ANC6E05_7d9be79cde3f
+Change: UNFOLLOW (inferred from account IDs)
+Source: @ddotdc (ID 21789369) https://x.com/ddotdc
+Target: @ANC6E05 (ID 1610029145207050243) https://x.com/ANC6E05
+X account fields (JSON extract): {"id":"1610029145207050243","name":"ANC 6E05 Commissioner Ahmad Abu-Khalaf","username":"ANC6E05"}
+Observed at (UTC): 2027-01-02T00:45:38.002Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1768
+GET https://api.twitter.com/2/users/21789369/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2027-01-01T15:45:16.407Z to 2027-01-01T15:45:16.799Z, HTTP 200, SHA-256 e6689a80668dc0fed6823eda84fa96a6e9571183bc4e87e61458d1ce0985fb38
+Page 2: 2027-01-01T15:45:16.801Z to 2027-01-01T15:45:17.142Z, HTTP 200, SHA-256 3f5f60fc760ca33139fd8a4f990c663b43da6fbfa7972923dccd456c66876e5d
+Private snapshot SHA-256 (uncompressed): 9491eab08d8862226cf0074bdeaa30479b8bc5bef018167dd9a59605102ebadb
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1767
+GET https://api.twitter.com/2/users/21789369/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2027-01-02T00:45:37.110Z to 2027-01-02T00:45:37.528Z, HTTP 200, SHA-256 fb12dff8cc3e42793bb7e45b4c71a00a00004f3e17435c145332feb48a8e3141
+Page 2: 2027-01-02T00:45:37.533Z to 2027-01-02T00:45:38.002Z, HTTP 200, SHA-256 7eacc5e167e4b9f266c51634e5441028d1be3c2a687c0abeb0eefec9cf6e26ab
+Private snapshot SHA-256 (uncompressed): 29cbdf3794889db3ce225f03d136e128936a2a909fec976c7fd55ad84ef5273f
