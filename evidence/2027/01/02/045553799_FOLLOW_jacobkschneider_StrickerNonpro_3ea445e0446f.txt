@@ -1,0 +1,32 @@
+Platform Alerts | X following list observation
+Evidence ID: 045553799_FOLLOW_jacobkschneider_StrickerNonpro_3ea445e0446f
+Change: FOLLOW (inferred from account IDs)
+Source: @jacobkschneider (ID 18501983) https://x.com/jacobkschneider
+Target: @StrickerNonpro (ID 800566654182666240) https://x.com/StrickerNonpro
+X account fields (JSON extract): {"id":"800566654182666240","name":"Andrea Stricker","username":"StrickerNonpro"}
+Observed at (UTC): 2027-01-02T04:55:53.799Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 4063
+GET https://api.twitter.com/2/users/18501983/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2027-01-02T02:39:49.792Z to 2027-01-02T02:39:50.245Z, HTTP 200, SHA-256 6feea36c513c060a74749a2fff1a8f4290fbb9cf95b86af7b767374efbd8783d
+Page 2: 2027-01-02T02:39:50.249Z to 2027-01-02T02:39:50.583Z, HTTP 200, SHA-256 1b00eb6cd710458190bc986c1d8255aa5c75fba83160a8f958422665b316e78d
+Page 3: 2027-01-02T02:39:50.588Z to 2027-01-02T02:39:50.943Z, HTTP 200, SHA-256 6ca68bd2823a3c76d5843fe01239428713404af30c56c497dc97d17c7a0641e3
+Page 4: 2027-01-02T02:39:50.949Z to 2027-01-02T02:39:51.389Z, HTTP 200, SHA-256 df6752afb723d6e278886f36ecb55c3ec4fc67788195bae57af8000aadc1484a
+Page 5: 2027-01-02T02:39:51.394Z to 2027-01-02T02:39:51.645Z, HTTP 200, SHA-256 feb400fb72675b631b7c1b499fee527d81a0167df3f0723a2d785ab7e1bc85c3
+Private snapshot SHA-256 (uncompressed): c82fa8029b320bc01a2f84bbc12b44040c86ec01f57d92fcedb1aca03abfd27b
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 4064
+GET https://api.twitter.com/2/users/18501983/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2027-01-02T04:55:52.027Z to 2027-01-02T04:55:52.422Z, HTTP 200, SHA-256 8f7f0eeb089532b1d14f03e2b51504735520c43338b736a2f5ceb6f0415041e0
+Page 2: 2027-01-02T04:55:52.425Z to 2027-01-02T04:55:52.817Z, HTTP 200, SHA-256 439ce2efc26173565ca42f8be54dc009182b60bcf7c4d26ae68cccf5aa4461e7
+Page 3: 2027-01-02T04:55:52.822Z to 2027-01-02T04:55:53.193Z, HTTP 200, SHA-256 43156b6ad4a8dd23f1ef838eb45dfe98b95cc283796dc0cfdf67a90c3680a989
+Page 4: 2027-01-02T04:55:53.198Z to 2027-01-02T04:55:53.568Z, HTTP 200, SHA-256 8ec140dfce64280457bac4fba586fa66d1e346e0d2141f5a1dcc65cfcfb8db0a
+Page 5: 2027-01-02T04:55:53.574Z to 2027-01-02T04:55:53.799Z, HTTP 200, SHA-256 62d86cb31718c0ef6a9950c5fbab5084acffc6d2b84d7d08ed8cd5f541caeabd
+Private snapshot SHA-256 (uncompressed): bd502c17610e4af0d83d9310ad884a287aed483bb15669ff9427d3235f0c6cde
