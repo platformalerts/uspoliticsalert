@@ -1,0 +1,30 @@
+Platform Alerts | X following list observation
+Evidence ID: 050606956_FOLLOW_peggyflanagan_Govhaaland_5cce3766532a
+Change: FOLLOW (inferred from account IDs)
+Source: @peggyflanagan (ID 15059667) https://x.com/peggyflanagan
+Target: @Govhaaland (ID 2138542037666549762) https://x.com/Govhaaland
+X account fields (JSON extract): {"id":"2138542037666549762","name":"Governor Deb Haaland","username":"Govhaaland"}
+Observed at (UTC): 2027-01-02T05:06:06.956Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 3989
+GET https://api.twitter.com/2/users/15059667/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2027-01-01T19:53:07.630Z to 2027-01-01T19:53:07.978Z, HTTP 200, SHA-256 9fd458fc93703fc368ef9fa63a2bec6089795949fc65514098351ac9d46f8ee0
+Page 2: 2027-01-01T19:53:07.983Z to 2027-01-01T19:53:08.397Z, HTTP 200, SHA-256 5fec06a53fb76ba8430077c103c769485cafa52c8e1e4ddac63da99320f1f2df
+Page 3: 2027-01-01T19:53:08.399Z to 2027-01-01T19:53:08.949Z, HTTP 200, SHA-256 3a437c07627a6e4d534e2b3a7dbf2a775ad1ea1020addb8ee3d77b9955f57b1b
+Page 4: 2027-01-01T19:53:08.951Z to 2027-01-01T19:53:09.480Z, HTTP 200, SHA-256 8d14690e1098d73a5250958e19b1790bc1d43ec1b8117b1ed3f3078ec6008cdb
+Private snapshot SHA-256 (uncompressed): e91956103c78f550a4b8bc7193050358b8e2c805b85dfbaee15258cf6b432e0e
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 3990
+GET https://api.twitter.com/2/users/15059667/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2027-01-02T05:06:05.190Z to 2027-01-02T05:06:05.624Z, HTTP 200, SHA-256 7298d133845de504b477212bbc3d536ec35786a4ea16d1a6854f05f53724d3ec
+Page 2: 2027-01-02T05:06:05.629Z to 2027-01-02T05:06:06.052Z, HTTP 200, SHA-256 163f3929e196b6fbe82be6779c7fcd1cb3754d3a1b9685a458a1d7a22e8be5b5
+Page 3: 2027-01-02T05:06:06.055Z to 2027-01-02T05:06:06.606Z, HTTP 200, SHA-256 a269e5d741fbc89a515bf5dda1f6083c83b6dbb878b8db0291684eb657bc3143
+Page 4: 2027-01-02T05:06:06.608Z to 2027-01-02T05:06:06.956Z, HTTP 200, SHA-256 e9b2d31231907fd39bbb53142b4c378f6981df0858353e755c4627a3a75f8e30
+Private snapshot SHA-256 (uncompressed): 6d6d4c90c58ad9496e7c2d0d57dbee6b486c3c2fbb01b2f1fb24513dc1b19416
