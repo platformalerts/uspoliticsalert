@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 090242446_FOLLOW_robertkennedyjr_Suedvr_cda214f44bd3
+Change: FOLLOW (inferred from account IDs)
+Source: @robertkennedyjr (ID 337808606) https://x.com/robertkennedyjr
+Target: @Suedvr (ID 741528148219682816) https://x.com/Suedvr
+X account fields (JSON extract): {"id":"741528148219682816","name":"sunshine ☀️🤩","username":"Suedvr"}
+Observed at (UTC): 2027-01-02T09:02:42.446Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 958
+GET https://api.twitter.com/2/users/337808606/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2027-01-01T05:33:41.327Z to 2027-01-01T05:33:41.803Z, HTTP 200, SHA-256 f63a2b30726f9862dc5567b555fdbd017c8ba747545adec5d442b37fcfb1a01e
+Private snapshot SHA-256 (uncompressed): 89735dc6dff4a681194ce3a68f085ae5148ea0ce06d2fd85562f468b46cb185c
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 960
+GET https://api.twitter.com/2/users/337808606/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2027-01-02T09:02:41.871Z to 2027-01-02T09:02:42.446Z, HTTP 200, SHA-256 526714a94516acda3160ce8d776bbcd2806cd4d7a6daf446d15fa07618d8888f
+Private snapshot SHA-256 (uncompressed): c9f87857fb0be5a9d25ca014b57caf5191a39c89b66089352901b4c1c9ddcb21
