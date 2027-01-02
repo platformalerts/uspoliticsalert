@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 090242446_FOLLOW_robertkennedyjr_tonylyonspub_cfa0b2cbaf70.txt
+Original SHA-256: 8dbf9facddfd80c5dcc5aa743d66980784a2221884b896ad19acb67181a883bf
+Change: FOLLOW @robertkennedyjr (ID 337808606) -> @tonylyonspub (ID 1542698555755872257)
+Original observation (UTC): 2027-01-02T09:02:42.446Z
+Verified at (UTC): 2027-01-02T09:32:52.509Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-02T09:02:53.393Z
+Profile response SHA-256: 36ae6ac1230bb6bb59c472d4f3e56fc671aec73a2e60d6b05d0a4b0d6a238726
+Latest visible post (UTC): 2027-01-02T01:15:17Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 960
+GET https://api.twitter.com/2/users/337808606/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2027-01-02T09:32:52.136Z to 2027-01-02T09:32:52.509Z, HTTP 200, SHA-256 526714a94516acda3160ce8d776bbcd2806cd4d7a6daf446d15fa07618d8888f
+Private snapshot SHA-256 (uncompressed): f40758a0c167924dfd6309414985bfa6a455d9b77e3be0c479c86f2302927178
