@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 084321949_FOLLOW_elisestefanik_GOPLeader_129bc368eca9.txt
+Original SHA-256: 4bbf3372e9a9717061ea68b165a31e3355bdf16e3d2fbc7f49eba8b9166aaf62
+Change: FOLLOW @elisestefanik (ID 109579534) -> @GOPLeader (ID 2128500543609847810)
+Original observation (UTC): 2027-01-02T08:43:21.949Z
+Verified at (UTC): 2027-01-02T09:13:32.554Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-02T08:43:23.037Z
+Profile response SHA-256: c48ea8ec551ebb5deb7df4456ea484b02058623d4d956d3e1c621d9d8cd2e333
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1553
+GET https://api.twitter.com/2/users/109579534/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2027-01-02T09:13:31.860Z to 2027-01-02T09:13:32.195Z, HTTP 200, SHA-256 c557d21b719e05584c203ce7c4774fb86948f19e4e9a89689ee93d1810c11dae
+Page 2: 2027-01-02T09:13:32.199Z to 2027-01-02T09:13:32.554Z, HTTP 200, SHA-256 32ee474b764a2c59272fa978ac485eb8597a7a63d9fcc4ec88ee9c7ce7275929
+Private snapshot SHA-256 (uncompressed): 273381de50a052abce64f786f181aee153b69cbb83ff92e2e4ed04efe33481a9
