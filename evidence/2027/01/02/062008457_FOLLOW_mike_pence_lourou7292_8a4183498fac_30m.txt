@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 062008457_FOLLOW_mike_pence_lourou7292_8a4183498fac.txt
+Original SHA-256: 6666b00f0c972e37a1092fb8ed027180f3884cdaca329e812951980365d16948
+Change: FOLLOW @mike_pence (ID 22203756) -> @lourou7292 (ID 1655482952711831553)
+Original observation (UTC): 2027-01-02T06:20:08.457Z
+Verified at (UTC): 2027-01-02T06:50:11.088Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-02T06:20:15.049Z
+Profile response SHA-256: 1bca036d51f62138406e9dc86158fd51128418fd3d7c94249d58b35318df6ab6
+Latest visible post (UTC): 2027-01-02T06:11:20Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 85
+GET https://api.twitter.com/2/users/22203756/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2027-01-02T06:50:10.862Z to 2027-01-02T06:50:11.088Z, HTTP 200, SHA-256 adaf1051bd9505a6080ca460d4747bb6cf58bdc7f17c209a101d43e326212371
+Private snapshot SHA-256 (uncompressed): 8a79b4ca99506899567b3827378802256694aa74b6b3f8baae38d72a32487f71
