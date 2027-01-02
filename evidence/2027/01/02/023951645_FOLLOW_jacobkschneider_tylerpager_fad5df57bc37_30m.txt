@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 023951645_FOLLOW_jacobkschneider_tylerpager_fad5df57bc37.txt
+Original SHA-256: d60b7a12520e0e53d91ca87fd9ed2a5124e00ac1f39654802e922d83cfae4366
+Change: FOLLOW @jacobkschneider (ID 18501983) -> @tylerpager (ID 14167059)
+Original observation (UTC): 2027-01-02T02:39:51.645Z
+Verified at (UTC): 2027-01-02T03:09:55.455Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-02T02:39:53.708Z
+Profile response SHA-256: 723c9f624b05821f98c402ab9a863cabfb94f39326b0c6b45581a81d0a59cabf
+Latest visible post (UTC): 2026-12-29T19:47:27Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4063
+GET https://api.twitter.com/2/users/18501983/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2027-01-02T03:09:53.685Z to 2027-01-02T03:09:54.106Z, HTTP 200, SHA-256 6feea36c513c060a74749a2fff1a8f4290fbb9cf95b86af7b767374efbd8783d
+Page 2: 2027-01-02T03:09:54.109Z to 2027-01-02T03:09:54.434Z, HTTP 200, SHA-256 1b00eb6cd710458190bc986c1d8255aa5c75fba83160a8f958422665b316e78d
+Page 3: 2027-01-02T03:09:54.437Z to 2027-01-02T03:09:54.793Z, HTTP 200, SHA-256 6ca68bd2823a3c76d5843fe01239428713404af30c56c497dc97d17c7a0641e3
+Page 4: 2027-01-02T03:09:54.797Z to 2027-01-02T03:09:55.209Z, HTTP 200, SHA-256 df6752afb723d6e278886f36ecb55c3ec4fc67788195bae57af8000aadc1484a
+Page 5: 2027-01-02T03:09:55.212Z to 2027-01-02T03:09:55.455Z, HTTP 200, SHA-256 feb400fb72675b631b7c1b499fee527d81a0167df3f0723a2d785ab7e1bc85c3
+Private snapshot SHA-256 (uncompressed): acbf919a1125a17353b84bdb38373fedfad0d711cfd06804c56afb3a35c09f8a
