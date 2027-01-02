@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 005541105_FOLLOW_demconvention_TrevorWhoa_568e67d889df.txt
+Original SHA-256: ca6216afbdb0b3b4ef78548684462b57ab64a6f94b26bc8f1a350bd132c7e5b9
+Change: FOLLOW @demconvention (ID 8370082) -> @TrevorWhoa (ID 14964379)
+Original observation (UTC): 2027-01-02T00:55:41.105Z
+Verified at (UTC): 2027-01-02T01:25:44.547Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: reactivated?
+Checked at (UTC): 2027-01-02T00:55:42.543Z
+Profile response SHA-256: ea7b4baabae8d51ec8a54319f0e6ae5cc17454cf23f5e4175bd1775db2546d6a
+Latest visible post (UTC): 2022-09-23T23:49:58Z
+Post date derived from the most recent post ID returned by X.
+Possible reactivation only. No visible post in over 180 days does not establish reactivation.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1186
+GET https://api.twitter.com/2/users/8370082/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2027-01-02T01:25:43.864Z to 2027-01-02T01:25:44.276Z, HTTP 200, SHA-256 88f6cb2a7f5396bfffa1ae96f641d7684ac54113f561c7e8b6b0f72799c245dd
+Page 2: 2027-01-02T01:25:44.278Z to 2027-01-02T01:25:44.547Z, HTTP 200, SHA-256 24c47f481f0d05a1b6b8bc45082ff3778b286286db738ff809a375f0894f4b00
+Private snapshot SHA-256 (uncompressed): fd20d7bb99a8e1ccbdfd3eb4c45c76f2adc52fb046a33d271300a570df9c88bc
