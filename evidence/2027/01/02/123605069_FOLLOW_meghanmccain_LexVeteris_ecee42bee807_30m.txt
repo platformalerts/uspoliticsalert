@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 123605069_FOLLOW_meghanmccain_LexVeteris_ecee42bee807.txt
+Original SHA-256: dce0780cdb7c4a42fbaed11232073f32d82741b0d9a64c8cac3f5fe928fbc23c
+Change: FOLLOW @meghanmccain (ID 23176276) -> @LexVeteris (ID 1741492853547683840)
+Original observation (UTC): 2027-01-02T12:36:05.069Z
+Verified at (UTC): 2027-01-02T13:06:16.275Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-02T12:36:16.060Z
+Profile response SHA-256: 64ef427a1d31b4609a4681098e1a401d56c5c83930639dc278bad9126fe90e86
+Latest visible post (UTC): 2027-01-02T12:01:20Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 735
+GET https://api.twitter.com/2/users/23176276/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2027-01-02T13:06:15.853Z to 2027-01-02T13:06:16.275Z, HTTP 200, SHA-256 d863495d87c4d2bb241b27a32db8580d2439fd9b433f6471b534da64eab581c6
+Private snapshot SHA-256 (uncompressed): 38d1939d92a7abcb1d12088ff87e5dbe50b6eac8f82431f8848e0e89f3f7f9fa
