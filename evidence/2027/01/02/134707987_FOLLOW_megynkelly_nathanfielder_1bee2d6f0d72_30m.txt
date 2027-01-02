@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 134707987_FOLLOW_megynkelly_nathanfielder_1bee2d6f0d72.txt
+Original SHA-256: deec48c1788894b06e2d5dfe46a7491760beeac568ca5501aea6f42807d6b852
+Change: FOLLOW @megynkelly (ID 110445334) -> @nathanfielder (ID 18463380)
+Original observation (UTC): 2027-01-02T13:47:07.987Z
+Verified at (UTC): 2027-01-02T14:17:12.754Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-02T13:47:12.250Z
+Profile response SHA-256: 94fd364973779f62b7a9b1a8cca155f5ab2c8b3f864a42b5f307c434f2293959
+Latest visible post (UTC): 2026-10-07T14:46:20Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4321
+GET https://api.twitter.com/2/users/110445334/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2027-01-02T14:17:10.851Z to 2027-01-02T14:17:11.272Z, HTTP 200, SHA-256 64e275222ec7bdca007e2ec716f9cf04a1ac355ab54261e7f549576aa9ee79b3
+Page 2: 2027-01-02T14:17:11.276Z to 2027-01-02T14:17:11.665Z, HTTP 200, SHA-256 f2f84b32c5cf964fde2cbd8c16f7c2012ead917fa3d035344bd2a7922519dbf3
+Page 3: 2027-01-02T14:17:11.671Z to 2027-01-02T14:17:12.108Z, HTTP 200, SHA-256 d7f6962352e36895d1918c78c26cabd100c8e22a5e036221309279060aee3455
+Page 4: 2027-01-02T14:17:12.111Z to 2027-01-02T14:17:12.479Z, HTTP 200, SHA-256 1c70c78b19f5aee7b328f633ef2b00704633d0da5e27cf6f547ce72760ad8238
+Page 5: 2027-01-02T14:17:12.484Z to 2027-01-02T14:17:12.754Z, HTTP 200, SHA-256 71d7fadffac3bc30c53ce0b86c163e0fc12d7054b2ef50b4995bfc7bdec33a19
+Private snapshot SHA-256 (uncompressed): 14e6f4deb523d2ba1f68af7969f092aeb4f0e19f65f99e1dc548a7a2d1dd32e8
