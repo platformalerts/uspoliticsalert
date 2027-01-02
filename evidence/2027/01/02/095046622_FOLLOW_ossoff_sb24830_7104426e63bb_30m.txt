@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 095046622_FOLLOW_ossoff_sb24830_7104426e63bb.txt
+Original SHA-256: e8cfd33164462194d013eade02389002331ebed9442f588010a1dbe51f612e3a
+Change: FOLLOW @ossoff (ID 521747968) -> @sb24830 (ID 139120917)
+Original observation (UTC): 2027-01-02T09:50:46.622Z
+Verified at (UTC): 2027-01-02T10:20:56.572Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-02T09:50:50.070Z
+Profile response SHA-256: 35c577872951093ad81a6aad1a1c8842b8a175619828c7b8d75911b787f15665
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1525
+GET https://api.twitter.com/2/users/521747968/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2027-01-02T10:20:55.852Z to 2027-01-02T10:20:56.270Z, HTTP 200, SHA-256 e5375d1a727c90fc06ebcf7e3138bbb15f579efed5600c9cf8b736979fd30fb0
+Page 2: 2027-01-02T10:20:56.273Z to 2027-01-02T10:20:56.572Z, HTTP 200, SHA-256 002462b666c6148dff17d56e48641a02ac3bbc00f2f23de4d9a407514e723c4e
+Private snapshot SHA-256 (uncompressed): 16efb8b5f3b9f0ac13c7002e3622347a0e4d61c5c1352eee0644d0e46f6ebd03
