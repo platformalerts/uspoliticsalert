@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 010023792_FOLLOW_scott_colom_NathanForTexas_b830442a4c7c
+Change: FOLLOW (inferred from account IDs)
+Source: @scott_colom (ID 1958903510847954947) https://x.com/scott_colom
+Target: @NathanForTexas (ID 859111834183401476) https://x.com/NathanForTexas
+X account fields (JSON extract): {"id":"859111834183401476","name":"Attorney General Nathan Johnson","username":"NathanForTexas"}
+Observed at (UTC): 2027-01-02T01:00:23.792Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 174
+GET https://api.twitter.com/2/users/1958903510847954947/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2027-01-01T04:14:11.453Z to 2027-01-01T04:14:11.703Z, HTTP 200, SHA-256 a7b48cffe736a8eae2de74aaaa7063c56b6b9562657098483150e1ac3fa2e100
+Private snapshot SHA-256 (uncompressed): b6346b688eb83138fd6a7203ae3aa3b3ca772af4a274826c1d9e99b51d4bf94b
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 175
+GET https://api.twitter.com/2/users/1958903510847954947/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2027-01-02T01:00:23.533Z to 2027-01-02T01:00:23.792Z, HTTP 200, SHA-256 254e2802573075f4591eac3a247398a96d06d5e13ed90b12a8c8ec13341e181f
+Private snapshot SHA-256 (uncompressed): 9b5ed2ee20a1f2b7a27eee0c8a46e47fd3236d1ed8dd30082410da16fa18b68e
