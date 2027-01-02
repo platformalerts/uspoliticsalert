@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 073231772_UNFOLLOW_tedcruz_aminoff_70b8e63934f4.txt
+Original SHA-256: 9278e0f9afe3fe2dbcc1915cf069962a1777c7d02a7791ace2a10e830643c9bd
+Change: UNFOLLOW @tedcruz (ID 23022687) -> @aminoff (ID 15978475)
+Original observation (UTC): 2027-01-02T07:32:31.772Z
+Verified at (UTC): 2027-01-02T08:02:40.027Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2027-01-02T07:32:38.602Z
+Profile response SHA-256: a873c72809f400924d75048b75e8b610a68ff2af580fa0dca26eaff9242e17a1
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 5423
+GET https://api.twitter.com/2/users/23022687/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2027-01-02T08:02:37.836Z to 2027-01-02T08:02:38.184Z, HTTP 200, SHA-256 2b0d6a3ee1fc24344080062e87e00f9b79fe66fd8735393b5094d2d7bb6413f8
+Page 2: 2027-01-02T08:02:38.185Z to 2027-01-02T08:02:38.581Z, HTTP 200, SHA-256 072e87feed1266509f2979d470897094b3b78853d62f083ccaaffe0611b1cc64
+Page 3: 2027-01-02T08:02:38.589Z to 2027-01-02T08:02:38.958Z, HTTP 200, SHA-256 138430646cb83b493931c8fe52962dee0d82ae774bd05cc3beb065894f3d79f1
+Page 4: 2027-01-02T08:02:38.962Z to 2027-01-02T08:02:39.301Z, HTTP 200, SHA-256 9cc44c30b9edb735d8ef1a4777ed2286b2ed46c9e0129bc534eafa19fe32169f
+Page 5: 2027-01-02T08:02:39.306Z to 2027-01-02T08:02:39.727Z, HTTP 200, SHA-256 9c22a2eaa07c94ed5ba7f68238a4b0882bfd332ce85229cc33baebf79330fa9e
+Page 6: 2027-01-02T08:02:39.730Z to 2027-01-02T08:02:40.027Z, HTTP 200, SHA-256 1eb78d82a914f6f3a8aad117196fa173224ea2426c6254ea0ede1cd3288bcb50
+Private snapshot SHA-256 (uncompressed): 525186a83d70fe8999e9b8d61a668714827a481cd0cb8339b2652b8df1428a87
