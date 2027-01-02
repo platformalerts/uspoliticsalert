@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 013809409_FOLLOW_natemorris_CurtisUT_19545aad8bf5
+Change: FOLLOW (inferred from account IDs)
+Source: @natemorris (ID 18659230) https://x.com/natemorris
+Target: @CurtisUT (ID 26057209) https://x.com/CurtisUT
+X account fields (JSON extract): {"id":"26057209","name":"John Curtis","username":"CurtisUT"}
+Observed at (UTC): 2027-01-02T01:38:09.409Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1142
+GET https://api.twitter.com/2/users/18659230/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2027-01-01T17:57:08.542Z to 2027-01-01T17:57:08.952Z, HTTP 200, SHA-256 cf7e729b546771ab67c0648e571853acb9c05951b7b0a46cf9c4f86c3d0272a4
+Page 2: 2027-01-01T17:57:08.956Z to 2027-01-01T17:57:09.212Z, HTTP 200, SHA-256 5cb183298090c867faa32d4ab06c19f2f328ffcbeb86c8ee550b23a195f9d6a9
+Private snapshot SHA-256 (uncompressed): e0dc2de17d83ab602fcfdc1d5d60293ab8dbcd8fc80256f91ab26adc0a82cf63
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1142
+GET https://api.twitter.com/2/users/18659230/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2027-01-02T01:38:08.696Z to 2027-01-02T01:38:09.159Z, HTTP 200, SHA-256 e89065b302e7bd8451a5925415264dab893da8cec15469fe91730d8dd2b1f0d4
+Page 2: 2027-01-02T01:38:09.164Z to 2027-01-02T01:38:09.409Z, HTTP 200, SHA-256 5cb183298090c867faa32d4ab06c19f2f328ffcbeb86c8ee550b23a195f9d6a9
+Private snapshot SHA-256 (uncompressed): 69af0f08f291c074b9b664cc482e862ae0953db0fc615563b3c8596918c18332
