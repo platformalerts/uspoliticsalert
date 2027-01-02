@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 010023792_FOLLOW_scott_colom_NathanForTexas_b830442a4c7c.txt
+Original SHA-256: 35f6fe696f61188d0878bf78cf79101889bd146952515731e138ca6a25ce0601
+Change: FOLLOW @scott_colom (ID 1958903510847954947) -> @NathanForTexas (ID 859111834183401476)
+Original observation (UTC): 2027-01-02T01:00:23.792Z
+Verified at (UTC): 2027-01-02T01:30:26.089Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-02T01:00:34.049Z
+Profile response SHA-256: c622d5ca3d87a267db66c7bc6f21fe5ab854d4bff36e2b8e5271035e9d974b79
+Latest visible post (UTC): 2026-12-31T16:11:10Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 175
+GET https://api.twitter.com/2/users/1958903510847954947/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2027-01-02T01:30:25.842Z to 2027-01-02T01:30:26.089Z, HTTP 200, SHA-256 254e2802573075f4591eac3a247398a96d06d5e13ed90b12a8c8ec13341e181f
+Private snapshot SHA-256 (uncompressed): 9be428df577ad39fa48f41286242b9c2f56971cfa6b6b9061904c6cd3ea3e787
