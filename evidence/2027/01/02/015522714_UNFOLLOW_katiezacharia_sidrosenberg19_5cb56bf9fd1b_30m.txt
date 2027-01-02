@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 015522714_UNFOLLOW_katiezacharia_sidrosenberg19_5cb56bf9fd1b.txt
+Original SHA-256: 2df1734c253f4f7b9b5980868e624c45e4deb948da8d51a78d79d3d0d54bd5ad
+Change: UNFOLLOW @katiezacharia (ID 1589725007189458947) -> @sidrosenberg19 (ID 1841801583840907264)
+Original observation (UTC): 2027-01-02T01:55:22.714Z
+Verified at (UTC): 2027-01-02T02:25:30.205Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-02T01:55:25.195Z
+Profile response SHA-256: 8f1c4a5c56bfc9f8ee6bb59dd6fb0b94977b0b1cf8a6f9e2e4002ccd7f6c5065
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2646
+GET https://api.twitter.com/2/users/1589725007189458947/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2027-01-02T02:25:28.850Z to 2027-01-02T02:25:29.312Z, HTTP 200, SHA-256 5579ff917e7cbdef68e8d26763a9f223f267670313230cd72b18dfad040fcaa4
+Page 2: 2027-01-02T02:25:29.314Z to 2027-01-02T02:25:29.821Z, HTTP 200, SHA-256 8245743912e888266e9a31912365aa00d3eb4b1b80d8bfb15dc7bab50147b237
+Page 3: 2027-01-02T02:25:29.830Z to 2027-01-02T02:25:30.205Z, HTTP 200, SHA-256 f1f963f5d283ae41bfd0a0242651ddfd198c2b63ee0e555aa46360c23c7c8b37
+Private snapshot SHA-256 (uncompressed): 172e383e97d9054e67481e3cbbdbac3efbf24a9a7cca2e1c3bf3bd9b3de0b541
