@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 031055946_FOLLOW_freedomcaucus_kevinrkosar_aef0c4102f7c
+Change: FOLLOW (inferred from account IDs)
+Source: @freedomcaucus (ID 2990729241) https://x.com/freedomcaucus
+Target: @kevinrkosar (ID 128541808) https://x.com/kevinrkosar
+X account fields (JSON extract): {"id":"128541808","name":"Kevin R Kosar","username":"kevinrkosar"}
+Observed at (UTC): 2027-01-02T03:10:55.946Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1179
+GET https://api.twitter.com/2/users/2990729241/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2027-01-01T17:51:19.085Z to 2027-01-01T17:51:19.462Z, HTTP 200, SHA-256 aaf13982c8f78b16a658e77befc2f7b984a7d4745fb943ca64d0d2f83b8f6d4f
+Page 2: 2027-01-01T17:51:19.467Z to 2027-01-01T17:51:19.737Z, HTTP 200, SHA-256 1aac02512b82abde0b691284949ff3d53be3dfc8a2b1927750e31889b8fa6ecf
+Private snapshot SHA-256 (uncompressed): d32d0b1c4499fd8412bce5544f3792a93ce76274fc8dcff3cbdedcdae595af35
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1180
+GET https://api.twitter.com/2/users/2990729241/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2027-01-02T03:10:55.171Z to 2027-01-02T03:10:55.623Z, HTTP 200, SHA-256 86e18e89e131283838c41d5f13b4b2207e11e64be6314d820bab68b99dc3a291
+Page 2: 2027-01-02T03:10:55.628Z to 2027-01-02T03:10:55.946Z, HTTP 200, SHA-256 bad5ebee34dfe80888fe5927fbfc525959ad927d67e77e160a693c0068e16119
+Private snapshot SHA-256 (uncompressed): 4d7f910e374818e7daac823ac6c48b0564b443156413d982bd443ffe7552a05f
