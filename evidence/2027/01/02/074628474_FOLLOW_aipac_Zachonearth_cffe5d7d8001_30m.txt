@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 074628474_FOLLOW_aipac_Zachonearth_cffe5d7d8001.txt
+Original SHA-256: 67ca51c4873a0916d8fd40c63d1a554bdd28ad23264f47a1511987ceb5a7b63d
+Change: FOLLOW @aipac (ID 15987296) -> @Zachonearth (ID 393867267)
+Original observation (UTC): 2027-01-02T07:46:28.474Z
+Verified at (UTC): 2027-01-02T08:16:31.981Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-02T07:46:39.068Z
+Profile response SHA-256: 26265c61ca865b875f838d7ab6df79f91c94ecdd8475ea7852f61fe3fef890ae
+Latest visible post (UTC): 2027-01-02T04:26:08Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2860
+GET https://api.twitter.com/2/users/15987296/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2027-01-02T08:16:30.854Z to 2027-01-02T08:16:31.273Z, HTTP 200, SHA-256 fc2eb4ab91d3eceecf04064efa988d95d9075756ef860dd7309d803106d56f0a
+Page 2: 2027-01-02T08:16:31.277Z to 2027-01-02T08:16:31.615Z, HTTP 200, SHA-256 5464361f9e7a816512f6a9e46bdcc8c320bdbef8ae38a735838fe96b8a30e29c
+Page 3: 2027-01-02T08:16:31.621Z to 2027-01-02T08:16:31.981Z, HTTP 200, SHA-256 ba7af3b09fd33ac62df8ebcd16c39306e84afca881302d067f54b798816ee904
+Private snapshot SHA-256 (uncompressed): a641599be05b22f80c2b434dfe551681868c0a2679305632cafe643db51348fe
