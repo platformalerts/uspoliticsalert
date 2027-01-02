@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 095046622_FOLLOW_ossoff_sb24830_7104426e63bb
+Change: FOLLOW (inferred from account IDs)
+Source: @ossoff (ID 521747968) https://x.com/ossoff
+Target: @sb24830 (ID 139120917) https://x.com/sb24830
+X account fields (JSON extract): {"id":"139120917","name":"sb24830","username":"sb24830"}
+Observed at (UTC): 2027-01-02T09:50:46.622Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1524
+GET https://api.twitter.com/2/users/521747968/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-28T10:09:27.211Z to 2026-12-28T10:09:27.607Z, HTTP 200, SHA-256 e5375d1a727c90fc06ebcf7e3138bbb15f579efed5600c9cf8b736979fd30fb0
+Page 2: 2026-12-28T10:09:27.609Z to 2026-12-28T10:09:27.914Z, HTTP 200, SHA-256 a419a74d845549df5fd1600116aac50e76c535dd5970712a19e71b1ac011a88c
+Private snapshot SHA-256 (uncompressed): fb82786df7f6c0748bd67f8162894fe25a672547b52ae7d3d9c62915af07af44
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1525
+GET https://api.twitter.com/2/users/521747968/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2027-01-02T09:50:45.909Z to 2027-01-02T09:50:46.320Z, HTTP 200, SHA-256 e5375d1a727c90fc06ebcf7e3138bbb15f579efed5600c9cf8b736979fd30fb0
+Page 2: 2027-01-02T09:50:46.325Z to 2027-01-02T09:50:46.622Z, HTTP 200, SHA-256 002462b666c6148dff17d56e48641a02ac3bbc00f2f23de4d9a407514e723c4e
+Private snapshot SHA-256 (uncompressed): b7823d5900494c23ed7d324097ca80deeac1488b875764836f128a1e3e8ad8d4
