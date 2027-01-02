@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 090210781_FOLLOW_dbongino_AnthropicAI_31c444e29e38
+Change: FOLLOW (inferred from account IDs)
+Source: @dbongino (ID 232901331) https://x.com/dbongino
+Target: @AnthropicAI (ID 1353836358901501952) https://x.com/AnthropicAI
+X account fields (JSON extract): {"id":"1353836358901501952","name":"Anthropic","username":"AnthropicAI"}
+Observed at (UTC): 2027-01-02T09:02:10.781Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2760
+GET https://api.twitter.com/2/users/232901331/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2027-01-01T03:51:21.637Z to 2027-01-01T03:51:22.071Z, HTTP 200, SHA-256 91469a7d1f50fe488c68fcc427eb7a06c2052369a9d3fa215324b711d3cc289b
+Page 2: 2027-01-01T03:51:22.074Z to 2027-01-01T03:51:22.646Z, HTTP 200, SHA-256 f3c1b36e933d85d47fdabc83d65eb1d4036a23a62bdfb3ae204655f1dbad1829
+Page 3: 2027-01-01T03:51:22.650Z to 2027-01-01T03:51:23.037Z, HTTP 200, SHA-256 bfd8e5f1f3e2c997de021175132468d1dfda50dd489334b874c5f57fdf8a9dda
+Private snapshot SHA-256 (uncompressed): 42afb3b62fce123646101df1b75e60f1cbef770fc82ce2ccfbd0f900953d804b
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2761
+GET https://api.twitter.com/2/users/232901331/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2027-01-02T09:02:09.661Z to 2027-01-02T09:02:10.035Z, HTTP 200, SHA-256 b78cd843eddf1f97c7a79186359a72d1b84eccbac6df5a5dd40c39a2ba0b8342
+Page 2: 2027-01-02T09:02:10.040Z to 2027-01-02T09:02:10.398Z, HTTP 200, SHA-256 f19e563c81177aa81b57fb535b02293eb28eb5fd34cb80972bac848d2f32edb2
+Page 3: 2027-01-02T09:02:10.402Z to 2027-01-02T09:02:10.781Z, HTTP 200, SHA-256 37c5efddc0069c8c95489c63c26c8aa3c74bd710cacce47c2fa3ad6dff6a2c06
+Private snapshot SHA-256 (uncompressed): ebd9601b8bb0c724e0dbb860aede6e5466a9b59487ed9618e8e6e275e071f88e
