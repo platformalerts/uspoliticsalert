@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 084321949_FOLLOW_elisestefanik_GOPLeader_129bc368eca9
+Change: FOLLOW (inferred from account IDs)
+Source: @elisestefanik (ID 109579534) https://x.com/elisestefanik
+Target: @GOPLeader (ID 2128500543609847810) https://x.com/GOPLeader
+X account fields (JSON extract): {"id":"2128500543609847810","name":"Leader Jordan","username":"GOPLeader"}
+Observed at (UTC): 2027-01-02T08:43:21.949Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1552
+GET https://api.twitter.com/2/users/109579534/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2027-01-02T01:07:42.142Z to 2027-01-02T01:07:42.510Z, HTTP 200, SHA-256 b288c63dcd153730a9a2331eb6e569d7a4bce56b1937c8aecf4aeb79c0f1613c
+Page 2: 2027-01-02T01:07:42.516Z to 2027-01-02T01:07:42.847Z, HTTP 200, SHA-256 64f8ca6f873aabf6aa7dc786faefee1d5162f08db8ed65db75d399e80966070c
+Private snapshot SHA-256 (uncompressed): a0b442ae4dfba281c6ab0144b35c2e87ca894373bae35ab1e444812d59c17fcc
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1553
+GET https://api.twitter.com/2/users/109579534/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2027-01-02T08:43:21.235Z to 2027-01-02T08:43:21.620Z, HTTP 200, SHA-256 c557d21b719e05584c203ce7c4774fb86948f19e4e9a89689ee93d1810c11dae
+Page 2: 2027-01-02T08:43:21.624Z to 2027-01-02T08:43:21.949Z, HTTP 200, SHA-256 32ee474b764a2c59272fa978ac485eb8597a7a63d9fcc4ec88ee9c7ce7275929
+Private snapshot SHA-256 (uncompressed): cffa6a536e1cae646ec1cb906839260390d0fabb9e15755898ec6ab1934fe300
