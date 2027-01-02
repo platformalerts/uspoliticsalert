@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 082018552_UNFOLLOW_sentedcruz_MiddleEarthPaul_22069afec2e0.txt
+Original SHA-256: 759edf9f36472b29fcf2645f55eca66e840cb8c2503e62718b81c2dd64da2e1b
+Change: UNFOLLOW @sentedcruz (ID 1074480192) -> @MiddleEarthPaul (ID 495527886)
+Original observation (UTC): 2027-01-02T08:20:18.552Z
+Verified at (UTC): 2027-01-02T08:50:23.209Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2027-01-02T08:20:29.074Z
+Profile response SHA-256: 0f457cd2d5b03efcdbeb02d4dc7ff515dd5f4686d1ade861274be4a0bd4c11b6
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 5266
+GET https://api.twitter.com/2/users/1074480192/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2027-01-02T08:50:20.855Z to 2027-01-02T08:50:21.345Z, HTTP 200, SHA-256 99fd852b973843e57ca0177a9df44d2d23f742696794d13008e6bca1e8ec4d5d
+Page 2: 2027-01-02T08:50:21.347Z to 2027-01-02T08:50:21.793Z, HTTP 200, SHA-256 b50edb5b0de6c57a2bd2844353a64537d6d36dc0083373d16586b0c392bf4963
+Page 3: 2027-01-02T08:50:21.796Z to 2027-01-02T08:50:22.154Z, HTTP 200, SHA-256 aec1af2dc36ea4fca55ec7d6e7ea4945e022080b93d5b3b28d69fe1e22516836
+Page 4: 2027-01-02T08:50:22.158Z to 2027-01-02T08:50:22.523Z, HTTP 200, SHA-256 77559e7f9d87943cee356ecdf03ed16beef8984fe403721189fe3a39298db193
+Page 5: 2027-01-02T08:50:22.527Z to 2027-01-02T08:50:22.940Z, HTTP 200, SHA-256 0e69bbeca1cdb56df27068ca86a81ebb761407fe18ab3b79c9e07a62d5d9ae68
+Page 6: 2027-01-02T08:50:22.944Z to 2027-01-02T08:50:23.209Z, HTTP 200, SHA-256 7614e95d63e63985198a6a7204c2389f5ce0ab321a827825d809a1b0a6f1c600
+Private snapshot SHA-256 (uncompressed): 0ba7ae7d50d7ca43f9d5e0a382fc7c51e014c6e507fe90dde9bad8db26d0eb43
