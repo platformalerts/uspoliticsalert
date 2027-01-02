@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 020307049_FOLLOW_pulte_mvhaydencenter_5d81ca86da45
+Change: FOLLOW (inferred from account IDs)
+Source: @pulte (ID 25029495) https://x.com/pulte
+Target: @mvhaydencenter (ID 913141570802782208) https://x.com/mvhaydencenter
+X account fields (JSON extract): {"id":"913141570802782208","name":"Hayden Center","username":"mvhaydencenter"}
+Observed at (UTC): 2027-01-02T02:03:07.049Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1392
+GET https://api.twitter.com/2/users/25029495/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2027-01-01T18:18:15.006Z to 2027-01-01T18:18:15.345Z, HTTP 200, SHA-256 f667c913f03632d14489c033b5109bee413382fe4da98b27d760455b1d76c045
+Page 2: 2027-01-01T18:18:15.351Z to 2027-01-01T18:18:15.638Z, HTTP 200, SHA-256 f591e6cc80892e632b4cd60ec251c70f952c5376cd84e0f1a343a648410efacc
+Private snapshot SHA-256 (uncompressed): 1e6dd50167c8a1f8d39f37ba615a318e900b34d68ba5dfcd843b6e66193c3bc8
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1393
+GET https://api.twitter.com/2/users/25029495/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2027-01-02T02:03:06.335Z to 2027-01-02T02:03:06.767Z, HTTP 200, SHA-256 9e2201c8a2f3c1568109127401a0fa169ab277a146d9e820558e9f50567f8fee
+Page 2: 2027-01-02T02:03:06.770Z to 2027-01-02T02:03:07.049Z, HTTP 200, SHA-256 f80e6b634f067559fca5dff257e1d2db2e52d28cfe40c2f8d5160641a9206227
+Private snapshot SHA-256 (uncompressed): 222c072a108c759dfe83c768eeb8ed95409914e2530e143f07f6f87d76473fc9
