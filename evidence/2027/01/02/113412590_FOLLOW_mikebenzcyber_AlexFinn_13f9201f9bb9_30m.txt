@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 113412590_FOLLOW_mikebenzcyber_AlexFinn_13f9201f9bb9.txt
+Original SHA-256: e2d0bc6ce809b767611b9e7b81f927d6a43770a0480b5814b372d299532261fc
+Change: FOLLOW @mikebenzcyber (ID 1599510806680535042) -> @AlexFinn (ID 1369348853414178822)
+Original observation (UTC): 2027-01-02T11:34:12.590Z
+Verified at (UTC): 2027-01-02T12:04:15.199Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-02T11:34:20.047Z
+Profile response SHA-256: ac130b0cba31db22e0bc635b8873935d2beefe36cb21c37e152b5a5be7312108
+Latest visible post (UTC): 2027-01-02T05:00:09Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 831
+GET https://api.twitter.com/2/users/1599510806680535042/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2027-01-02T12:04:14.842Z to 2027-01-02T12:04:15.199Z, HTTP 200, SHA-256 87a755e100559e4303c4006d009fa23b010e88e164337b037d1c34e320657d2b
+Private snapshot SHA-256 (uncompressed): 1ce2686b2dfd763a3f35406a140905be1d6080f6ff5cfd25cd9e2a575a7ba9b1
