@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 010742847_UNFOLLOW_elisestefanik_elsajohnson_b3f0f5d7b27e.txt
+Original SHA-256: a59afd75e7cc1896d084c94495d4825405ff6f8baf92d52a671853619aa2b57c
+Change: UNFOLLOW @elisestefanik (ID 109579534) -> @elsajohnson (ID 19568229)
+Original observation (UTC): 2027-01-02T01:07:42.847Z
+Verified at (UTC): 2027-01-02T01:37:45.561Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-02T01:07:49.069Z
+Profile response SHA-256: ff79f9a244529a089f62ed2705adbff29923191e74377468a3a27aa0c4623704
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1552
+GET https://api.twitter.com/2/users/109579534/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2027-01-02T01:37:44.854Z to 2027-01-02T01:37:45.246Z, HTTP 200, SHA-256 b288c63dcd153730a9a2331eb6e569d7a4bce56b1937c8aecf4aeb79c0f1613c
+Page 2: 2027-01-02T01:37:45.248Z to 2027-01-02T01:37:45.561Z, HTTP 200, SHA-256 64f8ca6f873aabf6aa7dc786faefee1d5162f08db8ed65db75d399e80966070c
+Private snapshot SHA-256 (uncompressed): 65a11ed361fbf81db3d604194153c3bd5d955fc55b4a35074cc297cc646de6b9
