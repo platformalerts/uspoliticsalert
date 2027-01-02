@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 090210781_FOLLOW_dbongino_AnthropicAI_31c444e29e38.txt
+Original SHA-256: 9c4da4c967de4983c8e4788a9b022a18ad8cbe011bff5ce30c05f6fce98a1aa6
+Change: FOLLOW @dbongino (ID 232901331) -> @AnthropicAI (ID 1353836358901501952)
+Original observation (UTC): 2027-01-02T09:02:10.781Z
+Verified at (UTC): 2027-01-02T09:32:20.974Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-02T09:02:21.034Z
+Profile response SHA-256: e5bad355dbff1dd9360354752b9a24bb261e20c0b2b26b230c0c5c2b1e0e1d36
+Latest visible post (UTC): 2027-01-01T02:24:48Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2761
+GET https://api.twitter.com/2/users/232901331/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2027-01-02T09:32:19.860Z to 2027-01-02T09:32:20.244Z, HTTP 200, SHA-256 b78cd843eddf1f97c7a79186359a72d1b84eccbac6df5a5dd40c39a2ba0b8342
+Page 2: 2027-01-02T09:32:20.246Z to 2027-01-02T09:32:20.628Z, HTTP 200, SHA-256 f19e563c81177aa81b57fb535b02293eb28eb5fd34cb80972bac848d2f32edb2
+Page 3: 2027-01-02T09:32:20.635Z to 2027-01-02T09:32:20.974Z, HTTP 200, SHA-256 37c5efddc0069c8c95489c63c26c8aa3c74bd710cacce47c2fa3ad6dff6a2c06
+Private snapshot SHA-256 (uncompressed): baf650b2cbced0c1941619f0100d34102803e4cd3b1d18d6f561775849a7beb7
