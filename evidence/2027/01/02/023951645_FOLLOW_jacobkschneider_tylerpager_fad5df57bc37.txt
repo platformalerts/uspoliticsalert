@@ -1,0 +1,32 @@
+Platform Alerts | X following list observation
+Evidence ID: 023951645_FOLLOW_jacobkschneider_tylerpager_fad5df57bc37
+Change: FOLLOW (inferred from account IDs)
+Source: @jacobkschneider (ID 18501983) https://x.com/jacobkschneider
+Target: @tylerpager (ID 14167059) https://x.com/tylerpager
+X account fields (JSON extract): {"id":"14167059","name":"Tyler Pager","username":"tylerpager"}
+Observed at (UTC): 2027-01-02T02:39:51.645Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 4063
+GET https://api.twitter.com/2/users/18501983/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2027-01-01T12:59:14.809Z to 2027-01-01T12:59:15.180Z, HTTP 200, SHA-256 6feea36c513c060a74749a2fff1a8f4290fbb9cf95b86af7b767374efbd8783d
+Page 2: 2027-01-01T12:59:15.185Z to 2027-01-01T12:59:15.528Z, HTTP 200, SHA-256 1b00eb6cd710458190bc986c1d8255aa5c75fba83160a8f958422665b316e78d
+Page 3: 2027-01-01T12:59:15.534Z to 2027-01-01T12:59:16.017Z, HTTP 200, SHA-256 991c84707af78126992a67922c2544c5ab2feb0684c7b58eeb3be3ddbb463983
+Page 4: 2027-01-01T12:59:16.024Z to 2027-01-01T12:59:16.381Z, HTTP 200, SHA-256 fa84007698ef24b790abb8fda78c43d4bd774dc0c00b7b1ed55bedb7e5bc7fa0
+Page 5: 2027-01-01T12:59:16.386Z to 2027-01-01T12:59:16.616Z, HTTP 200, SHA-256 feb400fb72675b631b7c1b499fee527d81a0167df3f0723a2d785ab7e1bc85c3
+Private snapshot SHA-256 (uncompressed): 6e83052acdb5f8793c4b6da198a8250ba234803fe40cca7ae42bff9a7da4f5a3
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 4063
+GET https://api.twitter.com/2/users/18501983/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2027-01-02T02:39:49.792Z to 2027-01-02T02:39:50.245Z, HTTP 200, SHA-256 6feea36c513c060a74749a2fff1a8f4290fbb9cf95b86af7b767374efbd8783d
+Page 2: 2027-01-02T02:39:50.249Z to 2027-01-02T02:39:50.583Z, HTTP 200, SHA-256 1b00eb6cd710458190bc986c1d8255aa5c75fba83160a8f958422665b316e78d
+Page 3: 2027-01-02T02:39:50.588Z to 2027-01-02T02:39:50.943Z, HTTP 200, SHA-256 6ca68bd2823a3c76d5843fe01239428713404af30c56c497dc97d17c7a0641e3
+Page 4: 2027-01-02T02:39:50.949Z to 2027-01-02T02:39:51.389Z, HTTP 200, SHA-256 df6752afb723d6e278886f36ecb55c3ec4fc67788195bae57af8000aadc1484a
+Page 5: 2027-01-02T02:39:51.394Z to 2027-01-02T02:39:51.645Z, HTTP 200, SHA-256 feb400fb72675b631b7c1b499fee527d81a0167df3f0723a2d785ab7e1bc85c3
+Private snapshot SHA-256 (uncompressed): c82fa8029b320bc01a2f84bbc12b44040c86ec01f57d92fcedb1aca03abfd27b
