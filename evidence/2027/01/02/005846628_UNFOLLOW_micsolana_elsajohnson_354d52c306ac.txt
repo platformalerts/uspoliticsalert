@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 005846628_UNFOLLOW_micsolana_elsajohnson_354d52c306ac
+Change: UNFOLLOW (inferred from account IDs)
+Source: @micsolana (ID 18989355) https://x.com/micsolana
+Target: @elsajohnson (ID 19568229) https://x.com/elsajohnson
+X account fields (JSON extract): {"id":"19568229","name":"Elsa","username":"elsajohnson"}
+Observed at (UTC): 2027-01-02T00:58:46.628Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1549
+GET https://api.twitter.com/2/users/18989355/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-31T22:39:08.759Z to 2026-12-31T22:39:09.131Z, HTTP 200, SHA-256 05991436841cea5601fb0557b4ef238c0e7e6760e853f38abfe6c11b9b0dc61b
+Page 2: 2026-12-31T22:39:09.133Z to 2026-12-31T22:39:09.487Z, HTTP 200, SHA-256 25fe5f79e7e4ac7951a27a5a354d43232a6aa7405083cc6daaa05dab404328cd
+Private snapshot SHA-256 (uncompressed): d317ba2337637e37a1280da4c125c2760f02b47b50c41a3e36a9cb715a8edb23
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1548
+GET https://api.twitter.com/2/users/18989355/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2027-01-02T00:58:45.823Z to 2027-01-02T00:58:46.296Z, HTTP 200, SHA-256 aff691ddf777f09701a8f543bd8d9598552e581858eb52bcb2bd139ec34d523e
+Page 2: 2027-01-02T00:58:46.299Z to 2027-01-02T00:58:46.628Z, HTTP 200, SHA-256 b3350efaca005be7f4532ae5f0666213e69f70c6eb524d75ef443f619fa988f7
+Private snapshot SHA-256 (uncompressed): b2495ed3e42f55f5212d39164aafd8fbbc52db302c2df0ae49f95267bd879149
