@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 031055946_FOLLOW_freedomcaucus_kevinrkosar_aef0c4102f7c.txt
+Original SHA-256: 22f5a80e5559e419bf54538589b6bcad9657ddab49ca29c30d34e0ebfa724414
+Change: FOLLOW @freedomcaucus (ID 2990729241) -> @kevinrkosar (ID 128541808)
+Original observation (UTC): 2027-01-02T03:10:55.946Z
+Verified at (UTC): 2027-01-02T03:41:02.017Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-02T03:11:00.042Z
+Profile response SHA-256: f91bc0d502336f2f776cbe736e20316cac369c35e5f6efe21046f1a0c41ccc10
+Latest visible post (UTC): 2027-01-01T19:40:03Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1180
+GET https://api.twitter.com/2/users/2990729241/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2027-01-02T03:41:01.330Z to 2027-01-02T03:41:01.757Z, HTTP 200, SHA-256 86e18e89e131283838c41d5f13b4b2207e11e64be6314d820bab68b99dc3a291
+Page 2: 2027-01-02T03:41:01.759Z to 2027-01-02T03:41:02.017Z, HTTP 200, SHA-256 bad5ebee34dfe80888fe5927fbfc525959ad927d67e77e160a693c0068e16119
+Private snapshot SHA-256 (uncompressed): 4585641471a8e038b76dbdcf160645ec61e69929d3eaf24bb900f98c5c9dc0bb
