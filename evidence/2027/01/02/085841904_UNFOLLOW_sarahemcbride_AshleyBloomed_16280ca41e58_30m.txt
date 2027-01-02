@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 085841904_UNFOLLOW_sarahemcbride_AshleyBloomed_16280ca41e58.txt
+Original SHA-256: 5093e39a5f3b9e4b3f3c2bef0abddf91108ccd48b57ccda6fc6c27a174f9e6eb
+Change: UNFOLLOW @sarahemcbride (ID 272191896) -> @AshleyBloomed (ID 1800548188245352448)
+Original observation (UTC): 2027-01-02T08:58:41.904Z
+Verified at (UTC): 2027-01-02T09:28:46.517Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2027-01-02T08:58:48.024Z
+Profile response SHA-256: 4109dd5da81c13a02445cefe43dd1720ff86afe1a918f41007d861217258c5a1
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 3925
+GET https://api.twitter.com/2/users/272191896/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2027-01-02T09:28:44.859Z to 2027-01-02T09:28:45.358Z, HTTP 200, SHA-256 c331146c8f81a2cee5a1a249e52052ef034238058a188db0fc236a70dc5b8df7
+Page 2: 2027-01-02T09:28:45.362Z to 2027-01-02T09:28:45.750Z, HTTP 200, SHA-256 d4174b2dbaa0902eee9a1ffc6b2fb6b747640461ffc0ecc96653d7591e6ae206
+Page 3: 2027-01-02T09:28:45.754Z to 2027-01-02T09:28:46.120Z, HTTP 200, SHA-256 068885c82ad9b3cf2009debdb0905582c90e61ee6d35613126e2a768cef4d6a1
+Page 4: 2027-01-02T09:28:46.124Z to 2027-01-02T09:28:46.517Z, HTTP 200, SHA-256 c5de0162912f62705d5f0f85b98cf6274a45ce7ad0e77bda1c3d4383451c71ec
+Private snapshot SHA-256 (uncompressed): 421c2c3fdf57e3d2c63133c11f4590f89c718231a7624721d1552a81be5ad4e4
