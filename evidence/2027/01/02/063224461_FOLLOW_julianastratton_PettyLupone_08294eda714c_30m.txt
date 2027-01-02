@@ -1,0 +1,22 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 063224461_FOLLOW_julianastratton_PettyLupone_08294eda714c.txt
+Original SHA-256: c6fb116379fb185475846d04694e075d5f0908fc649d375d3c2ffb72be05506b
+Change: FOLLOW @julianastratton (ID 897208139430457344) -> @PettyLupone (ID 3260204767)
+Original observation (UTC): 2027-01-02T06:32:24.461Z
+Verified at (UTC): 2027-01-02T07:02:32.369Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-02T06:32:26.047Z
+Profile response SHA-256: a27c4e2905573cbef69bad43c7c5de50e7ea9c0d21f6ece47478fceaca3fba85
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 892
+GET https://api.twitter.com/2/users/897208139430457344/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2027-01-02T07:02:31.873Z to 2027-01-02T07:02:32.369Z, HTTP 200, SHA-256 449998785fea2d9c57098e667a40dfa0aca2002b325b5448dcd00c9675bd7b5d
+Private snapshot SHA-256 (uncompressed): cf136485682d57fe8b42c6ddfa233c4cedf52f35474ba6639669c6dbb610ed4b
