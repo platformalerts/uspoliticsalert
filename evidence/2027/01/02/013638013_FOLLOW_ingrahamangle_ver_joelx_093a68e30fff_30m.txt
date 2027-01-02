@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 013638013_FOLLOW_ingrahamangle_ver_joelx_093a68e30fff.txt
+Original SHA-256: c264eea4df1ff090e94ed18f8b596e7e218c9b0f3d78789df4458183dc88dc51
+Change: FOLLOW @ingrahamangle (ID 50769180) -> @ver_joelx (ID 2044771768343093248)
+Original observation (UTC): 2027-01-02T01:36:38.013Z
+Verified at (UTC): 2027-01-02T02:06:43.823Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-02T01:36:40.073Z
+Profile response SHA-256: d0109bf411edc1912f4ed41321dc493eb994e74161aa5907bcb92bfb67042150
+Latest visible post (UTC): 2027-01-01T16:58:36Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 911
+GET https://api.twitter.com/2/users/50769180/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2027-01-02T02:06:43.301Z to 2027-01-02T02:06:43.823Z, HTTP 200, SHA-256 bf3d1b0d4ddb3698a00d3388335d3a1771f91380357a87a2969ca16f95d55d08
+Private snapshot SHA-256 (uncompressed): 894577d4b0b3ed1c480abb416a4c61b58cc9e71a17fc30044e30af12c7366ba5
