@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 042942432_UNFOLLOW_jamesokeefeiii_jesus_osete_707d8fb5578a
+Change: UNFOLLOW (inferred from account IDs)
+Source: @jamesokeefeiii (ID 16989178) https://x.com/jamesokeefeiii
+Target: @jesus_osete (ID 1616838419208110080) https://x.com/jesus_osete
+X account fields (JSON extract): {"id":"1616838419208110080","name":"Jesus Osete","username":"jesus_osete"}
+Observed at (UTC): 2027-01-02T04:29:42.432Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2536
+GET https://api.twitter.com/2/users/16989178/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2027-01-01T13:29:06.859Z to 2027-01-01T13:29:07.273Z, HTTP 200, SHA-256 f3e48a72c51ab94a8d0ced64b8b7ab3185aa7ed481039255832c8efe7cf4ed8e
+Page 2: 2027-01-01T13:29:07.276Z to 2027-01-01T13:29:07.725Z, HTTP 200, SHA-256 1632d6b2b65d6d21880ed015736a5adf0e3b94a5b8bcc3e1b617f819b64d1a40
+Page 3: 2027-01-01T13:29:07.727Z to 2027-01-01T13:29:08.064Z, HTTP 200, SHA-256 052373800ba5e8d4757b706c2d0b5ba0b39db75979ef96ffafa804870bea0846
+Private snapshot SHA-256 (uncompressed): 073116ee4727bc0b7f6b534469717e6ef8a948e338c7cd765b967caf9a41649a
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2535
+GET https://api.twitter.com/2/users/16989178/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2027-01-02T04:29:41.106Z to 2027-01-02T04:29:41.659Z, HTTP 200, SHA-256 5d6b3d4bf39a26361bcc8749ebc257fd01c5c350546f043820eb5137e43b5e29
+Page 2: 2027-01-02T04:29:41.660Z to 2027-01-02T04:29:42.079Z, HTTP 200, SHA-256 8426bd8997e01e8356b9e1d1c87e3ffe47e8690c7bf1f266f1d7d4b86ecd6851
+Page 3: 2027-01-02T04:29:42.085Z to 2027-01-02T04:29:42.432Z, HTTP 200, SHA-256 d0ccc7e4045d41472e221b1d181998343597820ebc8aa4268ab0f80e6b97b466
+Private snapshot SHA-256 (uncompressed): b59759e90c6a65979c200caaca249fc0249d83d866f580d127ebb82811f5e047
