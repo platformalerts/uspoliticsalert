@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 005541105_FOLLOW_demconvention_TrevorWhoa_568e67d889df
+Change: FOLLOW (inferred from account IDs)
+Source: @demconvention (ID 8370082) https://x.com/demconvention
+Target: @TrevorWhoa (ID 14964379) https://x.com/TrevorWhoa
+X account fields (JSON extract): {"id":"14964379","name":"6 Degrees of Asian Bacon!","username":"TrevorWhoa"}
+Observed at (UTC): 2027-01-02T00:55:41.105Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1185
+GET https://api.twitter.com/2/users/8370082/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2027-01-01T03:43:14.880Z to 2027-01-01T03:43:15.319Z, HTTP 200, SHA-256 88f6cb2a7f5396bfffa1ae96f641d7684ac54113f561c7e8b6b0f72799c245dd
+Page 2: 2027-01-01T03:43:15.322Z to 2027-01-01T03:43:15.563Z, HTTP 200, SHA-256 15407dbcc163b1cd4935457fc647e40f81bbdc0b43fa390ed0f523397c785b15
+Private snapshot SHA-256 (uncompressed): 633f29646eb3db47e6b414c7eaa85e80d168c0d38c2c1f9e4d43f634017d3f43
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1186
+GET https://api.twitter.com/2/users/8370082/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2027-01-02T00:55:40.457Z to 2027-01-02T00:55:40.839Z, HTTP 200, SHA-256 88f6cb2a7f5396bfffa1ae96f641d7684ac54113f561c7e8b6b0f72799c245dd
+Page 2: 2027-01-02T00:55:40.842Z to 2027-01-02T00:55:41.105Z, HTTP 200, SHA-256 24c47f481f0d05a1b6b8bc45082ff3778b286286db738ff809a375f0894f4b00
+Private snapshot SHA-256 (uncompressed): 84b6fd1ac8f6a17d2eadd65042daa5ccd8fbeb928015c44048dc41c1c37b3866
