@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 014122758_FOLLOW_jamesblairusa_WelbourneStud_a75183ac3fd2.txt
+Original SHA-256: 32cb2cdde822055498787a1e985df5d6a9a302d1e056d0c78e1d8835bd31bd75
+Change: FOLLOW @jamesblairusa (ID 1061762696) -> @WelbourneStud (ID 1514741863)
+Original observation (UTC): 2027-01-02T01:41:22.758Z
+Verified at (UTC): 2027-01-02T02:11:24.777Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-02T01:41:32.496Z
+Profile response SHA-256: e3bd78c257ac3b557d67588aad91199b14fe6910271712b5901119990a6fa5eb
+Latest visible post (UTC): 2027-01-02T00:16:56Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2099
+GET https://api.twitter.com/2/users/1061762696/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2027-01-02T02:11:23.327Z to 2027-01-02T02:11:24.048Z, HTTP 200, SHA-256 d6e56fbfd28b10617158234045cb132aeba447dfd0c2c644c28ddc634c76412d
+Page 2: 2027-01-02T02:11:24.050Z to 2027-01-02T02:11:24.511Z, HTTP 200, SHA-256 4c8754243371ae05e7e0c992c0efdc04598049afbf50886b7099d425ce3965a6
+Page 3: 2027-01-02T02:11:24.518Z to 2027-01-02T02:11:24.777Z, HTTP 200, SHA-256 8718ff0424167bbb5e450dffb4865ac42fabc2266d8af943135cb2480f045df4
+Private snapshot SHA-256 (uncompressed): f7c57509e07ed8212dcc7db139f51ec50068b703a205217a0a0c2041eee126f5
