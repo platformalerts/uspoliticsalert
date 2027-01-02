@@ -1,0 +1,29 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 032316622_FOLLOW_jasonmiller_tonyzzhao_59e947266d4a.txt
+Original SHA-256: 578a72ae9cabaacbb57f45938f0b5907ff733f9e6ee3dcf24c2d91a34ea57d62
+Change: FOLLOW @jasonmiller (ID 1084375028) -> @tonyzzhao (ID 1074448308578336768)
+Original observation (UTC): 2027-01-02T03:23:16.622Z
+Verified at (UTC): 2027-01-02T03:53:20.210Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-02T03:23:22.404Z
+Profile response SHA-256: 5a114a557af295dd80bbfee577ba4937baddec9151df359fcfb4f9a76960caaa
+Latest visible post (UTC): 2027-01-02T03:03:26Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 5557
+GET https://api.twitter.com/2/users/1084375028/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2027-01-02T03:53:17.602Z to 2027-01-02T03:53:18.118Z, HTTP 200, SHA-256 23bf78f4fb0f784a14a2f2300073efe54ec02ab4b713f3f6cc37988a133d0a9c
+Page 2: 2027-01-02T03:53:18.122Z to 2027-01-02T03:53:18.574Z, HTTP 200, SHA-256 ec9dd7e79ef9ad890850cd209991fa63e6ab1a97966c64da40922863de91fee4
+Page 3: 2027-01-02T03:53:18.576Z to 2027-01-02T03:53:18.984Z, HTTP 200, SHA-256 663027d1a8acfb919c29dff600e972885b4f78afe250d9df6436518c410268c8
+Page 4: 2027-01-02T03:53:18.987Z to 2027-01-02T03:53:19.469Z, HTTP 200, SHA-256 7039287a55dd1189efc8065dce8a59ed5a7f508c2db0b38290b0255959d7c950
+Page 5: 2027-01-02T03:53:19.472Z to 2027-01-02T03:53:19.886Z, HTTP 200, SHA-256 ea410bb64121546b415769b7f8554b288143b8b8e75fc10959ac0510539e1bf7
+Page 6: 2027-01-02T03:53:19.888Z to 2027-01-02T03:53:20.210Z, HTTP 200, SHA-256 99050899b0beddc1d71481e3f5c1973661549e22ce8d562d514faa59b3186c3c
+Private snapshot SHA-256 (uncompressed): 34c9bd07ccef7c31c3e651a4c6b553e092310bed3e67b847ad3f978d41c37990
