@@ -1,0 +1,30 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 005913824_FOLLOW_lpnational_Jdmchoes_6d776b8d96ce.txt
+Original SHA-256: 42b02ac27d8dbff596870dda88a83918d789dced7151cf593d26f1b494f68c97
+Change: FOLLOW @lpnational (ID 31464977) -> @Jdmchoes (ID 820499333078335488)
+Original observation (UTC): 2027-01-02T00:59:13.824Z
+Verified at (UTC): 2027-01-02T01:29:22.107Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-02T00:59:18.134Z
+Profile response SHA-256: c790b3136b15be736d55fe61fa4884331b3a1dae3fc4ae2698f087fe7a4b89c1
+Latest visible post (UTC): 2027-01-01T20:52:51Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 6679
+GET https://api.twitter.com/2/users/31464977/following?max_results=1000
+Pages: 7 (no further token)
+Page 1: 2027-01-02T01:29:18.951Z to 2027-01-02T01:29:19.339Z, HTTP 200, SHA-256 b4a3a7af39f6cc6e3d132b0b804e25448a0e837e5bb3820571289a82f1ab8ad8
+Page 2: 2027-01-02T01:29:19.343Z to 2027-01-02T01:29:19.713Z, HTTP 200, SHA-256 b86689b15667246bc3940fe7c24cd66ebbe2b1b2fdfc7870e3e228fa15722830
+Page 3: 2027-01-02T01:29:19.722Z to 2027-01-02T01:29:20.256Z, HTTP 200, SHA-256 a0bec15ee801b2170464c69c1ddfede8e1ed2aa62196487da501b023d4e1df3c
+Page 4: 2027-01-02T01:29:20.262Z to 2027-01-02T01:29:20.682Z, HTTP 200, SHA-256 7c84ef41254f94678f6395d742605c234b0eeb7cf1920fc3d4511b1609973596
+Page 5: 2027-01-02T01:29:20.692Z to 2027-01-02T01:29:21.137Z, HTTP 200, SHA-256 41a2076a43ed97bf0905e6103b184159ddc5a9e8031c8d1f2cd068af5a3e6e37
+Page 6: 2027-01-02T01:29:21.147Z to 2027-01-02T01:29:21.557Z, HTTP 200, SHA-256 8f55f9fd77491d713cbc9ba186304738df6c9a5649d2b114c96b4a5393cf0ec0
+Page 7: 2027-01-02T01:29:21.569Z to 2027-01-02T01:29:22.107Z, HTTP 200, SHA-256 fc189f508cb800d7335bb3bf65c53767e5a76c9fb68577ca3a656fec6288c7e2
+Private snapshot SHA-256 (uncompressed): 49ea55c020ebf7024368d87edb045fb2840297b69e529b832e3f9e1f26d26f07
