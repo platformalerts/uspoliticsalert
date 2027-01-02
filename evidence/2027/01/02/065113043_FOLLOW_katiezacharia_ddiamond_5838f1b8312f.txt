@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 065113043_FOLLOW_katiezacharia_ddiamond_5838f1b8312f
+Change: FOLLOW (inferred from account IDs)
+Source: @katiezacharia (ID 1589725007189458947) https://x.com/katiezacharia
+Target: @ddiamond (ID 16868756) https://x.com/ddiamond
+X account fields (JSON extract): {"id":"16868756","name":"Dan Diamond","username":"ddiamond"}
+Observed at (UTC): 2027-01-02T06:51:13.043Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2646
+GET https://api.twitter.com/2/users/1589725007189458947/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2027-01-02T01:55:21.435Z to 2027-01-02T01:55:21.812Z, HTTP 200, SHA-256 5579ff917e7cbdef68e8d26763a9f223f267670313230cd72b18dfad040fcaa4
+Page 2: 2027-01-02T01:55:21.817Z to 2027-01-02T01:55:22.271Z, HTTP 200, SHA-256 8245743912e888266e9a31912365aa00d3eb4b1b80d8bfb15dc7bab50147b237
+Page 3: 2027-01-02T01:55:22.280Z to 2027-01-02T01:55:22.714Z, HTTP 200, SHA-256 f1f963f5d283ae41bfd0a0242651ddfd198c2b63ee0e555aa46360c23c7c8b37
+Private snapshot SHA-256 (uncompressed): 2325eaae7f769ceb3e1cd1e8a0b3e27331858719b146edb98dde3e5e302081f3
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2647
+GET https://api.twitter.com/2/users/1589725007189458947/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2027-01-02T06:51:11.919Z to 2027-01-02T06:51:12.289Z, HTTP 200, SHA-256 465801e02970f0e8419d83587421dd31e31d23250a4ceeb1a61e27367c5c9238
+Page 2: 2027-01-02T06:51:12.293Z to 2027-01-02T06:51:12.651Z, HTTP 200, SHA-256 1f5a4411bd9658a57ae4f792c106d128651a81d9e579daf7b1f3d1a4cc9c7ada
+Page 3: 2027-01-02T06:51:12.656Z to 2027-01-02T06:51:13.043Z, HTTP 200, SHA-256 13fbd0d2d6b1b3d0250d32ebee6c711f0c463ee5d555d7d0bf5f4088f3a60e4a
+Private snapshot SHA-256 (uncompressed): 17c1ed2251a7c76ccb32f4814c5a229f745bc4c19db9555281fbb0de4d0ac133
