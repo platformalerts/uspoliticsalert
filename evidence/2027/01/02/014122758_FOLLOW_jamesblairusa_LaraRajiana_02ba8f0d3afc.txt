@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 014122758_FOLLOW_jamesblairusa_LaraRajiana_02ba8f0d3afc
+Change: FOLLOW (inferred from account IDs)
+Source: @jamesblairusa (ID 1061762696) https://x.com/jamesblairusa
+Target: @LaraRajiana (ID 2090630673568595968) https://x.com/LaraRajiana
+X account fields (JSON extract): {"id":"2090630673568595968","name":"Lara Rajiana","username":"LaraRajiana"}
+Observed at (UTC): 2027-01-02T01:41:22.758Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2095
+GET https://api.twitter.com/2/users/1061762696/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2027-01-01T13:48:08.772Z to 2027-01-01T13:48:09.174Z, HTTP 200, SHA-256 0d9e860ecbf0bca363d5fadd430b2b5e726c73f156ab332d3a783bb1b0ce4c43
+Page 2: 2027-01-01T13:48:09.179Z to 2027-01-01T13:48:09.550Z, HTTP 200, SHA-256 d7820677b52cb7dfa980dd7fe87c695ce5cdab28a726de41026f45890a1ff9dc
+Page 3: 2027-01-01T13:48:09.556Z to 2027-01-01T13:48:09.805Z, HTTP 200, SHA-256 28fb536e483e7c479d7dd543ae3c48c18881dcadda452769b4e1ea58fff44768
+Private snapshot SHA-256 (uncompressed): 3a2b756df07b8d9c99c1c50655d8dfe62cf85ccfd7fc49d0d2fbcd0923982c29
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2099
+GET https://api.twitter.com/2/users/1061762696/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2027-01-02T01:41:21.693Z to 2027-01-02T01:41:22.167Z, HTTP 200, SHA-256 d6e56fbfd28b10617158234045cb132aeba447dfd0c2c644c28ddc634c76412d
+Page 2: 2027-01-02T01:41:22.170Z to 2027-01-02T01:41:22.519Z, HTTP 200, SHA-256 4c8754243371ae05e7e0c992c0efdc04598049afbf50886b7099d425ce3965a6
+Page 3: 2027-01-02T01:41:22.521Z to 2027-01-02T01:41:22.758Z, HTTP 200, SHA-256 8718ff0424167bbb5e450dffb4865ac42fabc2266d8af943135cb2480f045df4
+Private snapshot SHA-256 (uncompressed): 0c8f02af4577eb64a8df79f2159ca351e3f786035c95443628ea13a8cf00a4f3
