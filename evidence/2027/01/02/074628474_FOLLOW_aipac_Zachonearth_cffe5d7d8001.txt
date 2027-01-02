@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 074628474_FOLLOW_aipac_Zachonearth_cffe5d7d8001
+Change: FOLLOW (inferred from account IDs)
+Source: @aipac (ID 15987296) https://x.com/aipac
+Target: @Zachonearth (ID 393867267) https://x.com/Zachonearth
+X account fields (JSON extract): {"id":"393867267","name":"Zach Anders","username":"Zachonearth"}
+Observed at (UTC): 2027-01-02T07:46:28.474Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2859
+GET https://api.twitter.com/2/users/15987296/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2027-01-01T17:13:17.800Z to 2027-01-01T17:13:18.355Z, HTTP 200, SHA-256 d19432e6354352c51c35c522491eca2506237cd5754876663b8db6856c2fe598
+Page 2: 2027-01-01T17:13:18.358Z to 2027-01-01T17:13:18.888Z, HTTP 200, SHA-256 7db5211c4d3044b8fcb0e56d4b67080a44bbbe6b4ef3bae59f94ccafd41a56ad
+Page 3: 2027-01-01T17:13:18.894Z to 2027-01-01T17:13:19.236Z, HTTP 200, SHA-256 0d1f493c980454c550adfb8768485a271d62b35cd70721bc121dc4e53f736086
+Private snapshot SHA-256 (uncompressed): 01ee5bb8729299a3bd35f32280bcad4a26ff5ec980fad8f9ec4c9ab6262a1c62
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2860
+GET https://api.twitter.com/2/users/15987296/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2027-01-02T07:46:27.338Z to 2027-01-02T07:46:27.704Z, HTTP 200, SHA-256 fc2eb4ab91d3eceecf04064efa988d95d9075756ef860dd7309d803106d56f0a
+Page 2: 2027-01-02T07:46:27.707Z to 2027-01-02T07:46:28.107Z, HTTP 200, SHA-256 5464361f9e7a816512f6a9e46bdcc8c320bdbef8ae38a735838fe96b8a30e29c
+Page 3: 2027-01-02T07:46:28.112Z to 2027-01-02T07:46:28.474Z, HTTP 200, SHA-256 ba7af3b09fd33ac62df8ebcd16c39306e84afca881302d067f54b798816ee904
+Private snapshot SHA-256 (uncompressed): 5ed31f682769581966b409401e7daea56ad282f56c4cfd9b773ee11ca1ab0215
