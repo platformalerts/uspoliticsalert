@@ -1,0 +1,32 @@
+Platform Alerts | X following list observation
+Evidence ID: 020009016_FOLLOW_ronaldreagan_zthartman_0581b618cb2d
+Change: FOLLOW (inferred from account IDs)
+Source: @ronaldreagan (ID 26548841) https://x.com/ronaldreagan
+Target: @zthartman (ID 24416750) https://x.com/zthartman
+X account fields (JSON extract): {"id":"24416750","name":"Zachary","username":"zthartman"}
+Observed at (UTC): 2027-01-02T02:00:09.016Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 4665
+GET https://api.twitter.com/2/users/26548841/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2027-01-01T13:32:18.494Z to 2027-01-01T13:32:18.903Z, HTTP 200, SHA-256 e271a6def7e39e963e251d7b61ffd0783cf5f603ab9d35eefff26a3e3c91b675
+Page 2: 2027-01-01T13:32:18.906Z to 2027-01-01T13:32:19.257Z, HTTP 200, SHA-256 931b7cf48f94482cd31f08e4f6786670fa07b195ead3f70fbe7bc40bc30a8579
+Page 3: 2027-01-01T13:32:19.261Z to 2027-01-01T13:32:19.637Z, HTTP 200, SHA-256 9541faedca2de885acb2c6ab9ff286db2754186f581c7b11a7d1f0ff0c32e5a1
+Page 4: 2027-01-01T13:32:19.641Z to 2027-01-01T13:32:20.057Z, HTTP 200, SHA-256 c4a8fbf5f74bf136034463879f310e0e3095d5702c02979b9ac1a583258bbc9c
+Page 5: 2027-01-01T13:32:20.068Z to 2027-01-01T13:32:20.457Z, HTTP 200, SHA-256 4d620bc8ced9f538fc97d46688849a0cde8f37b3561358d716518bd1775b5411
+Private snapshot SHA-256 (uncompressed): 9048d6a8d89cdbc1d2f1371f0bb7c2990033b78ac9f7df1cd93e3bf6240520cb
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 4666
+GET https://api.twitter.com/2/users/26548841/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2027-01-02T02:00:07.150Z to 2027-01-02T02:00:07.563Z, HTTP 200, SHA-256 7f7862d40f35ae73b9742910f3a7510d5c6ab4709660bb6964935bfe59eb38ad
+Page 2: 2027-01-02T02:00:07.566Z to 2027-01-02T02:00:07.965Z, HTTP 200, SHA-256 4e6cec30fa7b828bd87013ef905aae4a2c0665d52f56d9c7855a42787cf57e54
+Page 3: 2027-01-02T02:00:07.970Z to 2027-01-02T02:00:08.315Z, HTTP 200, SHA-256 bee9ba9fca89e3ed0371d9404efd5d65a1938decea87a120890eb2d1b48e6ec1
+Page 4: 2027-01-02T02:00:08.319Z to 2027-01-02T02:00:08.703Z, HTTP 200, SHA-256 f7a340b2cc27d1606f35c84bd071fb52cf092e0248f8e1daa0ba2d8b27dc5be2
+Page 5: 2027-01-02T02:00:08.707Z to 2027-01-02T02:00:09.016Z, HTTP 200, SHA-256 6ec2d58e479b74ae4dff1944f45911c92b409f22b74c8b266d9be907a25910be
+Private snapshot SHA-256 (uncompressed): 9bfb6f9053872d5a11f07f47ed74539ccbac959d3cb80a1691c61fab3b70a232
