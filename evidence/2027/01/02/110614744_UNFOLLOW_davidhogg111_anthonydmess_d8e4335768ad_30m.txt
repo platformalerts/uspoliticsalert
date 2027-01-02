@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 110614744_UNFOLLOW_davidhogg111_anthonydmess_d8e4335768ad.txt
+Original SHA-256: 85ed4a1bd9230ce1ef4adada10bc9c18fb41f4817ea12ca1c8176ae7ada94a41
+Change: UNFOLLOW @davidhogg111 (ID 1915033663) -> @anthonydmess (ID 745332763193151488)
+Original observation (UTC): 2027-01-02T11:06:14.744Z
+Verified at (UTC): 2027-01-02T11:36:19.095Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2027-01-02T11:06:26.022Z
+Profile response SHA-256: bddbb16ffdf17b67ab22c31c22416fa966c0746530c8e830ff17d36a9e6f09f6
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2812
+GET https://api.twitter.com/2/users/1915033663/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2027-01-02T11:36:17.854Z to 2027-01-02T11:36:18.243Z, HTTP 200, SHA-256 2340784e179febfdfac4c2403e5fd71e6f72281726bea541abaf445ebcd6c90c
+Page 2: 2027-01-02T11:36:18.246Z to 2027-01-02T11:36:18.657Z, HTTP 200, SHA-256 d29badaba6847abace5bf76ef14f83060c9a16a556149e79b6c8c804969dca8b
+Page 3: 2027-01-02T11:36:18.665Z to 2027-01-02T11:36:19.095Z, HTTP 200, SHA-256 5de9827da0daf2b71d1e0ffd94c277e3cbea88f1a4ab44dd764194b5cb7b8d70
+Private snapshot SHA-256 (uncompressed): b272c26355c18761cfb349752b248d9e89d64fab5103350404c2260875b09bce
