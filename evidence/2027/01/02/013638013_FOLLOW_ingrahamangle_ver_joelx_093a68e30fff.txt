@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 013638013_FOLLOW_ingrahamangle_ver_joelx_093a68e30fff
+Change: FOLLOW (inferred from account IDs)
+Source: @ingrahamangle (ID 50769180) https://x.com/ingrahamangle
+Target: @ver_joelx (ID 2044771768343093248) https://x.com/ver_joelx
+X account fields (JSON extract): {"id":"2044771768343093248","name":"Joel VER","username":"ver_joelx"}
+Observed at (UTC): 2027-01-02T01:36:38.013Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 910
+GET https://api.twitter.com/2/users/50769180/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2027-01-01T07:12:36.994Z to 2027-01-01T07:12:37.337Z, HTTP 200, SHA-256 258debab675d61609bd41004680c9d51498a4e133a02059f177e1028e8536510
+Private snapshot SHA-256 (uncompressed): bb029be26086f1a817c32957e8ac344c87f422369a88f4818dc63e6bee2db4f9
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 911
+GET https://api.twitter.com/2/users/50769180/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2027-01-02T01:36:37.631Z to 2027-01-02T01:36:38.013Z, HTTP 200, SHA-256 bf3d1b0d4ddb3698a00d3388335d3a1771f91380357a87a2969ca16f95d55d08
+Private snapshot SHA-256 (uncompressed): 7938ddb9a851abbe44fd08fe0969b6859d621d5611152ff65072f2c152805a69
