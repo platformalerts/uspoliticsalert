@@ -1,0 +1,32 @@
+Platform Alerts | X following list observation
+Evidence ID: 121659316_UNFOLLOW_basedmikelee_BasedHenryClay1_ae357a04d4d3
+Change: UNFOLLOW (inferred from account IDs)
+Source: @basedmikelee (ID 1551266822460162051) https://x.com/basedmikelee
+Target: @BasedHenryClay1 (ID 1666302581403181056) https://x.com/BasedHenryClay1
+X account fields (JSON extract): {"id":"1666302581403181056","name":"The Henry Clay Project","username":"BasedHenryClay1"}
+Observed at (UTC): 2027-01-02T12:16:59.316Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 4113
+GET https://api.twitter.com/2/users/1551266822460162051/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2027-01-01T20:51:12.310Z to 2027-01-01T20:51:12.710Z, HTTP 200, SHA-256 c7b5f3b936a9baf820df85c431cff2ee78d8319e8ced772c88b12b6b02a5854b
+Page 2: 2027-01-01T20:51:12.715Z to 2027-01-01T20:51:13.120Z, HTTP 200, SHA-256 6469ab16bcb1062b2f0fb62d660d7b42e5e55a57b343707fe430991516f88ec2
+Page 3: 2027-01-01T20:51:13.136Z to 2027-01-01T20:51:13.523Z, HTTP 200, SHA-256 b8bba68b7d6cc32a47df5ca15c5502fa824ddff2d2f6676f9cdc3d7ee92eedaa
+Page 4: 2027-01-01T20:51:13.527Z to 2027-01-01T20:51:13.885Z, HTTP 200, SHA-256 aa86f7e4f35fb206c7525ba084d00a900440afec81701388d8b94526f1ef8939
+Page 5: 2027-01-01T20:51:13.895Z to 2027-01-01T20:51:14.154Z, HTTP 200, SHA-256 3bdd83d31d432fe20d17f90191d89b411f25ad7d712bf67cd32b808aad9bae47
+Private snapshot SHA-256 (uncompressed): af0679cb5024e2b6cb28aa38faae1bd3528f7c8bd880992e0902a35f395f93ba
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 4112
+GET https://api.twitter.com/2/users/1551266822460162051/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2027-01-02T12:16:57.400Z to 2027-01-02T12:16:57.784Z, HTTP 200, SHA-256 1a144e0079fd3906c2231d94e50c1088aaf839501de940aeb24b1626ad92d9b2
+Page 2: 2027-01-02T12:16:57.785Z to 2027-01-02T12:16:58.111Z, HTTP 200, SHA-256 a9aa90fac93afc77e7cb5d5c8cedee50169ab9d2a2497f79b031f670e48ef188
+Page 3: 2027-01-02T12:16:58.123Z to 2027-01-02T12:16:58.537Z, HTTP 200, SHA-256 3488af93a573d6d720baa442cf71f6c563a29dd0433e31146b181b1f73ebfd15
+Page 4: 2027-01-02T12:16:58.543Z to 2027-01-02T12:16:59.067Z, HTTP 200, SHA-256 437a7d397c1586800af5e516eda6c887a5405b2a3b3823893f95cfdd1a48547b
+Page 5: 2027-01-02T12:16:59.079Z to 2027-01-02T12:16:59.316Z, HTTP 200, SHA-256 97a659919dde2c438a254c02049d2b6d671817b938da81999caf6d4fdfa01556
+Private snapshot SHA-256 (uncompressed): 97ecc387b89a0235a7af0efb6209f0b0f8da97a54ebe85dab8efd3ed7e297076
