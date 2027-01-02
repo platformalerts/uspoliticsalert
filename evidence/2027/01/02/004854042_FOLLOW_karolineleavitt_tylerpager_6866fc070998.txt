@@ -1,0 +1,30 @@
+Platform Alerts | X following list observation
+Evidence ID: 004854042_FOLLOW_karolineleavitt_tylerpager_6866fc070998
+Change: FOLLOW (inferred from account IDs)
+Source: @karolineleavitt (ID 844732519966801921) https://x.com/karolineleavitt
+Target: @tylerpager (ID 14167059) https://x.com/tylerpager
+X account fields (JSON extract): {"id":"14167059","name":"Tyler Pager","username":"tylerpager"}
+Observed at (UTC): 2027-01-02T00:48:54.042Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 3019
+GET https://api.twitter.com/2/users/844732519966801921/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2027-01-01T07:33:21.022Z to 2027-01-01T07:33:21.374Z, HTTP 200, SHA-256 4adee156a0c268922d6dedab2cd0f67d7fe045711b5ce84a1e7bb2f063ab88dc
+Page 2: 2027-01-01T07:33:21.378Z to 2027-01-01T07:33:21.774Z, HTTP 200, SHA-256 34738733cb0947ba9992ba5cfbb9e992113c04152a6df5912e270d4a6ed885b5
+Page 3: 2027-01-01T07:33:21.777Z to 2027-01-01T07:33:22.180Z, HTTP 200, SHA-256 d836d016de84d15eedcd1d07758390556aad4e199f3e50773fcf31e21cd1e13d
+Page 4: 2027-01-01T07:33:22.183Z to 2027-01-01T07:33:22.385Z, HTTP 200, SHA-256 7afc9b68d962f6f14a92c316e4b37e7596b03a6dbb774c8915e14171cb79e2f0
+Private snapshot SHA-256 (uncompressed): 3c63557bf405b232ae41f011e9aa469ac6ba88ad921f295d9b431a9f8433e08c
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 3020
+GET https://api.twitter.com/2/users/844732519966801921/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2027-01-02T00:48:52.658Z to 2027-01-02T00:48:53.066Z, HTTP 200, SHA-256 4adee156a0c268922d6dedab2cd0f67d7fe045711b5ce84a1e7bb2f063ab88dc
+Page 2: 2027-01-02T00:48:53.069Z to 2027-01-02T00:48:53.434Z, HTTP 200, SHA-256 34738733cb0947ba9992ba5cfbb9e992113c04152a6df5912e270d4a6ed885b5
+Page 3: 2027-01-02T00:48:53.439Z to 2027-01-02T00:48:53.836Z, HTTP 200, SHA-256 21972e0f6a52a5fcd0841052fe9a222e010338f501d8e4bc1b24111422398970
+Page 4: 2027-01-02T00:48:53.839Z to 2027-01-02T00:48:54.042Z, HTTP 200, SHA-256 ed2aa509f48bf0adfc7695dc14bb56a5997fe743bfdcd848710edbe510aab859
+Private snapshot SHA-256 (uncompressed): 3415773bd76e4b6b7097a412b9864c6160b8d463041647e8ec48b9422e086df0
