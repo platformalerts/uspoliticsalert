@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 063108201_UNFOLLOW_ronaldreagan_trump2024myvote_6edc7b381db2.txt
+Original SHA-256: 9e967895db48474b02080288c8ad54e0cec0ca8b6913dbdbb286f4900b228b06
+Change: UNFOLLOW @ronaldreagan (ID 26548841) -> @trump2024myvote (ID 1453705141710843909)
+Original observation (UTC): 2027-01-02T06:31:08.201Z
+Verified at (UTC): 2027-01-02T07:01:14.878Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: suspended
+Checked at (UTC): 2027-01-02T06:31:11.581Z
+Profile response SHA-256: 04f1e438df6d1623cfaed8dd212f758766972145638f8c8576daf584578edf42
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 4665
+GET https://api.twitter.com/2/users/26548841/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2027-01-02T07:01:12.860Z to 2027-01-02T07:01:13.282Z, HTTP 200, SHA-256 7bfa3d25bfea1cd12b5f93613fbbdbc327110b8dd9cfab79f9de951e2b32caeb
+Page 2: 2027-01-02T07:01:13.285Z to 2027-01-02T07:01:13.690Z, HTTP 200, SHA-256 4e6cec30fa7b828bd87013ef905aae4a2c0665d52f56d9c7855a42787cf57e54
+Page 3: 2027-01-02T07:01:13.700Z to 2027-01-02T07:01:14.136Z, HTTP 200, SHA-256 ce79e894c40e61c3822ac536c46cfa3fe1986b089ff533d1c7d4425fd993d189
+Page 4: 2027-01-02T07:01:14.143Z to 2027-01-02T07:01:14.540Z, HTTP 200, SHA-256 c4a8fbf5f74bf136034463879f310e0e3095d5702c02979b9ac1a583258bbc9c
+Page 5: 2027-01-02T07:01:14.553Z to 2027-01-02T07:01:14.878Z, HTTP 200, SHA-256 4d620bc8ced9f538fc97d46688849a0cde8f37b3561358d716518bd1775b5411
+Private snapshot SHA-256 (uncompressed): b668df2cba362c57f11b7dd912059b882ab5ea11fb84e473853fc7e4f32d00ca
