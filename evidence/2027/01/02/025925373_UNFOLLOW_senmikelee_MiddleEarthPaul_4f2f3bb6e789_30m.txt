@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 025925373_UNFOLLOW_senmikelee_MiddleEarthPaul_4f2f3bb6e789.txt
+Original SHA-256: 555a61ad544e5cee9274daddce08c8c90199ade43369c7b6ef149bcae5864e29
+Change: UNFOLLOW @senmikelee (ID 88784440) -> @MiddleEarthPaul (ID 495527886)
+Original observation (UTC): 2027-01-02T02:59:25.373Z
+Verified at (UTC): 2027-01-02T03:29:31.271Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2027-01-02T02:59:29.108Z
+Profile response SHA-256: 0f457cd2d5b03efcdbeb02d4dc7ff515dd5f4686d1ade861274be4a0bd4c11b6
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2062
+GET https://api.twitter.com/2/users/88784440/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2027-01-02T03:29:30.294Z to 2027-01-02T03:29:30.693Z, HTTP 200, SHA-256 6303b84f630c191a636dd4d834060035542b3b47b0129f108151ba4df4f34220
+Page 2: 2027-01-02T03:29:30.696Z to 2027-01-02T03:29:31.039Z, HTTP 200, SHA-256 4d3ed68d3023192d9d8ccb13f9b81a8d7498134dc5e35845934cdb110d77e204
+Page 3: 2027-01-02T03:29:31.044Z to 2027-01-02T03:29:31.271Z, HTTP 200, SHA-256 449e8c5c63fa5f248bef1c7a2c53e39c070a620feb248998f730b331f32e49a9
+Private snapshot SHA-256 (uncompressed): 19de578cdc05f892d54f896d1df2adb4afd3605b6775f47dd3bd873ffa7b0320
