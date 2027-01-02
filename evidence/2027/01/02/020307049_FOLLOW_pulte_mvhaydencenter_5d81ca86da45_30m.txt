@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 020307049_FOLLOW_pulte_mvhaydencenter_5d81ca86da45.txt
+Original SHA-256: 615c50f207fd976f1a62e475080a90d7276b3c6012d6aa0e20b36fdfef16ad5c
+Change: FOLLOW @pulte (ID 25029495) -> @mvhaydencenter (ID 913141570802782208)
+Original observation (UTC): 2027-01-02T02:03:07.049Z
+Verified at (UTC): 2027-01-02T02:33:16.481Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-02T02:03:08.077Z
+Profile response SHA-256: 526d24e691335fb5b8586c03d66172c15ceaf6bc8ab582e66d60966f8aa5cd67
+Latest visible post (UTC): 2027-01-01T18:52:02Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1393
+GET https://api.twitter.com/2/users/25029495/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2027-01-02T02:33:15.841Z to 2027-01-02T02:33:16.189Z, HTTP 200, SHA-256 9e2201c8a2f3c1568109127401a0fa169ab277a146d9e820558e9f50567f8fee
+Page 2: 2027-01-02T02:33:16.192Z to 2027-01-02T02:33:16.481Z, HTTP 200, SHA-256 f80e6b634f067559fca5dff257e1d2db2e52d28cfe40c2f8d5160641a9206227
+Private snapshot SHA-256 (uncompressed): ea6094d878073143b419da060002fa68152162f3d3dc753c3c8c9554a6aed9cb
