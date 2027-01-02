@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 065113043_FOLLOW_katiezacharia_ddiamond_5838f1b8312f.txt
+Original SHA-256: b42ecfcbe8dd35a606dcec62892cf3a618e782129b946e9b3df7c0eac7e71d4a
+Change: FOLLOW @katiezacharia (ID 1589725007189458947) -> @ddiamond (ID 16868756)
+Original observation (UTC): 2027-01-02T06:51:13.043Z
+Verified at (UTC): 2027-01-02T07:21:25.006Z
+Elapsed seconds: 1812
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-02T06:51:15.094Z
+Profile response SHA-256: 6c712fb778d71778e7f61b51a3080da9858f7ebf977386e51b4d9de93c00a3a9
+Latest visible post (UTC): 2027-01-02T01:19:20Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2647
+GET https://api.twitter.com/2/users/1589725007189458947/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2027-01-02T07:21:23.844Z to 2027-01-02T07:21:24.237Z, HTTP 200, SHA-256 465801e02970f0e8419d83587421dd31e31d23250a4ceeb1a61e27367c5c9238
+Page 2: 2027-01-02T07:21:24.240Z to 2027-01-02T07:21:24.664Z, HTTP 200, SHA-256 1f5a4411bd9658a57ae4f792c106d128651a81d9e579daf7b1f3d1a4cc9c7ada
+Page 3: 2027-01-02T07:21:24.671Z to 2027-01-02T07:21:25.006Z, HTTP 200, SHA-256 13fbd0d2d6b1b3d0250d32ebee6c711f0c463ee5d555d7d0bf5f4088f3a60e4a
+Private snapshot SHA-256 (uncompressed): 79b07ee5ad62c9207d2b0777579a2bd424305e1edac49456a16cc3d603ae80ce
