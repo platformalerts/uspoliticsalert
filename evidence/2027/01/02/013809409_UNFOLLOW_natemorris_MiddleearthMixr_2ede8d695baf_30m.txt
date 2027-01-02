@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 013809409_UNFOLLOW_natemorris_MiddleearthMixr_2ede8d695baf.txt
+Original SHA-256: f957c26d7b2a9652f2abbcb5418121d19398f9c86bed21869235916e5fd05777
+Change: UNFOLLOW @natemorris (ID 18659230) -> @MiddleearthMixr (ID 1145044524072341505)
+Original observation (UTC): 2027-01-02T01:38:09.409Z
+Verified at (UTC): 2027-01-02T02:08:10.562Z
+Elapsed seconds: 1801
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2027-01-02T01:38:19.266Z
+Profile response SHA-256: afd6a4fd9066a4e6a530dbe97f1f1847fdd3b71cd7e02875558339ef6066f7ba
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1142
+GET https://api.twitter.com/2/users/18659230/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2027-01-02T02:08:09.863Z to 2027-01-02T02:08:10.286Z, HTTP 200, SHA-256 e89065b302e7bd8451a5925415264dab893da8cec15469fe91730d8dd2b1f0d4
+Page 2: 2027-01-02T02:08:10.288Z to 2027-01-02T02:08:10.562Z, HTTP 200, SHA-256 5cb183298090c867faa32d4ab06c19f2f328ffcbeb86c8ee550b23a195f9d6a9
+Private snapshot SHA-256 (uncompressed): 206d3c7e5648aac42c15d76bd3d245aa2074986db3d99321973016ed73e0619b
